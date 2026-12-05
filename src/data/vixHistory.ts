@@ -2,7 +2,7 @@
 // Source: FRED series VIXCLS (VIX (CBOE Volatility Index))
 // Units: percent
 // Coverage: 1990-01-02 → 2026-12-03 (9331 obs)
-// Generated: 2026-12-04T19:49:46.109066Z
+// Generated: 2026-12-05T18:32:47.415131Z
 
 import type { DailyDataPoint } from "./types";
 

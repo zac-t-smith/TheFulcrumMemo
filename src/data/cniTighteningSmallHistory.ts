@@ -2,7 +2,7 @@
 // Source: FRED series DRTSCIS (SLOOS: Net % of banks tightening C&I standards (small firms))
 // Units: percent
 // Coverage: 1990-04-01 → 2026-10-01 (147 obs)
-// Generated: 2026-12-04T19:49:48.989445Z
+// Generated: 2026-12-05T18:32:49.511195Z
 
 import type { DailyDataPoint } from "./types";
 
