@@ -58,6 +58,19 @@ const asymmetricSeries: Memo[] = [
   },
 ];
 
+// Standalone investment notes.
+const investmentNotes: Memo[] = [
+  {
+    slug: 'rebuild',
+    path: '/memos/rebuild',
+    title: 'Rebuild: the estimate is the wedge, the receivable is the business',
+    dek: "A former restoration operator's case for an AI claims platform, written from the customer's side of the table.",
+    date: 'Dec 2026',
+    readingTime: '10 min read',
+    tags: ['Investment Note', 'Insurtech', 'Operator POV'],
+  },
+];
+
 // Single-company credit memos — the proof-of-work set.
 const singleCompanyMemos: Memo[] = [
   {
@@ -102,8 +115,27 @@ const MemosPage = () => {
       <PageHeader
         kicker="Research"
         title="Memos"
-        dek="Long-form theses on distressed credit, intercreditor priority, and sovereign-level restructuring. Each piece is written to the standard of the hiring desks I'm targeting."
+        dek="Long-form theses on distressed credit, intercreditor priority, and sovereign-level restructuring."
       />
+
+      <SeriesCard
+        kicker="Investment notes"
+        title="Investment notes"
+        dek="Standalone investment pieces — venture, credit, and special situations through an operator's lens."
+      >
+        {investmentNotes.map((m) => (
+          <MemoCard
+            key={m.slug}
+            to={m.path}
+            kicker="Investment note"
+            title={m.title}
+            dek={m.dek}
+            date={m.date}
+            readingTime={m.readingTime}
+            tags={m.tags}
+          />
+        ))}
+      </SeriesCard>
 
       <SeriesCard
         kicker="Series"

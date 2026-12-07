@@ -16,6 +16,7 @@ import IranMemoPartIFull from "./pages/memos/IranMemoPartIFull";
 import IranMemoPartIIFull from "./pages/memos/IranMemoPartIIFull";
 import IranMemoPartIIIFull from "./pages/memos/IranMemoPartIIIFull";
 import ShadowPartnerMemo from "./pages/memos/ShadowPartnerMemo";
+import RebuildMemo from "./pages/memos/RebuildMemo";
 import FieldNotesIndex from "./pages/field-notes/FieldNotesIndex";
 import FieldNoteDay from "./pages/field-notes/FieldNoteDay";
 import ClosingDispatch from "./pages/field-notes/ClosingDispatch";
@@ -59,6 +60,7 @@ const App = () => (
             <Route path="/memos/iran-part-ii" element={<IranMemoPartIIFull />} />
             <Route path="/memos/iran-part-iii" element={<IranMemoPartIIIFull />} />
             <Route path="/memos/shadow-partner" element={<ShadowPartnerMemo />} />
+            <Route path="/memos/rebuild" element={<RebuildMemo />} />
             <Route path="/field-notes" element={<FieldNotesIndex />} />
             <Route path="/field-notes/closing-dispatch" element={<ClosingDispatch />} />
             <Route path="/field-notes/:day" element={<FieldNoteDay />} />
