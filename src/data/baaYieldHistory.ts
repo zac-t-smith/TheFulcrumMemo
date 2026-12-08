@@ -2,7 +2,7 @@
 // Source: FRED series DBAA (Moody's Baa Corporate Bond Yield (daily))
 // Units: percent
 // Coverage: 1986-01-02 → 2026-12-03 (10266 obs)
-// Generated: 2026-12-05T18:32:47.053505Z
+// Generated: 2026-12-08T00:39:59.159125Z
 
 import type { DailyDataPoint } from "./types";
 

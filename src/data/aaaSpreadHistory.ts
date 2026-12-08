@@ -2,7 +2,7 @@
 // Source: FRED series AAA10Y (Moody's Aaa Corporate over 10Y Treasury)
 // Units: bps
 // Coverage: 1983-01-03 → 2026-12-03 (10977 obs)
-// Generated: 2026-12-05T18:32:46.375806Z
+// Generated: 2026-12-08T00:39:58.320745Z
 
 import type { DailyDataPoint } from "./types";
 
