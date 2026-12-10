@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T22:31:56.834603Z",
+  "generated_at": "2026-12-10T01:39:33.808025Z",
   "as_of_date": "2026-12-08",
   "config": {
     "trading_days_52w": 252,
@@ -182,9 +182,9 @@
       "history_start": "2011-05-10",
       "manual_input_sector_tag": "autos_parts",
       "market": {
-        "drawdown_6m": -0.31653162296013637,
+        "drawdown_6m": -0.31655435576845004,
         "drawdown_pctl": 98.0,
-        "vol_3m": 0.3931292038255142,
+        "vol_3m": 0.39312871717055287,
         "vol_pctl": 93.3,
         "score": 95.6,
         "score_3m_ago": 81.9,
