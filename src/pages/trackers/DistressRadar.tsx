@@ -22,7 +22,7 @@ interface WatchRow {
 }
 interface Filing {
   date: string; name: string; cik: string; chapter: string; url: string;
-  inUniverse: boolean; flaggedBefore: boolean; firstFlag: string | null; leadMonths: number | null;
+  inUniverse: boolean; status?: 'flagged' | 'scored' | 'missing' | 'outside'; flaggedBefore: boolean; firstFlag: string | null; leadMonths: number | null;
 }
 interface Radar {
   asOf: string | null; generatedAt: string | null; universe: number; scored: number; flagged: number;
@@ -92,7 +92,7 @@ const DistressRadar = () => {
           [live ? R.flagged : '—', `companies on the watchlist, out of ${R.scored.toLocaleString()} scored`],
           [live ? R.newThisQuarter : '—', `new since ${R.prevQuarterEnd ? fmtDate(R.prevQuarterEnd) : 'last quarter-end'}`],
           [bt.auc_12m != null ? bt.auc_12m.toFixed(2) : '—', 'backtest AUC, 12 months ahead (0.5 = coin flip)'],
-          [recPct != null ? `${rec.flaggedBefore}/${rec.inUniverse}` : '—', 'bankruptcies in the last 12 months that were on the list beforehand'],
+          [recPct != null ? `${rec.flaggedBefore}/${rec.inUniverse}` : '—', 'scored companies that filed in the last 12 months and were on the list beforehand'],
         ].map(([v, l], i) => (
           <div key={i} className="py-3 pr-4" style={{ borderBottom: '1px solid var(--rule)' }}>
             <div className="t-h1" style={{ color: i === 3 ? 'var(--red)' : 'var(--ink)', fontVariantNumeric: 'tabular-nums' }}>{v}</div>
@@ -185,9 +185,9 @@ const DistressRadar = () => {
         <section className="mb-12">
           <h2 className="t-h2 mb-2">The live record: was it on the list before it filed?</h2>
           <p className="t-body mb-4" style={{ color: 'var(--ink-muted)' }}>
-            Every bankruptcy or receivership 8-K (Item 1.03) from the last 12 months, checked against the Radar's
-            quarter-end lists from the 13 months before the filing. Companies outside the universe (under $250m of
-            debt, financials, or no recent XBRL) are shown in grey: the Radar never scored them.
+            Every company that filed a bankruptcy 8-K (Item 1.03) in the last 12 months, checked against the Radar's
+            quarter-end lists from the 13 months before its first filing. Companies the Radar never scored are in grey:
+            under $250m of debt or liabilities, banks and REITs, or a missing EBIT, interest or D&amp;A figure in XBRL.
           </p>
           <div className="overflow-x-auto" style={card}>
             <table className="w-full t-small" style={{ borderCollapse: 'collapse', minWidth: 640 }}>
@@ -203,7 +203,10 @@ const DistressRadar = () => {
                     <td className={td}><a href={f.url} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>{f.name}</a></td>
                     <td className={td}>{CHAPTER[f.chapter] ?? f.chapter}</td>
                     <td className={td} style={{ fontWeight: f.flaggedBefore ? 700 : 400, color: f.flaggedBefore ? 'var(--red)' : undefined }}>
-                      {!f.inUniverse ? 'Not in universe' : f.flaggedBefore ? `Yes, from ${fmtDate(f.firstFlag)} (${f.leadMonths} months ahead)` : 'No'}
+                      {f.flaggedBefore ? `Yes, from ${fmtDate(f.firstFlag)} (${f.leadMonths} months ahead)`
+                        : f.inUniverse ? 'No, scored but not in the top tenth'
+                        : f.status === 'missing' ? 'Not scored: a needed figure is missing from its XBRL'
+                        : 'Outside the universe'}
                     </td>
                   </tr>
                 ))}
@@ -218,7 +221,7 @@ const DistressRadar = () => {
         <h2 className="t-h2 mb-4">How it works, and what to be careful of</h2>
         <div className="grid gap-3">
           {[
-            ['Universe', 'US SEC filers outside banks, insurers, lenders and REITs (SIC 6000–6499 and 6798) with at least $250m of debt or liabilities, and an XBRL filing in the last 15 months. Companies already in a bankruptcy case are removed for 24 months.'],
+            ['Universe', 'US SEC filers outside banks, insurers, lenders and REITs (SIC 6000–6499 and 6798) with at least $250m of debt or liabilities, and an XBRL filing in the last 7 months. Companies already in a bankruptcy case are removed for 24 months.'],
             ['Score', 'The average of three percentile ranks within the universe: Altman Z″ (lower is worse), EBIT ÷ interest expense (lower is worse) and net debt ÷ EBITDA (higher is worse). It is not fitted to past defaults, so there is nothing to overfit.'],
             ['Point in time', 'Only facts filed on or before the as-of date are used, the same rule as the backtest, so the live list sees exactly what an analyst could have seen that day.'],
             ['Backtest', bt.auc_12m != null

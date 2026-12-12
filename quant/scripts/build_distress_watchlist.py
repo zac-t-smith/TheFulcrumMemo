@@ -21,8 +21,8 @@ quarter" and for checking whether recent filers were flagged in advance).
 
 Filters on top of the backtest panel:
   - v3 SIC rule (financials 6000-6499 and REITs 6798 out)
-  - stale filers out: no XBRL filing in the 15 months before the as-of
-    date (acquired, deregistered or dark companies)
+  - stale filers out: no XBRL filing in the 7 months before the as-of
+    date (missed a 10-Q: acquired, deregistered or dark companies)
   - companies already in a case out: an Item 1.03 8-K naming the
     registrant as debtor in the 24 months before the as-of date
 
@@ -54,7 +54,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 TOP_SHARE = 0.10           # watchlist = top decile of the combined score
-STALE_DAYS = 456           # ~15 months
+STALE_DAYS = 210           # ~7 months: misses more than one 10-Q = dark, acquired or delisted
 IN_CASE_DAYS = 730         # 24 months
 LOOKBACK_FLAG_DAYS = 400   # "flagged before filing" window (~13 months)
 DEBTOR_CHAPTERS = {"chapter_11", "chapter_15", "chapter_7"}
@@ -241,14 +241,20 @@ def main() -> int:
         })
     watch.sort(key=lambda w: -w["score"])
 
-    # Recent filings: was the filer flagged at a quarter-end in the ~13 months before?
-    recent = []
-    for f in sorted(filings, key=lambda f: f["date"], reverse=True):
+    # Recent filings, one per company (the first Item 1.03 in the window is the
+    # case start; later 8-Ks are amendments or follow-ups). Was the filer on
+    # the list at a quarter-end in the ~13 months before?
+    first_by_cik: dict[str, dict] = {}
+    for f in sorted(filings, key=lambda f: f["date"]):
         if (today - f["date"]).days > 365 or f.get("chapter") not in DEBTOR_CHAPTERS:
             continue
+        first_by_cik.setdefault(f["cik"].zfill(10), f)
+    recent = []
+    for f in sorted(first_by_cik.values(), key=lambda f: f["date"], reverse=True):
         cik = f["cik"].zfill(10)
         prior = [d for d in qends if 0 < (f["date"] - d).days <= LOOKBACK_FLAG_DAYS]
         in_universe = any(cik in scores[d] for d in prior)
+        in_panel = any(cik in rows_by_date[d] for d in prior)
         flagged = [d for d in prior if scores[d].get(cik, {}).get("flag")]
         recent.append({
             "date": f["date"].isoformat(),
@@ -257,6 +263,7 @@ def main() -> int:
             "chapter": f["chapter"],
             "url": f.get("filing_url", ""),
             "inUniverse": in_universe,
+            "status": "flagged" if flagged else "scored" if in_universe else "missing" if in_panel else "outside",
             "flaggedBefore": bool(flagged),
             "firstFlag": min(flagged).isoformat() if flagged else None,
             "leadMonths": round((f["date"] - min(flagged)).days / 30.4, 1) if flagged else None,
