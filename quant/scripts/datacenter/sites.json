@@ -1,0 +1,9 @@
+{
+  "_doc": "Data-center sites tracked from Sentinel-2. half_km = half the box width. tile = Sentinel-2 MGRS tile that fully contains the box (check the box doesn't fall off the tile's top edge). aoi = fraction of the box to count [x0, y0, x1, y1]. px = image size written for the site.",
+  "start": "2024-01",
+  "sites": {
+    "monarch":  {"lat": 38.914,  "lon": -82.106,  "half_km": 2.5, "tile": "17SMD", "px": 500, "aoi": [0, 0, 1, 1]},
+    "hyperion": {"lat": 32.51,   "lon": -91.64,   "half_km": 4.0, "tile": "15SXS", "px": 560, "aoi": [0.36, 0.0, 0.70, 1.0]},
+    "abilene":  {"lat": 32.4985, "lon": -99.7866, "half_km": 2.5, "tile": "14SMB", "px": 500, "aoi": [0, 0, 1, 1]}
+  }
+}
