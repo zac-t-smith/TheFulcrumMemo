@@ -12,12 +12,6 @@ on:
   schedule:
     - cron: "0 13 * * 1"   # Mondays 13:00 UTC
   workflow_dispatch:
-  # TEMPORARY (validation): run once on the feature branch. Remove before merge.
-  push:
-    branches: [distress-radar-live]
-    paths:
-      - quant/scripts/build_distress_watchlist.py
-      - .github/workflows/distress-radar-live.yml
 
 permissions:
   contents: write
