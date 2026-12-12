@@ -1,4 +1,4 @@
-import { useState, useMemo, useRef, useEffect } from 'react';
+import { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import {
@@ -12,8 +12,10 @@ import {
 } from 'recharts';
 import { ArrowRight, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { oilPriceData, getOilPrice, EIA_SOURCE_ATTRIBUTION, getLatestOilPrice, getPercentChangeFromBaseline } from '@/data/oilPriceData';
-import { scenarioUpdates, casualtyTimeline, hormuzTimeline, conflictMetadata } from '@/data/iranConflictData';
+import { EIA_SOURCE_ATTRIBUTION } from '@/data/oilPriceData';
+import { brentSpotHistory } from '@/data/brentSpotHistory';
+import { BRENT, BRENT_CHANGE_PCT, HY_SPREAD, VIX_ARCHIVE, ARCHIVE_ISO, prettyISO } from '@/content/marketFigures';
+import { scenarioUpdates, casualtyTimeline, hormuzTimeline } from '@/data/iranConflictData';
 
 // =============================================================================
 // TYPES
@@ -60,7 +62,7 @@ const phases = [
   { id: 'shock', label: 'SHOCK & ESCALATION', start: '2026-02-28', end: '2026-03-14', color: COLORS.phases.shock },
   { id: 'attrition', label: 'ATTRITION', start: '2026-03-15', end: '2026-03-25', color: COLORS.phases.attrition },
   { id: 'negotiation', label: 'NEGOTIATION', start: '2026-03-26', end: '2026-04-06', color: COLORS.phases.negotiation },
-  { id: 'resolution', label: 'RESOLUTION (?)', start: '2026-04-07', end: '2026-04-15', color: COLORS.phases.resolution },
+  { id: 'resolution', label: 'RESOLUTION (?)', start: '2026-04-07', end: ARCHIVE_ISO, color: COLORS.phases.resolution },
 ];
 
 // =============================================================================
@@ -113,7 +115,7 @@ const timelineEvents: TimelineEvent[] = [
 // =============================================================================
 
 const TIMELINE_START = new Date('2026-01-01').getTime();
-const TIMELINE_END = new Date('2026-04-15').getTime();
+const TIMELINE_END = new Date(ARCHIVE_ISO).getTime();
 
 const getXPosition = (dateStr: string): number => {
   const current = new Date(dateStr).getTime();
@@ -125,37 +127,31 @@ const formatDateShort = (dateStr: string) => {
   return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 };
 
-// Get oil price for a date, with fallback to nearest available
+// FRED/EIA Brent spot (DCOILBRENTEU) restricted to the timeline window.
+const CHART_START = new Date('2026-02-01').getTime();
+const brentWindow = brentSpotHistory
+  .filter((d) => {
+    const t = new Date(d.date).getTime();
+    return t >= CHART_START && t <= TIMELINE_END && d.value > 0;
+  })
+  .map((d) => ({ date: d.date, t: new Date(d.date).getTime(), brent: d.value }));
+
+// Brent spot on or before a date (weekends and holidays fall back to the prior print).
 const getOilPriceForDate = (dateStr: string): number | null => {
-  const entry = getOilPrice(dateStr);
-  if (entry && entry.brentSpot > 0) return entry.brentSpot;
-
-  // Find nearest date with valid price
-  const targetDate = new Date(dateStr).getTime();
-  let nearest = oilPriceData
-    .filter(e => e.brentSpot > 0)
-    .reduce((prev, curr) => {
-      const prevDiff = Math.abs(new Date(prev.date).getTime() - targetDate);
-      const currDiff = Math.abs(new Date(curr.date).getTime() - targetDate);
-      return currDiff < prevDiff ? curr : prev;
-    });
-  return nearest?.brentSpot || null;
+  const target = new Date(dateStr).getTime();
+  let hit: number | null = null;
+  for (const d of brentWindow) {
+    if (d.t <= target) hit = d.brent;
+    else break;
+  }
+  return hit;
 };
 
-// Prepare chart data
-const getChartData = () => {
-  return oilPriceData
-    .filter(entry => {
-      const date = new Date(entry.date);
-      return date >= new Date('2026-02-01') && entry.brentSpot > 0;
-    })
-    .map(entry => ({
-      date: entry.date,
-      dateShort: formatDateShort(entry.date),
-      brent: entry.brentSpot,
-      day: entry.conflictDay,
-    }));
-};
+const getChartData = () => brentWindow;
+
+const WAR_START_T = new Date('2026-02-28').getTime();
+const MONTH_TICKS = ['2026-02-01', '2026-03-01', '2026-04-01', ARCHIVE_ISO].map((d) => new Date(d).getTime());
+const fmtTick = (t: number) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 
 // Get latest scenario probabilities
 const getLatestScenario = () => {
@@ -195,7 +191,7 @@ const PhaseBar = ({ className }: { className?: string }) => {
             style={{
               width: `${width}%`,
               backgroundColor: phase.color,
-              opacity: phase.id === 'resolution' ? 0.4 : 0.8,
+              opacity: phase.id === 'resolution' ? 0.55 : 0.85,
             }}
           >
             <span className="text-[8px] md:text-[9px] text-white font-semibold tracking-wider whitespace-nowrap px-1">
@@ -233,7 +229,7 @@ const FilterButtons = ({ activeFilters, onToggle }: FilterButtonsProps) => {
               'px-3 py-1.5 text-[10px] uppercase tracking-wider rounded transition-all',
               isActive
                 ? 'text-white'
-                : 'bg-transparent text-zinc-500 border border-zinc-700 hover:text-zinc-300'
+                : 'bg-transparent text-[var(--ink-muted)] border border-[var(--rule)] hover:text-[var(--ink)]'
             )}
             style={{
               backgroundColor: isActive ? track.color : undefined,
@@ -273,11 +269,11 @@ const EventDot = ({ event, onHover, onClick, isVisible }: EventDotProps) => {
       transition={{ duration: 0.2 }}
     >
       <div
-        className="w-3 h-3 rounded-full border-2 shadow-lg"
+        className="w-3 h-3 rounded-full border-2 shadow"
         style={{
           backgroundColor: color,
-          borderColor: color,
-          boxShadow: `0 0 8px ${color}40`,
+          borderColor: 'var(--paper-raised)',
+          boxShadow: `0 0 0 1px ${color}`,
         }}
       />
     </motion.div>
@@ -299,14 +295,14 @@ const EventTooltip = ({ event }: EventTooltipProps) => {
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -10 }}
-      className="p-4 bg-zinc-900 border border-zinc-700 rounded-lg shadow-xl"
+      className="p-4 rounded-lg shadow-md" style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}
     >
       <div className="flex items-center gap-2 mb-2">
         <div
           className="w-2.5 h-2.5 rounded-full"
           style={{ backgroundColor: color }}
         />
-        <p className="text-xs text-zinc-400">
+        <p className="text-xs text-[var(--ink-muted)]">
           {formatDateShort(event.date)}
           {event.conflictDay && (
             <span className="text-primary ml-2">Day {event.conflictDay}</span>
@@ -317,12 +313,12 @@ const EventTooltip = ({ event }: EventTooltipProps) => {
         {event.label}
       </p>
       {event.description && (
-        <p className="text-xs text-zinc-400 mb-2">
+        <p className="text-xs text-[var(--ink-muted)] mb-2">
           {event.description}
         </p>
       )}
       {oilPrice && (
-        <p className="text-xs text-amber-400">
+        <p className="text-xs text-[#B07D2B]">
           Brent: ${oilPrice.toFixed(2)}
         </p>
       )}
@@ -352,14 +348,14 @@ const EventModal = ({ event, onClose }: EventModalProps) => {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40"
       onClick={onClose}
     >
       <motion.div
         initial={{ scale: 0.9, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         exit={{ scale: 0.9, opacity: 0 }}
-        className="bg-zinc-900 border border-zinc-700 rounded-lg p-6 max-w-lg w-full shadow-2xl"
+        className="rounded-lg p-6 max-w-lg w-full shadow-2xl" style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex justify-between items-start mb-4">
@@ -369,7 +365,7 @@ const EventModal = ({ event, onClose }: EventModalProps) => {
               style={{ backgroundColor: color }}
             />
             <div>
-              <p className="text-xs text-zinc-400">
+              <p className="text-xs text-[var(--ink-muted)]">
                 {formatDateShort(event.date)}
                 {event.conflictDay && (
                   <span className="text-primary ml-2">Day {event.conflictDay}</span>
@@ -382,35 +378,35 @@ const EventModal = ({ event, onClose }: EventModalProps) => {
           </div>
           <button
             onClick={onClose}
-            className="text-zinc-400 hover:text-foreground transition-colors"
+            className="text-[var(--ink-muted)] hover:text-[var(--ink)] transition-colors"
           >
             <X size={20} />
           </button>
         </div>
 
         {event.description && (
-          <p className="text-sm text-zinc-300 mb-4">
+          <p className="text-sm text-[var(--ink)] mb-4">
             {event.description}
           </p>
         )}
 
         <div className="grid grid-cols-2 gap-4 mb-4">
           {oilPrice && (
-            <div className="bg-zinc-800 p-3 rounded">
-              <p className="text-[10px] text-zinc-500 uppercase tracking-wider mb-1">
+            <div className="p-3 rounded" style={{ background: 'var(--paper)', border: '1px solid var(--rule)' }}>
+              <p className="text-[10px] text-[var(--ink-muted)] uppercase tracking-wider mb-1">
                 Brent Crude
               </p>
-              <p className="text-xl font-bold text-amber-400">
+              <p className="text-xl font-bold text-[#B07D2B]">
                 ${oilPrice.toFixed(2)}
               </p>
             </div>
           )}
           {scenario && (
-            <div className="bg-zinc-800 p-3 rounded">
-              <p className="text-[10px] text-zinc-500 uppercase tracking-wider mb-1">
+            <div className="p-3 rounded" style={{ background: 'var(--paper)', border: '1px solid var(--rule)' }}>
+              <p className="text-[10px] text-[var(--ink-muted)] uppercase tracking-wider mb-1">
                 Full Escalation Prob.
               </p>
-              <p className="text-xl font-bold text-red-400">
+              <p className="text-xl font-bold text-[#C8102E]">
                 {scenario.probabilities.find(p => p.scenario === 'Full Escalation')?.probability}%
               </p>
             </div>
@@ -445,49 +441,34 @@ const ScenarioBar = ({ className }: { className?: string }) => {
   return (
     <div className={cn('', className)}>
       <div className="flex items-center justify-between mb-2">
-        <p className="text-[10px] text-zinc-500 uppercase tracking-wider">
-          Scenario Probabilities (Day {latest.day})
+        <p className="text-[10px] uppercase tracking-wider" style={{ color: 'var(--ink-muted)' }}>
+          Final scenario probabilities (Day {latest.day})
         </p>
       </div>
-      <div className="flex h-6 rounded overflow-hidden">
-        <div
-          className="flex items-center justify-center"
-          style={{ width: `${quick}%`, backgroundColor: COLORS.strategic }}
-        >
-          {quick >= 10 && (
-            <span className="text-[9px] text-white font-semibold">
-              {quick}%
-            </span>
-          )}
-        </div>
-        <div
-          className="flex items-center justify-center"
-          style={{ width: `${protracted}%`, backgroundColor: COLORS.energy }}
-        >
-          {protracted >= 10 && (
-            <span className="text-[9px] text-white font-semibold">
-              {protracted}%
-            </span>
-          )}
-        </div>
-        <div
-          className="flex items-center justify-center relative"
-          style={{ width: `${full}%`, backgroundColor: COLORS.military }}
-        >
-          {full >= 10 && (
-            <span className="text-[9px] text-white font-semibold">
-              {full}%
-            </span>
-          )}
-        </div>
+      <div className="flex h-6 rounded overflow-hidden" role="img" aria-label={`Quick Resolution ${quick}%, Protracted Attrition ${protracted}%, Full Escalation ${full}%`}>
+        {[
+          { v: quick, c: COLORS.strategic },
+          { v: protracted, c: COLORS.energy },
+          { v: full, c: COLORS.military },
+        ].map((seg, i) => (
+          <div
+            key={i}
+            className="flex items-center justify-center"
+            style={{ width: `${seg.v}%`, backgroundColor: seg.c }}
+          >
+            {seg.v >= 8 && (
+              <span className="text-[9px] text-white font-semibold">{seg.v}%</span>
+            )}
+          </div>
+        ))}
       </div>
-      <div className="flex justify-between mt-2 text-[9px] text-zinc-500">
-        <span>Quick Resolution</span>
-        <span>Protracted</span>
-        <span className="flex items-center gap-1">
-          Full Escalation
+      <div className="flex justify-between mt-2 text-[9px]" style={{ color: 'var(--ink-muted)' }}>
+        <span style={{ color: COLORS.strategic }}>Quick Resolution {quick}%</span>
+        <span style={{ color: COLORS.energy }}>Protracted {protracted}%</span>
+        <span className="flex items-center gap-1" style={{ color: COLORS.military }}>
+          Full Escalation {full}%
           {baseCase === 'Full Escalation' && (
-            <span className="px-1.5 py-0.5 bg-red-500/20 text-red-400 rounded text-[8px]">
+            <span className="px-1.5 py-0.5 rounded text-[8px]" style={{ background: 'rgba(200,16,46,0.12)', color: '#C8102E' }}>
               BASE
             </span>
           )}
@@ -497,75 +478,70 @@ const ScenarioBar = ({ className }: { className?: string }) => {
   );
 };
 
+const MetricCard = ({ label, value, sub, valueColor }: { label: string; value: string; sub: string; valueColor?: string }) => (
+  <div className="p-4 rounded" style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}>
+    <p className="text-[10px] uppercase tracking-wider mb-2" style={{ color: 'var(--ink-muted)' }}>
+      {label}
+    </p>
+    <p className="text-2xl font-bold" style={{ color: valueColor ?? 'var(--ink)' }}>
+      {value}
+    </p>
+    <p className="text-xs" style={{ color: 'var(--ink-muted)' }}>
+      {sub}
+    </p>
+  </div>
+);
+
 const MetricCards = ({ className }: { className?: string }) => {
-  const latestOil = getLatestOilPrice();
-  const change = getPercentChangeFromBaseline(latestOil);
   const latestCasualty = casualtyTimeline[casualtyTimeline.length - 1];
-  const latestHormuz = hormuzTimeline[hormuzTimeline.length - 1];
+  const closureStart = hormuzTimeline.find((h) => h.tankerCount < 20);
+  const closureDays = closureStart
+    ? Math.round((TIMELINE_END - closureStart.timestamp) / (1000 * 60 * 60 * 24))
+    : null;
 
   return (
     <div className={cn('grid grid-cols-2 md:grid-cols-4 gap-4', className)}>
-      <div className="bg-zinc-800/50 border border-zinc-700 p-4 rounded">
-        <p className="text-[10px] text-zinc-500 uppercase tracking-wider mb-2">
-          Brent Crude
-        </p>
-        <p className="text-2xl font-bold text-amber-400">
-          ${latestOil.brentSpot.toFixed(2)}
-        </p>
-        <p className="text-xs text-zinc-400">
-          +{change.brent.toFixed(1)}% from pre-war
-        </p>
-      </div>
-
-      <div className="bg-zinc-800/50 border border-zinc-700 p-4 rounded">
-        <p className="text-[10px] text-zinc-500 uppercase tracking-wider mb-2">
-          Hormuz Closure
-        </p>
-        <p className="text-2xl font-bold text-red-400">
-          {conflictMetadata.conflictDay}+ days
-        </p>
-        <p className="text-xs text-zinc-400">
-          ~16M bpd offline
-        </p>
-      </div>
-
-      <div className="bg-zinc-800/50 border border-zinc-700 p-4 rounded">
-        <p className="text-[10px] text-zinc-500 uppercase tracking-wider mb-2">
-          U.S. Casualties
-        </p>
-        <p className="text-2xl font-bold text-foreground">
-          {latestCasualty?.usKilled || 13}
-        </p>
-        <p className="text-xs text-zinc-400">
-          KIA / 300+ wounded
-        </p>
-      </div>
-
-      <div className="bg-zinc-800/50 border border-zinc-700 p-4 rounded">
-        <p className="text-[10px] text-zinc-500 uppercase tracking-wider mb-2">
-          Venezuela Output
-        </p>
-        <p className="text-2xl font-bold text-emerald-400">
-          ~900K bpd
-        </p>
-        <p className="text-xs text-zinc-400">
-          Under U.S. control
-        </p>
-      </div>
+      <MetricCard
+        label="Brent spot"
+        value={`$${BRENT.lastArchived.toFixed(2)}`}
+        sub={`${BRENT_CHANGE_PCT >= 0 ? '+' : ''}${BRENT_CHANGE_PCT}% vs pre-war · ${BRENT.lastArchivedAsOf}`}
+        valueColor="#B07D2B"
+      />
+      <MetricCard
+        label="Hormuz disruption"
+        value={closureDays !== null ? `${closureDays} days` : '—'}
+        sub={closureStart ? `since ${closureStart.date} · at archive date` : 'no closure record'}
+        valueColor="#C8102E"
+      />
+      <MetricCard
+        label="U.S. killed"
+        value={`${latestCasualty?.usKilled ?? 0}`}
+        sub={`as of ${latestCasualty?.date ?? '—'} · field note tally`}
+      />
+      <MetricCard
+        label="HY spread · VIX"
+        value={`${HY_SPREAD.lastArchived} bps · ${VIX_ARCHIVE.lastArchived.toFixed(1)}`}
+        sub={`FRED, ${prettyISO(HY_SPREAD.lastArchivedAsOf)}`}
+        valueColor="#1F3A5F"
+      />
     </div>
   );
 };
 
 const OilPriceOverlay = ({ height = 120, className }: { height?: number; className?: string }) => {
   const chartData = useMemo(() => getChartData(), []);
+  const yMax = useMemo(() => Math.ceil((Math.max(...chartData.map((d) => d.brent)) + 5) / 10) * 10, [chartData]);
 
   const CustomTooltip = ({ active, payload }: any) => {
     if (!active || !payload || !payload.length) return null;
     const data = payload[0].payload;
     return (
-      <div className="bg-zinc-900 border border-zinc-700 p-2 rounded shadow-xl">
-        <p className="text-[10px] text-zinc-400">{data.dateShort}</p>
-        <p className="text-sm font-bold text-amber-400">
+      <div
+        className="p-2 rounded shadow-md"
+        style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}
+      >
+        <p className="text-[10px]" style={{ color: 'var(--ink-muted)' }}>{prettyISO(data.date)}</p>
+        <p className="text-sm font-bold" style={{ color: '#B07D2B' }}>
           ${data.brent?.toFixed(2)}
         </p>
       </div>
@@ -573,32 +549,41 @@ const OilPriceOverlay = ({ height = 120, className }: { height?: number; classNa
   };
 
   return (
-    <div className={cn('', className)} style={{ height }}>
+    <div
+      className={cn('', className)}
+      style={{ height }}
+      role="img"
+      aria-label={`Brent crude spot price, Feb 1 to ${prettyISO(ARCHIVE_ISO)}, FRED DCOILBRENTEU daily series`}
+    >
       <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={chartData} margin={{ left: 0, right: 0, top: 10, bottom: 0 }}>
+        <LineChart data={chartData} margin={{ left: 0, right: 8, top: 10, bottom: 0 }}>
           <XAxis
-            dataKey="dateShort"
-            stroke="#2a2a2a"
+            dataKey="t"
+            type="number"
+            scale="time"
+            domain={[CHART_START, TIMELINE_END]}
+            ticks={MONTH_TICKS}
+            tickFormatter={fmtTick}
+            stroke="#5A5650"
             fontSize={9}
             tickLine={false}
             axisLine={false}
-            interval="preserveStartEnd"
           />
           <YAxis
-            stroke="#2a2a2a"
+            stroke="#5A5650"
             fontSize={9}
             tickFormatter={(v) => `$${v}`}
-            domain={[60, 130]}
+            domain={[60, yMax]}
             tickLine={false}
             axisLine={false}
             width={35}
           />
           <Tooltip content={<CustomTooltip />} />
           <ReferenceLine
-            y={73}
-            stroke="#2a2a2a"
+            y={BRENT.preWar}
+            stroke="#5A5650"
             strokeDasharray="3 3"
-            label={{ value: 'Pre-war $73', fill: '#2a2a2a', fontSize: 8, position: 'insideTopLeft' }}
+            label={{ value: `Pre-war $${BRENT.preWar.toFixed(0)}`, fill: '#5A5650', fontSize: 8, position: 'insideTopLeft' }}
           />
           <ReferenceLine
             y={100}
@@ -607,10 +592,11 @@ const OilPriceOverlay = ({ height = 120, className }: { height?: number; classNa
             label={{ value: '$100', fill: '#B07D2B', fontSize: 8, position: 'insideTopLeft' }}
           />
           <ReferenceLine
-            x="Feb 28"
+            x={WAR_START_T}
             stroke="#C8102E"
             strokeDasharray="5 5"
             strokeWidth={1.5}
+            label={{ value: 'Feb 28', fill: '#C8102E', fontSize: 8, position: 'insideTopRight' }}
           />
           <Line
             type="monotone"
@@ -619,6 +605,7 @@ const OilPriceOverlay = ({ height = 120, className }: { height?: number; classNa
             strokeWidth={2}
             dot={false}
             activeDot={{ r: 4, fill: '#B07D2B' }}
+            isAnimationActive={false}
           />
         </LineChart>
       </ResponsiveContainer>
@@ -670,7 +657,7 @@ export const ConflictTimeline = ({ mode, className }: ConflictTimelineProps) => 
       viewport={{ once: true }}
       transition={{ duration: 0.6 }}
       className={cn(
-        'bg-zinc-900/50 border border-zinc-800 rounded-lg',
+        'rounded-lg',
         isCompact ? 'p-4 md:p-6' : 'p-6 md:p-8',
         className
       )}
@@ -679,14 +666,9 @@ export const ConflictTimeline = ({ mode, className }: ConflictTimelineProps) => 
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
         <div>
           {!isCompact && (
-            <>
-              <h3 className="text-xl md:text-2xl font-bold text-foreground mb-2">
-                The Restructuring of the Middle East
-              </h3>
-              <p className="text-sm text-zinc-400">
-                Interactive timeline: strategic positioning → shock → attrition → negotiation
-              </p>
-            </>
+            <p className="text-[10px] uppercase tracking-[0.18em] font-semibold" style={{ color: 'var(--ink-muted)' }}>
+              Four tracks · Jan 1 to {prettyISO(ARCHIVE_ISO)} · hover a dot, click for detail
+            </p>
           )}
           {isCompact && (
             <h4 className="text-sm font-semibold text-foreground">
@@ -738,7 +720,7 @@ export const ConflictTimeline = ({ mode, className }: ConflictTimelineProps) => 
                   {trackLabels[track]}
                 </span>
               </div>
-              <div className="relative h-8 bg-zinc-800/30 rounded-full border border-zinc-800">
+              <div className="relative h-8 rounded-full" style={{ background: 'var(--paper-raised)', border: '1px solid var(--rule)' }}>
                 {trackEvents.map((event) => (
                   <EventDot
                     key={event.date + event.label}
@@ -755,12 +737,12 @@ export const ConflictTimeline = ({ mode, className }: ConflictTimelineProps) => 
       </div>
 
       {/* Oil Price Overlay */}
-      <div className="border-t border-zinc-800 pt-4">
+      <div className="border-t border-[var(--rule)] pt-4">
         <div className="flex items-center justify-between mb-2">
-          <p className="text-[10px] text-zinc-500 uppercase tracking-wider">
-            Brent Crude Price Overlay
+          <p className="text-[10px] uppercase tracking-wider" style={{ color: 'var(--ink-muted)' }}>
+            Brent spot overlay (FRED DCOILBRENTEU)
           </p>
-          <p className="text-[9px] text-zinc-600">
+          <p className="text-[9px] text-[var(--ink-muted)]">
             {EIA_SOURCE_ATTRIBUTION}
           </p>
         </div>
@@ -770,12 +752,12 @@ export const ConflictTimeline = ({ mode, className }: ConflictTimelineProps) => 
       {/* Full Mode Extras */}
       {!isCompact && (
         <>
-          <ScenarioBar className="mt-6 pt-6 border-t border-zinc-800" />
-          <MetricCards className="mt-6 pt-6 border-t border-zinc-800" />
+          <ScenarioBar className="mt-6 pt-6 border-t border-[var(--rule)]" />
+          <MetricCards className="mt-6 pt-6 border-t border-[var(--rule)]" />
 
-          <div className="mt-6 pt-4 border-t border-zinc-800 text-center">
-            <p className="text-[9px] text-zinc-600">
-              Oil prices: U.S. Energy Information Administration. Event data: The Fulcrum Memo field notes.
+          <div className="mt-6 pt-4 border-t border-[var(--rule)] text-center">
+            <p className="text-[9px] text-[var(--ink-muted)]">
+              Brent: FRED DCOILBRENTEU (U.S. Energy Information Administration spot). HY spread: FRED BAMLH0A0HYM2. VIX: FRED VIXCLS. Event data: The Fulcrum Memo field notes.
             </p>
           </div>
         </>
@@ -783,7 +765,7 @@ export const ConflictTimeline = ({ mode, className }: ConflictTimelineProps) => 
 
       {/* Compact Mode Link */}
       {isCompact && (
-        <div className="mt-4 pt-4 border-t border-zinc-800">
+        <div className="mt-4 pt-4 border-t border-[var(--rule)]">
           <Link
             to="/timeline"
             className="flex items-center justify-center gap-2 text-sm text-primary hover:text-primary/80 transition-colors"

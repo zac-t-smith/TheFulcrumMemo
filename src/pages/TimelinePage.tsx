@@ -44,7 +44,7 @@ const TimelinePage = () => {
                 The Restructuring of the Middle East
               </h1>
               <p className="text-muted-foreground text-base md:text-lg leading-relaxed mb-6">
-                Interactive timeline: strategic positioning → shock → attrition → negotiation
+                Four tracks on one axis: strategic positioning, military operations, energy markets, and diplomacy, with the FRED Brent spot series underneath.
               </p>
               <div className="flex flex-wrap items-center gap-4 text-muted-foreground text-xs">
                 <span>Series archived · data as of Apr 26, 2026</span>
@@ -158,7 +158,7 @@ const TimelinePage = () => {
               {/* Source Attribution */}
               <div className="mt-8 pt-6 border-t border-border text-center">
                 <p className="text-[10px] text-muted-foreground">
-                  {EIA_SOURCE_ATTRIBUTION}. Event data compiled from The Fulcrum Memo field notes.
+                  {EIA_SOURCE_ATTRIBUTION} (FRED DCOILBRENTEU). Event data compiled from The Fulcrum Memo field notes.
                 </p>
                 <p className="text-[10px] text-muted-foreground mt-1">
                   Series archived. Data frozen at Apr 26, 2026.

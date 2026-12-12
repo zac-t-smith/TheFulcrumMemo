@@ -22,7 +22,6 @@ const Navbar = () => {
   const navLinks: Array<{ label: string; href: string }> = [
     { label: 'Memos', href: '/memos' },
     { label: 'Field Notes', href: '/field-notes' },
-    { label: 'Casework', href: '/casework' },
     { label: 'Trackers', href: '/trackers' },
     { label: 'Track Record', href: '/positions' },
     { label: 'About', href: '/about' },

@@ -16,20 +16,19 @@ import {
   Fuel,
   Ship,
   DollarSign,
-  Map,
 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import ArchiveBanner from '@/components/ArchiveBanner';
 import { cn } from '@/lib/utils';
 import { getFieldNote, getAvailableFieldNoteDays, type ThesisScorecard, EIA_SOURCE_ATTRIBUTION } from '@/data/iranConflictData';
-import { lookupVerifiedMarket, VERIFIED_MARKET_ATTRIBUTION } from '@/data/verifiedMarketLookup';
-import { ConflictMap } from '@/components/maps/ConflictMap';
+import { lookupVerifiedMarket, VERIFIED_MARKET_ATTRIBUTION, marketClosedLabel } from '@/data/verifiedMarketLookup';
+import CorrectedText from '@/components/CorrectedText';
 
 const statusConfig = {
-  confirmed: { color: 'text-emerald-400', bg: 'bg-emerald-500/10', border: 'border-emerald-500/30', icon: CheckCircle },
-  developing: { color: 'text-amber-400', bg: 'bg-amber-500/10', border: 'border-amber-500/30', icon: TrendingUp },
-  challenged: { color: 'text-orange-400', bg: 'bg-orange-500/10', border: 'border-orange-500/30', icon: AlertCircle },
-  invalidated: { color: 'text-red-400', bg: 'bg-red-500/10', border: 'border-red-500/30', icon: TrendingDown },
+  confirmed: { color: 'text-[#2E7D4F]', bg: 'bg-emerald-500/10', border: 'border-emerald-500/30', icon: CheckCircle },
+  developing: { color: 'text-[#8A5A17]', bg: 'bg-amber-500/10', border: 'border-amber-500/30', icon: TrendingUp },
+  challenged: { color: 'text-[#B7791F]', bg: 'bg-orange-500/10', border: 'border-orange-500/30', icon: AlertCircle },
+  invalidated: { color: 'text-[#C8102E]', bg: 'bg-red-500/10', border: 'border-red-500/30', icon: TrendingDown },
 };
 
 const ThesisCard = ({ thesis }: { thesis: ThesisScorecard }) => {
@@ -67,7 +66,7 @@ const ThesisCard = ({ thesis }: { thesis: ThesisScorecard }) => {
           <div
             className={cn(
               'text-xs',
-              confidenceChange > 0 ? 'text-emerald-400' : confidenceChange < 0 ? 'text-red-400' : 'text-muted-foreground'
+              confidenceChange > 0 ? 'text-[#2E7D4F]' : confidenceChange < 0 ? 'text-[#C8102E]' : 'text-muted-foreground'
             )}
           >
             {confidenceChange > 0 ? '+' : ''}
@@ -106,7 +105,7 @@ const ThesisCard = ({ thesis }: { thesis: ThesisScorecard }) => {
           {thesis.evidence.map((item, index) => (
             <li key={index} className="flex items-start gap-2">
               <ChevronRight size={12} className="text-primary mt-0.5 flex-shrink-0" />
-              <span className="text-xs text-muted-foreground">{item}</span>
+              <span className="text-xs text-muted-foreground"><CorrectedText text={item} /></span>
             </li>
           ))}
         </ul>
@@ -205,8 +204,8 @@ const FieldNoteDay = () => {
                   key: 'brent',
                   node: (
                     <div className="p-4 surface-card border border-border rounded-lg text-center">
-                      <Fuel size={16} className="text-amber-400 mx-auto mb-2" />
-                      <p className="text-xl font-bold text-amber-400">
+                      <Fuel size={16} className="text-[#8A5A17] mx-auto mb-2" />
+                      <p className="text-xl font-bold text-[#8A5A17]">
                         ${verified.brentCrude.toFixed(2)}
                       </p>
                       <p className="text-[10px] text-muted-foreground">Brent Crude</p>
@@ -218,8 +217,8 @@ const FieldNoteDay = () => {
                 key: 'vlcc',
                 node: (
                   <div className="p-4 surface-card border border-border rounded-lg text-center">
-                    <Ship size={16} className="text-blue-400 mx-auto mb-2" />
-                    <p className="text-xl font-bold text-blue-400">
+                    <Ship size={16} className="text-[#1F3A5F] mx-auto mb-2" />
+                    <p className="text-xl font-bold text-[#1F3A5F]">
                       ${(fieldNote.marketSnapshot.vlccRate / 1000).toFixed(0)}K
                     </p>
                     <p className="text-[10px] text-muted-foreground">VLCC Rate/Day <span className="text-zinc-500">(est.)</span></p>
@@ -231,8 +230,8 @@ const FieldNoteDay = () => {
                   key: 'hy',
                   node: (
                     <div className="p-4 surface-card border border-border rounded-lg text-center">
-                      <DollarSign size={16} className="text-red-400 mx-auto mb-2" />
-                      <p className="text-xl font-bold text-red-400">
+                      <DollarSign size={16} className="text-[#C8102E] mx-auto mb-2" />
+                      <p className="text-xl font-bold text-[#C8102E]">
                         {Math.round(verified.hySpread)}
                       </p>
                       <p className="text-[10px] text-muted-foreground">HY Spread (bps)</p>
@@ -245,8 +244,8 @@ const FieldNoteDay = () => {
                   key: 'vix',
                   node: (
                     <div className="p-4 surface-card border border-border rounded-lg text-center">
-                      <Zap size={16} className="text-purple-400 mx-auto mb-2" />
-                      <p className="text-xl font-bold text-purple-400">
+                      <Zap size={16} className="text-[#1F3A5F] mx-auto mb-2" />
+                      <p className="text-xl font-bold text-[#1F3A5F]">
                         {verified.vix.toFixed(2)}
                       </p>
                       <p className="text-[10px] text-muted-foreground">VIX</p>
@@ -258,11 +257,11 @@ const FieldNoteDay = () => {
                 key: 'gas',
                 node: (
                   <div className="p-4 surface-card border border-border rounded-lg text-center col-span-2 md:col-span-1">
-                    <Fuel size={16} className="text-emerald-400 mx-auto mb-2" />
-                    <p className="text-xl font-bold text-emerald-400">
+                    <Fuel size={16} className="text-[#2E7D4F] mx-auto mb-2" />
+                    <p className="text-xl font-bold text-[#2E7D4F]">
                       ${fieldNote.marketSnapshot.usGas}
                     </p>
-                    <p className="text-[10px] text-muted-foreground">US Gas Avg</p>
+                    <p className="text-[10px] text-muted-foreground">US gas avg <span className="text-zinc-500">(AAA)</span></p>
                   </div>
                 ),
               });
@@ -279,8 +278,13 @@ const FieldNoteDay = () => {
                       <div key={t.key} className="contents">{t.node}</div>
                     ))}
                   </div>
+                  {verified.brentCrude === undefined && verified.hySpread === undefined && verified.vix === undefined && (
+                    <p className="mt-3 text-[11px] text-muted-foreground italic">
+                      {marketClosedLabel(fieldNote.date)}: no Brent, HY or VIX print for this date.
+                    </p>
+                  )}
                   <p className="mt-3 text-[9px] text-muted-foreground/70">
-                    {VERIFIED_MARKET_ATTRIBUTION} · VLCC/US Gas: {EIA_SOURCE_ATTRIBUTION}
+                    {VERIFIED_MARKET_ATTRIBUTION} · VLCC rate: author's estimate from broker reports, not a published series · US gas: AAA daily national average
                   </p>
                 </>
               );
@@ -336,7 +340,7 @@ const FieldNoteDay = () => {
 
                 <div className="grid grid-cols-3 gap-4 mb-6">
                   {scenarioUpdate.probabilities.map((p, index) => {
-                    const colors = ['text-emerald-400', 'text-amber-400', 'text-red-400'];
+                    const colors = ['text-[#2E7D4F]', 'text-[#8A5A17]', 'text-[#C8102E]'];
                     return (
                       <div key={p.scenario} className="text-center">
                         <p className={cn('text-xs font-semibold', colors[index])}>
@@ -379,28 +383,6 @@ const FieldNoteDay = () => {
             </div>
           </motion.section>
 
-          {/* Intelligence Map */}
-          <motion.section
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.35 }}
-            className="mb-12"
-          >
-            <div className="flex items-center gap-2 mb-6">
-              <Map size={16} className="text-primary" />
-              <h2 className="text-xl font-semibold text-foreground">
-                Intelligence Map
-              </h2>
-            </div>
-            <ConflictMap
-              throughDay={dayNum}
-              highlightDay={dayNum}
-              height="450px"
-              showLegend={true}
-              showDaySlider={false}
-            />
-          </motion.section>
-
           {/* Key Developments */}
           <motion.section
             initial={{ opacity: 0, y: 20 }}
@@ -427,7 +409,7 @@ const FieldNoteDay = () => {
                     {category.items.map((item, index) => (
                       <li key={index} className="flex items-start gap-2">
                         <ChevronRight size={12} className="text-muted-foreground mt-1 flex-shrink-0" />
-                        <span className="text-muted-foreground text-sm">{item}</span>
+                        <span className="text-muted-foreground text-sm"><CorrectedText text={item} /></span>
                       </li>
                     ))}
                   </ul>
@@ -456,7 +438,7 @@ const FieldNoteDay = () => {
                     <span className="inline-flex items-center justify-center w-5 h-5 rounded-full bg-primary/20 text-primary text-[10px] flex-shrink-0">
                       {index + 1}
                     </span>
-                    <span className="text-foreground text-sm">{item}</span>
+                    <span className="text-foreground text-sm"><CorrectedText text={item} /></span>
                   </li>
                 ))}
               </ul>

@@ -79,3 +79,17 @@ export function latestVerifiedMarket(): {
 
 export const VERIFIED_MARKET_ATTRIBUTION =
   'Source: FRED (BAMLH0A0HYM2, VIXCLS, DCOILBRENTEU). Exact-date match; no interpolation.';
+
+/**
+ * Why a field-note date has no verified tiles: weekend, or a weekday with
+ * no FRED print (market holiday or a series gap). Only call this when the
+ * lookup returned no fields.
+ */
+export function marketClosedLabel(prettyDate: string): string {
+  const iso = parseFieldNoteDateToISO(prettyDate);
+  if (!iso) return 'No market data for this date';
+  const [y, m, d] = iso.split('-').map(Number);
+  const dow = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+  if (dow === 0 || dow === 6) return 'Markets closed (weekend)';
+  return 'No FRED print this day (holiday)';
+}
