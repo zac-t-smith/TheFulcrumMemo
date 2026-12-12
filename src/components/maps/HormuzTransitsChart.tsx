@@ -270,7 +270,7 @@ export const HormuzTransitsChart = () => {
       }}
     >
       <div ref={containerRef} style={{ position: 'relative' }}>
-        <canvas ref={canvasRef} onMouseMove={onMove} onMouseLeave={() => setHoverIdx(null)} />
+        <canvas ref={canvasRef} onMouseMove={onMove} onMouseLeave={() => setHoverIdx(null)} role="img" aria-label={`Ships through the Strait of Hormuz per day since 2025, 7-day average; latest ${stats.last ? stats.last.total.toFixed(1) : ""} a day against a 2025 average of ${Math.round(stats.baseTotal)}`} />
         {hp && geom && (
           <div
             style={{

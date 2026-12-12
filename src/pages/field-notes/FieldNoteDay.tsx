@@ -300,6 +300,11 @@ const FieldNoteDay = () => {
                 <h2 className="text-[10px] uppercase tracking-wider text-primary">
                   Scenario Probabilities
                 </h2>
+                {scenarioUpdate.day !== fieldNote.day && (
+                  <span className="text-[10px] uppercase tracking-wider text-muted-foreground">
+                    · No revision this day; last revised Day {scenarioUpdate.day}
+                  </span>
+                )}
               </div>
               <div className="p-6 surface-card border border-border rounded-lg">
                 {/* Probability Bar */}

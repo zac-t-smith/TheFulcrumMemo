@@ -52,9 +52,6 @@ jobs:
       # Build once so vite preview has something to serve for the PDF renderer.
       - name: Initial build
         run: npm run build
-        env:
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
@@ -71,9 +68,6 @@ jobs:
       # Rebuild so the just-rendered public/pdfs/*.pdf land inside dist/.
       - name: Rebuild with PDFs bundled
         run: npm run build
-        env:
-          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
-          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 
       - name: Confirm PDFs made it into dist/
         run: |
