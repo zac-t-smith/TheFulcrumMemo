@@ -2,7 +2,7 @@
 // Source: FRED series T10YIE (10-Year Breakeven Inflation Rate)
 // Units: percent
 // Coverage: 2003-01-02 → 2026-12-11 (5990 obs)
-// Generated: 2026-12-12T04:24:24.469403Z
+// Generated: 2026-12-12T17:19:17.154355Z
 
 import type { DailyDataPoint } from "./types";
 

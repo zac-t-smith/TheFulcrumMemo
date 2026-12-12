@@ -2,7 +2,7 @@
 // Source: FRED series BAMLH0A0HYM2 (ICE BofA US High Yield Index OAS)
 // Units: bps
 // Coverage: 2023-12-13 → 2026-12-10 (785 obs)
-// Generated: 2026-12-12T04:24:27.945163Z
+// Generated: 2026-12-12T17:19:20.914001Z
 
 import type { DailyDataPoint } from "./types";
 

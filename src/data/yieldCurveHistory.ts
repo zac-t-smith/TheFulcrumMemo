@@ -2,7 +2,7 @@
 // Source: FRED series T10Y2Y (10Y-2Y Treasury Spread (yield curve))
 // Units: percent
 // Coverage: 1976-12-27 → 2026-12-11 (12487 obs)
-// Generated: 2026-12-12T04:24:24.135790Z
+// Generated: 2026-12-12T17:19:16.679382Z
 
 import type { DailyDataPoint } from "./types";
 

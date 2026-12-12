@@ -2,7 +2,7 @@
 // Source: FRED series DGS10 (10-Year Treasury Constant Maturity Rate)
 // Units: percent
 // Coverage: 1976-12-27 → 2026-12-10 (12486 obs)
-// Generated: 2026-12-12T04:24:23.753727Z
+// Generated: 2026-12-12T17:19:16.237171Z
 
 import type { DailyDataPoint } from "./types";
 
