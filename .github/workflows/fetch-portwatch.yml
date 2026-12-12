@@ -1,0 +1,55 @@
+name: Fetch Hormuz transits (IMF PortWatch)
+
+# IMF PortWatch refreshes its chokepoint data weekly (Tuesdays) with about
+# a one-week lag. A daily run at 12:15 UTC picks up the refresh within a day
+# and is a no-op otherwise. Kept separate from update-fulcrum-data.yml so an
+# IMF outage never blocks the FRED/ETF pull.
+on:
+  schedule:
+    - cron: "15 12 * * *"
+  workflow_dispatch:
+  # TEMPORARY (Phase 5B validation): run once on the feature branch so the
+  # first real pull lands in the PR. Remove before merging.
+  push:
+    branches: [phase-5b-portwatch]
+    paths:
+      - quant/scripts/fetch_portwatch.py
+      - .github/workflows/fetch-portwatch.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pull PortWatch Hormuz transits
+        working-directory: quant
+        run: |
+          python scripts/fetch_portwatch.py \
+            --ts-dir ../src/data \
+            --data-dir data \
+            --summary-out portwatch_pull_summary.json
+          cat portwatch_pull_summary.json
+
+      - name: Commit if changed
+        run: |
+          if [[ -z "$(git status --porcelain quant/data/portwatch_hormuz.csv src/data/hormuzTransitsHistory.ts)" ]]; then
+            echo "No PortWatch changes."; exit 0
+          fi
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add quant/data/portwatch_hormuz.csv src/data/hormuzTransitsHistory.ts
+          git commit -m "data: PortWatch Hormuz transits $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
