@@ -2,7 +2,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { HashRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import Index from "./pages/Index";
@@ -31,7 +31,6 @@ import PositionsPage from "./pages/Positions";
 import FulcrumIndexPage from "./pages/FulcrumIndex";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import Casework from "./pages/Casework";
 import RestorationCaseStudy from "./pages/casework/RestorationCaseStudy";
 import PrintMemoShell from "./pages/print/PrintMemoShell";
 
@@ -74,7 +73,7 @@ const App = () => (
             <Route path="/trackers/hormuz" element={<HormuzTracker />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
-            <Route path="/casework" element={<Casework />} />
+            <Route path="/casework" element={<Navigate to="/casework/restoration" replace />} />
             <Route path="/casework/restoration" element={<RestorationCaseStudy />} />
             <Route path="/print/memos/:slug" element={<PrintMemoShell />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

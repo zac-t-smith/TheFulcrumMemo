@@ -17,46 +17,69 @@ export const SERIES_SNAPSHOT = {
   asOf: 'Apr 26, 2026' as const,
 };
 
+// Archive snapshot figures are DERIVED from the FRED series files, taking the
+// last published observation on or before the archive date. Apr 26, 2026 was
+// a Sunday, so the "as of" date each tile shows is the real trading date
+// (Apr 24). Earlier drafts hardcoded Brent 124.60 / WTI 113.90 for Apr 26
+// from a hand-entered table; FRED/EIA has no print that day and its Apr 24
+// close was 111.86. HY also used to read the series' LAST element, which the
+// daily data bot kept moving past the archive date.
+import { hyOasHistory } from '@/data/hyOasHistory';
+import { brentSpotHistory } from '@/data/brentSpotHistory';
+import { vixHistory } from '@/data/vixHistory';
+import type { DailyDataPoint } from '@/data/types';
+
+export const ARCHIVE_ISO = '2026-04-26';
+
+/** Last point in a date-sorted series on or before `iso`. */
+export function lastOnOrBefore(series: DailyDataPoint[], iso: string): DailyDataPoint | undefined {
+  let hit: DailyDataPoint | undefined;
+  for (const p of series) {
+    if (p.date > iso) break;
+    hit = p;
+  }
+  return hit;
+}
+
+export function prettyISO(iso: string): string {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+}
+
+const _brentPre = brentSpotHistory.find((p) => p.date === '2026-02-27');
+const _brentLast = lastOnOrBefore(brentSpotHistory, ARCHIVE_ISO);
+const _hyPre = hyOasHistory.find((p) => p.date === '2026-02-27');
+const _hyLast = lastOnOrBefore(hyOasHistory, ARCHIVE_ISO);
+const _vixLast = lastOnOrBefore(vixHistory, ARCHIVE_ISO);
+
 export const BRENT = {
-  /** Pre-war Brent close used across Iran-series charts and callouts. */
-  preWar: 71.32,
+  /** Pre-war Brent close (FRED DCOILBRENTEU, Feb 27, 2026). */
+  preWar: _brentPre ? _brentPre.value : 71.32,
   preWarAsOf: 'Feb 27, 2026',
-  /** WTI pre-war close pair. */
-  wtiPreWar: 66.96,
-  /** Final archived Brent spot for the Iran series (EIA, Apr 26, 2026). */
-  lastArchived: 124.60,
-  wtiLastArchived: 113.90,
-  lastArchivedAsOf: 'Apr 26, 2026',
+  /** Last EIA/FRED Brent spot on or before the archive date. */
+  lastArchived: _brentLast ? _brentLast.value : 0,
+  /** ISO date of that print (a trading day, not the Sunday archive date). */
+  lastArchivedISO: _brentLast ? _brentLast.date : ARCHIVE_ISO,
+  lastArchivedAsOf: _brentLast ? prettyISO(_brentLast.date) : 'Apr 26, 2026',
 } as const;
 
-/**
- * Percentage change from pre-war Brent to the archive snapshot.
- * `((124.60 - 71.32) / 71.32) * 100` rounded.
- */
+/** Percentage change from pre-war Brent to the archive snapshot. */
 export const BRENT_CHANGE_PCT = Math.round(
   ((BRENT.lastArchived - BRENT.preWar) / BRENT.preWar) * 100
 );
 
-// HY_SPREAD is derived from the verified FRED series file (hyOasHistory.ts)
-// so this constant can never drift from the authoritative data. The previous
-// hand-authored value (525 bps) was a fabrication copied out of Part II's
-// "30-year average" citation — the real last-archived reading per FRED
-// BAMLH0A0HYM2 is in the ~280s bps range.
-import { hyOasHistory } from '@/data/hyOasHistory';
-
-const _lastHy = hyOasHistory[hyOasHistory.length - 1];
-// Pre-war pivot: Feb 27, 2026 close. Earlier draft hardcoded 281 bps; the
-// actual FRED Feb 27 close is 310 bps (281 was the Jan 2026 monthly average,
-// not the close). Corrected Nov 2026 to derive from the series file.
-const _preWarHy = hyOasHistory.find((p) => p.date === '2026-02-27');
-
 export const HY_SPREAD = {
   /** Pre-war HY OAS (bps), FRED Feb 27 2026 close. */
-  preWar: _preWarHy ? Math.round(_preWarHy.value) : 310,
+  preWar: _hyPre ? Math.round(_hyPre.value) : 310,
   preWarAsOf: '2026-02-27',
-  /** Archive-date HY OAS, derived from FRED BAMLH0A0HYM2 last observation. */
-  lastArchived: Math.round(_lastHy.value),
-  lastArchivedAsOf: _lastHy.date, // ISO; render pretty where used
+  /** HY OAS on the last trading day on or before the archive date. */
+  lastArchived: _hyLast ? Math.round(_hyLast.value) : 0,
+  lastArchivedAsOf: _hyLast ? _hyLast.date : ARCHIVE_ISO, // ISO; render pretty where used
+} as const;
+
+export const VIX_ARCHIVE = {
+  lastArchived: _vixLast ? _vixLast.value : 0,
+  lastArchivedAsOf: _vixLast ? _vixLast.date : ARCHIVE_ISO,
 } as const;
 
 export const CONFLICT_DAYS = {

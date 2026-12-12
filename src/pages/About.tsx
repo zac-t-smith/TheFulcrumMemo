@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import PageLayout from '@/components/PageLayout';
 import { PageHeader, StatBlock, Callout, Button } from '@/components/system';
 import {
@@ -52,7 +53,14 @@ const About = () => {
           cycles of 90–120 days produced a cash-flow crunch I spent 18 months
           working through — creditor negotiations, vendor payment terms, and
           additional capital raises, until we liquidated in order to return
-          most investor capital.
+          most investor capital.{' '}
+          <Link
+            to="/casework/restoration"
+            className="font-semibold underline underline-offset-4 whitespace-nowrap"
+            style={{ color: 'var(--red)' }}
+          >
+            Read the full case →
+          </Link>
         </Callout>
 
         <p className="t-body mt-5">

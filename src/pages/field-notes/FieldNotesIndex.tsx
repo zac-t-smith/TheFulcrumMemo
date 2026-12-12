@@ -2,15 +2,14 @@ import { Link } from 'react-router-dom';
 import { closingDispatch } from '@/data/closingDispatch';
 import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
-import { Calendar, TrendingUp, AlertTriangle, ChevronRight, Map } from 'lucide-react';
+import { Calendar, TrendingUp, ChevronRight } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import ArchiveBanner from '@/components/ArchiveBanner';
 import CorrectionNote from '@/components/CorrectionNote';
-import { fieldNotes, getLatestScenario, getAvailableFieldNoteDays, EIA_SOURCE_ATTRIBUTION, conflictMetadata } from '@/data/iranConflictData';
-import { lookupVerifiedMarket, VERIFIED_MARKET_ATTRIBUTION } from '@/data/verifiedMarketLookup';
-import { ConflictMap } from '@/components/maps/ConflictMap';
+import { fieldNotes, getLatestScenario, getAvailableFieldNoteDays, EIA_SOURCE_ATTRIBUTION } from '@/data/iranConflictData';
+import { lookupVerifiedMarket, VERIFIED_MARKET_ATTRIBUTION, marketClosedLabel } from '@/data/verifiedMarketLookup';
 import { HormuzTransitsChart } from '@/components/maps/HormuzTransitsChart';
-import { BRENT, BRENT_CHANGE_PCT, HY_SPREAD, CONFLICT_DAYS, SERIES_SNAPSHOT } from '@/content/marketFigures';
+import { BRENT, BRENT_CHANGE_PCT, HY_SPREAD, VIX_ARCHIVE, CONFLICT_DAYS, SERIES_SNAPSHOT, prettyISO } from '@/content/marketFigures';
 
 const FieldNotesIndex = () => {
   const availableDays = getAvailableFieldNoteDays();
@@ -129,7 +128,7 @@ const FieldNotesIndex = () => {
           >
             <div className="flex items-center justify-between mb-3">
               <h2 className="text-[10px] uppercase tracking-wider text-primary">
-                Market snapshot — final published figures
+                Market snapshot — final figures
               </h2>
               <span className="text-[9px] text-muted-foreground">
                 as of {SERIES_SNAPSHOT.asOf}
@@ -138,36 +137,43 @@ const FieldNotesIndex = () => {
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="text-center">
-                <p className="text-xl font-bold text-amber-400 nums-tabular">
-                  ${BRENT.lastArchived.toFixed(0)}
+                <p className="text-xl font-bold nums-tabular" style={{ color: 'var(--ink)' }}>
+                  ${BRENT.lastArchived.toFixed(2)}
                 </p>
-                <p className="text-[10px] text-muted-foreground">Brent Crude</p>
-                <p className="text-[9px] text-amber-400/70">
+                <p className="text-[10px] text-muted-foreground">Brent spot</p>
+                <p className="text-[9px]" style={{ color: 'var(--red)' }}>
                   +{BRENT_CHANGE_PCT}% from pre-war
                 </p>
               </div>
               <div className="text-center">
-                <p className="text-xl font-bold text-blue-400 nums-tabular">
-                  ${BRENT.wtiLastArchived.toFixed(0)}
-                </p>
-                <p className="text-[10px] text-muted-foreground">WTI Crude</p>
-              </div>
-              <div className="text-center">
-                <p className="text-xl font-bold text-red-400 nums-tabular">
+                <p className="text-xl font-bold nums-tabular" style={{ color: 'var(--ink)' }}>
                   {HY_SPREAD.lastArchived}
                 </p>
-                <p className="text-[10px] text-muted-foreground">HY Spread (bps)</p>
+                <p className="text-[10px] text-muted-foreground">HY spread (bps)</p>
+                <p className="text-[9px] text-muted-foreground">
+                  {HY_SPREAD.preWar} bps pre-war
+                </p>
+              </div>
+              <div className="text-center">
+                <p className="text-xl font-bold nums-tabular" style={{ color: 'var(--ink)' }}>
+                  {VIX_ARCHIVE.lastArchived.toFixed(2)}
+                </p>
+                <p className="text-[10px] text-muted-foreground">VIX</p>
               </div>
               <div className="text-center">
                 <p className="text-xl font-bold text-foreground nums-tabular">
                   Day {CONFLICT_DAYS.finalArchivedDay}
                 </p>
-                <p className="text-[10px] text-muted-foreground">of Conflict</p>
+                <p className="text-[10px] text-muted-foreground">of conflict</p>
               </div>
             </div>
 
             <div className="mt-3 pt-2 border-t border-border text-[9px] text-muted-foreground/70">
-              <span>{VERIFIED_MARKET_ATTRIBUTION} · {EIA_SOURCE_ATTRIBUTION} · Series archived; figures do not update.</span>
+              <span>
+                Last FRED prints on or before {SERIES_SNAPSHOT.asOf}: Brent {prettyISO(BRENT.lastArchivedISO)} (EIA via FRED DCOILBRENTEU),
+                HY OAS {prettyISO(HY_SPREAD.lastArchivedAsOf)} (BAMLH0A0HYM2), VIX {prettyISO(VIX_ARCHIVE.lastArchivedAsOf)} (VIXCLS).
+                Series archived; figures do not update.
+              </span>
             </div>
           </motion.div>
 
@@ -181,10 +187,10 @@ const FieldNotesIndex = () => {
             <div className="flex items-center gap-2 mb-4">
               <TrendingUp size={16} className="text-primary" />
               <h2 className="text-[10px] uppercase tracking-wider text-primary">
-                Current Scenario Probabilities
+                Final scenario probabilities (Day {latestScenario.day})
               </h2>
               <span className="ml-auto text-[10px] text-muted-foreground">
-                Updated: {latestScenario.date}
+                Last revised {latestScenario.date}
               </span>
             </div>
 
@@ -201,9 +207,9 @@ const FieldNotesIndex = () => {
                       backgroundColor: colors[index],
                     }}
                   >
-                    <span className="text-[10px] font-bold text-background">
-                      {p.probability}%
-                    </span>
+                    {p.probability >= 8 && (
+                      <span className="text-[10px] font-bold text-background">{p.probability}%</span>
+                    )}
                   </div>
                 );
               })}
@@ -211,45 +217,32 @@ const FieldNotesIndex = () => {
 
             <div className="flex justify-between">
               {latestScenario.probabilities.map((p, index) => {
-                const colors = ['text-emerald-400', 'text-amber-400', 'text-red-400'];
+                const colors = ['#2E7D4F', '#8A5A17', '#C8102E'];
                 return (
                   <div key={p.scenario} className="text-center">
-                    <p className={`text-xs ${colors[index]}`}>{p.scenario}</p>
+                    <p className="text-xs font-semibold" style={{ color: colors[index] }}>{p.scenario}</p>
                   </div>
                 );
               })}
             </div>
           </motion.div>
 
-          {/* Hormuz transits: live ground truth (IMF PortWatch, weekly refresh) */}
+          {/* Hormuz transits: the one feed that still updates after the archive. */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.15 }}
             className="mb-12"
           >
-            <HormuzTransitsChart />
-          </motion.div>
-
-          {/* Conflict Map with Timeline */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="mb-12"
-          >
-            <div className="flex items-center gap-2 mb-4">
-              <Map size={16} className="text-primary" />
+            <div className="flex items-center justify-between gap-4 mb-2">
               <h2 className="text-[10px] uppercase tracking-wider text-primary">
-                Conflict Timeline Map
+                Still updating · post-archive context
               </h2>
+              <Link to="/trackers/hormuz" className="text-[10px] uppercase tracking-wider text-muted-foreground hover:text-primary">
+                Open the Hormuz tracker →
+              </Link>
             </div>
-            <ConflictMap
-              throughDay={conflictMetadata.conflictDay}
-              height="500px"
-              showLegend={true}
-              showDaySlider={true}
-            />
+            <HormuzTransitsChart />
           </motion.div>
 
           {/* Field Notes List */}
@@ -305,7 +298,7 @@ const FieldNotesIndex = () => {
                                 chips.push(
                                   <div key="brent" className="flex items-center gap-2">
                                     <span className="text-[10px] text-muted-foreground">Brent:</span>
-                                    <span className="text-xs text-amber-400">${v.brentCrude.toFixed(2)}</span>
+                                    <span className="text-xs" style={{ color: 'var(--ink)' }}>${v.brentCrude.toFixed(2)}</span>
                                   </div>
                                 );
                               }
@@ -313,7 +306,7 @@ const FieldNotesIndex = () => {
                                 chips.push(
                                   <div key="hy" className="flex items-center gap-2">
                                     <span className="text-[10px] text-muted-foreground">HY Spread:</span>
-                                    <span className="text-xs text-red-400">{Math.round(v.hySpread)}bps</span>
+                                    <span className="text-xs" style={{ color: 'var(--ink)' }}>{Math.round(v.hySpread)} bps</span>
                                   </div>
                                 );
                               }
@@ -321,13 +314,18 @@ const FieldNotesIndex = () => {
                                 chips.push(
                                   <div key="vix" className="flex items-center gap-2">
                                     <span className="text-[10px] text-muted-foreground">VIX:</span>
-                                    <span className="text-xs text-red-400">{v.vix.toFixed(2)}</span>
+                                    <span className="text-xs" style={{ color: 'var(--ink)' }}>{v.vix.toFixed(2)}</span>
                                   </div>
                                 );
                               }
-                              return chips.length > 0 ? (
-                                <div className="flex flex-wrap gap-4 mt-4">{chips}</div>
-                              ) : null;
+                              if (chips.length === 0) {
+                                return (
+                                  <p className="mt-4 text-[10px] text-muted-foreground italic">
+                                    {marketClosedLabel(note.date)}
+                                  </p>
+                                );
+                              }
+                              return <div className="flex flex-wrap gap-4 mt-4">{chips}</div>;
                             })()}
                           </div>
 
@@ -346,18 +344,16 @@ const FieldNotesIndex = () => {
             </p>
           </motion.div>
 
-          {/* Coming Soon Notice */}
+          {/* Archive note */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="mt-12 p-6 border border-dashed border-border rounded-lg text-center"
           >
-            <AlertTriangle size={24} className="text-amber-400 mx-auto mb-3" />
             <p className="text-sm text-muted-foreground">
-              Field notes are published as the conflict develops.
-              <br />
-              Check back for daily updates on thesis validation and market implications.
+              This series ran from Day 6 to Day {CONFLICT_DAYS.finalArchivedDay} (Mar 5 to Apr 26, 2026) and is no longer updated.
+              Days 1 to 5 were covered in the Part I memo before the daily log began.
             </p>
           </motion.div>
 
@@ -372,7 +368,7 @@ const FieldNotesIndex = () => {
               to="/memos/iran"
               className="p-6 surface-card border border-border rounded-lg hover:border-primary/40 transition-all duration-300 group"
             >
-              <p className="text-[10px] uppercase tracking-wider text-emerald-400 mb-2">
+              <p className="text-[10px] uppercase tracking-wider text-[#2E7D4F] mb-2">
                 Part I
               </p>
               <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors">
@@ -386,7 +382,7 @@ const FieldNotesIndex = () => {
               to="/memos/iran-part-ii"
               className="p-6 surface-card border border-border rounded-lg hover:border-primary/40 transition-all duration-300 group"
             >
-              <p className="text-[10px] uppercase tracking-wider text-amber-400 mb-2">
+              <p className="text-[10px] uppercase tracking-wider text-[#8A5A17] mb-2">
                 Part II
               </p>
               <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors">

@@ -54,7 +54,7 @@ const Footer = () => {
           >
             <Link to="/memos" style={{ color: 'var(--ink-muted)' }}>Memos</Link>
             <span style={{ color: 'var(--red)' }} aria-hidden="true">●</span>
-            <Link to="/casework" style={{ color: 'var(--ink-muted)' }}>Casework</Link>
+            <Link to="/about" style={{ color: 'var(--ink-muted)' }}>About</Link>
             <span style={{ color: 'var(--red)' }} aria-hidden="true">●</span>
             <Link to="/positions" style={{ color: 'var(--ink-muted)' }}>Track Record</Link>
             <span style={{ color: 'var(--red)' }} aria-hidden="true">●</span>

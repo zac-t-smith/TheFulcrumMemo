@@ -23,6 +23,7 @@ import {
 } from '@/components/iran/charts';
 import { creditMarketData, conflictMetadata, formatShortDate } from '@/data/iranConflictData';
 import { generateMemoPdf } from '@/lib/generatePdf';
+import CorrectedText from '@/components/CorrectedText';
 
 const tocItems: TOCItem[] = [
   { id: 'political-timeline', title: 'I. The Political Timeline', level: 1 },
@@ -202,7 +203,7 @@ const IranMemoPartIIFull = () => {
                 <span>
                   <strong className="text-foreground">Market impact accelerating:</strong> Brent
                   crude surged to $83.58 (+7.5%) on March 3. S&P 500 fell 2.34%. KOSPI crashed 7.2%.
-                  VIX closed at 23.57 [corrected Nov 2026; originally published as 25.40].
+                  VIX closed at 23.57<CorrectedText text=" [corrected Nov 2026; originally published as 25.40]" />.
                 </span>
               </li>
               <li className="flex items-start gap-3">
@@ -210,7 +211,7 @@ const IranMemoPartIIFull = () => {
                 <span>
                   <strong className="text-foreground">Credit cycle catalyst identified:</strong>{' '}
                   <GlossaryTooltip term="hyspread">HY spreads</GlossaryTooltip> entered the conflict
-                  at historic lows (310 bps vs. 525 bps 30-year average [corrected Nov 2026; originally published as ~281 bps]). Oil shock + inflation +
+                  at historic lows (310 bps vs. 525 bps 30-year average<CorrectedText text=" [corrected Nov 2026; originally published as ~281 bps]" />). Oil shock + inflation +
                   consumer compression = the trigger that moves overleveraged sectors from "stressed"
                   to "distressed."
                 </span>
@@ -446,7 +447,7 @@ const IranMemoPartIIFull = () => {
                       <td className={`p-3 text-xs font-semibold text-${row.color}-400`}>
                         {row.move}
                       </td>
-                      <td className="p-3 text-xs text-muted-foreground">{row.signal}</td>
+                      <td className="p-3 text-xs text-muted-foreground"><CorrectedText text={row.signal} /></td>
                     </tr>
                   ))}
                 </tbody>
