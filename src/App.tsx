@@ -20,6 +20,7 @@ import RebuildMemo from "./pages/memos/RebuildMemo";
 import FieldNotesIndex from "./pages/field-notes/FieldNotesIndex";
 import TrackersIndex from "./pages/trackers/TrackersIndex";
 import DataCenterTracker from "./pages/trackers/DataCenterTracker";
+import DistressRadar from "./pages/trackers/DistressRadar";
 import FieldNoteDay from "./pages/field-notes/FieldNoteDay";
 import ClosingDispatch from "./pages/field-notes/ClosingDispatch";
 import Scorecard from "./pages/Scorecard";
@@ -72,6 +73,7 @@ const App = () => (
             <Route path="/fulcrum-index" element={<FulcrumIndexPage />} />
             <Route path="/trackers" element={<TrackersIndex />} />
             <Route path="/trackers/data-centers" element={<DataCenterTracker />} />
+            <Route path="/trackers/distress-radar" element={<DistressRadar />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/casework" element={<Casework />} />

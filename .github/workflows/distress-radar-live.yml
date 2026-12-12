@@ -1,0 +1,90 @@
+name: Distress Radar (live watchlist)
+
+# Weekly: refresh SEC bulk XBRL data and the last 3 years of 8-K Item 1.03
+# (bankruptcy) filings, then score every non-financial filer with $250m+
+# of debt or liabilities and write src/data/distressRadar.json for
+# /trackers/distress-radar. Scoring is the backtested no-fit model from
+# distress-radar-backtest.yml; see quant/scripts/build_distress_watchlist.py.
+#
+# Requires the repo variable SEC_USER_AGENT ("Name email@example.com"),
+# which SEC's fair-access policy demands on every request.
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays 13:00 UTC
+  workflow_dispatch:
+  # TEMPORARY (validation): run once on the feature branch. Remove before merge.
+  push:
+    branches: [distress-radar-live]
+    paths:
+      - quant/scripts/build_distress_watchlist.py
+      - .github/workflows/distress-radar-live.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check SEC user agent
+        run: |
+          if [[ -z "$SEC_USER_AGENT" ]]; then
+            echo "::error::Set the SEC_USER_AGENT repo variable (Settings > Secrets and variables > Actions > Variables)."
+            exit 1
+          fi
+
+      # Shares the bulk-zip cache with distress-radar-backtest.yml.
+      - name: Restore SEC bulk cache
+        uses: actions/cache@v4
+        with:
+          path: quant/.cache/sec
+          key: sec-bulk-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            sec-bulk-${{ runner.os }}-
+
+      - name: Fetch SEC bulk zips
+        run: |
+          python quant/scripts/fetch_sec_bulk.py \
+            --cache-dir quant/.cache/sec \
+            --summary-out quant/sec_bulk_summary.json
+          cat quant/sec_bulk_summary.json
+
+      - name: Recent bankruptcy filings (8-K Item 1.03, last 3 years)
+        run: |
+          START=$(date -u -d '3 years ago' +%Y-%m-%d)
+          END=$(date -u +%Y-%m-%d)
+          python quant/scripts/fetch_ch11_filings.py \
+            --start "$START" --end "$END" \
+            --out quant/research/ch11_recent.csv
+          python quant/scripts/classify_ch11_filings.py \
+            --in quant/research/ch11_recent.csv \
+            --out quant/research/ch11_recent_classified.csv
+
+      - name: Score and build watchlist
+        run: python quant/scripts/build_distress_watchlist.py
+
+      - name: Commit if changed
+        run: |
+          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv"
+          if [[ -z "$(git status --porcelain $FILES)" ]]; then
+            echo "No changes."; exit 0
+          fi
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add $FILES
+          git commit -m "data: Distress Radar watchlist $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
