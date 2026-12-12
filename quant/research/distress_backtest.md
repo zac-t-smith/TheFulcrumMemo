@@ -1,6 +1,6 @@
 # Fulcrum v5 Phase 4 — Distress Radar backtest (v4)
 
-_Generated 2026-12-12T17:13:36.814999+00:00. Panel (before SIC filter): 240,514 rows; v2 SIC rule: 161,148 rows; v3 SIC rule: 167,760 rows (after in-case drop: 165,448; 2,312 dropped). Filings (2012-2026): 1,592 raw → after registrant-is-debtor filter and case-start collapse: **880 cases** (24 Chapter 22)._
+_Generated 2026-12-12T17:31:45.249384+00:00. Panel (before SIC filter): 240,514 rows; v2 SIC rule: 161,148 rows; v3 SIC rule: 167,760 rows (after in-case drop: 165,448; 2,312 dropped). Filings (2012-2026): 1,592 raw → after registrant-is-debtor filter and case-start collapse: **880 cases** (24 Chapter 22)._
 
 ## Label-set composition
 
@@ -110,13 +110,13 @@ Watch tier dropped from v3 — its 0.72% precision was below the base rate, so i
 
 ## Combined score — fair v4 comparison
 
-Three models evaluated on the IDENTICAL rows (79,682 rows from scoring years —+ with Altman + Coverage + Net Leverage all present). Features are within-quarter percentile ranks, which handles the heavy outliers in raw coverage/leverage ratios. The logistic's training rule is strict: a training row's 12-month label window must close by January 1 of the prediction year.
+Three models evaluated on the IDENTICAL rows (79,682 rows from scoring years 2017+ with Altman + Coverage + Net Leverage all present). Features are within-quarter percentile ranks, which handles the heavy outliers in raw coverage/leverage ratios. The logistic's training rule is strict: a training row's 12-month label window must close by January 1 of the prediction year.
 
 | Model | AUC 12m | Lift 12m | AUC 6m | Lift 6m | Top-10% prec 12m | Base rate 12m |
 |---|---:|---:|---:|---:|---:|---:|
 | Altman Z'' (pctl rank) | 0.839 | 4.91× | 0.860 | 5.58× | 4.05% | 0.83% |
 | Avg of 3 pctl ranks (no-fit) | 0.868 | 5.15× | 0.885 | 5.61× | 4.25% | 0.83% |
-| — | — | — | — | — | — | — |
+| Logistic (3 pctl ranks) | 0.863 | 5.08× | 0.883 | 5.70× | 4.19% | 0.83% |
 
 **Best on 12m lift:** Avg of 3 pctl ranks (no-fit) (5.15×).
 
