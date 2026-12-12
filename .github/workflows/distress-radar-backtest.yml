@@ -111,7 +111,7 @@ jobs:
         run: |
           python quant/scripts/backtest_distress.py \
             --panel quant/research/distress_panel.csv \
-            --ch11 quant/research/ch11_filings.csv \
+            --classified quant/research/ch11_filings_classified.csv \
             --out quant/research/distress_backtest.md
           head -60 quant/research/distress_backtest.md
 
