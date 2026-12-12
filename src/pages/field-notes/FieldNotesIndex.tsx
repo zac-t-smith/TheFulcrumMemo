@@ -5,9 +5,10 @@ import { Calendar, TrendingUp, AlertTriangle, ChevronRight, Map } from 'lucide-r
 import Navbar from '@/components/Navbar';
 import ArchiveBanner from '@/components/ArchiveBanner';
 import CorrectionNote from '@/components/CorrectionNote';
-import { fieldNotes, getLatestScenario, getAvailableFieldNoteDays, EIA_SOURCE_ATTRIBUTION } from '@/data/iranConflictData';
+import { fieldNotes, getLatestScenario, getAvailableFieldNoteDays, EIA_SOURCE_ATTRIBUTION, conflictMetadata } from '@/data/iranConflictData';
 import { lookupVerifiedMarket, VERIFIED_MARKET_ATTRIBUTION } from '@/data/verifiedMarketLookup';
 import { ConflictMap } from '@/components/maps/ConflictMap';
+import { HormuzTransitsChart } from '@/components/maps/HormuzTransitsChart';
 import { BRENT, BRENT_CHANGE_PCT, HY_SPREAD, CONFLICT_DAYS, SERIES_SNAPSHOT } from '@/content/marketFigures';
 
 const FieldNotesIndex = () => {
@@ -215,6 +216,16 @@ const FieldNotesIndex = () => {
                 );
               })}
             </div>
+          </motion.div>
+
+          {/* Hormuz transits: live ground truth (IMF PortWatch, weekly refresh) */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.15 }}
+            className="mb-12"
+          >
+            <HormuzTransitsChart />
           </motion.div>
 
           {/* Conflict Map with Timeline */}
