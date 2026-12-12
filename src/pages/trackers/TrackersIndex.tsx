@@ -25,6 +25,13 @@ const gauge = (() => {
 
 const TRACKERS = [
   {
+    kicker: 'SEC EDGAR · weekly',
+    title: 'Distress Radar',
+    summary: 'Every non-financial US filer with $250m+ of debt, scored each week on Altman Z\u2033, interest coverage and net leverage from its own filings. The top tenth is the watchlist, and every new bankruptcy is checked against it.',
+    to: '/trackers/distress-radar',
+    cta: 'Open the watchlist →',
+  },
+  {
     kicker: `FRED + EDGAR · monthly · ${gauge.band} (${gauge.p}%) in ${gauge.asOf}`,
     title: 'Credit-cycle risk gauge',
     summary: 'Odds that corporate loan losses turn up within a year, tested month by month since 2000 and drawn over the credit spread. It turned red in late 2022 and stayed red while spreads tightened, and charge-offs then climbed.',
