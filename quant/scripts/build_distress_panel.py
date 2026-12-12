@@ -35,6 +35,12 @@ Universe:
     EBIT / Interest < 2x
   Market-cap test skipped — the backtest has no price panel.
 
+v5 (Dec 2026) coverage changes, chosen from quant/research/xbrl_coverage_diag.md:
+  - fallback tags merge per period instead of first-tag-wins
+  - new interest, EBIT (pre-tax + interest; revenues - costs) and total-
+    liabilities (current + noncurrent; L&SE - equity) fallbacks
+  - EBITDA <= 0 with net debt -> net_leverage = 999 (was missing)
+
 Outputs:
   quant/research/distress_panel.csv   (one row per (as_of, CIK) that passes)
 
@@ -68,6 +74,7 @@ if hasattr(sys.stdout, "reconfigure"):
 UNIVERSE_DEBT_FLOOR = 250_000_000      # $250m
 NET_LEVERAGE_THRESHOLD = 4.0           # net debt / EBITDA
 COVERAGE_THRESHOLD = 2.0               # EBIT / interest
+NEG_EBITDA_LEVERAGE = 999.0            # v5: net debt with EBITDA <= 0
 
 # SIC exclusions. v2 excluded the entire 6000-6799 band, which incorrectly
 # blocked WeWork (6512), Core Scientific (6199 is excluded, this one is OK
@@ -98,6 +105,9 @@ TAG_FALLBACKS: dict[str, list[str]] = {
     "assets": ["Assets"],
     "assets_current": ["AssetsCurrent"],
     "liabilities": ["Liabilities"],
+    # v5 (Dec 2026) derivation inputs for filers that never tag Liabilities.
+    "liabilities_noncurrent": ["LiabilitiesNoncurrent"],
+    "liabilities_and_equity": ["LiabilitiesAndStockholdersEquity"],
     "liabilities_current": ["LiabilitiesCurrent"],
     "cash": [
         "CashAndCashEquivalentsAtCarryingValue",
@@ -145,7 +155,22 @@ TAG_FALLBACKS: dict[str, list[str]] = {
     ],
     "net_income": ["NetIncomeLoss", "ProfitLoss"],
     "operating_income": ["OperatingIncomeLoss"],
-    "interest_expense": ["InterestExpense", "InterestAndDebtExpense"],
+    # v5: EBIT fallbacks when OperatingIncomeLoss is absent (utilities,
+    # conglomerates): pre-tax income + interest, or revenues - total costs.
+    "pretax_income": [
+        "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments",
+    ],
+    "revenues": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"],
+    "costs_and_expenses": ["CostsAndExpenses"],
+    # v5: the 2023+ taxonomy moved most filers to InterestExpenseNonoperating
+    # / InterestExpenseDebt. Cash interest paid is the last-resort proxy.
+    "interest_expense": [
+        "InterestExpense", "InterestAndDebtExpense",
+        "InterestExpenseNonoperating", "InterestExpenseDebt",
+        "InterestExpenseDebtExcludingAmortization",
+        "InterestPaidNet", "InterestPaid",
+    ],
     "depreciation_amortization": [
         "DepreciationDepletionAndAmortization",
         "DepreciationAmortizationAndAccretionNet",
@@ -166,6 +191,7 @@ TAG_FALLBACKS: dict[str, list[str]] = {
 
 STOCK_KEYS = {
     "assets", "assets_current", "liabilities", "liabilities_current",
+    "liabilities_noncurrent", "liabilities_and_equity",
     "cash",
     "ltd_total_single_tag", "ltd_noncurrent_only", "ltd_current_only", "st_debt",
     "instr_senior_notes", "instr_convertible_notes", "instr_secured_debt",
@@ -175,6 +201,7 @@ STOCK_KEYS = {
 }
 FLOW_KEYS = {
     "net_income", "operating_income", "interest_expense",
+    "pretax_income", "revenues", "costs_and_expenses",
     "depreciation_amortization", "cfo", "capex",
 }
 
@@ -308,15 +335,27 @@ def prepack_cik_facts(cf_facts: dict) -> dict[str, list[Fact]]:
     """
     packed: dict[str, list[Fact]] = {}
     for key, tags in TAG_FALLBACKS.items():
+        # v5: merge per PERIOD in priority order. A lower-priority tag only
+        # fills (start, end) periods no higher-priority tag reports. v3-v4
+        # took the first tag with ANY facts, so a filer that tagged
+        # InterestExpense until 2022 and InterestExpenseNonoperating since
+        # was stuck with stale facts and dropped out (see
+        # quant/research/xbrl_coverage_diag.md). Values for one period still
+        # come from exactly one tag, so nothing is double-counted.
         merged: list[Fact] = []
+        seen: set[tuple[date | None, date]] = set()
         for tag in tags:
+            tag_facts: list[Fact] = []
             for taxonomy in ("us-gaap", "ifrs-full"):
-                merged.extend(_facts_for_tag(cf_facts, taxonomy, tag))
-            if merged:
-                # Use the first tag that produced facts; the fallback chain
-                # is ordered by preference and mixing multiple real tags
-                # across companies breeds silent double-counting.
-                break
+                tag_facts.extend(_facts_for_tag(cf_facts, taxonomy, tag))
+            new_periods = set()
+            for f in tag_facts:
+                period = (f.start, f.end)
+                if period in seen:
+                    continue
+                merged.append(f)
+                new_periods.add(period)
+            seen |= new_periods
         if merged:
             packed[key] = merged
     return packed
@@ -509,19 +548,48 @@ def compute_row(
     cash = extract_pit(packed, "cash", as_of)
     total_debt, total_debt_source = compute_total_debt(packed, as_of)
     liab = extract_pit(packed, "liabilities", as_of)
+    if liab is None:
+        # v5: derive total liabilities for filers that never tag Liabilities:
+        # current + noncurrent, else total liabilities-and-equity - equity.
+        lc = extract_pit(packed, "liabilities_current", as_of)
+        lnc = extract_pit(packed, "liabilities_noncurrent", as_of)
+        if lc is not None and lnc is not None:
+            liab = lc + lnc
+        else:
+            lse = extract_pit(packed, "liabilities_and_equity", as_of)
+            eq = extract_pit(packed, "stockholders_equity", as_of)
+            if lse is not None and eq is not None and lse - eq > 0:
+                liab = lse - eq
 
     debt_gt_250m = (total_debt is not None) and (total_debt > UNIVERSE_DEBT_FLOOR)
 
     ebit = extract_pit(packed, "operating_income", as_of)
+    interest = extract_pit(packed, "interest_expense", as_of)
+    if ebit is None:
+        # v5 fallback 1: pre-tax income + interest expense.
+        pretax = extract_pit(packed, "pretax_income", as_of)
+        if pretax is not None and interest is not None:
+            ebit = pretax + interest
+    if ebit is None:
+        # v5 fallback 2: revenues - total costs and expenses.
+        rev = extract_pit(packed, "revenues", as_of)
+        cae = extract_pit(packed, "costs_and_expenses", as_of)
+        if rev is not None and cae is not None:
+            ebit = rev - cae
     da = extract_pit(packed, "depreciation_amortization", as_of)
     # EBITDA requires BOTH ebit and D&A — using one alone is a mislabel.
     ebitda = (ebit + da) if (ebit is not None and da is not None) else None
 
-    interest = extract_pit(packed, "interest_expense", as_of)
     net_debt = (total_debt or 0.0) - (cash or 0.0)
 
     coverage = _safe_div(ebit, interest)
     net_leverage = _safe_div(net_debt, ebitda) if (ebitda is not None and ebitda > 0) else None
+    if net_leverage is None and ebitda is not None and ebitda <= 0 and net_debt > 0:
+        # v5: EBITDA <= 0 with net debt is the most levered case there is.
+        # v3-v4 recorded it as missing, which dropped the most distressed
+        # names from the score. Cap at a sentinel so percentile ranks put
+        # these rows at the risky end without an infinity in the CSV.
+        net_leverage = NEG_EBITDA_LEVERAGE
 
     lev_test_pass = net_leverage is not None and net_leverage > NET_LEVERAGE_THRESHOLD
     cov_test_pass = coverage is not None and coverage < COVERAGE_THRESHOLD

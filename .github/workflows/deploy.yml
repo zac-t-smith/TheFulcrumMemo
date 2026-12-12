@@ -12,6 +12,7 @@ on:
       - "Update Fulcrum Data v4"
       - "Fetch Hormuz transits (IMF PortWatch)"
       - "Data-center tracker (Sentinel-2)"
+      - "Distress Radar (live watchlist)"
     types: [completed]
     branches: [main]
 

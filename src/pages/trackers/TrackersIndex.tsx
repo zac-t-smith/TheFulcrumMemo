@@ -16,6 +16,13 @@ const lastMonth = (() => {
 
 const TRACKERS = [
   {
+    kicker: 'SEC EDGAR · weekly',
+    title: 'Distress Radar',
+    summary: 'Every non-financial US filer with $250m+ of debt, scored each week on Altman Z\u2033, interest coverage and net leverage from its own filings. The top tenth is the watchlist, and every new bankruptcy is checked against it.',
+    to: '/trackers/distress-radar',
+    cta: 'Open the watchlist →',
+  },
+  {
     kicker: `Sentinel-2 · weekly · through ${lastMonth}`,
     title: 'AI data-center build tracker',
     summary: 'Hectares cleared and roofed each month at Nscale Monarch, Meta Hyperion and Stargate Abilene, measured from free 10 m satellite imagery. Monarch\'s clearing slowed months before Nscale paused it for lack of financing.',
