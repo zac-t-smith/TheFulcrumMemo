@@ -18,6 +18,8 @@ import IranMemoPartIIIFull from "./pages/memos/IranMemoPartIIIFull";
 import ShadowPartnerMemo from "./pages/memos/ShadowPartnerMemo";
 import RebuildMemo from "./pages/memos/RebuildMemo";
 import FieldNotesIndex from "./pages/field-notes/FieldNotesIndex";
+import TrackersIndex from "./pages/trackers/TrackersIndex";
+import DataCenterTracker from "./pages/trackers/DataCenterTracker";
 import FieldNoteDay from "./pages/field-notes/FieldNoteDay";
 import ClosingDispatch from "./pages/field-notes/ClosingDispatch";
 import Scorecard from "./pages/Scorecard";
@@ -68,6 +70,8 @@ const App = () => (
             <Route path="/positions" element={<PositionsPage />} />
             <Route path="/timeline" element={<TimelinePage />} />
             <Route path="/fulcrum-index" element={<FulcrumIndexPage />} />
+            <Route path="/trackers" element={<TrackersIndex />} />
+            <Route path="/trackers/data-centers" element={<DataCenterTracker />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/casework" element={<Casework />} />
