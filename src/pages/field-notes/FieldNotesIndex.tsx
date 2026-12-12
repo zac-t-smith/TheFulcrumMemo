@@ -5,7 +5,7 @@ import { Calendar, TrendingUp, AlertTriangle, ChevronRight, Map } from 'lucide-r
 import Navbar from '@/components/Navbar';
 import ArchiveBanner from '@/components/ArchiveBanner';
 import CorrectionNote from '@/components/CorrectionNote';
-import { fieldNotes, getLatestScenario, getAvailableFieldNoteDays, EIA_SOURCE_ATTRIBUTION } from '@/data/iranConflictData';
+import { fieldNotes, getLatestScenario, getAvailableFieldNoteDays, EIA_SOURCE_ATTRIBUTION, conflictMetadata } from '@/data/iranConflictData';
 import { lookupVerifiedMarket, VERIFIED_MARKET_ATTRIBUTION } from '@/data/verifiedMarketLookup';
 import { ConflictMap } from '@/components/maps/ConflictMap';
 import { BRENT, BRENT_CHANGE_PCT, HY_SPREAD, CONFLICT_DAYS, SERIES_SNAPSHOT } from '@/content/marketFigures';
