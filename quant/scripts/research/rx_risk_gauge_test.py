@@ -56,11 +56,25 @@ def expanding_pctl(s: pd.Series, min_obs: int = 36) -> pd.Series:
     return pd.Series(out, index=s.index)
 
 
+def dedupe_cases(df: pd.DataFrame) -> pd.DataFrame:
+    """One case per filer per 12 months: later 8-Ks on the same case
+    (amendments, DIP, plan updates) are dropped; a re-filing after a year
+    counts as a new case (Chapter 22)."""
+    df = df.sort_values(["cik", "filing_date"])
+    keep, last = [], {}
+    for i, row in df.iterrows():
+        prev = last.get(row["cik"])
+        if prev is None or (row["filing_date"] - prev).days > 365:
+            keep.append(i)
+            last[row["cik"]] = row["filing_date"]
+    return df.loc[keep]
+
+
 def ch11_monthly() -> pd.Series:
     df = pd.read_csv(RESEARCH / "ch11_filings_classified.csv", dtype=str)
     df = df[(df["chapter"] == "chapter_11") & (df["registrant_is_debtor"] == "True")]
     df["filing_date"] = pd.to_datetime(df["filing_date"])
-    df = df.sort_values("filing_date").drop_duplicates("cik", keep="first")  # one case per filer
+    df = dedupe_cases(df)  # one case per filer
     m = df.set_index("filing_date").resample("ME").size()
     full = pd.date_range("2012-01-31", m.index.max(), freq="ME")
     return m.reindex(full, fill_value=0)

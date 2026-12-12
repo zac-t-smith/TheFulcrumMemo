@@ -55,9 +55,9 @@ const LENSES: Lens[] = [
     title: 'Credit / Direct Lending',
     tag: 'For credit funds, BDCs, direct lenders',
     blurb:
-      'Signal construction, cycle calling, credit-document reading. Four decades of BAA10Y back-tested.',
+      'Signal construction, cycle calling, credit-document reading. A default-cycle gauge tested out of sample since 2000.',
     pieces: [
-      { to: '/fulcrum-index', label: 'The Fulcrum Index — cycle signal' },
+      { to: '/trackers/credit-cycle', label: 'Credit-cycle risk gauge — tested out of sample' },
       { to: '/memos/kirklands', label: "Kirkland's — rescue-financing read" },
     ],
   },
@@ -204,10 +204,10 @@ const Index = () => {
             to="/memos/shadow-partner"
           />
           <FeaturedTile
-            kicker="Fulcrum Index"
-            title="Four decades of BAA10Y"
-            dek="A composite credit signal calibrated against the full 1986–2026 BAA10Y history, with Brent + VIX overlays. Snapshot archived Apr 26, 2026."
-            to="/fulcrum-index"
+            kicker="Credit-cycle gauge"
+            title="Is the default cycle about to turn?"
+            dek="Odds that corporate loan losses turn up within a year, scored out of sample every month since 2000 and drawn over the credit spread. Updated monthly."
+            to="/trackers/credit-cycle"
           />
           <FeaturedTile
             kicker="Track Record"

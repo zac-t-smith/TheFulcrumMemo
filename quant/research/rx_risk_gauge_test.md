@@ -6,46 +6,46 @@ Run 2026-12-12. Monthly, Jan 2000 to Oct 2026. Every reading uses only data publ
 
 | Gauge | AUC: charge-off rise onset | Spearman: charge-off change | Spearman: public Ch11 filings | Spearman: Ch11 acceleration | n (Ch11) |
 |---|---|---|---|---|---|
-| Cycle Probability, raw (bands at base-rate multiples) | 0.732 | +0.47 | -0.09 | +0.01 | 167 |
-| Cycle Probability, expanding percentile | 0.639 | +0.53 | -0.01 | +0.06 | 167 |
-| BAA spread percentile (v4 composite core) | 0.484 | -0.22 | +0.50 | +0.21 | 167 |
-| Excess Bond Premium percentile | 0.651 | +0.21 | +0.57 | +0.40 | 167 |
+| Cycle Probability, raw (bands at base-rate multiples) | 0.732 | +0.47 | -0.11 | -0.01 | 167 |
+| Cycle Probability, expanding percentile | 0.639 | +0.53 | -0.03 | +0.04 | 167 |
+| BAA spread percentile (v4 composite core) | 0.484 | -0.22 | +0.52 | +0.25 | 167 |
+| Excess Bond Premium percentile | 0.651 | +0.21 | +0.55 | +0.40 | 167 |
 
 ## Bands: Cycle Probability, raw (bands at base-rate multiples)
 
 | Band | Months | Share of months | Charge-off onset rate | Avg charge-off change, pp | Avg public Ch11 filings, next 12m | Avg Ch11 acceleration |
 |---|---|---|---|---|---|---|
-| Low (0.00-0.07) | 146 | 45% | 3% (n=138) | -0.21 (n=146) | 51 (n=85) | -4 |
-| Moderate (0.07-0.20) | 29 | 9% | 5% (n=21) | +0.08 (n=22) | 27 (n=12) | -6 |
-| Elevated (0.20-0.41) | 34 | 11% | 67% (n=27) | +0.23 (n=26) | 35 (n=15) | -0 |
-| High (0.41-1.00) | 113 | 35% | 17% (n=63) | +0.19 (n=113) | 49 (n=55) | -2 |
+| Low (0.00-0.07) | 146 | 45% | 3% (n=138) | -0.21 (n=146) | 56 (n=85) | -4 |
+| Moderate (0.07-0.20) | 29 | 9% | 5% (n=21) | +0.08 (n=22) | 31 (n=12) | -8 |
+| Elevated (0.20-0.41) | 34 | 11% | 67% (n=27) | +0.23 (n=26) | 39 (n=15) | +0 |
+| High (0.41-1.00) | 113 | 35% | 17% (n=63) | +0.19 (n=113) | 54 (n=55) | -2 |
 
 ## Bands: Cycle Probability, expanding percentile
 
 | Band | Months | Share of months | Charge-off onset rate | Avg charge-off change, pp | Avg public Ch11 filings, next 12m | Avg Ch11 acceleration |
 |---|---|---|---|---|---|---|
-| Low (0.00-0.25) | 54 | 18% | 2% (n=47) | -0.58 (n=54) | 46 (n=4) | +6 |
-| Moderate (0.25-0.50) | 81 | 27% | 4% (n=73) | -0.05 (n=80) | 55 (n=48) | +1 |
-| Elevated (0.50-0.75) | 115 | 38% | 23% (n=83) | +0.15 (n=101) | 37 (n=75) | -10 |
-| High (0.75-1.00) | 49 | 16% | 5% (n=37) | +0.10 (n=49) | 56 (n=40) | +5 |
+| Low (0.00-0.25) | 54 | 18% | 2% (n=47) | -0.58 (n=54) | 52 (n=4) | +2 |
+| Moderate (0.25-0.50) | 81 | 27% | 4% (n=73) | -0.05 (n=80) | 61 (n=48) | +2 |
+| Elevated (0.50-0.75) | 115 | 38% | 23% (n=83) | +0.15 (n=101) | 42 (n=75) | -10 |
+| High (0.75-1.00) | 49 | 16% | 5% (n=37) | +0.10 (n=49) | 61 (n=40) | +5 |
 
 ## Bands: BAA spread percentile (v4 composite core)
 
 | Band | Months | Share of months | Charge-off onset rate | Avg charge-off change, pp | Avg public Ch11 filings, next 12m | Avg Ch11 acceleration |
 |---|---|---|---|---|---|---|
-| Low (0.00-0.25) | 49 | 15% | 18% (n=39) | +0.12 (n=38) | 40 (n=26) | -14 |
-| Moderate (0.25-0.50) | 78 | 24% | 8% (n=74) | +0.06 (n=74) | 40 (n=56) | -1 |
-| Elevated (0.50-0.75) | 74 | 23% | 20% (n=71) | -0.08 (n=74) | 45 (n=51) | -7 |
-| High (0.75-1.00) | 121 | 38% | 11% (n=65) | -0.05 (n=121) | 68 (n=34) | +13 |
+| Low (0.00-0.25) | 49 | 15% | 18% (n=39) | +0.12 (n=38) | 43 (n=26) | -16 |
+| Moderate (0.25-0.50) | 78 | 24% | 8% (n=74) | +0.06 (n=74) | 45 (n=56) | -2 |
+| Elevated (0.50-0.75) | 74 | 23% | 20% (n=71) | -0.08 (n=74) | 51 (n=51) | -7 |
+| High (0.75-1.00) | 121 | 38% | 11% (n=65) | -0.05 (n=121) | 72 (n=34) | +16 |
 
 ## Bands: Excess Bond Premium percentile
 
 | Band | Months | Share of months | Charge-off onset rate | Avg charge-off change, pp | Avg public Ch11 filings, next 12m | Avg Ch11 acceleration |
 |---|---|---|---|---|---|---|
-| Low (0.00-0.25) | 69 | 21% | 9% (n=66) | -0.10 (n=66) | 27 (n=27) | -19 |
-| Moderate (0.25-0.50) | 105 | 33% | 9% (n=90) | -0.09 (n=93) | 45 (n=70) | -7 |
-| Elevated (0.50-0.75) | 67 | 21% | 16% (n=62) | -0.07 (n=67) | 52 (n=49) | +3 |
-| High (0.75-1.00) | 81 | 25% | 32% (n=31) | +0.21 (n=81) | 68 (n=21) | +18 |
+| Low (0.00-0.25) | 69 | 21% | 9% (n=66) | -0.10 (n=66) | 32 (n=27) | -20 |
+| Moderate (0.25-0.50) | 105 | 33% | 9% (n=90) | -0.09 (n=93) | 50 (n=70) | -7 |
+| Elevated (0.50-0.75) | 67 | 21% | 16% (n=62) | -0.07 (n=67) | 56 (n=49) | +2 |
+| High (0.75-1.00) | 81 | 25% | 32% (n=31) | +0.21 (n=81) | 74 (n=21) | +21 |
 
 ## Reading 6 and 12 months before each charge-off peak (rise ≥ 0.15pp off the prior-3y low)
 
