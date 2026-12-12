@@ -4,21 +4,38 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Data bots push with GITHUB_TOKEN, and those pushes do not fire `push`
+  # workflows. Redeploy whenever a data workflow finishes on main, so new
+  # FRED/ETF, PortWatch and Sentinel-2 data reach the live site on their own.
+  workflow_run:
+    workflows:
+      - "Update Fulcrum Data v4"
+      - "Fetch Hormuz transits (IMF PortWatch)"
+      - "Data-center tracker (Sentinel-2)"
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
+# Newest run wins. With cancel-in-progress false, a slower older run could
+# finish last and overwrite a newer deploy (this happened on Dec 12, 2026:
+# the 5B merge deployed after the 5C merge and hid /trackers).
 concurrency:
   group: "pages"
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
+    # Skip when a data workflow failed; it changed nothing worth deploying.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
