@@ -23,7 +23,6 @@ const Navbar = () => {
     { label: 'Memos', href: '/memos' },
     { label: 'Field Notes', href: '/field-notes' },
     { label: 'Casework', href: '/casework' },
-    { label: 'Fulcrum Index', href: '/fulcrum-index' },
     { label: 'Trackers', href: '/trackers' },
     { label: 'Track Record', href: '/positions' },
     { label: 'About', href: '/about' },

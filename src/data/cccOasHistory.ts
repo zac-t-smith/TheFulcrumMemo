@@ -2,7 +2,7 @@
 // Source: FRED series BAMLH0A3HYC (ICE BofA CCC & Lower OAS (canary tier))
 // Units: bps
 // Coverage: 2023-12-13 → 2026-12-10 (785 obs)
-// Generated: 2026-12-12T04:24:28.184212Z
+// Generated: 2026-12-12T17:19:21.189480Z
 
 import type { DailyDataPoint } from "./types";
 

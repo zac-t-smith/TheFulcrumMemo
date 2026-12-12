@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import PageLayout from '@/components/PageLayout';
 import { PageHeader } from '@/components/system';
 import trackerData from '@/data/datacenterTracker.json';
+import gaugeData from '@/data/rxRiskGauge.json';
 
 /**
  * /trackers — live alternative-data trackers. Each one measures a physical
@@ -14,6 +15,14 @@ const lastMonth = (() => {
   return new Date(+m.slice(0, 4), +m.slice(5) - 1, 15).toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
 })();
 
+const gauge = (() => {
+  const g = gaugeData as { asOf: string; cuts: number[]; bandNames: string[]; rows: { p: number | null }[] };
+  const p = g.rows[g.rows.length - 1].p ?? 0;
+  const band = g.bandNames[g.cuts.filter(c => p >= c).length];
+  const asOf = new Date(+g.asOf.slice(0, 4), +g.asOf.slice(5) - 1, 15).toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+  return { p: Math.round(p * 100), band, asOf };
+})();
+
 const TRACKERS = [
   {
     kicker: 'SEC EDGAR · weekly',
@@ -21,6 +30,13 @@ const TRACKERS = [
     summary: 'Every non-financial US filer with $250m+ of debt, scored each week on Altman Z\u2033, interest coverage and net leverage from its own filings. The top tenth is the watchlist, and every new bankruptcy is checked against it.',
     to: '/trackers/distress-radar',
     cta: 'Open the watchlist →',
+  },
+  {
+    kicker: `FRED + EDGAR · monthly · ${gauge.band} (${gauge.p}%) in ${gauge.asOf}`,
+    title: 'Credit-cycle risk gauge',
+    summary: 'Odds that corporate loan losses turn up within a year, tested month by month since 2000 and drawn over the credit spread. It turned red in late 2022 and stayed red while spreads tightened, and charge-offs then climbed.',
+    to: '/trackers/credit-cycle',
+    cta: 'Open the gauge →',
   },
   {
     kicker: `Sentinel-2 · weekly · through ${lastMonth}`,
