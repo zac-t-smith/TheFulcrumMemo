@@ -1,6 +1,6 @@
 # Fulcrum v5 Phase 4 — Distress Radar backtest (v4)
 
-_Generated 2026-11-14T16:33:21.707518+00:00. Panel (before SIC filter): 232,994 rows; v2 SIC rule: 153,936 rows; v3 SIC rule: 160,440 rows (after in-case drop: 158,184; 2,256 dropped). Filings (2012-2026): 1,592 raw → after registrant-is-debtor filter and case-start collapse: **880 cases** (24 Chapter 22)._
+_Generated 2026-12-12T17:13:36.814999+00:00. Panel (before SIC filter): 240,514 rows; v2 SIC rule: 161,148 rows; v3 SIC rule: 167,760 rows (after in-case drop: 165,448; 2,312 dropped). Filings (2012-2026): 1,592 raw → after registrant-is-debtor filter and case-start collapse: **880 cases** (24 Chapter 22)._
 
 ## Label-set composition
 
@@ -24,15 +24,15 @@ After dropping parent-about-subsidiary filings, collapsing to case starts (first
 
 ### v2 rule — exclude SIC 6000-6799
 
-Overall: **280 / 856 (32.7%)** of distinct bankrupt companies appear in the panel in the 24 months before their first petition.
-Liabilities ≥ $250m subset: **215 / 247 (87.0%)** covered.
+Overall: **287 / 856 (33.5%)** of distinct bankrupt companies appear in the panel in the 24 months before their first petition.
+Liabilities ≥ $250m subset: **274 / 308 (89.0%)** covered.
 
 ### v3 rule — exclude SIC 6000-6499 and 6798 only
 
-Overall: **285 / 856 (33.3%)** of distinct bankrupt companies appear in the panel in the 24 months before their first petition.
-Liabilities ≥ $250m subset: **220 / 247 (89.1%)** covered.
+Overall: **292 / 856 (34.1%)** of distinct bankrupt companies appear in the panel in the 24 months before their first petition.
+Liabilities ≥ $250m subset: **279 / 308 (90.6%)** covered.
 
-### v3 rule — misses with liabilities ≥ $250m (27 companies)
+### v3 rule — misses with liabilities ≥ $250m (29 companies)
 
 | Petition | Chapter | Name | CIK | Liabilities | Last debt / source | SIC | Reason |
 |---|---|---|---|---:|---|---:|---|
@@ -61,40 +61,42 @@ Liabilities ≥ $250m subset: **220 / 247 (89.1%)** covered.
 | 2024-04-29 | receivership | REPUBLIC FIRST BANCORP INC  (FRBK, FRBKQ)  (CIK 0000834285) | 0000834285 | $5.8B | $646M / st_only | 6022 | excluded SIC 6022 |
 | 2024-12-03 | chapter_11 | Independence Contract Drilling, Inc.  (ICDI)  (CIK 0001537028) | 0001537028 | $251M | $150M / instruments(debt_instrument_carrying)+st | 1381 | no row in 24m pre-petition window |
 | 2024-12-30 | chapter_11 | BIORA THERAPEUTICS, INC.  (BIOR)  (CIK 0001580063) | 0001580063 | $275M | $1M / instruments(other_ltd_noncurrent) | 2834 | no row in 24m pre-petition window |
-| 2025-09-17 | receivership | SPI Energy Co., Ltd.  (SPIEF)  (CIK 0001210618) | 0001210618 | $415M | $178M / total+st | 3674 | no row in 24m pre-petition window |
+| 2025-09-17 | receivership | SPI Energy Co., Ltd.  (SPIEF)  (CIK 0001210618) | 0001210618 | $415M | $126M / total+st | 3674 | no row in 24m pre-petition window |
+| 2026-05-18 | chapter_11 | Bitcoin Depot Inc.  (BTM, BTMWW)  (CIK 0001901799) | 0001901799 | $333M | — / — | 6199 | excluded SIC 6199 |
+| 2026-06-08 | chapter_11 | GoHealth, Inc.  (GOCO)  (CIK 0001808220) | 0001808220 | $993M | $688M / instruments(debt_instrument_carrying) | 6411 | excluded SIC 6411 |
 | 2026-06-23 | chapter_11 | SANGAMO THERAPEUTICS, INC  (SGMO)  (CIK 0001001233) | 0001001233 | $268M | — / — | 2836 | no row in 24m pre-petition window |
 
 ## Score metrics — v3 SIC rule, full sample
 
 | Score | n rows | base 12m | AUC 12m | AUC 6m | Top-10% prec 12m | Lift 12m | Top-10% prec 6m | Lift 6m | Co. flagged | Median lead (mo) | ≥6m ahead |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Altman Z'' | 92,222 | 0.82% | 0.807 | 0.827 | 3.22% | 3.93× | 1.90% | 4.44× | 108 | 11.4 | 66.67% |
-| Coverage (EBIT / Interest) | 102,066 | 0.77% | 0.811 | 0.823 | 2.61% | 3.37× | 1.40% | 3.45× | 102 | 15.4 | 83.33% |
-| Net leverage (NetDebt / EBITDA) | 79,752 | 0.48% | 0.785 | 0.825 | 1.87% | 3.87× | 1.06% | 4.61× | 91 | 15.0 | 71.43% |
-| Liquidity runway (months) | 19,433 | 2.59% | 0.583 | 0.582 | 2.97% | 1.15× | 1.46% | 1.14× | 33 | 14.2 | 78.79% |
-| 24m maturity pressure | 98,058 | 0.73% | 0.586 | 0.600 | 1.22% | 1.67× | 0.62% | 1.65× | 55 | 14.8 | 81.82% |
+| Altman Z'' | 130,508 | 0.78% | 0.816 | 0.840 | 3.44% | 4.44× | 2.03% | 5.03× | 158 | 12.5 | 71.52% |
+| Coverage (EBIT / Interest) | 127,573 | 0.79% | 0.797 | 0.814 | 2.18% | 2.76× | 1.20% | 2.92× | 127 | 16.3 | 81.89% |
+| Net leverage (NetDebt / EBITDA) | 116,642 | 0.82% | 0.823 | 0.842 | 3.62% | 4.44× | 1.98% | 4.75× | 163 | 14.5 | 84.66% |
+| Liquidity runway (months) | 22,052 | 2.59% | 0.597 | 0.595 | 3.06% | 1.18× | 1.42% | 1.10× | 38 | 14.0 | 81.58% |
+| 24m maturity pressure | 100,974 | 0.72% | 0.598 | 0.611 | 1.40% | 1.94× | 0.69% | 1.86× | 61 | 13.9 | 85.25% |
 
-## Score metrics — v3 SIC rule, common 4-score subset (30,612 rows where altman + coverage + net leverage + maturity pressure are all finite)
+## Score metrics — v3 SIC rule, common 4-score subset (69,843 rows where altman + coverage + net leverage + maturity pressure are all finite)
 
 Runway excluded from the common subset per spec — it only exists for cash-burners, so requiring it would bias the subset.
 
 | Score | n rows | base 12m | AUC 12m | AUC 6m | Top-10% prec 12m | Lift 12m | Top-10% prec 6m | Lift 6m | Co. flagged | Median lead (mo) | ≥6m ahead |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Altman Z'' | 30,612 | 0.41% | 0.799 | 0.814 | 1.61% | 3.89× | 0.89% | 4.69× | 30 | 13.5 | 70.00% |
-| Coverage (EBIT / Interest) | 30,612 | 0.41% | 0.827 | 0.860 | 1.81% | 4.36× | 1.02% | 5.38× | 36 | 13.9 | 75.00% |
-| Net leverage (NetDebt / EBITDA) | 30,612 | 0.41% | 0.811 | 0.857 | 2.01% | 4.84× | 1.09% | 5.73× | 37 | 14.5 | 70.27% |
-| Liquidity runway (months) | 3,496 | 1.43% | 0.517 | 0.527 | 1.83% | 1.28× | 0.61% | 0.93× | 4 | 15.9 | 100.00% |
-| 24m maturity pressure | 30,612 | 0.41% | 0.680 | 0.720 | 0.82% | 1.98× | 0.43% | 2.26× | 17 | 12.0 | 64.71% |
+| Altman Z'' | 69,843 | 0.88% | 0.848 | 0.872 | 4.90% | 5.58× | 2.79% | 6.28× | 123 | 12.2 | 77.24% |
+| Coverage (EBIT / Interest) | 69,843 | 0.88% | 0.839 | 0.856 | 3.97% | 4.52× | 2.08% | 4.69× | 107 | 15.2 | 84.11% |
+| Net leverage (NetDebt / EBITDA) | 69,843 | 0.88% | 0.852 | 0.866 | 4.25% | 4.85× | 2.30% | 5.18× | 110 | 14.6 | 86.36% |
+| Liquidity runway (months) | 11,158 | 3.32% | 0.578 | 0.575 | 3.94% | 1.19× | 1.74% | 1.05× | 21 | 11.6 | 85.71% |
+| 24m maturity pressure | 69,843 | 0.88% | 0.609 | 0.624 | 2.00% | 2.28× | 1.05% | 2.36× | 60 | 13.1 | 78.33% |
 
 ## Score metrics — v2 SIC rule (comparison)
 
 | Score | n rows | base 12m | AUC 12m | AUC 6m | Top-10% prec 12m | Lift 12m | Top-10% prec 6m | Lift 6m | Co. flagged | Median lead (mo) | ≥6m ahead |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Altman Z'' | 91,175 | 0.81% | 0.808 | 0.829 | 3.13% | 3.86× | 1.87% | 4.40× | 105 | 11.5 | 65.71% |
-| Coverage (EBIT / Interest) | 99,922 | 0.78% | 0.812 | 0.825 | 2.64% | 3.40× | 1.42% | 3.50× | 100 | 15.4 | 83.00% |
-| Net leverage (NetDebt / EBITDA) | 78,067 | 0.49% | 0.787 | 0.827 | 1.99% | 4.07× | 1.14% | 4.93× | 92 | 15.2 | 70.65% |
-| Liquidity runway (months) | 18,862 | 2.61% | 0.578 | 0.579 | 2.90% | 1.11× | 1.50% | 1.16× | 31 | 14.2 | 77.42% |
-| 24m maturity pressure | 95,663 | 0.72% | 0.581 | 0.596 | 1.18% | 1.63× | 0.62% | 1.65× | 54 | 14.3 | 77.78% |
+| Altman Z'' | 129,227 | 0.77% | 0.817 | 0.843 | 3.40% | 4.41× | 2.03% | 5.05× | 155 | 12.8 | 71.61% |
+| Coverage (EBIT / Interest) | 124,353 | 0.79% | 0.797 | 0.815 | 2.21% | 2.78× | 1.22% | 2.96× | 125 | 16.3 | 82.40% |
+| Net leverage (NetDebt / EBITDA) | 113,599 | 0.82% | 0.825 | 0.845 | 3.76% | 4.58× | 2.06% | 4.92× | 163 | 14.7 | 85.28% |
+| Liquidity runway (months) | 21,487 | 2.62% | 0.592 | 0.592 | 3.10% | 1.19× | 1.50% | 1.15× | 37 | 12.1 | 78.38% |
+| 24m maturity pressure | 98,592 | 0.72% | 0.594 | 0.606 | 1.36% | 1.90× | 0.69% | 1.87× | 59 | 13.9 | 81.36% |
 
 ## Tier rules — v4 (v3 SIC rule, full sample)
 
@@ -102,21 +104,21 @@ Watch tier dropped from v3 — its 0.72% precision was below the base rate, so i
 
 | Tier | Rule | Avg rows/qtr | Prec 12m | Lift 12m | Prec 6m | Lift 6m | Co. flagged | Co. in universe | Recall | Median lead (mo) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| distressed | `coverage < 1.0 AND runway < 12m` | 70 | 6.00% | 8.88× | 3.16% | 9.01× | 81 | 287 | 28.22% | 9.5 |
-| stressed | `Altman Z'' top 5% within quarter, excluding Distressed` | 82 | 2.72% | 4.03× | 1.68% | 4.79× | 46 | 287 | 16.03% | 7.7 |
-| any_tier | `Distressed OR Stressed` | 152 | 4.24% | 6.27× | 2.37% | 6.74× | 123 | 287 | 42.86% | 9.2 |
+| distressed | `coverage < 1.0 AND runway < 12m` | 101 | 6.42% | 9.69× | 3.38% | 9.85× | 124 | 294 | 42.18% | 9.4 |
+| stressed | `Altman Z'' top 5% within quarter, excluding Distressed` | 112 | 2.30% | 3.48× | 1.49% | 4.33× | 57 | 294 | 19.39% | 5.5 |
+| any_tier | `Distressed OR Stressed` | 213 | 4.25% | 6.42× | 2.38% | 6.95× | 168 | 294 | 57.14% | 9.2 |
 
 ## Combined score — fair v4 comparison
 
-Three models evaluated on the IDENTICAL rows (35,994 rows from scoring years 2017+ with Altman + Coverage + Net Leverage all present). Features are within-quarter percentile ranks, which handles the heavy outliers in raw coverage/leverage ratios. The logistic's training rule is strict: a training row's 12-month label window must close by January 1 of the prediction year.
+Three models evaluated on the IDENTICAL rows (79,682 rows from scoring years —+ with Altman + Coverage + Net Leverage all present). Features are within-quarter percentile ranks, which handles the heavy outliers in raw coverage/leverage ratios. The logistic's training rule is strict: a training row's 12-month label window must close by January 1 of the prediction year.
 
 | Model | AUC 12m | Lift 12m | AUC 6m | Lift 6m | Top-10% prec 12m | Base rate 12m |
 |---|---:|---:|---:|---:|---:|---:|
-| Altman Z'' (pctl rank) | 0.829 | 4.19× | 0.847 | 4.87× | 1.86% | 0.44% |
-| Avg of 3 pctl ranks (no-fit) | 0.866 | 5.94× | 0.896 | 6.58× | 2.64% | 0.44% |
-| Logistic (3 pctl ranks) | 0.851 | 5.13× | 0.875 | 5.92× | 2.28% | 0.44% |
+| Altman Z'' (pctl rank) | 0.839 | 4.91× | 0.860 | 5.58× | 4.05% | 0.83% |
+| Avg of 3 pctl ranks (no-fit) | 0.868 | 5.15× | 0.885 | 5.61× | 4.25% | 0.83% |
+| — | — | — | — | — | — | — |
 
-**Best on 12m lift:** Avg of 3 pctl ranks (no-fit) (5.94×).
+**Best on 12m lift:** Avg of 3 pctl ranks (no-fit) (5.15×).
 
 ### Read conventions / caveats
 
