@@ -163,7 +163,7 @@ const DistressRadar = () => {
                     <td className={`${td} text-right`}>{(w.score * 100).toFixed(0)}</td>
                     <td className={`${td} text-right`}>{x(w.altman, 2, '')}</td>
                     <td className={`${td} text-right`}>{x(w.coverage)}</td>
-                    <td className={`${td} text-right`}>{x(w.netLeverage)}</td>
+                    <td className={`${td} text-right`}>{w.netLeverage != null && w.netLeverage >= 999 ? 'EBITDA ≤ 0' : x(w.netLeverage)}</td>
                     <td className={`${td} text-right`}>{w.runwayMonths == null ? '—' : w.runwayMonths > 60 ? '60m+' : `${Math.round(w.runwayMonths)}m`}</td>
                     <td className={`${td} text-right`}>{money(w.totalDebtM)}</td>
                     <td className={`${td} text-right`}>{money(w.maturities24mM)}</td>
@@ -222,7 +222,7 @@ const DistressRadar = () => {
         <div className="grid gap-3">
           {[
             ['Universe', 'US SEC filers outside banks, insurers, lenders and REITs (SIC 6000–6499 and 6798) with at least $250m of debt or liabilities, and an XBRL filing in the last 7 months. Companies already in a bankruptcy case are removed for 24 months.'],
-            ['Score', 'The average of three percentile ranks within the universe: Altman Z″ (lower is worse), EBIT ÷ interest expense (lower is worse) and net debt ÷ EBITDA (higher is worse). It is not fitted to past defaults, so there is nothing to overfit.'],
+            ['Score', 'The average of three percentile ranks within the universe: Altman Z″ (lower is worse), EBIT ÷ interest expense (lower is worse) and net debt ÷ EBITDA (higher is worse; negative EBITDA with net debt counts as the worst). It is not fitted to past defaults, so there is nothing to overfit.'],
             ['Point in time', 'Only facts filed on or before the as-of date are used, the same rule as the backtest, so the live list sees exactly what an analyst could have seen that day.'],
             ['Backtest', bt.auc_12m != null
               ? `Quarterly, 2017–2026, against EDGAR Item 1.03 filings. AUC ${bt.auc_12m.toFixed(3)} at 12 months and ${bt.auc_6m?.toFixed(3)} at 6 months. The top decile filed at ${bt.top_decile_precision_12m_pct?.toFixed(2)}% a year against a ${bt.base_rate_12m_pct?.toFixed(2)}% base rate (${bt.lift_12m?.toFixed(1)}× lift).`
