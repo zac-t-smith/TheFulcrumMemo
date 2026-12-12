@@ -35,7 +35,7 @@ const SITES: Record<SiteKey, { name: string; where: string; facts: [string, stri
     events: [
       { m: '2026-03', label: 'Nscale buys site' },
       { m: '2026-08', label: 'Anthropic deal' },
-      { m: '2026-12', label: 'Work paused', red: true },
+      { m: '2026-12', label: 'Work paused 10 Dec', red: true },
     ],
   },
   hyperion: {
@@ -83,6 +83,9 @@ const dLong = (d: string) => {
 };
 
 const card = { background: 'var(--paper-raised)', border: '1px solid var(--rule)' } as const;
+
+const monarchLast = DATA.monarch.rows[DATA.monarch.rows.length - 1].m;
+const monarchGap = SITES.monarch.events.find(e => e.m > monarchLast);
 
 const DataCenterTracker = () => {
   const [site, setSite] = useState<SiteKey>('monarch');
@@ -233,6 +236,10 @@ const DataCenterTracker = () => {
         <p className="t-body mb-4" style={{ color: 'var(--ink-muted)' }}>
           Hectares <span style={{ color: DC_RED }}>cleared</span> and of <span style={{ color: DC_NAVY }}>roofs, concrete and gravel pads</span> at
           Monarch, with new land cleared each month below. Click the chart to see that month's image.
+          {monarchGap && (
+            <> The latest cloud-free image is from {monthName(monarchLast)}, so the grey band after it
+              holds the {monthName(monarchGap.m)} pause date with no image behind it yet.</>
+          )}
         </p>
         <div className="p-4" style={card}>
           <BuildProgressChart

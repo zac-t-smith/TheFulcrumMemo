@@ -95,6 +95,15 @@ export const BuildProgressChart = ({ rows, events, bars = false, redFrom, height
       else if (mo === 6 && !dims.isNarrow) ctx.fillText('Jul', x(i), H - 7);
     }
 
+    // Months on the axis past the last clear image (an event can sit there):
+    // shade them so a marker there doesn't read as a forecast.
+    const lastIdx = mIndex(rows[rows.length - 1].m);
+    if (nM - 1 > lastIdx) {
+      const x0 = x(lastIdx), x1 = Math.min(W - PAD.r, x(nM - 1) + 6);
+      ctx.fillStyle = 'rgba(26,26,26,0.05)';
+      ctx.fillRect(x0, PAD.t, x1 - x0, top - PAD.t);
+    }
+
     // Events.
     events.forEach((ev, j) => {
       const xx = x(mIndex(ev.m));
