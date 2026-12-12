@@ -27,13 +27,13 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      # Only public-by-design values go to the client build. Anything passed
+      # as VITE_* and referenced in src/ is inlined into the public JS bundle.
+      # FRED/EIA/AIS keys stay server-side (Actions secrets for quant/ scripts).
       # Build once so vite preview has something to serve for the PDF renderer.
       - name: Initial build
         run: npm run build
         env:
-          VITE_AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
-          VITE_FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-          VITE_EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 
@@ -53,9 +53,6 @@ jobs:
       - name: Rebuild with PDFs bundled
         run: npm run build
         env:
-          VITE_AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API_KEY }}
-          VITE_FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-          VITE_EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 

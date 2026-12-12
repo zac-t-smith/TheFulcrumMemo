@@ -674,7 +674,9 @@ export const ConflictMap = ({
   // Phase 4B: series archived; live GDELT feed off by default so there's no
   // "LIVE" chrome anywhere on the site. Opt-in via prop if ever needed.
   showLiveFeed = false,
-  aisApiKey = import.meta.env.VITE_AISSTREAM_API_KEY,
+  // No env default: Vite inlines any referenced VITE_ var into the public
+  // bundle, and the archive map never opens an AIS socket anyway.
+  aisApiKey,
 }: ConflictMapProps) => {
   const [selectedDay, setSelectedDay] = useState(throughDay);
   const [selectedEvent, setSelectedEvent] = useState<ConflictEvent | null>(null);
