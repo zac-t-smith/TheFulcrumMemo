@@ -46,11 +46,20 @@ jobs:
         with:
           python-version: "3.11"
           cache: "pip"
-          cache-dependency-path: quant/requirements.txt
+          cache-dependency-path: |
+            quant/requirements.txt
+            quant/requirements-model.txt
 
       - name: Install pipeline deps
         working-directory: quant
         run: pip install -r requirements.txt
+
+      # scikit-learn powers the year-by-year logistic in the combined-score
+      # block, which also fixes the scoring years (2017+) the fair comparison
+      # uses. Without it the block silently falls back to all years.
+      - name: Install model deps (numpy / sklearn)
+        working-directory: quant
+        run: pip install -r requirements-model.txt
 
       - name: Resolve dates
         id: dates

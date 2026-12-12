@@ -3,5 +3,5 @@
 # Installed only by .github/workflows/fit-cycle-model.yml.
 
 numpy>=1.26,<3
-scikit-learn>=1.4,<2
+scikit-learn>=1.4,<1.8  # 1.10 drops the `penalty` kwarg used by fit_cycle_probability.py
 statsmodels>=0.14,<1
