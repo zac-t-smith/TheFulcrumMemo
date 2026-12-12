@@ -162,6 +162,7 @@ def write_ts(rows: list[dict], cols: list[str], path: Path, portname: str) -> No
         "// Source: IMF PortWatch, Daily Chokepoints Data (AIS-derived transit counts).",
         f"//   Chokepoint: {portname}",
         "//   https://portwatch.imf.org/",
+        "//   Full history since 2019 is in quant/data/portwatch_hormuz.csv.",
         f"// Coverage: {first} → {last} ({len(rows)} obs). Published with ~1 week lag.",
         f"// Generated: {now}",
         "",
@@ -200,6 +201,9 @@ def main() -> int:
     ap.add_argument("--ts-dir", default="../src/data")
     ap.add_argument("--data-dir", default="data")
     ap.add_argument("--summary-out", help="Write JSON summary for CI")
+    ap.add_argument("--ts-start", default="2025-01-01",
+                    help="First date written to the TS file (CSV keeps full history). "
+                         "Keeps the site bundle small; 2025 is the pre-war baseline year.")
     args = ap.parse_args()
 
     summary: dict[str, object] = {"source": SERVICE_URL, "where": WHERE}
@@ -219,7 +223,7 @@ def main() -> int:
     csv_path = Path(args.data_dir) / "portwatch_hormuz.csv"
     ts_path = Path(args.ts_dir) / "hormuzTransitsHistory.ts"
     write_csv(rows, cols, csv_path)
-    write_ts(rows, cols, ts_path, portname)
+    write_ts([r for r in rows if r["date"] >= args.ts_start], cols, ts_path, portname)
 
     tail = rows[-7:]
     summary.update(

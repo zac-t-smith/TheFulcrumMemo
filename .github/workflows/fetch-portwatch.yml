@@ -8,13 +8,6 @@ on:
   schedule:
     - cron: "15 12 * * *"
   workflow_dispatch:
-  # TEMPORARY (Phase 5B validation): run once on the feature branch so the
-  # first real pull lands in the PR. Remove before merging.
-  push:
-    branches: [phase-5b-portwatch]
-    paths:
-      - quant/scripts/fetch_portwatch.py
-      - .github/workflows/fetch-portwatch.yml
 
 permissions:
   contents: write
