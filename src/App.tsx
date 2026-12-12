@@ -22,6 +22,7 @@ import TrackersIndex from "./pages/trackers/TrackersIndex";
 import DataCenterTracker from "./pages/trackers/DataCenterTracker";
 import DistressRadar from "./pages/trackers/DistressRadar";
 import CreditCycleGauge from "./pages/trackers/CreditCycleGauge";
+import HormuzTracker from "./pages/trackers/HormuzTracker";
 import FieldNoteDay from "./pages/field-notes/FieldNoteDay";
 import ClosingDispatch from "./pages/field-notes/ClosingDispatch";
 import Scorecard from "./pages/Scorecard";
@@ -33,12 +34,6 @@ import Contact from "./pages/Contact";
 import Casework from "./pages/Casework";
 import RestorationCaseStudy from "./pages/casework/RestorationCaseStudy";
 import PrintMemoShell from "./pages/print/PrintMemoShell";
-import BoardRoom from "./strategy/pages/BoardRoom";
-import PlayerView from "./strategy/pages/PlayerView";
-import OpsView from "./strategy/pages/OpsView";
-import FalconOps from "./strategy/pages/FalconOps";
-import FalconJoin from "./strategy/pages/FalconJoin";
-import FirmMemo from "./strategy/pages/FirmMemo";
 
 const queryClient = new QueryClient();
 
@@ -76,19 +71,12 @@ const App = () => (
             <Route path="/trackers/data-centers" element={<DataCenterTracker />} />
             <Route path="/trackers/distress-radar" element={<DistressRadar />} />
             <Route path="/trackers/credit-cycle" element={<CreditCycleGauge />} />
+            <Route path="/trackers/hormuz" element={<HormuzTracker />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/casework" element={<Casework />} />
             <Route path="/casework/restoration" element={<RestorationCaseStudy />} />
             <Route path="/print/memos/:slug" element={<PrintMemoShell />} />
-            {/* FALCON entry flow */}
-            <Route path="/join" element={<FalconJoin />} />
-            <Route path="/falcon" element={<FalconOps />} />
-            {/* Board + legacy strategy routes (OpsView now redirects to /falcon) */}
-            <Route path="/strategy" element={<BoardRoom />} />
-            <Route path="/strategy/play" element={<PlayerView />} />
-            <Route path="/strategy/ops" element={<OpsView />} />
-            <Route path="/strategy/memo/:firmId" element={<FirmMemo />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

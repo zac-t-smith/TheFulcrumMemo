@@ -46,11 +46,11 @@ const TRACKERS = [
     cta: 'Open the tracker →',
   },
   {
-    kicker: 'IMF PortWatch · weekly',
+    kicker: 'IMF PortWatch · daily',
     title: 'Strait of Hormuz transits',
     summary: 'Ships through the strait per day from AIS data, against the 2025 baseline. The ground truth for whether Hormuz is open, independent of ceasefire headlines.',
-    to: '/field-notes',
-    cta: 'See it on Field Notes →',
+    to: '/trackers/hormuz',
+    cta: 'Open the tracker →',
   },
 ];
 

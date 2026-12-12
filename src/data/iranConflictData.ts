@@ -1802,6 +1802,19 @@ export const hySpreadHistory: HySpreadHistoryEntry[] = [
 // FIELD NOTES DATA
 // =============================================================================
 
+/**
+ * The scenario update a field note shows: the one recorded for that day, or,
+ * on days with no update of their own, the most recent earlier one (the page
+ * labels it "last revised Day N"). Looked up by day number, not array index,
+ * so inserting an update can never shift another day's probabilities.
+ */
+export function scenarioUpdateForDay(day: number): ScenarioUpdate {
+  const own = scenarioUpdates.find(u => u.day === day);
+  if (own) return own;
+  const prior = scenarioUpdates.filter(u => u.day < day);
+  return prior[prior.length - 1] ?? scenarioUpdates[0];
+}
+
 export const fieldNotes: Record<number, FieldNoteDay> = {
   6: {
     day: 6,
@@ -1856,7 +1869,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[5], // Day 6 update
+    scenarioUpdate: scenarioUpdateForDay(6),
     keyDevelopments: [
       {
         category: 'Insurance & Shipping',
@@ -2000,7 +2013,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[6], // Day 7 update
+    scenarioUpdate: scenarioUpdateForDay(7),
     keyDevelopments: [
       {
         category: 'Political/Diplomatic',
@@ -2121,7 +2134,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[7], // Day 8 update
+    scenarioUpdate: scenarioUpdateForDay(8),
     keyDevelopments: [
       {
         category: 'Military',
@@ -2250,7 +2263,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[8], // Day 9 update
+    scenarioUpdate: scenarioUpdateForDay(9),
     keyDevelopments: [
       {
         category: 'Leadership',
@@ -2391,7 +2404,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[9], // Day 10 update
+    scenarioUpdate: scenarioUpdateForDay(10),
     keyDevelopments: [
       {
         category: 'Energy',
@@ -2547,7 +2560,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[10], // Day 11 update
+    scenarioUpdate: scenarioUpdateForDay(11),
     keyDevelopments: [
       {
         category: 'Leadership',
@@ -2650,7 +2663,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[11], // Day 12 update
+    scenarioUpdate: scenarioUpdateForDay(12),
     keyDevelopments: [
       {
         category: 'Energy/Markets',
@@ -2813,7 +2826,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[12], // Day 13 update
+    scenarioUpdate: scenarioUpdateForDay(13),
     keyDevelopments: [
       {
         category: 'War Cost',
@@ -2964,7 +2977,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[13], // Day 14 update
+    scenarioUpdate: scenarioUpdateForDay(14),
     keyDevelopments: [
       {
         category: 'Petrodollar Disruption',
@@ -3073,7 +3086,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[14], // Day 15 update
+    scenarioUpdate: scenarioUpdateForDay(15),
     keyDevelopments: [
       {
         category: 'Kharg Island Strike',
@@ -3165,7 +3178,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[15],
+    scenarioUpdate: scenarioUpdateForDay(16),
     keyDevelopments: [
       {
         category: 'Diplomatic',
@@ -3245,7 +3258,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[15],
+    scenarioUpdate: scenarioUpdateForDay(17),
     keyDevelopments: [
       {
         category: 'Civilian Impact',
@@ -3313,7 +3326,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[15],
+    scenarioUpdate: scenarioUpdateForDay(18),
     keyDevelopments: [
       {
         category: 'Leadership',
@@ -3383,7 +3396,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[15],
+    scenarioUpdate: scenarioUpdateForDay(19),
     keyDevelopments: [
       {
         category: 'Energy Infrastructure',
@@ -3463,7 +3476,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[15],
+    scenarioUpdate: scenarioUpdateForDay(20),
     keyDevelopments: [
       {
         category: 'Markets',
@@ -3554,7 +3567,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[15],
+    scenarioUpdate: scenarioUpdateForDay(21),
     keyDevelopments: [
       {
         category: 'Political',
@@ -3655,7 +3668,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[16],
+    scenarioUpdate: scenarioUpdateForDay(22),
     keyDevelopments: [
       {
         category: 'Military',
@@ -3747,7 +3760,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[17],
+    scenarioUpdate: scenarioUpdateForDay(23),
     keyDevelopments: [
       {
         category: 'Ultimatum',
@@ -3841,7 +3854,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[18],
+    scenarioUpdate: scenarioUpdateForDay(24),
     keyDevelopments: [
       {
         category: 'Diplomatic',
@@ -3945,7 +3958,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[19],
+    scenarioUpdate: scenarioUpdateForDay(25),
     keyDevelopments: [
       {
         category: 'Military',
@@ -4050,7 +4063,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(26),
     keyDevelopments: [
       {
         category: 'Diplomatic',
@@ -4144,7 +4157,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(27),
     keyDevelopments: [
       {
         category: 'Nuclear/Industrial',
@@ -4223,7 +4236,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(28),
     keyDevelopments: [
       {
         category: 'Markets',
@@ -4291,7 +4304,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(29),
     keyDevelopments: [
       {
         category: 'Geographic Expansion',
@@ -4368,7 +4381,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(30),
     keyDevelopments: [
       {
         category: 'Diplomatic',
@@ -4447,7 +4460,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 4],
+    scenarioUpdate: scenarioUpdateForDay(31),
     keyDevelopments: [
       {
         category: 'Markets',
@@ -4534,7 +4547,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 3],
+    scenarioUpdate: scenarioUpdateForDay(32),
     keyDevelopments: [
       {
         category: 'Strategic Shift',
@@ -4636,7 +4649,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 2],
+    scenarioUpdate: scenarioUpdateForDay(33),
     keyDevelopments: [
       {
         category: 'Trump Address',
@@ -4738,7 +4751,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(34),
     keyDevelopments: [
       {
         category: 'Markets',
@@ -4833,7 +4846,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 4],
+    scenarioUpdate: scenarioUpdateForDay(35),
     keyDevelopments: [
       {
         category: 'Aircraft Losses',
@@ -4928,7 +4941,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 3],
+    scenarioUpdate: scenarioUpdateForDay(36),
     keyDevelopments: [
       {
         category: 'Mahshahr Strike',
@@ -5023,7 +5036,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 2],
+    scenarioUpdate: scenarioUpdateForDay(37),
     keyDevelopments: [
       {
         category: 'Delta Force Rescue',
@@ -5118,7 +5131,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[scenarioUpdates.length - 1],
+    scenarioUpdate: scenarioUpdateForDay(38),
     keyDevelopments: [
       {
         category: 'Trump Ultimatum',
@@ -5213,7 +5226,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[28], // Day 39
+    scenarioUpdate: scenarioUpdateForDay(39),
     keyDevelopments: [
       {
         category: 'The Ceasefire',
@@ -5312,7 +5325,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[29], // Day 40
+    scenarioUpdate: scenarioUpdateForDay(40),
     keyDevelopments: [
       {
         category: 'Ceasefire Implementation',
@@ -5407,7 +5420,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[30], // Day 41
+    scenarioUpdate: scenarioUpdateForDay(41),
     keyDevelopments: [
       {
         category: 'Ceasefire Strain',
@@ -5503,7 +5516,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[31], // Day 42
+    scenarioUpdate: scenarioUpdateForDay(42),
     keyDevelopments: [
       {
         category: 'US Delegation',
@@ -5600,7 +5613,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[32], // Day 43
+    scenarioUpdate: scenarioUpdateForDay(43),
     keyDevelopments: [
       {
         category: 'The Talks',
@@ -5708,7 +5721,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[33], // Day 44
+    scenarioUpdate: scenarioUpdateForDay(44),
     keyDevelopments: [
       {
         category: 'Talks Collapse',
@@ -5796,7 +5809,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[34],
+    scenarioUpdate: scenarioUpdateForDay(45),
     keyDevelopments: [
       {
         category: 'Naval Blockade',
@@ -5859,7 +5872,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[35],
+    scenarioUpdate: scenarioUpdateForDay(46),
     keyDevelopments: [
       {
         category: 'Blockade Operations',
@@ -5921,7 +5934,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[36],
+    scenarioUpdate: scenarioUpdateForDay(47),
     keyDevelopments: [
       {
         category: 'Blockade Status',
@@ -5995,7 +6008,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[37],
+    scenarioUpdate: scenarioUpdateForDay(48),
     keyDevelopments: [
       {
         category: 'Lebanon Ceasefire',
@@ -6057,7 +6070,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[38],
+    scenarioUpdate: scenarioUpdateForDay(49),
     keyDevelopments: [
       {
         category: 'Ceasefire Implementation',
@@ -6131,7 +6144,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[39],
+    scenarioUpdate: scenarioUpdateForDay(50),
     keyDevelopments: [
       {
         category: 'Hormuz Reversal',
@@ -6205,7 +6218,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[40],
+    scenarioUpdate: scenarioUpdateForDay(51),
     keyDevelopments: [
       {
         category: 'Hormuz Full Closure',
@@ -6267,7 +6280,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[41],
+    scenarioUpdate: scenarioUpdateForDay(52),
     keyDevelopments: [
       {
         category: 'Diplomatic Status',
@@ -6341,7 +6354,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[42],
+    scenarioUpdate: scenarioUpdateForDay(53),
     keyDevelopments: [
       {
         category: 'Ceasefire Extension',
@@ -6415,7 +6428,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[43],
+    scenarioUpdate: scenarioUpdateForDay(54),
     keyDevelopments: [
       {
         category: 'Force Posture',
@@ -6489,7 +6502,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[44],
+    scenarioUpdate: scenarioUpdateForDay(55),
     keyDevelopments: [
       {
         category: 'Lebanon Diplomacy',
@@ -6563,7 +6576,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[45],
+    scenarioUpdate: scenarioUpdateForDay(56),
     keyDevelopments: [
       {
         category: 'Escalation Authority',
@@ -6658,7 +6671,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[46],
+    scenarioUpdate: scenarioUpdateForDay(57),
     keyDevelopments: [
       {
         category: 'Diplomatic Collapse',
@@ -6753,7 +6766,7 @@ export const fieldNotes: Record<number, FieldNoteDay> = {
         ],
       },
     ],
-    scenarioUpdate: scenarioUpdates[47],
+    scenarioUpdate: scenarioUpdateForDay(58),
     keyDevelopments: [
       {
         category: 'The Hormuz Doctrine',

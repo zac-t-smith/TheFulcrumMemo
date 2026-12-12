@@ -3,9 +3,8 @@ import PageLayout from '@/components/PageLayout';
 import { PageHeader } from '@/components/system';
 
 /**
- * /casework — index page. Two cards: the restoration-company case study
- * (lived experience of distress operations) and the Falcon Airways live
- * strategy simulation.
+ * /casework — index page. Engagements Zac was inside (not analysis of
+ * others' situations, which lives under /memos).
  */
 const Casework = () => {
   return (
@@ -16,7 +15,7 @@ const Casework = () => {
       <PageHeader
         kicker="Case work"
         title="Deals I have been inside."
-        dek="One is a restructuring I lived through, from the operator's side. The other is a live classroom simulation I run with 20 students advising a disguised airline through three decision rounds."
+        dek="A restructuring I lived through, from the operator's side."
       />
 
       <section className="grid md:grid-cols-2 gap-6">
@@ -26,13 +25,6 @@ const Casework = () => {
           summary="A $300K-raised restoration company that scaled from $0 to $100K in monthly revenue within 5 months, hit a 90–120 day collection crunch with insurance carriers, and spent 18 months managing creditors before returning most investor capital through an orderly wind-down."
           to="/casework/restoration"
           cta="Read the case →"
-        />
-        <CaseCard
-          kicker="Live simulation · Nov 10, 2026"
-          title="Falcon Airways"
-          summary="Twenty students, three decision rounds, one disguised distressed airline. Students form firms and advise through three real inflection points — the first bid, the squeeze, the shock — against a sealed prediction committed before class."
-          to="/strategy?demo=1"
-          cta="Enter the demo →"
         />
       </section>
     </PageLayout>

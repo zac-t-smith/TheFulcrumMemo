@@ -77,9 +77,9 @@ const LENSES: Lens[] = [
     title: 'Strategy & Ops',
     tag: 'For strategy / corporate development',
     blurb:
-      'Teaching + facilitating a live multi-firm restructuring simulation at the University of Mobile.',
+      'Operator-side restructuring and the analytical series behind it.',
     pieces: [
-      { to: '/join', label: 'Falcon Airways — live sim' },
+      { to: '/casework/restoration', label: 'Best Option Restoration — lived case' },
       { to: '/memos', label: 'Asymmetric Restructuring Series' },
     ],
   },

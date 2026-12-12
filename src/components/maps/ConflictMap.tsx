@@ -615,37 +615,11 @@ const LayerTogglePanel = ({
       <p className="text-[9px] uppercase tracking-wider text-primary mb-2">Layers</p>
       <div className="space-y-1">
         <LayerToggle label="Curated Events (Verified)" layerKey="curatedEvents" />
-        <LayerToggle
-          label="Live Attacks (GDELT)"
-          layerKey="gdeltLive"
-          isLive
-          status={gdeltLoading ? 'loading' : layers.gdeltLive ? 'connected' : 'disabled'}
-          count={layers.gdeltLive ? gdeltEventCount : undefined}
-          lastUpdate={gdeltLastUpdate}
-        />
-        <LayerToggle
-          label="Live Vessels (AIS)"
-          layerKey="aisVessels"
-          isLive
-          status={aisError ? 'error' : aisConnected ? 'connected' : 'disabled'}
-          count={layers.aisVessels ? vesselCount : undefined}
-        />
         <div className="border-t border-border my-2" />
         <LayerToggle label="Insurance Exclusion Zone" layerKey="exclusionZone" />
         <LayerToggle label="Shipping Routes" layerKey="shippingRoutes" />
       </div>
 
-      {/* Legend for live vs curated */}
-      <div className="mt-3 pt-2 border-t border-border space-y-1">
-        <div className="flex items-center gap-2">
-          <div className="w-3 h-3 rounded-full bg-blue-500 border-2 border-white/80" />
-          <span className="text-[8px] text-muted-foreground">Verified (solid)</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <div className="w-3 h-3 rounded-full bg-white/40 border-2 border-dashed border-white/60" />
-          <span className="text-[8px] text-muted-foreground">GDELT (auto-coded)</span>
-        </div>
-      </div>
     </div>
   );
 };
@@ -731,7 +705,7 @@ export const ConflictMap = ({
       {/* Data as of label */}
       <div className="absolute top-3 right-3 z-[1000] bg-background/90 backdrop-blur-sm px-3 py-1.5 rounded border border-border">
         <span className="text-[10px] text-muted-foreground">
-          Day {effectiveDay} | {layers.gdeltLive && gdeltLastUpdate ? `GDELT: ${gdeltLastUpdate.toLocaleTimeString()}` : 'Live feeds off'}
+          Day {effectiveDay} · archived series
         </span>
       </div>
 

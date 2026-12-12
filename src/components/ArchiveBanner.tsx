@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { closingDispatch } from '@/data/closingDispatch';
 
 /**
  * Archive banner for every Iran-series surface. Two variants:
@@ -80,7 +81,7 @@ const ArchiveBanner = (props: Props) => {
             </strong>{' '}
             Published in real time from February 28 to {asOf}, and preserved as
             written, apart from marked data corrections. For how these calls
-            played out, see {closingDispatchLink} and {scorecardLink}.
+            played out, see {closingDispatch.published ? <>{closingDispatchLink} and </> : null}{scorecardLink}.
           </p>
         </div>
       </div>

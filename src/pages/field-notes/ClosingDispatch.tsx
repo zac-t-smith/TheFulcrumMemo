@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import Navbar from '@/components/Navbar';
 import ArchiveBanner from '@/components/ArchiveBanner';
@@ -10,6 +10,7 @@ import { closingDispatch } from '@/data/closingDispatch';
 
 export default function ClosingDispatch() {
   const d = closingDispatch;
+  if (!d.published) return <Navigate to="/field-notes" replace />;
   return (
     <>
       <Helmet>
