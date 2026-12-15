@@ -3,7 +3,7 @@
 //   "Updating the Recession Risk and the Excess Bond Premium"
 //   CSV endpoint: https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv
 // Coverage: 1973-01-01 → 2026-11-01 (647 obs)
-// Generated: 2026-12-12T17:19:22.101157Z
+// Generated: 2026-12-15T08:50:04.628186Z
 
 export interface EbpMonthlyPoint {
   /** First of month, YYYY-MM-DD. */
