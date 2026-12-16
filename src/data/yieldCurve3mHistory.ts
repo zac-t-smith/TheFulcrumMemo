@@ -2,7 +2,7 @@
 // Source: FRED series T10Y3M (10Y minus 3M Treasury (yield curve, short-rate basis))
 // Units: percent
 // Coverage: 1982-01-04 → 2026-12-15 (11240 obs)
-// Generated: 2026-12-16T05:07:47.364399Z
+// Generated: 2026-12-16T20:23:18.954490Z
 
 import type { DailyDataPoint } from "./types";
 
