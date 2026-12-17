@@ -2,7 +2,7 @@
 // Source: FRED series USREC (NBER-based Recession Indicator (US))
 // Units: percent
 // Coverage: 1976-12-01 → 2026-11-01 (600 obs)
-// Generated: 2026-12-16T20:23:19.929282Z
+// Generated: 2026-12-17T17:17:23.675042Z
 
 import type { DailyDataPoint } from "./types";
 
