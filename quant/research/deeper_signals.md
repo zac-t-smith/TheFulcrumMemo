@@ -87,3 +87,11 @@ Lift at 12 months before filing (filer share divided by the never-filed stressed
 - Current ratio below 1: 1.2x (37% of filers vs 31%); ever on in the window for 63% of filers.
 - Payables stretched 10+ days vs inventory: 1.1x (25% of filers vs 22%); ever on in the window for 50% of filers.
 
+
+## Reading notes (added by hand after the run)
+
+- The 0.784 baseline here is NOT comparable to the 0.868 in `distress_backtest.md`. That figure scores every large-liability company; this test scores only the stressed universe the radar ranks, which is a harder sort (stressed filers vs. stressed survivors).
+- None of the three new ratios improves the radar score. Payables stretch and cash-conversion change make it slightly worse when averaged in.
+- Payables stretch has one lead worth a follow-up: inside the radar's top decile it sorts filers from survivors (AUC 0.642 on 690 rows). With seven signals tested, one result like this can be chance.
+- The +0.31 for inventory-minus-sales growth is mean reversion, not foresight: a weak sales year inflates the gap and growth then rebounds.
+- Working-capital inputs are annual here, so they can be up to ~15 months stale. A quarterly build is the fair retest. Public filers only; PIK-heavy private issuers are outside this data.
