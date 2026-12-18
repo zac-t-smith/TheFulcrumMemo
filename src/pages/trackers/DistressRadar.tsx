@@ -19,6 +19,7 @@ interface WatchRow {
   tier: string | null; new: boolean; altman: number | null; coverage: number | null;
   netLeverage: number | null; runwayMonths: number | null; totalDebtM: number | null;
   maturities24mM: number | null; lastFiled: string;
+  clock?: number | null; clockFlags?: string[]; clockMeasured?: number | null;
 }
 interface Filing {
   date: string; name: string; cik: string; chapter: string; url: string;
@@ -29,6 +30,11 @@ interface Radar {
   newThisQuarter: number; prevQuarterEnd: string | null;
   backtest: { auc_12m?: number; lift_12m?: number; auc_6m?: number; lift_6m?: number; top_decile_precision_12m_pct?: number; base_rate_12m_pct?: number };
   liveRecord: { filings12m: number; inUniverse: number; flaggedBefore: number };
+  clock?: {
+    flags?: string[]; lateThreshold?: number; rate12LatePct?: number; rate12OtherPct?: number;
+    rate24LatePct?: number | null; rate24OtherPct?: number; nLate?: number; nOther?: number; aucWatchlist?: number | null;
+  };
+  lateStage?: number;
   watchlist: WatchRow[]; recentFilings: Filing[];
 }
 const R = radar as unknown as Radar;
@@ -42,6 +48,29 @@ const x = (v: number | null, digits = 1, suffix = '×') => (v == null ? '—' : 
 const money = (m: number | null) => (m == null ? '—' : m >= 1000 ? `$${(m / 1000).toFixed(1)}bn` : `$${Math.round(m)}m`);
 const CHAPTER: Record<string, string> = { chapter_11: 'Ch. 11', chapter_15: 'Ch. 15', chapter_7: 'Ch. 7' };
 
+const CK = R.clock ?? {};
+const LATE = CK.lateThreshold ?? 3;
+const N_FLAGS = CK.flags?.length ?? 5;
+const hasClock = R.watchlist.some(w => w.clock != null);
+
+/** Five pips, one per clock flag; filled = on. Red once the count reaches the late-stage threshold. */
+const ClockPips = ({ n, flags }: { n: number; flags: string[] }) => {
+  const late = n >= LATE;
+  const label = n === 0 ? 'No clock flags on' : `${n} of ${N_FLAGS} clock flags on: ${flags.join('; ')}`;
+  return (
+    <span role="img" aria-label={label} title={label} style={{ display: 'inline-flex', gap: 3, alignItems: 'center', whiteSpace: 'nowrap' }}>
+      {Array.from({ length: N_FLAGS }, (_, i) => (
+        <span key={i} aria-hidden="true" style={{
+          width: 8, height: 8, borderRadius: 8, display: 'inline-block',
+          background: i < n ? (late ? 'var(--red)' : 'var(--ink)') : 'transparent',
+          border: `1px solid ${i < n ? (late ? 'var(--red)' : 'var(--ink)') : 'var(--ink-muted)'}`,
+        }} />
+      ))}
+      <span className="ml-1" style={{ color: late ? 'var(--red)' : 'var(--ink-muted)', fontWeight: late ? 700 : 400 }}>{n}/{N_FLAGS}</span>
+    </span>
+  );
+};
+
 const card = { background: 'var(--paper-raised)', border: '1px solid var(--rule)' } as const;
 const th = 't-caption text-left py-2 pr-3 font-semibold';
 const td = 'py-2 pr-3 align-top';
@@ -50,15 +79,16 @@ const DistressRadar = () => {
   const [q, setQ] = useState('');
   const [showAll, setShowAll] = useState(false);
   const [onlyNew, setOnlyNew] = useState(false);
+  const [onlyLate, setOnlyLate] = useState(false);
   const live = R.watchlist.length > 0;
   const bt = R.backtest;
 
   const rows = useMemo(() => {
     const s = q.trim().toLowerCase();
-    let out = R.watchlist.filter(w => !onlyNew || w.new);
+    let out = R.watchlist.filter(w => (!onlyNew || w.new) && (!onlyLate || (w.clock ?? 0) >= LATE));
     if (s) out = out.filter(w => w.name.toLowerCase().includes(s) || w.tickers.some(t => t.toLowerCase().includes(s)) || w.sector.toLowerCase().includes(s));
-    return showAll || s ? out : out.slice(0, 25);
-  }, [q, showAll, onlyNew]);
+    return showAll || s || onlyLate ? out : out.slice(0, 25);
+  }, [q, showAll, onlyNew, onlyLate]);
 
   const rec = R.liveRecord;
   const recPct = rec.inUniverse ? Math.round((100 * rec.flaggedBefore) / rec.inUniverse) : null;
@@ -119,6 +149,20 @@ const DistressRadar = () => {
             and less than 12 months of cash runway. <b>Stressed</b> means Altman Z″ in the worst 5% of the universe.
             Search by name, ticker or industry.
           </p>
+          {hasClock && (
+            <p className="t-body mb-4" style={{ color: 'var(--ink-muted)' }}>
+              The score says who is stressed. The <b style={{ color: 'var(--ink)' }}>clock</b> says how late it looks:
+              it counts {N_FLAGS} balance-sheet warnings that become more common as a filing approaches
+              ({(CK.flags ?? []).map(f => f.charAt(0).toLowerCase() + f.slice(1)).join('; ')}).
+              {CK.rate12LatePct != null && CK.rate12OtherPct != null && (
+                <> In the backtest, watchlist companies with {LATE} or more on filed within 12 months{' '}
+                <b style={{ color: 'var(--red)' }}>{CK.rate12LatePct.toFixed(1)}%</b> of the time, against{' '}
+                {CK.rate12OtherPct.toFixed(1)}% for the rest of the list. Below {LATE}, the count did not separate filers
+                from survivors, so read it as a late-stage marker and not a ranking.</>
+              )}
+              {R.lateStage != null && <> <b style={{ color: 'var(--ink)' }}>{R.lateStage}</b> of today's {R.flagged} are at {LATE} or more.</>}
+            </p>
+          )}
           <div className="flex flex-wrap gap-3 items-center mb-3">
             <input
               value={q} onChange={e => setQ(e.target.value)} placeholder="Search name, ticker, industry"
@@ -129,14 +173,21 @@ const DistressRadar = () => {
               <input type="checkbox" checked={onlyNew} onChange={e => setOnlyNew(e.target.checked)} style={{ width: 18, height: 18, accentColor: '#c8102e' }} />
               New this quarter only
             </label>
+            {hasClock && (
+              <label className="t-small flex items-center gap-2" style={{ cursor: 'pointer' }}>
+                <input type="checkbox" checked={onlyLate} onChange={e => setOnlyLate(e.target.checked)} style={{ width: 18, height: 18, accentColor: '#c8102e' }} />
+                Late-stage only ({LATE}+ clock flags)
+              </label>
+            )}
           </div>
           <div className="overflow-x-auto" style={card}>
-            <table className="w-full t-small" style={{ borderCollapse: 'collapse', minWidth: 820 }}>
+            <table className="w-full t-small" style={{ borderCollapse: 'collapse', minWidth: 900 }}>
               <thead>
                 <tr style={{ borderBottom: '1px solid var(--ink)' }}>
                   <th className={`${th} pl-3`}>#</th>
                   <th className={th}>Company</th>
                   <th className={th}>Flag</th>
+                  {hasClock && <th className={th}>Clock</th>}
                   <th className={`${th} text-right`}>Score</th>
                   <th className={`${th} text-right`}>Altman Z″</th>
                   <th className={`${th} text-right`}>EBIT / interest</th>
@@ -158,8 +209,12 @@ const DistressRadar = () => {
                       {w.tickers.length > 0 && <span style={{ color: 'var(--ink-muted)' }}> · {w.tickers.join(', ')}</span>}
                       {w.new && <span className="t-caption ml-2" style={{ color: 'var(--red)', fontWeight: 700 }}>NEW</span>}
                       <div className="t-caption">{w.sector} · last filed {fmtDate(w.lastFiled)}</div>
+                      {(w.clock ?? 0) >= LATE && (w.clockFlags?.length ?? 0) > 0 && (
+                        <div className="t-caption" style={{ color: 'var(--red)' }}>{w.clockFlags!.join(' · ')}</div>
+                      )}
                     </td>
                     <td className={td} style={{ color: w.tier === 'Distressed' ? 'var(--red)' : 'var(--ink)', fontWeight: 600 }}>{w.tier ?? ''}</td>
+                    {hasClock && <td className={td}>{w.clock == null ? '—' : <ClockPips n={w.clock} flags={w.clockFlags ?? []} />}</td>}
                     <td className={`${td} text-right`}>{(w.score * 100).toFixed(0)}</td>
                     <td className={`${td} text-right`}>{x(w.altman, 2, '')}</td>
                     <td className={`${td} text-right`}>{x(w.coverage)}</td>
@@ -227,6 +282,8 @@ const DistressRadar = () => {
             ['Backtest', bt.auc_12m != null
               ? `Quarterly, 2017–2026, against EDGAR Item 1.03 filings. AUC ${bt.auc_12m.toFixed(3)} at 12 months and ${bt.auc_6m?.toFixed(3)} at 6 months. The top decile filed at ${bt.top_decile_precision_12m_pct?.toFixed(2)}% a year against a ${bt.base_rate_12m_pct?.toFixed(2)}% base rate (${bt.lift_12m?.toFixed(1)}× lift).`
               : 'See quant/research/distress_backtest.md.'],
+            ...(CK.rate12LatePct != null ? [['Filing clock',
+              `A count of ${N_FLAGS} flags from the same filings: ${(CK.flags ?? []).join('; ')}. They were chosen because, across 199 past filers, each became more common in the three years before the petition, while interest coverage below 1× was already present three years out and does not help with timing. Tested on watchlist company-quarters from 2017: ${CK.rate12LatePct.toFixed(1)}% of those with ${LATE} or more flags filed within 12 months (${CK.nLate?.toLocaleString()} quarters) against ${CK.rate12OtherPct?.toFixed(1)}% for the rest (${CK.nOther?.toLocaleString()})${CK.rate24LatePct != null ? `, and ${CK.rate24LatePct.toFixed(1)}% against ${CK.rate24OtherPct?.toFixed(1)}% within 24 months` : ''}. The flags were picked on the same history they are tested on, the edge was weaker in 2017–2020 than since 2021, and as a ranking inside the watchlist the count is barely better than chance (AUC ${CK.aucWatchlist?.toFixed(2)}). Use ${LATE}+ as a marker, nothing finer.`]] : []),
             ['Caveats', 'This is a screen, not a forecast or investment advice. Most companies on the list will not file: even a 6× lift on a base rate under 1% means the large majority survive. Annual flow figures can be up to a year stale, holding-company structures and recent refinancings are invisible to it, and XBRL tagging errors happen. Read the filings before drawing a conclusion about any name.'],
           ].map(([h, b]) => (
             <div key={h} className="p-4" style={{ ...card, borderLeft: '3px solid var(--red)' }}>
