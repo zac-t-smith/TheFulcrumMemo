@@ -26,7 +26,7 @@ jobs:
       - run: pip install "numpy>=1.26,<3" "pandas>=2.1,<4"
       - name: Run test
         env:
-          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY || secrets.VITE_FRED_API_KEY }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
         run: python quant/scripts/research/freight_vs_revenue.py
       - name: Commit results
