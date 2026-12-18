@@ -54,9 +54,10 @@ const N_FLAGS = CK.flags?.length ?? 5;
 const hasClock = R.watchlist.some(w => w.clock != null);
 
 /** Five pips, one per clock flag; filled = on. Red once the count reaches the late-stage threshold. */
-const ClockPips = ({ n, flags }: { n: number; flags: string[] }) => {
+const ClockPips = ({ n, flags, measured }: { n: number; flags: string[]; measured?: number | null }) => {
   const late = n >= LATE;
-  const label = n === 0 ? 'No clock flags on' : `${n} of ${N_FLAGS} clock flags on: ${flags.join('; ')}`;
+  const miss = measured != null && measured < N_FLAGS ? ` (${N_FLAGS - measured} could not be measured from its filings)` : '';
+  const label = (n === 0 ? 'No clock flags on' : `${n} of ${N_FLAGS} clock flags on: ${flags.join('; ')}`) + miss;
   return (
     <span role="img" aria-label={label} title={label} style={{ display: 'inline-flex', gap: 3, alignItems: 'center', whiteSpace: 'nowrap' }}>
       {Array.from({ length: N_FLAGS }, (_, i) => (
@@ -214,7 +215,7 @@ const DistressRadar = () => {
                       )}
                     </td>
                     <td className={td} style={{ color: w.tier === 'Distressed' ? 'var(--red)' : 'var(--ink)', fontWeight: 600 }}>{w.tier ?? ''}</td>
-                    {hasClock && <td className={td}>{w.clock == null ? '—' : <ClockPips n={w.clock} flags={w.clockFlags ?? []} />}</td>}
+                    {hasClock && <td className={td}>{w.clock == null ? '—' : <ClockPips n={w.clock} flags={w.clockFlags ?? []} measured={w.clockMeasured} />}</td>}
                     <td className={`${td} text-right`}>{(w.score * 100).toFixed(0)}</td>
                     <td className={`${td} text-right`}>{x(w.altman, 2, '')}</td>
                     <td className={`${td} text-right`}>{x(w.coverage)}</td>
@@ -283,7 +284,7 @@ const DistressRadar = () => {
               ? `Quarterly, 2017–2026, against EDGAR Item 1.03 filings. AUC ${bt.auc_12m.toFixed(3)} at 12 months and ${bt.auc_6m?.toFixed(3)} at 6 months. The top decile filed at ${bt.top_decile_precision_12m_pct?.toFixed(2)}% a year against a ${bt.base_rate_12m_pct?.toFixed(2)}% base rate (${bt.lift_12m?.toFixed(1)}× lift).`
               : 'See quant/research/distress_backtest.md.'],
             ...(CK.rate12LatePct != null ? [['Filing clock',
-              `A count of ${N_FLAGS} flags from the same filings: ${(CK.flags ?? []).join('; ')}. They were chosen because, across 199 past filers, each became more common in the three years before the petition, while interest coverage below 1× was already present three years out and does not help with timing. Tested on watchlist company-quarters from 2017: ${CK.rate12LatePct.toFixed(1)}% of those with ${LATE} or more flags filed within 12 months (${CK.nLate?.toLocaleString()} quarters) against ${CK.rate12OtherPct?.toFixed(1)}% for the rest (${CK.nOther?.toLocaleString()})${CK.rate24LatePct != null ? `, and ${CK.rate24LatePct.toFixed(1)}% against ${CK.rate24OtherPct?.toFixed(1)}% within 24 months` : ''}. The flags were picked on the same history they are tested on, the edge was weaker in 2017–2020 than since 2021, and as a ranking inside the watchlist the count is barely better than chance (AUC ${CK.aucWatchlist?.toFixed(2)}). Use ${LATE}+ as a marker, nothing finer.`]] : []),
+              `A count of ${N_FLAGS} flags from the same filings: ${(CK.flags ?? []).join('; ')}. They were chosen because, across 199 past filers, each became more common in the three years before the petition, while interest coverage below 1× was already present three years out and does not help with timing. Tested on watchlist company-quarters from 2017: ${CK.rate12LatePct.toFixed(1)}% of those with ${LATE} or more flags filed within 12 months (${CK.nLate?.toLocaleString()} quarters) against ${CK.rate12OtherPct?.toFixed(1)}% for the rest (${CK.nOther?.toLocaleString()})${CK.rate24LatePct != null ? `, and ${CK.rate24LatePct.toFixed(1)}% against ${CK.rate24OtherPct?.toFixed(1)}% within 24 months` : ''}. The flags were picked on the same history they are tested on, the edge was weaker in 2017–2020 than since 2021, and as a ranking inside the watchlist the count is barely better than chance (AUC ${CK.aucWatchlist?.toFixed(2)}). Use ${LATE}+ as a marker, nothing finer. Not every company tags every input, so a flag that cannot be measured counts as off; hover the dots to see how many were measurable.`]] : []),
             ['Caveats', 'This is a screen, not a forecast or investment advice. Most companies on the list will not file: even a 6× lift on a base rate under 1% means the large majority survive. Annual flow figures can be up to a year stale, holding-company structures and recent refinancings are invisible to it, and XBRL tagging errors happen. Read the filings before drawing a conclusion about any name.'],
           ].map(([h, b]) => (
             <div key={h} className="p-4" style={{ ...card, borderLeft: '3px solid var(--red)' }}>
