@@ -1,0 +1,37 @@
+name: Freight Signal Test
+
+# One-off research run: does freight data (truck tonnage, Cass, rail, BTS TSI)
+# or housing lead, match or lag quarterly revenue at HD, LOW, CAT, DE, GM?
+# Writes quant/research/freight_vs_revenue.{md,csv}. No site changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [freight-signal-test]   # TEMP: remove before any merge
+    paths:
+      - quant/scripts/research/freight_vs_revenue.py
+      - .github/workflows/freight-signal-test.yml
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "numpy>=1.26,<3" "pandas>=2.1,<4"
+      - name: Run test
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python quant/scripts/research/freight_vs_revenue.py
+      - name: Commit results
+        run: |
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add quant/research/freight_vs_revenue.md quant/research/freight_vs_revenue.csv
+          git diff --cached --quiet || (git commit -m "freight signal test results $(date -u +%Y-%m-%d)" && git push)
