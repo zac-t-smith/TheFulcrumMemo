@@ -1,0 +1,69 @@
+{
+ "flags": {
+  "f_runway_lt12": "Burning cash, under 12 months of runway",
+  "f_neg_equity": "Negative book equity",
+  "f_current_ratio_lt1": "Current ratio below 1",
+  "f_revolver_draw": "Revolver balance up 25%+ in a year",
+  "f_cashint": "Cash interest under 75% of expense"
+ },
+ "rows": [
+  {
+   "group": "Whole stressed universe",
+   "clock": "0",
+   "n": 21033,
+   "rate12": 0.004611800503969952,
+   "rate24": 0.012292395104895104
+  },
+  {
+   "group": "Whole stressed universe",
+   "clock": "1",
+   "n": 15340,
+   "rate12": 0.014146023468057366,
+   "rate24": 0.02861864343123263
+  },
+  {
+   "group": "Whole stressed universe",
+   "clock": "2",
+   "n": 6581,
+   "rate12": 0.026135845616167757,
+   "rate24": 0.04266241812710214
+  },
+  {
+   "group": "Whole stressed universe",
+   "clock": "3+",
+   "n": 1035,
+   "rate12": 0.08019323671497584,
+   "rate24": 0.12027491408934708
+  },
+  {
+   "group": "Radar watchlist (top decile)",
+   "clock": "0",
+   "n": 523,
+   "rate12": 0.03824091778202677,
+   "rate24": 0.07172995780590717
+  },
+  {
+   "group": "Radar watchlist (top decile)",
+   "clock": "1",
+   "n": 1033,
+   "rate12": 0.046466602129719266,
+   "rate24": 0.07832009080590238
+  },
+  {
+   "group": "Radar watchlist (top decile)",
+   "clock": "2",
+   "n": 1084,
+   "rate12": 0.042435424354243544,
+   "rate24": 0.06063829787234042
+  },
+  {
+   "group": "Radar watchlist (top decile)",
+   "clock": "3+",
+   "n": 411,
+   "rate12": 0.0948905109489051,
+   "rate24": 0.14772727272727273
+  }
+ ],
+ "auc_watchlist": 0.5676362332372562,
+ "auc_universe": 0.7091279317800792
+}

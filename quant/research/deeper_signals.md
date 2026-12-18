@@ -11,6 +11,9 @@ Signal coverage (share of radar-universe rows where the signal can be computed):
 - Change in days payable: 32%
 - Payables stretch (dDPO - dDIO): 24%
 - Change in cash conversion cycle: 17%
+- Quarterly: change in days payable: 31%
+- Quarterly: payables stretch (dDPO - dDIO): 24%
+- Quarterly: change in cash conversion cycle: 16%
 - Finished goods vs raw materials growth: 14%
 - Supplier finance / payables: 1%
 
@@ -27,7 +30,10 @@ AUC 0.50 is a coin flip; well below 0.50 means the signal points the other way. 
 | Change in days payable | 13,659 | 303 | 0.494 | 0.813 | 0.799 | -0.014 (-0.032 to +0.003) | 0.530 (975, 90) |
 | Payables stretch (dDPO - dDIO) | 10,150 | 245 | 0.522 | 0.831 | 0.812 | -0.020 (-0.032 to -0.004) | 0.642 (690, 76) |
 | Change in cash conversion cycle | 7,107 | 161 | 0.471 | 0.838 | 0.814 | -0.024 (-0.044 to -0.002) | 0.373 (523, 52) |
-| Finished goods vs raw materials growth | 5,924 | 102 | 0.522 | 0.848 | 0.838 | -0.010 (-0.034 to +0.013) | 0.482 (449, 35) |
+| Quarterly: change in days payable | 13,698 | 284 | 0.559 | 0.818 | 0.824 | +0.006 (-0.007 to +0.018) | 0.573 (954, 78) |
+| Quarterly: payables stretch (dDPO - dDIO) | 10,223 | 224 | 0.536 | 0.831 | 0.813 | -0.018 (-0.034 to -0.004) | 0.660 (682, 64) |
+| Quarterly: change in cash conversion cycle | 6,970 | 139 | 0.508 | 0.843 | 0.837 | -0.006 (-0.026 to +0.014) | 0.451 (501, 42) |
+| Finished goods vs raw materials growth | 5,924 | 102 | 0.522 | 0.848 | 0.838 | -0.010 (-0.032 to +0.011) | 0.482 (449, 35) |
 | Supplier finance / payables | 283 | 1 | too few | - | - | - | - |
 
 Filing rate within 12 months by flag (same universe):
@@ -35,6 +41,7 @@ Filing rate within 12 months by flag (same universe):
 | Flag | Quarters on | Filing rate when on | Filing rate when off | Ratio |
 |---|---|---|---|---|
 | Payables stretched 10+ days vs inventory | 3,070 | 2.3% | 2.2% | 1.0x |
+| Quarterly: payables stretched 10+ days vs inventory | 2,461 | 2.5% | 2.1% | 1.2x |
 | Cash interest under 75% of expense | 4,200 | 2.5% | 1.4% | 1.8x |
 | EBIT / interest below 1x | 22,703 | 2.2% | 0.3% | 8.7x |
 | Burning cash, under 12 months runway | 4,016 | 4.5% | 1.5% | 3.0x |
@@ -42,6 +49,26 @@ Filing rate within 12 months by flag (same universe):
 | Current ratio below 1 | 13,890 | 1.8% | 1.1% | 1.6x |
 | Over half of debt classified current | 1,420 | 2.0% | 1.3% | 1.6x |
 | Revolver balance up 25%+ in a year | 873 | 2.2% | 1.3% | 1.6x |
+
+## D. The filing clock
+
+Clock = how many of these are on: Burning cash, under 12 months of runway; Negative book equity; Current ratio below 1; Revolver balance up 25%+ in a year; Cash interest under 75% of expense. The flags were chosen because section C shows them climbing into a filing, so this table is partly in-sample; treat the pattern, not the exact rates, as the finding.
+
+| Group | Clock | Company-quarters | Filed within 12 months | Filed within 24 months |
+|---|---|---|---|---|
+| Whole stressed universe | 0 | 21,033 | 0.5% | 1.2% |
+| Whole stressed universe | 1 | 15,340 | 1.4% | 2.9% |
+| Whole stressed universe | 2 | 6,581 | 2.6% | 4.3% |
+| Whole stressed universe | 3+ | 1,035 | 8.0% | 12.0% |
+| Radar watchlist (top decile) | 0 | 523 | 3.8% | 7.2% |
+| Radar watchlist (top decile) | 1 | 1,033 | 4.6% | 7.8% |
+| Radar watchlist (top decile) | 2 | 1,084 | 4.2% | 6.1% |
+| Radar watchlist (top decile) | 3+ | 411 | 9.5% | 14.8% |
+
+Clock as a sorter: AUC 0.709 across the stressed universe; AUC 0.568 inside the watchlist (95% interval 0.475 to 0.652, resampling companies).
+
+- 2017 to 2020, inside the watchlist: AUC 0.520; filing rate 7.0% with 2+ flags (610 quarters) vs 5.8% with none (274).
+- 2021 onward, inside the watchlist: AUC 0.649; filing rate 4.7% with 2+ flags (885 quarters) vs 1.6% with none (249).
 
 ## B. Do finished goods piling up faster than raw materials call a revenue slowdown?
 
@@ -66,6 +93,7 @@ Single-company time-series correlation of the signal with next-year revenue grow
 | Flag | 36m | 24m | 18m | 12m | 6m | 3m | Measured filers | Never-filed, all | Never-filed, stressed | Median first seen (months before) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Payables stretched 10+ days vs inventory | 26% | 26% | 31% | 25% | 23% | 25% | 112 | 19% | 22% | 22 |
+| Quarterly: payables stretched 10+ days vs inventory | 19% | 31% | 30% | 29% | 26% | 31% | 90 | 20% | 23% | 25 |
 | Cash interest under 75% of expense | 17% | 26% | 28% | 30% | 31% | 29% | 132 | 17% | 16% | 28 |
 | EBIT / interest below 1x | 76% | 75% | 81% | 82% | 88% | 88% | 186 | 29% | 51% | 34 |
 | Burning cash, under 12 months runway | 19% | 20% | 28% | 37% | 40% | 38% | 179 | 11% | 16% | 20 |
@@ -84,14 +112,7 @@ Lift at 12 months before filing (filer share divided by the never-filed stressed
 - Cash interest under 75% of expense: 1.8x (30% of filers vs 16%); ever on in the window for 47% of filers.
 - EBIT / interest below 1x: 1.6x (82% of filers vs 51%); ever on in the window for 95% of filers.
 - Over half of debt classified current: 1.6x (3% of filers vs 2%); ever on in the window for 18% of filers.
+- Quarterly: payables stretched 10+ days vs inventory: 1.3x (29% of filers vs 23%); ever on in the window for 75% of filers.
 - Current ratio below 1: 1.2x (37% of filers vs 31%); ever on in the window for 63% of filers.
 - Payables stretched 10+ days vs inventory: 1.1x (25% of filers vs 22%); ever on in the window for 50% of filers.
 
-
-## Reading notes (added by hand after the run)
-
-- The 0.784 baseline here is NOT comparable to the 0.868 in `distress_backtest.md`. That figure scores every large-liability company; this test scores only the stressed universe the radar ranks, which is a harder sort (stressed filers vs. stressed survivors).
-- None of the three new ratios improves the radar score. Payables stretch and cash-conversion change make it slightly worse when averaged in.
-- Payables stretch has one lead worth a follow-up: inside the radar's top decile it sorts filers from survivors (AUC 0.642 on 690 rows). With seven signals tested, one result like this can be chance.
-- The +0.31 for inventory-minus-sales growth is mean reversion, not foresight: a weak sales year inflates the gap and growth then rebounds.
-- Working-capital inputs are annual here, so they can be up to ~15 months stale. A quarterly build is the fair retest. Public filers only; PIK-heavy private issuers are outside this data.
