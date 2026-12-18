@@ -39,78 +39,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import build_distress_panel as bdp  # noqa: E402
-
-EXTRA_TAGS: dict[str, list[str]] = {
-    # expense only: no cash-paid tags here (bdp's interest key mixes them in)
-    "x_int_expense": ["InterestExpense", "InterestAndDebtExpense", "InterestExpenseNonoperating",
-                      "InterestExpenseDebt"],
-    "x_int_paid": ["InterestPaidNet", "InterestPaid"],
-    "x_pik": ["PaidInKindInterest"],
-    "x_cogs": ["CostOfGoodsAndServicesSold", "CostOfRevenue", "CostOfGoodsSold",
-               "CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization"],
-    "x_revenue": ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet"],
-    "x_ap": ["AccountsPayableCurrent", "AccountsPayableTradeCurrent"],
-    "x_inv": ["InventoryNet"],
-    "x_ar": ["AccountsReceivableNetCurrent"],
-    "x_fg": ["InventoryFinishedGoodsNetOfReserves", "InventoryFinishedGoods"],
-    "x_rm": ["InventoryRawMaterialsNetOfReserves", "InventoryRawMaterials",
-             "InventoryRawMaterialsAndSuppliesNetOfReserves", "InventoryRawMaterialsAndSupplies"],
-    "x_scf": ["SupplierFinanceProgramObligation", "SupplierFinanceProgramObligationCurrent"],
-    "x_revolver": ["LineOfCredit", "LongTermLineOfCredit"],
-}
-FLOW_X = {"x_int_expense", "x_int_paid", "x_pik", "x_cogs", "x_revenue"}
-
-# flag thresholds for the signal-order timeline
-STRETCH_DAYS = 10.0
-CASH_INT_FLOOR = 0.75
-MIN_INTEREST = 1_000_000.0
-
-
-def pack_extra(cf_facts: dict) -> dict[str, list[bdp.Fact]]:
-    saved = bdp.TAG_FALLBACKS
-    try:
-        bdp.TAG_FALLBACKS = EXTRA_TAGS
-        return bdp.prepack_cik_facts(cf_facts)
-    finally:
-        bdp.TAG_FALLBACKS = saved
-
-
-def fy_series(facts: list[bdp.Fact] | None, as_of: date | None) -> dict[date, float]:
-    """{fiscal-year end: value} for ~12-month facts, latest-filed wins; PIT if as_of given."""
-    out: dict[date, tuple[date, float]] = {}
-    for f in facts or ():
-        if f.span_days is None or not (350 <= f.span_days <= 380):
-            continue
-        if as_of is not None and (f.filed > as_of or f.end > as_of):
-            continue
-        prev = out.get(f.end)
-        if prev is None or f.filed > prev[0]:
-            out[f.end] = (f.filed, f.value)
-    return {k: v[1] for k, v in out.items()}
-
-
-def stock_near(facts: list[bdp.Fact] | None, target: date, as_of: date | None, tol: int = 10) -> float | None:
-    best = None
-    for f in facts or ():
-        if as_of is not None and f.filed > as_of:
-            continue
-        gap = abs((f.end - target).days)
-        if gap > tol:
-            continue
-        key = (-gap, f.filed)
-        if best is None or key > best[0]:
-            best = (key, f.value)
-    return best[1] if best else None
-
-
-def near_key(d: dict[date, float], target: date, tol: int = 15) -> date | None:
-    best = None
-    for k in d:
-        g = abs((k - target).days)
-        if g <= tol and (best is None or g < best[0]):
-            best = (g, k)
-    return best[1] if best else None
-
+import distress_clock as dc  # noqa: E402
+from distress_clock import fy_series, stock_near, near_key, pack_extra, flags  # noqa: E402
 
 def days(stock: float | None, flow: float | None) -> float | None:
     if stock is None or flow is None or flow <= 0 or stock < 0:
@@ -128,27 +58,78 @@ def sub(a, b):
     return None if a is None or b is None else a - b
 
 
+def quarterly_flows(facts: list[bdp.Fact] | None, as_of: date) -> dict[date, float]:
+    """
+    {quarter end: three-month value}, point-in-time. Uses reported three-month
+    facts; the fourth quarter (never reported on its own) is the fiscal year
+    minus the nine-month year-to-date figure, or minus the three quarters.
+    """
+    q: dict[date, tuple[date, float]] = {}
+    ytd9: dict[date, tuple[date, date, float]] = {}
+    fy: dict[date, tuple[date, date, float]] = {}
+    for f in facts or ():
+        if f.span_days is None or f.start is None or f.filed > as_of or f.end > as_of:
+            continue
+        if 80 <= f.span_days <= 100:
+            if f.end not in q or f.filed > q[f.end][0]:
+                q[f.end] = (f.filed, f.value)
+        elif 260 <= f.span_days <= 290:
+            if f.end not in ytd9 or f.filed > ytd9[f.end][0]:
+                ytd9[f.end] = (f.filed, f.start, f.value)
+        elif 350 <= f.span_days <= 380:
+            if f.end not in fy or f.filed > fy[f.end][0]:
+                fy[f.end] = (f.filed, f.start, f.value)
+    out = {e: v for e, (_, v) in q.items()}
+    for e, (_, start, total) in fy.items():
+        if e in out:
+            continue
+        nine = [v for ye, (_, ys, v) in ytd9.items() if abs((ys - start).days) <= 5 and 80 <= (e - ye).days <= 100]
+        if nine:
+            out[e] = total - nine[0]
+            continue
+        inside = [v for qe, v in out.items() if start < qe < e - timedelta(days=60)]
+        if len(inside) == 3:
+            out[e] = total - sum(inside)
+    return out
+
+
+def quarterly_signals(px: dict[str, list[bdp.Fact]], as_of: date) -> dict[str, float | None]:
+    """Same-quarter year-over-year change in payables / inventory / receivable days (annualised quarter flows)."""
+    out: dict[str, float | None] = {k: None for k in ("q_d_dpo", "q_d_dio", "q_d_dso", "q_stretch", "q_d_ccc")}
+    cogs = quarterly_flows(px.get("x_cogs"), as_of)
+    ends = sorted((e for e in cogs if (as_of - e).days <= 200), reverse=True)
+    if not ends:
+        return out
+    e = ends[0]
+    ep = near_key(cogs, e - timedelta(days=365), 10)
+    if ep is None or cogs[e] <= 0 or cogs[ep] <= 0:
+        return out
+    c0, c1 = cogs[e] * 4, cogs[ep] * 4
+    d_dpo = sub(days(stock_near(px.get("x_ap"), e, as_of, 5), c0), days(stock_near(px.get("x_ap"), ep, as_of, 5), c1))
+    d_dio = sub(days(stock_near(px.get("x_inv"), e, as_of, 5), c0), days(stock_near(px.get("x_inv"), ep, as_of, 5), c1))
+    rev = quarterly_flows(px.get("x_revenue"), as_of)
+    r0, r1 = near_key(rev, e, 5), near_key(rev, ep, 5)
+    d_dso = None
+    if r0 is not None and r1 is not None and rev[r0] > 0 and rev[r1] > 0:
+        d_dso = sub(days(stock_near(px.get("x_ar"), e, as_of, 5), rev[r0] * 4),
+                    days(stock_near(px.get("x_ar"), ep, as_of, 5), rev[r1] * 4))
+    out["q_d_dpo"], out["q_d_dio"], out["q_d_dso"] = d_dpo, d_dio, d_dso
+    if d_dpo is not None and d_dio is not None:
+        out["q_stretch"] = d_dpo - d_dio
+        if d_dso is not None:
+            out["q_d_ccc"] = d_dio + d_dso - d_dpo
+    return out
+
+
 def new_signals(px: dict[str, list[bdp.Fact]], as_of: date) -> dict[str, float | None]:
     out: dict[str, float | None] = {k: None for k in (
         "cash_int_ratio", "pik_share", "d_dpo", "d_dio", "d_dso", "stretch", "d_ccc",
         "fg_rm_gap", "scf_share", "fy_end")}
+    out.update(quarterly_signals(px, as_of))
     max_stale = timedelta(days=500)
 
-    # --- cash interest gap (same fiscal year for both legs)
-    exp = fy_series(px.get("x_int_expense"), as_of)
-    paid = fy_series(px.get("x_int_paid"), as_of)
-    pik = fy_series(px.get("x_pik"), as_of)
-    ends = sorted((e for e in exp if as_of - e <= max_stale), reverse=True)
-    if ends:
-        e = ends[0]
-        ex = exp[e]
-        if ex is not None and ex >= MIN_INTEREST:
-            pk = near_key(paid, e, 5)
-            if pk is not None and paid[pk] >= 0:
-                out["cash_int_ratio"] = min(paid[pk] / ex, 3.0)
-            kk = near_key(pik, e, 5)
-            if kk is not None and pik[kk] >= 0:
-                out["pik_share"] = min(pik[kk] / ex, 3.0)
+    # --- cash interest gap (shared definition)
+    out["cash_int_ratio"], out["pik_share"], _ = dc.cash_interest(px, as_of)
 
     # --- working-capital days, latest FY vs prior FY
     cogs = fy_series(px.get("x_cogs"), as_of)
@@ -183,40 +164,6 @@ def new_signals(px: dict[str, list[bdp.Fact]], as_of: date) -> dict[str, float |
     return out
 
 
-def flags(row: bdp.PanelRow, sig: dict, packed: dict, px: dict, as_of: date) -> dict[str, int | None]:
-    """1 = on, 0 = off, None = inputs missing."""
-    def b(cond):
-        return None if cond is None else int(cond)
-
-    st = sig["stretch"] if sig["stretch"] is not None else sig["d_dpo"]
-    f_stretch = None if st is None else st >= STRETCH_DAYS
-    f_cashint = None if sig["cash_int_ratio"] is None else sig["cash_int_ratio"] < CASH_INT_FLOOR
-    f_cov = None if row.coverage is None else row.coverage < 1.0
-    f_runway = None
-    if row.fcf_ltm is not None:
-        f_runway = row.fcf_ltm < 0 and row.runway_months is not None and row.runway_months < 12
-    eq = bdp.extract_pit(packed, "stockholders_equity", as_of)
-    f_negeq = None if eq is None else eq < 0
-    ac = bdp.extract_pit(packed, "assets_current", as_of)
-    lc = bdp.extract_pit(packed, "liabilities_current", as_of)
-    f_cr = None if ac is None or lc is None or lc <= 0 else ac / lc < 1.0
-    cur = bdp.extract_pit(packed, "ltd_current_only", as_of)
-    f_reclass = None
-    if cur is not None and row.total_debt:
-        f_reclass = cur / row.total_debt > 0.5
-    # revolver balance up >= 25% and >= $10m vs a year earlier
-    f_rev = None
-    rv = px.get("x_revolver")
-    if rv:
-        now = bdp._select_pit_stock(rv, as_of)
-        then = bdp._select_pit_stock(rv, as_of - timedelta(days=365))
-        if now is not None and then is not None:
-            f_rev = (now - then) >= 10_000_000 and now >= 1.25 * max(then, 1.0)
-    return {"f_stretch": b(f_stretch), "f_cashint": b(f_cashint), "f_cov_lt1": b(f_cov),
-            "f_runway_lt12": b(f_runway), "f_neg_equity": b(f_negeq), "f_current_ratio_lt1": b(f_cr),
-            "f_debt_reclass": b(f_reclass), "f_revolver_draw": b(f_rev)}
-
-
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache-dir", default="quant/.cache/sec")
@@ -235,8 +182,9 @@ def main() -> int:
     base_cols = ["as_of_date", "cik", "sic", "name", "total_debt", "coverage", "net_leverage",
                  "altman_z_double_prime", "runway_months", "universe_pass", "sic_excluded_new"]
     sig_cols = ["cash_int_ratio", "pik_share", "d_dpo", "d_dio", "d_dso", "stretch", "d_ccc",
-                "fg_rm_gap", "scf_share", "fy_end"]
-    flag_cols = ["f_stretch", "f_cashint", "f_cov_lt1", "f_runway_lt12", "f_neg_equity",
+                "fg_rm_gap", "scf_share", "fy_end",
+                "q_d_dpo", "q_d_dio", "q_d_dso", "q_stretch", "q_d_ccc"]
+    flag_cols = ["f_stretch", "f_q_stretch", "f_cashint", "f_cov_lt1", "f_runway_lt12", "f_neg_equity",
                  "f_current_ratio_lt1", "f_debt_reclass", "f_revolver_draw"]
     n_rows = n_inv = seen = 0
     with (out_dir / "signals_panel.csv").open("w", newline="", encoding="utf-8") as fp, \

@@ -27,6 +27,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import backtest_distress as bd  # noqa: E402
+import distress_clock as dc  # noqa: E402
 
 RNG = np.random.default_rng(7)
 SIGNALS = {  # name: (label, higher_is_riskier)
@@ -35,11 +36,15 @@ SIGNALS = {  # name: (label, higher_is_riskier)
     "d_dpo": ("Change in days payable", True),
     "stretch": ("Payables stretch (dDPO - dDIO)", True),
     "d_ccc": ("Change in cash conversion cycle", True),
+    "q_d_dpo": ("Quarterly: change in days payable", True),
+    "q_stretch": ("Quarterly: payables stretch (dDPO - dDIO)", True),
+    "q_d_ccc": ("Quarterly: change in cash conversion cycle", True),
     "fg_rm_gap": ("Finished goods vs raw materials growth", True),
     "scf_share": ("Supplier finance / payables", True),
 }
 FLAGS = {
     "f_stretch": "Payables stretched 10+ days vs inventory",
+    "f_q_stretch": "Quarterly: payables stretched 10+ days vs inventory",
     "f_cashint": "Cash interest under 75% of expense",
     "f_cov_lt1": "EBIT / interest below 1x",
     "f_runway_lt12": "Burning cash, under 12 months runway",
@@ -165,6 +170,49 @@ def test_distress(panel: pd.DataFrame, cases, L: list[str]) -> None:
                  f"| {label} | {len(on):,} | {pc(r1, 1)} | {pc(r0, 1)} | - |")
     L.append("")
     pd.DataFrame(out_rows).to_csv("quant/research/deeper_signals_auc.csv", index=False, float_format="%.4f")
+
+    # ---- D. the clock: how many of the climbing flags are on
+    u["clock"] = sum((u[c] == 1).astype(int) for c in dc.CLOCK_FLAGS)
+    base = base.merge(u[["as_of_date", "cik", "clock"]], on=["as_of_date", "cik"])
+    cik_next = lambda c, a: bd.next_case_after(cik_cases, c, a)
+    L += ["## D. The filing clock", "",
+          "Clock = how many of these are on: " + "; ".join(dc.CLOCK_FLAGS.values()) + ". "
+          "The flags were chosen because section C shows them climbing into a filing, so this table is partly "
+          "in-sample; treat the pattern, not the exact rates, as the finding.", "",
+          "| Group | Clock | Company-quarters | Filed within 12 months | Filed within 24 months |", "|---|---|---|---|---|"]
+    clock_rows = []
+    for gname, g in (("Whole stressed universe", u), ("Radar watchlist (top decile)", base[base["base_top"]])):
+        g = g.copy()
+        g["y24"] = [int(bd.label_within(cik_cases, c, a, 24)) for c, a in zip(g["cik"], g["as_of_date"])]
+        closed24 = g["as_of_date"] <= last - timedelta(days=731)
+        for k, lab in ((0, "0"), (1, "1"), (2, "2"), (3, "3+")):
+            m = (g["clock"] >= 3) if k == 3 else (g["clock"] == k)
+            s12, s24 = g[m], g[m & closed24]
+            L.append(f"| {gname} | {lab} | {len(s12):,} | {pc(s12['y'].mean(), 1) if len(s12) else '-'} | "
+                     f"{pc(s24['y24'].mean(), 1) if len(s24) else '-'} |")
+            clock_rows.append({"group": gname, "clock": lab, "n": len(s12),
+                               "rate12": float(s12["y"].mean()) if len(s12) else None,
+                               "rate24": float(s24["y24"].mean()) if len(s24) else None})
+    top = base[base["base_top"]]
+    a_clock_top = auc(top["clock"].to_numpy(dtype=float), top["y"].to_numpy())
+    a_clock_all = auc(u["clock"].to_numpy(dtype=float), u["y"].to_numpy())
+    both = base.copy()
+    both["plus"] = both["base"] + both["clock"] / 10.0
+    lo, hi_ = boot_ci(top.reset_index(drop=True), lambda d: auc(d["clock"].to_numpy(dtype=float), d["y"].to_numpy()))
+    L += ["", f"Clock as a sorter: AUC {f3(a_clock_all)} across the stressed universe; AUC {f3(a_clock_top)} "
+          f"inside the watchlist (95% interval {f3(lo)} to {f3(hi_)}, resampling companies).", ""]
+    # split-sample check: early vs late years
+    for lab, m in (("2017 to 2020", top["as_of_date"].map(lambda d: d.year) <= 2020), ("2021 onward", top["as_of_date"].map(lambda d: d.year) >= 2021)):
+        t = top[m]
+        hi3, lo0 = t[t["clock"] >= 2], t[t["clock"] == 0]
+        L.append(f"- {lab}, inside the watchlist: AUC {f3(auc(t['clock'].to_numpy(dtype=float), t['y'].to_numpy()))}; "
+                 f"filing rate {pc(hi3['y'].mean(), 1) if len(hi3) else '-'} with 2+ flags ({len(hi3):,} quarters) vs "
+                 f"{pc(lo0['y'].mean(), 1) if len(lo0) else '-'} with none ({len(lo0):,}).")
+    L.append("")
+    import json
+    Path("quant/research/deeper_signals_clock.json").write_text(json.dumps({
+        "flags": dc.CLOCK_FLAGS, "rows": clock_rows,
+        "auc_watchlist": a_clock_top, "auc_universe": a_clock_all}, indent=1))
 
 
 # ----------------------------------------------------------------- test B
