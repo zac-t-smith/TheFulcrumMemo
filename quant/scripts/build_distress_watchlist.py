@@ -30,6 +30,12 @@ Inputs
   quant/.cache/sec/companyfacts.zip, submissions.zip   (fetch_sec_bulk.py)
   quant/research/ch11_recent_classified.csv            (fetch + classify)
   quant/research/distress_backtest.md                  (headline stats)
+  quant/research/deeper_signals_clock.json             (filing-clock backtest)
+
+Filing clock (Dec 2026): for each company on today's list, how many of five
+balance-sheet flags are on (definitions in distress_clock.py, shared with the
+backtest in quant/scripts/research/). The score ranks who is stressed; the
+clock marks who looks late-stage.
 Output
   src/data/distressRadar.json
 """
@@ -49,6 +55,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_distress_panel as bdp  # noqa: E402
+import distress_clock as dc  # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -116,6 +123,40 @@ def backtest_stats(md_path: Path) -> dict:
     return {}
 
 
+LATE_FLAGS = 3   # flags on for the "late-stage" marker; the backtest's only clear break
+CLOCK_SHORT = {
+    "f_runway_lt12": "Under 12 months of cash runway",
+    "f_neg_equity": "Negative book equity",
+    "f_current_ratio_lt1": "Current ratio below 1",
+    "f_revolver_draw": "Revolver up 25%+ in a year",
+    "f_cashint": "Cash interest under 75% of expense",
+}
+
+
+def clock_backtest(path: Path) -> dict:
+    """Watchlist filing rates for 3+ flags vs fewer, from the research run."""
+    if not path.exists():
+        return {}
+    j = json.loads(path.read_text(encoding="utf-8"))
+    rows = [r for r in j.get("rows", []) if r["group"].startswith("Radar watchlist") and r.get("rate12") is not None]
+    hi = [r for r in rows if r["clock"] == "3+"]
+    lo = [r for r in rows if r["clock"] != "3+"]
+    if not hi or not lo:
+        return {}
+    n_lo = sum(r["n"] for r in lo)
+    wavg = lambda key: sum(r[key] * r["n"] for r in lo if r.get(key) is not None) / n_lo
+    return {
+        "flags": [CLOCK_SHORT[k] for k in dc.CLOCK_FLAGS],
+        "lateThreshold": LATE_FLAGS,
+        "rate12LatePct": round(hi[0]["rate12"] * 100, 1), "rate12OtherPct": round(wavg("rate12") * 100, 1),
+        "rate24LatePct": round(hi[0]["rate24"] * 100, 1) if hi[0].get("rate24") is not None else None,
+        "rate24OtherPct": round(wavg("rate24") * 100, 1),
+        "nLate": hi[0]["n"], "nOther": n_lo,
+        "aucWatchlist": round(j.get("auc_watchlist"), 2) if j.get("auc_watchlist") is not None else None,
+        "source": "quant/research/deeper_signals.md",
+    }
+
+
 def finite(v) -> bool:
     return v is not None and not (isinstance(v, float) and (math.isnan(v) or math.isinf(v)))
 
@@ -162,6 +203,7 @@ def main() -> int:
     ap.add_argument("--cache-dir", default="quant/.cache/sec")
     ap.add_argument("--filings", default="quant/research/ch11_recent_classified.csv")
     ap.add_argument("--backtest-md", default="quant/research/distress_backtest.md")
+    ap.add_argument("--clock-json", default="quant/research/deeper_signals_clock.json")
     ap.add_argument("--out", default="src/data/distressRadar.json")
     ap.add_argument("--as-of", default=date.today().isoformat())
     ap.add_argument("--limit", type=int, default=0, help="debug: stop after N CIKs")
@@ -181,6 +223,7 @@ def main() -> int:
         case_dates[f["cik"].zfill(10)].append(f["date"])
 
     rows_by_date: dict[date, dict[str, bdp.PanelRow]] = {d: {} for d in as_ofs}
+    clock_today: dict[str, dict] = {}
     last_filed_by: dict[str, list[date]] = {}
     n = 0
     for cik, facts in bdp.iter_companyfacts(cache / "companyfacts.zip"):
@@ -204,6 +247,15 @@ def main() -> int:
             if row is None or row.sic_excluded_new:
                 continue
             rows_by_date[d][cik] = row
+            if d == today:
+                px = dc.pack_extra(facts)
+                ratio, _, _ = dc.cash_interest(px, d)
+                fl = dc.flags(row, {"cash_int_ratio": ratio}, packed, px, d)
+                clock_today[cik] = {
+                    "count": dc.clock_count(fl),
+                    "on": [k for k in dc.CLOCK_FLAGS if fl.get(k) == 1],
+                    "measured": sum(1 for k in dc.CLOCK_FLAGS if fl.get(k) is not None),
+                }
         last_filed_by[cik] = filed_dates
         if n % 2000 == 0:
             print(f"    {n:,} CIKs scanned; today rows {len(rows_by_date[today]):,}", flush=True)
@@ -238,6 +290,9 @@ def main() -> int:
             "maturities24mM": rnd(((r.maturities_12m or 0) + (r.maturities_13_24m or 0)) / 1e6, 0)
             if finite(r.maturities_12m) or finite(r.maturities_13_24m) else None,
             "lastFiled": max(x for x in last_filed_by[cik] if x <= today).isoformat(),
+            "clock": clock_today.get(cik, {}).get("count"),
+            "clockFlags": [CLOCK_SHORT[k] for k in clock_today.get(cik, {}).get("on", [])],
+            "clockMeasured": clock_today.get(cik, {}).get("measured"),
         })
     watch.sort(key=lambda w: -w["score"])
 
@@ -279,6 +334,8 @@ def main() -> int:
         "newThisQuarter": sum(w["new"] for w in watch),
         "prevQuarterEnd": prev_q.isoformat() if prev_q else None,
         "backtest": backtest_stats(Path(args.backtest_md)),
+        "clock": clock_backtest(Path(args.clock_json)),
+        "lateStage": sum(1 for w in watch if (w["clock"] or 0) >= LATE_FLAGS),
         "liveRecord": {
             "filings12m": len(recent),
             "inUniverse": len(covered),

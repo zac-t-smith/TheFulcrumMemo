@@ -1,0 +1,43 @@
+name: Deeper Signals Test
+
+# Research run: scores cash-interest gap, payables stretch and finished-goods-
+# vs-raw-materials against Chapter 11 filings and next-year revenue, and builds
+# the signal-order timeline. Writes quant/research/deeper_signals*.{md,csv}.
+# No site changes.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "numpy>=1.26,<3" "pandas>=2.1,<4"
+      - name: Restore SEC bulk cache
+        uses: actions/cache@v4
+        with:
+          path: quant/.cache/sec
+          key: sec-bulk-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            sec-bulk-${{ runner.os }}-
+      - name: Fetch SEC bulk zips
+        env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python quant/scripts/fetch_sec_bulk.py --cache-dir quant/.cache/sec --ttl-hours 240
+      - name: Build signals panel
+        run: python quant/scripts/research/deeper_signals_build.py --cache-dir quant/.cache/sec
+      - name: Analyze
+        run: python quant/scripts/research/deeper_signals_analyze.py
+      - name: Commit results
+        run: |
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add quant/research/deeper_signals.md quant/research/deeper_signals_auc.csv quant/research/deeper_signals_sequence.csv quant/research/deeper_signals_clock.json
+          git diff --cached --quiet || (git commit -m "deeper signals test results $(date -u +%Y-%m-%d)" && git push)
