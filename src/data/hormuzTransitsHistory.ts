@@ -3,8 +3,8 @@
 //   Chokepoint: Strait of Hormuz
 //   https://portwatch.imf.org/
 //   Full history since 2019 is in quant/data/portwatch_hormuz.csv.
-// Coverage: 2025-01-01 → 2026-12-13 (712 obs). Published with ~1 week lag.
-// Generated: 2026-12-20T17:20:50.674046Z
+// Coverage: 2025-01-01 → 2026-12-20 (719 obs). Published with ~1 week lag.
+// Generated: 2026-12-22T19:21:59.868260Z
 
 export interface HormuzTransitPoint {
   /** YYYY-MM-DD (UTC). */
@@ -175,7 +175,7 @@ export const hormuzTransitsHistory: HormuzTransitPoint[] = [
   { date: '2025-05-25', total: 106, tanker: 53, container: 26, dryBulk: 23, generalCargo: 2, roro: 2, capacityTotal: 3606583, capacityTanker: 2212664 },
   { date: '2025-05-26', total: 117, tanker: 54, container: 28, dryBulk: 24, generalCargo: 7, roro: 4, capacityTotal: 5044915, capacityTanker: 3616130 },
   { date: '2025-05-27', total: 97, tanker: 53, container: 26, dryBulk: 12, generalCargo: 3, roro: 3, capacityTotal: 3790793, capacityTanker: 2487890 },
-  { date: '2025-05-28', total: 82, tanker: 44, container: 18, dryBulk: 12, generalCargo: 6, roro: 2, capacityTotal: 3530127, capacityTanker: 2607278 },
+  { date: '2025-05-28', total: 82, tanker: 44, container: 18, dryBulk: 12, generalCargo: 6, roro: 2, capacityTotal: 3530128, capacityTanker: 2607278 },
   { date: '2025-05-29', total: 112, tanker: 73, container: 13, dryBulk: 15, generalCargo: 7, roro: 4, capacityTotal: 5240454, capacityTanker: 4045410 },
   { date: '2025-05-30', total: 107, tanker: 65, container: 15, dryBulk: 16, generalCargo: 7, roro: 4, capacityTotal: 2807910, capacityTanker: 1867395 },
   { date: '2025-05-31', total: 94, tanker: 51, container: 21, dryBulk: 15, generalCargo: 3, roro: 4, capacityTotal: 3139400, capacityTanker: 2186634 },
@@ -273,7 +273,7 @@ export const hormuzTransitsHistory: HormuzTransitPoint[] = [
   { date: '2025-08-31', total: 109, tanker: 60, container: 18, dryBulk: 18, generalCargo: 7, roro: 6, capacityTotal: 3339679, capacityTanker: 2584331 },
   { date: '2025-09-01', total: 114, tanker: 69, container: 29, dryBulk: 8, generalCargo: 6, roro: 2, capacityTotal: 3981741, capacityTanker: 2868315 },
   { date: '2025-09-02', total: 81, tanker: 45, container: 14, dryBulk: 16, generalCargo: 4, roro: 2, capacityTotal: 2710254, capacityTanker: 1688845 },
-  { date: '2025-09-03', total: 86, tanker: 39, container: 15, dryBulk: 19, generalCargo: 6, roro: 7, capacityTotal: 3180895, capacityTanker: 2091423 },
+  { date: '2025-09-03', total: 86, tanker: 39, container: 15, dryBulk: 19, generalCargo: 6, roro: 7, capacityTotal: 3180896, capacityTanker: 2091423 },
   { date: '2025-09-04', total: 61, tanker: 39, container: 9, dryBulk: 8, generalCargo: 3, roro: 2, capacityTotal: 1927643, capacityTanker: 1456304 },
   { date: '2025-09-05', total: 121, tanker: 75, container: 23, dryBulk: 19, generalCargo: 3, roro: 1, capacityTotal: 4838728, capacityTanker: 3599143 },
   { date: '2025-09-06', total: 104, tanker: 64, container: 18, dryBulk: 13, generalCargo: 6, roro: 3, capacityTotal: 3809733, capacityTanker: 2742870 },
@@ -383,7 +383,7 @@ export const hormuzTransitsHistory: HormuzTransitPoint[] = [
   { date: '2025-12-19', total: 31, tanker: 17, container: 9, dryBulk: 4, generalCargo: 1, roro: 0, capacityTotal: 1341392, capacityTanker: 828897 },
   { date: '2025-12-20', total: 48, tanker: 20, container: 10, dryBulk: 12, generalCargo: 4, roro: 2, capacityTotal: 2038706, capacityTanker: 1143589 },
   { date: '2025-12-21', total: 54, tanker: 29, container: 13, dryBulk: 11, generalCargo: 0, roro: 1, capacityTotal: 1857869, capacityTanker: 719285 },
-  { date: '2025-12-22', total: 46, tanker: 26, container: 5, dryBulk: 9, generalCargo: 5, roro: 1, capacityTotal: 1375593, capacityTanker: 858100 },
+  { date: '2025-12-22', total: 46, tanker: 26, container: 5, dryBulk: 9, generalCargo: 5, roro: 1, capacityTotal: 1375594, capacityTanker: 858100 },
   { date: '2025-12-23', total: 58, tanker: 26, container: 16, dryBulk: 13, generalCargo: 1, roro: 2, capacityTotal: 3012110, capacityTanker: 1994683 },
   { date: '2025-12-24', total: 65, tanker: 29, container: 13, dryBulk: 17, generalCargo: 5, roro: 1, capacityTotal: 2117952, capacityTanker: 929216 },
   { date: '2025-12-25', total: 68, tanker: 32, container: 11, dryBulk: 16, generalCargo: 4, roro: 5, capacityTotal: 2404701, capacityTanker: 1167192 },
@@ -740,4 +740,11 @@ export const hormuzTransitsHistory: HormuzTransitPoint[] = [
   { date: '2026-12-11', total: 1, tanker: 0, container: 1, dryBulk: 0, generalCargo: 0, roro: 0, capacityTotal: 12829, capacityTanker: 0 },
   { date: '2026-12-12', total: 2, tanker: 1, container: 0, dryBulk: 1, generalCargo: 0, roro: 0, capacityTotal: 122099, capacityTanker: 46684 },
   { date: '2026-12-13', total: 1, tanker: 0, container: 0, dryBulk: 1, generalCargo: 0, roro: 0, capacityTotal: 76934, capacityTanker: 0 },
+  { date: '2026-12-14', total: 5, tanker: 1, container: 0, dryBulk: 4, generalCargo: 0, roro: 0, capacityTotal: 399289, capacityTanker: 287176 },
+  { date: '2026-12-15', total: 1, tanker: 0, container: 1, dryBulk: 0, generalCargo: 0, roro: 0, capacityTotal: 9907, capacityTanker: 0 },
+  { date: '2026-12-16', total: 2, tanker: 0, container: 0, dryBulk: 1, generalCargo: 1, roro: 0, capacityTotal: 51303, capacityTanker: 0 },
+  { date: '2026-12-17', total: 7, tanker: 1, container: 2, dryBulk: 2, generalCargo: 2, roro: 0, capacityTotal: 47966, capacityTanker: 0 },
+  { date: '2026-12-18', total: 2, tanker: 0, container: 1, dryBulk: 0, generalCargo: 1, roro: 0, capacityTotal: 16736, capacityTanker: 0 },
+  { date: '2026-12-19', total: 6, tanker: 2, container: 0, dryBulk: 2, generalCargo: 2, roro: 0, capacityTotal: 33963, capacityTanker: 12172 },
+  { date: '2026-12-20', total: 3, tanker: 0, container: 0, dryBulk: 3, generalCargo: 0, roro: 0, capacityTotal: 352690, capacityTanker: 0 },
 ];
