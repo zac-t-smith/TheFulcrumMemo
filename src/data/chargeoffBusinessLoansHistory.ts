@@ -2,7 +2,7 @@
 // Source: FRED series CORBLACBS (Charge-off rate on business loans, all commercial banks (quarterly))
 // Units: percent
 // Coverage: 1985-01-01 → 2026-07-01 (167 obs)
-// Generated: 2026-12-21T20:22:44.580574Z
+// Generated: 2026-12-22T18:06:20.813451Z
 
 import type { DailyDataPoint } from "./types";
 
