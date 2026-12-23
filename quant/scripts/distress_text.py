@@ -146,9 +146,15 @@ def shell_company_flag(raw: bytes | None) -> str:
         return ""
     tag = m.group(0).lower()
     inner = to_text(m.group(1).encode()).lower()
-    if "fixed-true" in tag or inner in ("true", "yes", "☒", "☑", "x"):
+    opening = tag[:tag.index(">") + 1]
+    # A fixed-value format wins: "No ☒" is tagged fixed-false, and the ticked box is the No box.
+    if re.search(r"fixed-false|booleanfalse", opening):
+        return "false"
+    if re.search(r"fixed-true|booleantrue", opening):
         return "true"
-    if "fixed-false" in tag or inner in ("false", "no", "☐", ""):
+    if inner in ("true", "yes", "☒", "☑", "x"):
+        return "true"
+    if inner in ("false", "no", "☐", "¨", ""):
         return "false"
     return ""
 

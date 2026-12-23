@@ -73,8 +73,8 @@ BID_RE = re.compile(r"bid price|5550\(a\)\(2\)|5450\(a\)\(1\)|5810\(c\)\(3\)\(A\
 OTHER_DEFICIENCY_RE = re.compile(
     r"stockholders.{0,2} equity|shareholders.{0,2} equity|market value of (listed|publicly held)|MVLS|MVPHS"
     r"|net income from continuing|5550\(b\)|5450\(b\)|periodic (financial )?reports?|delinquen|5250\(c\)"
-    r"|timely fil|Form 10-[KQ]|annual meeting|audit committee|independent director|5605|going concern"
-    r"|bankrupt|chapter 11|1003\(a\)|802\.01B|public interest|5101|total assets|revenue", re.I)
+    r"|timely fil|annual meeting|audit committee|independent director|5605|going concern"
+    r"|bankrupt|chapter 11|1003\(a\)|802\.01B|public interest|5101|total assets", re.I)
 MERGER_CLOSE_RE = re.compile(
     r"(consummation|completion|closing|effective time) of the (merger|acquisition|transaction|arrangement|offer)", re.I)
 DEBT_LIQUIDITY_RE = re.compile(
@@ -216,6 +216,7 @@ def main() -> int:
     ap.add_argument("--limit", type=int, help="fetch text for at most this many filings")
     ap.add_argument("--max-minutes", type=float, default=40, help="stop fetching text after this long; rerun to resume")
     ap.add_argument("--refresh-debt", action="store_true")
+    ap.add_argument("--recheck-shell", action="store_true", help=argparse.SUPPRESS)
     ap.add_argument("--report", help="write a JSON run report to this path")
     a = ap.parse_args()
 
@@ -260,6 +261,14 @@ def main() -> int:
                             "chars_total": len(t), "text": t[a0:a0 + CAP_MATCH_WINDOW]}
             save_cache(entry)
             fetched += 1
+        if a.recheck_shell:
+            # One-off repair: re-read the cover page of filings whose stored shell answer is "true".
+            from distress_text import shell_company_flag
+            for acc in by_acc:
+                e = load_cache(acc)
+                if e and e.get("primary", {}).get("shell_company") == "true" and e["primary"].get("url"):
+                    e["primary"]["shell_company"] = shell_company_flag(http.get(e["primary"]["url"], ok_missing=True))
+                    save_cache(e)
         debt_doc = load_debt(http, today, a.refresh_debt)
     except FetchError as e:
         print(f"ERROR: {e}", file=sys.stderr)

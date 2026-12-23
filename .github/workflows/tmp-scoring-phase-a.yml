@@ -34,7 +34,7 @@ jobs:
               --report quant/research/phase_a/fetch_report.json 2>&1 | tee quant/research/phase_a/fetch.log | tail -80 || rc=$?
           fi
           if [ $rc -eq 0 ]; then
-            python quant/scripts/enrich_distress_filings.py ${LIMIT:+--limit $LIMIT} --max-minutes "${MAXMIN:-90}" \
+            python quant/scripts/enrich_distress_filings.py $EXTRA ${LIMIT:+--limit $LIMIT} --max-minutes "${MAXMIN:-90}" \
               --report quant/research/phase_a/enrich_report.json 2>&1 | tee quant/research/phase_a/enrich.log | tail -80 || rc=$?
           fi
           echo $rc > quant/research/phase_a/exit_code.txt

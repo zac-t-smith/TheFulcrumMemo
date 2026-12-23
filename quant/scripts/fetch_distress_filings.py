@@ -142,24 +142,30 @@ TEXT_SIGNALS = [
     dict(signal="8k_unrestricted_sub", tier=3, items=None, exhibits="",
          queries=['"unrestricted subsidiary"', '"unrestricted subsidiaries"',
                   '"non-guarantor subsidiary"', '"non-guarantor subsidiaries"'],
-         pattern=(r"designat\w+.{0,160}unrestricted subsidiar|unrestricted subsidiar\w+.{0,60}designat"
-                  r"|(transfer|contribut|assign|invest)\w*.{0,160}(unrestricted|non-guarantor) subsidiar")),
+         pattern=(r"designat\w+[^.]{0,160}unrestricted subsidiar|unrestricted subsidiar\w+[^.]{0,60}designat"
+                  r"|(transferr?\w*|contribut\w+|assign\w+|invest\w+|conveye?\w*|dropp?\w* down)\b[^.]{0,140}\b(to|into|in) "
+                  r"(an? |one or more |certain |the |its |our )?(newly (formed|created) )?(unrestricted|non-guarantor) subsidiar")),
     dict(signal="8k_consent_solicitation", tier=3, items=None, exhibits=r"^EX-99",
          queries=['"consent solicitation"', '"exit consent"', '"exit consents"'],
-         pattern=r"consent solicitations?|exit consents?"),
+         # Debt consents only: a "proxy statement/prospectus/consent solicitation statement"
+         # is a shareholder vote on a merger, not a move against noteholders.
+         pattern=(r"exit consents?"
+                  r"|(?<!prospectus/)(?<!prospectus / )consent solicitations?(?! statement/).{0,300}"
+                  r"(\bnotes\b|indenture|debentures|noteholders|holders of (the|its|our) )"
+                  r"|(\bnotes\b|indenture|debentures|noteholders).{0,300}(?<!prospectus/)(?<!prospectus / )consent solicitations?")),
     dict(signal="8k_supplemental_indenture", tier=3, items=None, exhibits="",
          queries=['"supplemental indenture"'],
          pattern=(r"supplemental indenture.{0,400}(proposed amendments|requisite consents?|consent solicitation"
-                  r"|exit consents?|eliminat\w+ (substantially all|certain|most)|waiv\w+)"
+                  r"|exit consents?|eliminat\w+ (substantially all|certain|most)|waiv\w+ (of )?(certain |any |the )?(defaults?|events? of default|covenants?|provisions))"
                   r"|(proposed amendments|requisite consents?|consent solicitation|exit consents?"
-                  r"|eliminat\w+ (substantially all|certain|most)|waiv\w+).{0,400}supplemental indenture")),
+                  r"|eliminat\w+ (substantially all|certain|most)|waiv\w+ (of )?(certain |any |the )?(defaults?|events? of default|covenants?|provisions)).{0,400}supplemental indenture")),
 ]
 
 # 8-K Item 1.01 / 2.03 filings are read directly for credit-agreement changes,
 # because the wording varies too much for a phrase search.
 AMEND_ITEMS = {"1.01", "2.03"}
 AMEND_RE = re.compile(
-    r"(amendment|amended and restated|amend(ed|s|ing)?|waiver|modification|forbearance)\b.{0,140}\b"
+    r"(amendment|amended and restated|amend(s|ing)|amended (the|its|that certain|certain)|waiver|modification|forbearance)\b.{0,140}\b"
     r"(credit agreement|credit facility|loan agreement|loan and security agreement|term loan"
     r"|revolving (credit|loan)|note purchase agreement|financing agreement)", re.I)
 
