@@ -239,6 +239,48 @@ Signals and flags that are weaker than their names suggest:
   over the per-filing limit and not fetched. Each cache entry records
   the original length and whether it was cut.
 
+**Scoring build, Phase B (Dec 2026): test results and open items.**
+
+Two-pass scorer: `quant/scripts/score_distress_filings.py`. Test report:
+`quant/research/distress_scoring_phase_b.md` (77 filings, $4.44 on
+claude-opus-5-6, $0.058 per filing). Open items it surfaced:
+
+- *Cost against the $25 backlog cap.* 3,207 filings at $0.058 is about
+  $185. Pass 2 is 65% of spend and changed 3 of 56 verdicts in the test.
+  Decide before Phase C: narrower pass-2 triggers, the Batches API (half
+  price, results within a day), or scoring only the highest-priority
+  filings until the cap.
+- *Pass 1 cannot see the issuer's other filings.* A late 10-Q notice at a
+  company that had just withdrawn four years of financials was called a
+  likely false alarm. Proposed fix: include the issuer's other signals in
+  pass 1.
+- *Pass 2 has no extra text for 10-Q, 10-K and NT filings.* The cache
+  holds only going-concern passages and the 12b-25 narrative for those.
+  A liquidity-section extract would be the next thing to cache.
+- *Tags by inference, and boilerplate quotes.* One drop_down tag rested
+  on an inferred earlier transaction; one key quote came from
+  forward-looking-statements boilerplate. Both are prompt fixes.
+- *The verbatim quote check* proves presence, not relevance.
+
+**Unrestricted subsidiaries as an issuer attribute.** The probe in
+`quant/research/distress_feed_addenda.md` (section 4) shows 10-Q and 10-K
+notes state existing designations as facts (Carvana, Bausch Health,
+Optimum, Uniti, EchoStar and others). Not built: a quarterly search that
+marks those issuers in `distress_issuers.csv`.
+
+**Pre-engagement footprint (idea from Zac, Dec 23 2026; not built).**
+Signals that a company or its lenders have hired restructuring help
+before anyone says so. Candidates, in rough order of value per effort:
+restructuring counsel named in the "with a copy to" notice blocks of
+credit amendments and forbearances (already in the cached exhibits);
+agent resignation with Wilmington Savings, GLAS, Alter Domus or Acquiom
+as successor; Item 5.02 directors and interim officers with serial
+restructuring backgrounds or advisory-firm employers; prepaid retention
+bonuses; claims-agent case pages (Kroll, Epiq, Stretto) appearing for a
+watchlist name; distressed funds in 13D / 13G filings; new Texas or New
+Jersey entities; TRACE bond prices. Website traffic, pitch activity and
+LinkedIn moves are not observable.
+
 **Daily workflow notes** (`.github/workflows/distress-filings.yml`):
 runs weekdays 13:20 UTC, opens or updates one pull request from
 `distress-radar/auto`, never pushes to main. Left for later: a heads-up

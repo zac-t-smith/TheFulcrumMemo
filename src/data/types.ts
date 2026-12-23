@@ -42,6 +42,9 @@ export type DistressRiskFlag =
   | 'impairment_only'            // Item 2.06 in an 8-K with no debt or liquidity language
   | 'early_stage_going_concern'  // going-concern language at a company reporting under $1M of funded debt
   | 'routine_amendment'          // credit-agreement change with no waiver, default, pricing, maturity or collateral change
+  | 'abs_vehicle'                // asset-backed issuer: SIC 6189 or a securitization-trust name
+  | 'fund_or_bdc'                // BDC, closed-end or interval fund, matched by name
+  | 'etf'                        // exchange-traded fund or commodity/crypto trust, matched by name
   | 'exhibit_only_mention';      // the signal's phrase is only in an exhibit, not the 8-K's own text
 
 export interface DistressFiling {
