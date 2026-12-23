@@ -21,22 +21,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r quant/requirements-scoring.txt
-      - name: Smoke test, 12 filings
-        run: |
-          set -o pipefail
-          python quant/scripts/score_distress_filings.py --batch --limit 12 --total-budget 40 --max-minutes 60 \
-            --report quant/research/phase_c_smoke.json 2>&1 | tee quant/research/phase_c_smoke.out
-          python - <<'PY'
-          import csv, sys
-          n = sum(1 for _ in csv.DictReader(open("quant/data/distress_scores.csv")))
-          print("rows after smoke test:", n)
-          sys.exit(0 if n >= 10 else 1)
-          PY
       - name: Backlog, total cap $40
         run: |
           set -o pipefail
           python quant/scripts/score_distress_filings.py --batch --total-budget 40 --max-minutes 270 \
-            --report quant/research/phase_c_run.json 2>&1 | tee quant/research/phase_c_run.out
+            --report quant/research/phase_c_run2.json 2>&1 | tee quant/research/phase_c_run2.out
       - name: Commit results
         if: always()
         run: |

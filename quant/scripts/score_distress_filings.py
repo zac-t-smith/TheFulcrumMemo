@@ -275,6 +275,7 @@ class Spend:
         self.discount = discount
         self.tokens = Counter()
         self.out_seen = {1: [0, 0], 2: [0, 0]}       # pass -> [requests, output tokens]
+        self.calib = 1.0                             # actual / projected cost of finished chunks, set by main()
 
     def price(self, i: int, o: int, cr: int = 0, cw: int = 0) -> float:
         return (i * self.p["in"] + o * self.p["out"] + cr * self.p["cache_read"]
@@ -296,7 +297,7 @@ class Spend:
         """Projected cost of one request, from its size and the average answer length so far."""
         n, o = self.out_seen[pass_no]
         out = o / n if n >= 20 else EST_OUT_TOKENS[pass_no]
-        return self.price(int((len(SYSTEM) + len(user)) / CHARS_PER_TOKEN), int(out)) * BUDGET_MARGIN
+        return self.price(int((len(SYSTEM) + len(user)) / CHARS_PER_TOKEN), int(out)) * BUDGET_MARGIN * self.calib
 
     def room(self) -> float:
         return self.budget - self.total
@@ -659,20 +660,20 @@ def main() -> int:
     p2_seen, pos, chunk_no = [0, 0], 0, 0          # [filings scored, filings that got pass 2]
     calib, proj_sum, actual_sum = 1.0, 0.0, 0.0    # projections are scaled by what earlier chunks really cost
 
-    while pos < len(todo) and not spend.exhausted() and not sender.stop:
+    while todo and not spend.exhausted() and not sender.stop:
         # Size the next chunk so that pass 1 plus the expected pass 2 work fits in what is left of the budget.
         p2_rate = p2_seen[1] / p2_seen[0] if p2_seen[0] >= 50 else EST_P2_RATE
         cap = SYNC_CHUNK if not a.batch else (FIRST_CHUNK if chunk_no == 0 else MAX_CHUNK)
         chunk, projected = [], 0.0
-        for acc in todo[pos:pos + cap]:
+        for acc in todo[:cap]:
             rows = by_acc[acc]
-            est = calib * (spend.estimate(1, "x" * rough_prompt_chars(rows, False))
-                           + p2_rate * spend.estimate(2, "x" * rough_prompt_chars(rows, True)))
+            est = (spend.estimate(1, "x" * rough_prompt_chars(rows, False))
+                   + p2_rate * spend.estimate(2, "x" * rough_prompt_chars(rows, True)))
             if projected + est > spend.room():
                 break
             chunk.append(acc)
             projected += est
-        if not chunk or (a.batch and len(chunk) < 10 and pos + len(chunk) < len(todo)):
+        if not chunk or (a.batch and len(chunk) < 10 and len(chunk) < len(todo)):
             print(f"Next chunk is projected to pass the budget (${spend.total:.2f} of ${a.budget:.2f} spent). Stopping.")
             break
         chunk_no += 1
@@ -682,15 +683,18 @@ def main() -> int:
         rows_out = score_chunk(sender, chunk, by_acc, by_cik, issuers, now_fn)
         proj_sum, actual_sum = proj_sum + projected / calib, actual_sum + spend.total - before
         if len(rows_out) >= 0.9 * len(chunk):
-            calib = min(1.2, max(0.5, actual_sum / proj_sum))
+            calib = spend.calib = min(1.2, max(0.5, actual_sum / proj_sum))
         append_scores(out_path, rows_out)          # written after every chunk, so a stopped run loses nothing
         scored += rows_out
         p2_seen[0] += len(rows_out)
         p2_seen[1] += sum(1 for r in rows_out if str(r["passes_run"]) == "2")
-        pos += len(chunk)
-        print(f"  {len(scored)}/{len(todo)} scored, ${spend.total:.2f} of ${a.budget:.2f} spent", flush=True)
+        got = {r["accession_no"] for r in rows_out}
+        todo = [acc for acc in todo if acc not in got]     # a filing the budget cut from a batch stays in line
+        if not got:
+            break
+        print(f"  {len(scored)} scored, {len(todo)} to go, ${spend.total:.2f} of ${a.budget:.2f} spent", flush=True)
 
-    left = len(todo) - len(scored)
+    left = len(todo)
     summary = {
         "model": a.model, "prompt_version": PROMPT_VERSION, "sent_as": "batch" if a.batch else "direct",
         "scored": len(scored), "left_unscored": left,
