@@ -6,7 +6,7 @@ name: Distress Radar (live watchlist)
 # /trackers/distress-radar. Scoring is the backtested no-fit model from
 # distress-radar-backtest.yml; see quant/scripts/build_distress_watchlist.py.
 #
-# Requires the repo variable SEC_USER_AGENT ("Name email@example.com"),
+# Requires the repo secret SEC_USER_AGENT ("Name email@example.com"),
 # which SEC's fair-access policy demands on every request.
 on:
   schedule:
@@ -36,7 +36,7 @@ jobs:
       - name: Check SEC user agent
         run: |
           if [[ -z "$SEC_USER_AGENT" ]]; then
-            echo "::error::Set the SEC_USER_AGENT repo variable (Settings > Secrets and variables > Actions > Variables)."
+            echo "::error::Set the SEC_USER_AGENT repo secret (Settings > Secrets and variables > Actions > Secrets)."
             exit 1
           fi
 

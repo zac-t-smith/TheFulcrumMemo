@@ -22,10 +22,6 @@ on:
         description: 'Last filing date, YYYY-MM-DD (blank = today)'
         required: false
         default: ''
-  push:   # TEMP: branch test only, removed before merge
-    branches: [distress-filings-action]
-    paths: ['.github/workflows/distress-filings.yml']
-
 permissions:
   contents: write
   pull-requests: write
@@ -36,9 +32,9 @@ concurrency:
 
 env:
   AUTO_BRANCH: distress-radar/auto
-  BASE: ${{ github.event_name == 'push' && github.ref_name || 'main' }}   # TEMP: main after test
-  SINCE: ${{ inputs.since || (github.event_name == 'push' && '2026-09-17' || '') }}   # TEMP
-  UNTIL: ${{ inputs.until || (github.event_name == 'push' && '2026-09-18' || '') }}   # TEMP
+  BASE: main
+  SINCE: ${{ inputs.since }}
+  UNTIL: ${{ inputs.until }}
   GH_TOKEN: ${{ github.token }}
 
 jobs:
