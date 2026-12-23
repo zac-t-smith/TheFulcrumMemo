@@ -289,8 +289,16 @@ def snippet_going_concern(text: str) -> str:
     return ""
 
 
-_NT_RE = (r"(unable to|not able to|could not|cannot|was not able to|will not be able to)\s+"
-          r"(be\s+)?(timely\s+)?(file|filed|complete|completed|finalize|finalized)")
+_NT_RE = re.compile(r"(?is)part\s+iii\b.{0,40}?narrative\b(.{0,500}?prescribed\s+time\s+period\.?\)?)?")
+
+
+def snippet_nt(text: str) -> str:
+    """The filer's own explanation: what follows the Part III instruction on Form 12b-25."""
+    m = _NT_RE.search(text)
+    if not m:
+        return ""
+    s = re.sub(r"^[\s:.\-–—)]+", "", text[m.end():m.end() + SNIPPET_MAX + 20])[:SNIPPET_MAX].strip()
+    return s[:SNIPPET_MAX - 1].rstrip() + "…" if len(s) == SNIPPET_MAX else s
 
 
 # ----------------------------------------------------------------- collect
@@ -383,7 +391,7 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
         elif kind == "gc":
             row["snippet"] = snippet_going_concern(text)
         elif kind == "nt":
-            row["snippet"] = snippet_regex(text, _NT_RE)
+            row["snippet"] = snippet_nt(text)
         if not row["snippet"]:
             stats["no_snippet"][row["signal"]] += 1
 

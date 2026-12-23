@@ -180,5 +180,5 @@ when that build starts.
   delisting because it was bought, and is skipped. Counted in the run
   report.
 - *T-3 and NT snippets.* T-3 rows carry no snippet. NT 10-K / NT 10-Q
-  snippets are a best-effort grab of the "unable to file" sentence and
-  are blank when the form words it differently.
+  snippets are the text that follows the Part III narrative heading of
+  Form 12b-25, and are blank when the form is laid out differently.
