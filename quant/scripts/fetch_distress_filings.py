@@ -100,7 +100,7 @@ TS_WINDOW_DAYS = 180
 FIELDS = [
     "accession_no", "cik", "company", "ticker", "form", "items", "signal",
     "severity_tier", "filed_date", "filing_url", "doc_url", "sic", "snippet",
-    "fetched_at", "match_in", "risk_flags",
+    "fetched_at", "match_in", "risk_flags", "tier_reason",
 ]
 
 ITEM_SIGNALS = {            # 8-K item -> (signal, tier)
@@ -323,7 +323,7 @@ def collect(http: Http, since: date, until: date, have: set, checked: set) -> tu
             "ticker": p["ticker"], "form": p["form"], "items": ",".join(p["items"]),
             "signal": signal, "severity_tier": tier, "filed_date": p["filed_date"],
             "filing_url": p["filing_url"], "doc_url": p["doc_url"], "sic": p["sic"],
-            "snippet": "", "fetched_at": "", "match_in": match_in, "risk_flags": "",
+            "snippet": "", "fetched_at": "", "match_in": match_in, "risk_flags": "", "tier_reason": "",
         }
         if kind and p["doc_url"] and key not in have:
             need_doc.append((key, kind, arg))
@@ -528,6 +528,7 @@ def write_ts(rows: list[dict]) -> int:
             "sic": r["sic"] or None, "snippet": r["snippet"], "fetchedAt": r["fetched_at"],
             "matchIn": r.get("match_in") or "filing",
             "riskFlags": [x for x in (r.get("risk_flags") or "").split(";") if x],
+            "tierReason": r.get("tier_reason") or None,
         }
         lines.append("  " + json.dumps(obj, ensure_ascii=False) + ",")
     lines += ["];", ""]

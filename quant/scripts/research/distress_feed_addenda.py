@@ -3,8 +3,10 @@
 distress_feed_addenda.py: three read-outs from the distress feed, no network.
 
   1. How much of the 8k_forbearance rows each issuer-type flag catches.
-  2. Pre-filing ranking: strongest clusters among issuers with no 8-K Item 1.03.
-  3. Lead time: days from an issuer's first signal to its 8-K Item 1.03.
+  2. Pre-filing ranking: strongest clusters among issuers with no 8-K Item 1.03,
+     by cluster strength, by funded debt, and limited to $25M+ of funded debt.
+  3. Lead time: days from an issuer's first signal to its first 8-K Item 1.03 that
+     reports a NEW petition (rows flagged existing_case_update are left out).
 
 Writes quant/research/distress_feed_addenda.md.
 """
@@ -44,26 +46,55 @@ o += [f"| any of the three | {len(typed)} of {len(fb)} | {sum(any(has(r, t) for 
       "it in the 8-K's own text.", ""]
 
 pre = [i for i in issuers if not i["bankruptcy_8k_date"] and i["cluster"] == "yes"]
+
+
+def debt_of(i):
+    return float(i["funded_debt_usd"]) if i["funded_debt_usd"] else 0.0
+
+
+def fmt_debt(i):
+    return f"${debt_of(i) / 1e6:,.1f}M" if i["funded_debt_usd"] else "none found"
+
+
+by_debt = sorted(pre, key=lambda i: -debt_of(i))
+debt_rank = {i["cik"]: n for n, i in enumerate(by_debt, 1) if debt_of(i) > 0}
+HEAD = ["| # | Issuer | Ticker | Strength | Debt rank | Funded debt (XBRL) | Signals | Signal types | Risk flags |",
+        "|---:|---|---|---:|---:|---:|---:|---|---|"]
+
+
+def line(n, i):
+    return (f"| {n} | {i['company']} | {i['ticker']} | {i['cluster_strength']} | {debt_rank.get(i['cik'], 'n/a')} | "
+            f"{fmt_debt(i)} | {i['signals_in_window']} | {i['signal_types'].replace(';', ', ')} | "
+            f"{i['risk_flags'].replace(';', ', ') or 'none'} |")
+
+
+big = [i for i in pre if debt_of(i) >= 25e6]
 o += ["## 2. Pre-filing ranking: strongest clusters with no bankruptcy 8-K yet", "",
-      f"{len(pre)} issuers have a cluster and no 8-K Item 1.03 in the window. Top 15 by cluster strength:", "",
-      "| # | Issuer | Ticker | Strength | Signals | Signal types | Risk flags | Funded debt (XBRL) |",
-      "|---:|---|---|---:|---:|---|---|---:|"]
-for n, i in enumerate(pre[:15], 1):
-    debt = f"${float(i['funded_debt_usd']) / 1e6:,.1f}M" if i["funded_debt_usd"] else "none found"
-    o.append(f"| {n} | {i['company']} | {i['ticker']} | {i['cluster_strength']} | {i['signals_in_window']} | "
-             f"{i['signal_types'].replace(';', ', ')} | {i['risk_flags'].replace(';', ', ') or 'none'} | {debt} |")
-o += ["", "The ranking is by signal count and tier, not by size. It is led by small caps with a delisting notice, a "
-      "restatement, a late 10-Q and going-concern language all at once. Sorting the same list by funded debt is a "
-      "one-line change if the larger names matter more.", ""]
+      f"{len(pre)} issuers have a cluster and no 8-K Item 1.03 in the window. {len(debt_rank)} of them report funded "
+      f"debt in XBRL; {len(big)} report $25M or more. Debt rank is the issuer's place among the {len(pre)} by funded debt.", "",
+      "### 2a. Top 15 by cluster strength (all issuers)", "", *HEAD]
+o += [line(n, i) for n, i in enumerate(pre[:15], 1)]
+o += ["", f"### 2b. Top 15 by cluster strength, issuers with $25M+ funded debt ({len(big)} issuers)", "", *HEAD]
+o += [line(n, i) for n, i in enumerate(big[:15], 1)]
+o += ["", "### 2c. Top 15 by funded debt (any cluster)", "", *HEAD]
+o += [line(n, i) for n, i in enumerate(by_debt[:15], 1)]
+o += ["", "Funded debt is the largest debt figure in the issuer's last four quarter-end XBRL balance sheets (18 tags). "
+      "It misses issuers that do not tag debt, and it is a balance, not net debt. The debt-sorted list (2c) is led by "
+      "large, healthy issuers whose only signals are credit-agreement amendments or contract-language hits, so read it "
+      "with the risk-flag column; 2b is the better credit list.", ""]
 
 by = defaultdict(list)
 for r in rows:
     by[r["cik"]].append(r)
 start = date.fromisoformat(min(r["filed_date"] for r in rows))
-res = []
+res, updates = [], []
 for cik, rs in by.items():
-    b = [r["filed_date"] for r in rs if r["signal"] == "8k_1.03"]
+    all_b = [r for r in rs if r["signal"] == "8k_1.03"]
+    if not all_b:
+        continue
+    b = [r["filed_date"] for r in all_b if not has(r, "existing_case_update")]
     if not b:
+        updates.append((rs[0]["company"], min(r["filed_date"] for r in all_b)))
         continue
     bd = min(b)
     prior = sorted((r for r in rs if r["filed_date"] < bd and r["signal"] != "8k_1.03"), key=lambda r: r["filed_date"])
@@ -75,8 +106,10 @@ res.sort(reverse=True)
 leads = [x[0] for x in res]
 warned = [x for x in res if x[0] > 0]
 o += ["## 3. Lead time before a bankruptcy 8-K", "",
-      f"{len(res)} issuers filed an 8-K Item 1.03 in the window. {len(warned)} had at least one earlier signal in the "
-      f"feed; {len(res) - len(warned)} had none (their first appearance was the bankruptcy 8-K itself).", "",
+      f"{len(res) + len(updates)} issuers filed an 8-K Item 1.03 in the window. {len(updates)} of them only reported "
+      "updates in a case that began before the window (" + "; ".join(f"{n}, 8-K {d}" for n, d in sorted(updates)) + "), "
+      f"so they are left out. Of the {len(res)} with a new petition, assignment or receivership, {len(warned)} had at "
+      f"least one earlier signal in the feed and {len(res) - len(warned)} had none.", "",
       f"- Median lead, all {len(res)}: {statistics.median(leads):.0f} days.",
       f"- Median lead among the {len(warned)} with a warning: {statistics.median([x[0] for x in warned]):.0f} days "
       f"(range {min(x[0] for x in warned)} to {max(x[0] for x in warned)}).",
