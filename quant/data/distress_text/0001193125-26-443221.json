@@ -1,0 +1,33 @@
+{
+ "accession_no": "0001193125-26-443221",
+ "cik": "2079966",
+ "company": "Macquarie Infrastructure Fund, L.P.",
+ "form": "8-K",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2079966/000119312526443221/ck0002079966-20261102.htm",
+  "chars_total": 5112,
+  "items": {
+   "3.02": {
+    "text": "Item 3.02 Unregistered Sales of Equity Securities. On October 1, 2026, Macquarie Infrastructure Fund, L.P. (the “Fund”) sold unregistered limited partnership units (the “Units”) for aggregate consideration of approximately $950,000. The following table details the Units sold by the Fund: Number of Units Sold (1) Consideration Class I 31,800.44 $ 950,000 Class E - $ - (1) The number of Units sold by the Fund was finalized on November 2, 2026, following the calculation of the Fund’s transactional net asset value (“Transactional NAV”) as of September 30, 2026. See Item 7.01 below for more information on the Fund’s Transactional NAV. The offer and sale of the Units were made as part of the Fund’s continuous private offering to investors that are both (a) accredited investors (as defined in Regulation D under the Securities Act of 1933, as amended (the “Securities Act”)) and (b) qualified purchasers (as defined in the Investment Company Act of 1940, as amended, and the rules thereunder) and were exempt from the registration provisions of the Securities Act, pursuant to Section 4(a)(2) and Regulation D thereunder. Units were sold to third-party investors. The Fund invests alongside other Macquarie-managed vehicles with substantially similar investment objectives and strategies that, together with the Fund, collectively form the “MIF Program.” On October 1, 2026, the MIF Program (inclusive of the Fund) issued interests for aggregate consideration of approximately $131.0 million (2) . From October 31, 2025 through October 1, 2026, the MIF Program (inclusive of the Fund) has sold interests for aggregate cash consideration of approximately $1,191.7 million (2) as part of its continuous private offering.",
+    "chars_total": 1722,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure. Transactional Net Asset Value The Transactional NAV per Unit for each outstanding class of the Fund as of September 30, 2026 is as follows: Transactional NAV as of September 30, 2026 Class I $ 29.87 Class E $ 31.16 The Fund calculates Transactional NAV for purposes of establishing the price at which transactions in the Fund’s Units are made. A description of the Fund’s valuation process was included under “ Item 9. Market Price of and Dividends on the Registrant’s Common Equity and Related Unitholder Matters ” of the Fund’s Registration Statement on Form 10 filed on September 24, 2025. Transactional NAV is based on the month-end values of the Fund’s investments, the addition of the value of any other assets (such as cash on hand), and the deduction of the Fund’s liabilities, including certain fees and expenses, in accordance with the Fund’s valuation policy. (2) Other Macquarie vehicles conduct their offerings in currencies other than the U.S. dollar; as such, this figure is approximate and based on exchange rates as of the last business day of the preceding month.",
+    "chars_total": 1117,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079966/000119312526443221/ck0002079966-20261102.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

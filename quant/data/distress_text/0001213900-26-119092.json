@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119092",
+ "cik": "2079106",
+ "company": "LaFayette Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/ea0310881-10q_lafayette.htm",
+  "chars_total": 82780,
+  "going_concern": [
+   "er 30, 2026 and December 31, 2025, the Company had no borrowings under the Working Capital Loans. 7 LAFAYETTE ACQUISITION CORP. NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Presentation of Financial Statements - Going Concern,” Management has determined that the Company currently lacks the liquidity it needs to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the accompanying unaudited condensed financial statements are issued as it expects to continue to incur significant costs in pursuit of its acquisition plans. The Company has until July 27, 2027 (21 months from the closing of the Initial Public Offering) to consummate an initial Business Combination which falls within one year after the date that these unaudited condensed financial statements are issued. If an initial Business Combination is not completed within the Combination Period, there will be a mandatory liquidation and subsequent dissolution of the Company. The Company’s liquidity condition and mandatory liquidation raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the end of the Combination Period. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after July 27, 2027, the end of the Combination Period. There can be no assurance that the Company’s plans to raise capital or to consummate an initial Business Combination will be successful. NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with U.S. GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not incl",
+   "ut not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing will be available to us on commercially acceptable terms, if at all. In connection with our assessment of going concern considerations in accordance with ASC 205-40, “Presentation of Financial Statements - Going Concern,” Management has determined we currently lack the liquidity needed to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the accompanying unaudited condensed financial statements are issued as we expect to continue to incur significant costs in pursuit of our acquisition plans. We have until July 27, 2027 (21 months from the closing of the Initial Public Offering) to consummate an initial Business Combination which falls within one year after the date that these unaudited condensed financial statements are issued. If an initial Business Combination is not completed within the combination period, there will be a mandatory liquidation and subsequent dissolution. Our liquidity condition and mandatory liquidation raise substantial doubt about our ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the end of the combination period. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after July 27, 2027, the end of the combination period. There can be no assurance that our plans to raise capital or to consummate an initial Business Combination will be successful. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations Administration Fee Commencing on October 22, 2025, the effective date"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/ea031088101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/ea031088101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/ea031088101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/ea031088101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/lafau-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/lafau-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/lafau-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/lafau-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079106/000121390026119092/lafau-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

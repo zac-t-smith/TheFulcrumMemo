@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-051405",
+ "cik": "1534708",
+ "company": "Beeline Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/form10-q.htm",
+  "chars_total": 215172,
+  "going_concern": [
+   "g models and combining an appropriate amount of human interaction providing an efficient process for consumers to more easily access mortgage lending and financing using the Company’s online portal and services. 2. GOING CONCERN, LIQUIDITY, AND MANAGEMENT’S PLANS These unaudited consolidated financial statements have been prepared on a basis that assumes the Company will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. The Company is subject to a number of risks common to emerging companies stemming from, among other things, a limited operating history, rapid technological change, uncertainty of market acceptance and products, regulatory uncertainty, competition from substitute products and larger companies, the need to obtain additional financing, compliance with government regulation, protection of proprietary technology, interest rate fluctuations, product liability, and the dependence on key individuals. The Company has incurred recurring losses and negative cash flows from operations since its inception, and is dependent on debt/equity financing. These factors raise substantial doubt about the Company’s ability to continue as a going concern for the twelve months following the issuance of these consolidated financial statements. The consolidated financial statements do not include any adjustments to the carrying amounts and classification of assets, liabilities, and reported expenses that may be necessary if assumes Company were unable to continue as a going concern. Management believes that in order to accomplish its business plan objectives, the Company will need to raise capital by the issuance of debt and/or equity. On July 28, 2026, the Company entered into a non-binding letter of intent with TYTL Corp. (“TYTL”), a related party, regarding a proposed business combination pursuant to which TYTL would merge with and into the Company in an all-stock transaction. The proposed transaction is intended to combine the Company’s digital mortgage, lending, and title platform with TYTL’s blockchain-based real estate digital asset platform. Subject to the negotiation of definitive agreements, if the transaction occurs it is expected that the combined company will pursue the development and commercialization of products designed to facilitate institut"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/east-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/east-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/east-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/east-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051405/east-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

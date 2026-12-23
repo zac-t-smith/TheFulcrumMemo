@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-051950",
+ "cik": "1751707",
+ "company": "OZ VISION INC.",
+ "form": "8-K",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226051950/form8-k.htm",
+  "chars_total": 8874,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 with the Auditor before reaching its conclusion described in paragraph (a). Background On September 21, 2023, the Company acquired Jebour Two Limited, the parent of Fighting Leagues LV Inc., in exchange for 12,380,951 shares of the Company’s common stock. In accounting for the transaction, the Company recognized intangible assets of $13,098,890, consisting of (i) $12,568,890 attributed to a Nevada State Athletic Commission (“NSAC”) Professional Promoter license, which the Company classified as an indefinite-lived intangible asset, and (ii) $530,000 attributed to Producers Lifetime rights to previously held events. In October 2026, in response to a confirmation request from the Auditor made in connection with its audit of the financial statements for the fiscal year ended June 30, 2026, the NSAC confirmed in writing that licenses issued by the NSAC is no longer valid and was not transferred to the Company or Fighting Leagues. The license that had been represented to the Company in connection with the acquisition, No. 147, was issued for calendar year 2018 to Final Fight Championship, Inc., an entity owned and controlled by Mr. Orsat Zovko, a significant stockholder of the Company, states on its face that it is not transferable. In addition, the Company has determined that the Producers Lifetime rights were transferred to Fighting Leagues LV Inc. by Final Fight Championship, Inc. for no consideration in May 2023, under an agreement signed on behalf of both parties by Mr. Zovko, and had no historical cost basis. Accordingly, the Company has determined that no amount should have been recognized for either intangible asset. Anticipated Effects of the Restatement The Company expects to restate its financial statements to eliminate the $12,568,890 carrying amount of the license. This correction alone will reduce total assets and total stockholders’ equity by $12,568,890 in balance sheet date from June 30, 2025 through June 30, 2026, and will result in a total stockholders’ deficit as of June 30, 2026, compared with total stockholders’ equity of $12,509,178 as previously reported. The Company and the Auditor have completed their evaluation of (i) whether the $530,000 carrying amount of the Producers Lifetime rights should also be eliminated. Accordingly, the total amount of the restatement, its effect on each financial statement line item and on net loss and net loss per share, if any, and the restated stockholders’ deficit have been determined and will be reported in the amended Form 10-K described below. The amounts above are preliminary and subject to change as the Company and the Auditor complete their work. The Company intends to file an amendment to its Annual Report on Form 10-K for the fiscal year ended June 30, 2026, containing restated financial statements as of June 30, 2026 and 2025 as soon as practicable. Restated comparative information for the corresponding prior-year interim periods will be presented in the Company’s Quarterly Reports on Form 10-Q for fiscal year 2027. The Company intends to file its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, which will present the restated balance sheet as of June 30, 2026, after it files the amended Form 10-K. Internal Control Considerations As previously disclosed, management concluded that the Company’s internal control over financial reporting was not effective as of June 30, 2026, due to a material weakness. Management is evaluating the impact of the error described above on its assessment of internal control over financial reporting and disclosure controls and procedures, and expects to report an additional material weakness related to the verification of the existence, ownership and transferability of acquired assets, including licenses and intellectual property rights. The Board and the Company’s Chief Executive Officer and Interim Chief Financial Officer have discussed the matters disclosed in this",
+    "chars_total": 3960,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226051950/unxp-20261116.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226051950/unxp-20261116_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226051950/unxp-20261116_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

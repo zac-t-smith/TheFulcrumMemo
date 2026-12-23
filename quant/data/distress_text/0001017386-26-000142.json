@@ -1,0 +1,81 @@
+{
+ "accession_no": "0001017386-26-000142",
+ "cik": "1703157",
+ "company": "Securetech Innovations, Inc.",
+ "form": "10-K/A",
+ "filed_date": "2026-09-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/scth_form10ka2-12312025.htm",
+  "chars_total": 379723,
+  "going_concern": [
+   "to meet operating needs over the next twelve months. However, the Company’s growth strategy — including planned uplisting to a national exchange, continued M&A activity, and the spin-off of Top Kontrol — will require additional capital. We expect to pursue a combination of additional short-term bridge financing, longer-term debt facilities, and equity issuances to support these initiatives. There can be no assurance that such financing will be available on favorable terms, or at all. 58 Table of Contents SecureTech’s ability to continue as a going concern is dependent upon successful execution of its recapitalization strategy, maintaining positive cash flows from operations, and securing additional financing as needed. Management continues to monitor liquidity closely and is committed to aligning expenditures with available resources while pursuing strategic growth opportunities. Going Concern Consideration Our independent registered public accounting firm issued a going concern opinion in their audit report dated March 24, 2026. This report is included in our Annual Report on Form 10-K filed with the SEC on March 24, 2026. This opinion indicates that our auditors believe there is substantial doubt about our ability to continue as an ongoing business for the next 12 months. Off-Balance Sheet Operations As of December 31, 2025, we had no off-balance sheet activities or operations. Critical Accounting Policies Use of Estimates The accompanying financial statements of SecureTech have been prepared in accordance with generally accepted accounting principles in the United States of America. Because a precise determination of many assets and liabilities is dependent upon future events, the preparation of financial statements for a period necessarily involves the use of estimates that have been made using careful judgment. Actual results may vary from these estimates. Cash and Cash Equivalents For purposes of the statement of cash flows, SecureTech considers highly liquid financial instruments purchased with a maturity of three months or less to be cash equivalents. As of December 31, 2025 and 2024, SecureTech had no cash equivalents. Fair Value of Financial Instruments ASC 820, “Fair Value Measurements,” and ASC 825, Financial Instruments, require an entity to maximize the use of observable inputs and minimize the use of unobservable inputs when measuring fair val",
+   "nancial Statements REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the Board of Directors and Stockholders of SecureTech Innovations, Inc. Opinion on the Financial Statements We have audited the accompanying consolidated balance sheets of SecureTech Innovations, Inc. and its subsidiaries (the Company) as of December 31, 2025, the related consolidated statements of operations, changes in stockholders’ equity (deficit) and cash flows for the year then end, and the related notes (collectively referred to as the “consolidated financial statements”). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2025, and the results of its operations and its cash flows for the year then ended in conformity with U.S. generally accepted accounting principles. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As described in Note 3 to the consolidated financial statements, the Company has incurred negative cash flows from operating activities over the past two years and has an accumulated deficit which raises substantial doubt about its ability to continue as a going concern. Management’s plans regarding those matters are discussed in Note 3. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our",
+   "he Board of Directors and Stockholders of SecureTech Innovations, Inc. Opinion on the Financial Statements We have audited the accompanying consolidated balance sheets of SecureTech Innovations, Inc. (the Company) as of December 31, 2024 and 2023, and the related consolidated statements of operations, stockholders’ equity (deficit), and cash flows for each of the years in the two-year period ended December 31, 2024, and the related notes (collectively referred to as the consolidated financial statements). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its operations and its cash flows for each of the years in the two-year period ended December 31, 2024, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 3 to the consolidated financial statements, the Company has suffered net losses from operations and has an accumulated deficit which raises substantial doubt about its ability to continue as a going concern. Management’s plans regarding those matters are discussed in Note 3. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control o"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex211.htm",
+   "description": "SUBSIDIARIES OF SECURETECH INNOVATIONS, INC."
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex231.htm",
+   "description": "CONSENT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM"
+  },
+  {
+   "type": "EX-23.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex232.htm",
+   "description": "CONSENT OF M &AMP; K CPAS, PLLC"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex311.htm",
+   "description": "CERTIFICATION OF THE PRINICPAL EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex312.htm",
+   "description": "CERTIFICATION OF THE PRINICPAL FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex321.htm",
+   "description": "CERTIFICATION PURSUANT TO"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/ex322.htm",
+   "description": "CERTIFICATION PURSUANT TO"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/scth-20251231.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/scth-20251231_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/scth-20251231_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/scth-20251231_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703157/000101738626000142/scth-20251231_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

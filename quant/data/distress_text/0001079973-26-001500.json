@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001079973-26-001500",
+ "cik": "1935092",
+ "company": "Cyber Enviro-Tech, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1935092/000107997326001500/ceti_12b25.htm",
+  "chars_total": 3559,
+  "nt_narrative": {
+   "text": "The Registrant’s quarterly report could not be filed within the prescribed time period due to the Registrant requiring additional time to prepare and review the quarterly report for the period ended September 30, 2026. Such delay could not be eliminated by the Company without unreasonable effort and expense.",
+   "chars_total": 309,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

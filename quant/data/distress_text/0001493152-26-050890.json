@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-050890",
+ "cik": "1600347",
+ "company": "Hapi Metaverse Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/form10-q.htm",
+  "chars_total": 119576,
+  "going_concern": [
+   "lations of the Securities and Exchange Commission (“SEC”), the instructions to Form 10-Q and Article 10 of Regulation S-X. These interim financial statements have been prepared on the same basis as the Company’s annual financial statements and, in the opinion of management, reflect all adjustments, consisting only of normal recurring adjustments, which are necessary for a fair statement of the Company’s financial information. These interim results are not necessarily indicative of the results to be expected for the year ending December 31, 2026 or any other interim periods or for any other future years. These unaudited consolidated financial statements should be read in conjunction with the Company’s audited consolidated financial statements and the notes thereto included in the Company’s Form 10-K for the year ended December 31, 2025 filed on March 17, 2026. Liquidity and Capital Resources In the three months ended September 30, 2026, we incurred net loss of $ 266,090 and had a negative working capital of $ 2,158,508 . In the nine months ended September 30, 2026, we incurred net loss of $ 754,868 and $ 781,210 of net cash was used in operating activities. Current conditions raise substantial doubt about the Company’s ability to continue as a going concern. However, management expects improvement in the Food and Beverage business and anticipates that ongoing financial support from Alset Inc. will provide sufficient liquidity to meet the Company’s obligations for the foreseeable future, thereby alleviating such doubt. The Company has obtained a letter of financial support from Alset Inc., the Company’s direct corporate parent. Alset Inc. is committed to provide any additional funding required by the Company and would not demand repayment for the next twelve months from the filing of this Form 10-Q. These financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts, or amounts and classification of liabilities that might result from this uncertainty. The accompanying financial statements have been prepared assuming the Company will continue as a going concern and do not contain any adjustments that might be required should the Company be unable to continue as a going concern. Basis of consolidation The consolidated financial statements include all accounts of the Company and its majority owned",
+   "respectively, of which $75,307 and $77,114 was interest income – related party, $113,281 and $1,511,199 was unrealized loss on securities investment-related party, $1,613 and $1,890 was other income, $121,167 and $121,167 was interest expenses, and $10,780 and $275,048 of foreign exchange gain, respectively. The decrease of other expenses was mainly due to $1,397,918 fair value loss of VEII shares and warrants decreased during the period. Other Comprehensive Gain (Loss) from translation For the nine months ended September 30, 2026 and 2025, the Company recorded other comprehensive loss from a translation of $12,330 and $325,277 in the consolidated financial statements, respectively. 26 Liquidity and Capital Resources As of September 30, 2026, the Company had cash of $450,797, compared to $497,189 as of December 31, 2025. In the three months ended September 30, 2026, we incurred net loss of $266,090. In the nine months ended September 30, 2026, we incurred net loss of $754,868, negative working capital of 2,158,508, and $781,210 net cash used in operating activities. The Company expects continued improvement in its Food and Beverage business. Nevertheless, current conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management believes that this substantial doubt is alleviated by the ongoing financial support from Alset Inc., which is expected to provide sufficient liquidity for the Company to meet its obligations for at least the next twelve months from the filing date of this Quarterly Report on Form 10-Q. The Company has obtained a written letter of financial support from Alset Inc., the Company’s direct corporate parent, under which Alset Inc. has committed to provide any additional funding required by the Company during that period. These financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts, or amounts and classification of liabilities that might result from this uncertainty. Critical Accounting Policies Our discussion and analysis of the consolidated financial condition and results of operations are based upon the Company’s consolidated financial statements, which have been prepared in accordance with generally accepted accounting principles in the United States (“GAAP”). The preparation of these consolidated financial statements require"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/htpn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/htpn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/htpn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/htpn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600347/000149315226050890/htpn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

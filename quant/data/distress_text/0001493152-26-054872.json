@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-054872",
+ "cik": "1329606",
+ "company": "Clean Energy Technologies, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226054872/form8-k.htm",
+  "chars_total": 6583,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 27, 2026, Clean Energy Technologies, Inc. (the “ Company ”) received a written notice (the “ Notice ”) from the Listing Qualifications Department of The Nasdaq Stock Market (“ Nasdaq ”) indicating that the Company is not in compliance with Nasdaq Listing Rule 5250(c)(1) (the “ Rule ”) because the Company had not yet filed its Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2026 (the “ Quarterly Report ”). The Rule requires listed companies to timely file all required periodic reports with the Securities and Exchange Commission. The Notice has no immediate effect on the listing or trading of the Company’s securities. However, if the Company fails to timely regain compliance with the Rule, the Company’s securities will be subject to delisting from Nasdaq. Under Nasdaq rules, the Company has 60 calendar days from receipt of the Notice, to submit a plan to regain compliance with the Rule. If Nasdaq accepts the Company’s plan, then Nasdaq may grant an exception of up to 180 calendar days from the due date of the Quarterly Report, or until May 24, 2027, to regain compliance. However, there can be no assurance that Nasdaq will accept the Company’s plan to regain compliance or that the Company will be able to regain compliance within any extension period granted by Nasdaq. If Nasdaq does not accept the Company’s plan, then the Company will have the opportunity to appeal that decision to a Nasdaq hearings panel. The Company anticipates filing the Quarterly Report within 60 calendar days of the Company’s receipt of the Notice. However, i f the Company’s common stock ultimately were to be delisted for any reason, it could negatively impact the Company by (i) reducing the liquidity and market price of the Company’s common stock; (ii) reducing the number of investors willing to hold or acquire the Company’s common stock, which could negatively impact the Company’s ability to raise equity financing; (iii) limiting the Company’s ability to use a registration statement to offer and sell freely tradable securities, thereby preventing the Company from accessing the public capital markets; and (iv) impairing the Company’s ability to provide equity incentives to its employees. Disclosure Regarding Forward-Looking Information This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These forward-looking statements include, but are not limited to, statements regarding the Company’s beliefs and expectations relating to Nasdaq’s listing rules and whether the Company’s common stock will remain listed on Nasdaq. These forward-looking statements are based on the current beliefs and expectations of the Company’s management with respect to future events, only speak as of the date that they are made and are subject to significant risks and uncertainties. Such statements can be identified by the use of words such as “future,” “anticipates,” “believes,” “estimates,” “expects,” “intends,” “plans,” “predicts,” “will,” “would,” “could,” “continue,” “can,” “may,” “look forward,” “aim,” “hopes,” and similar terms, although not all forward-looking statements contain such words or expressions. Actual results could differ significantly from those set forth in the forward-looking statements. Important factors that may cause actual results to differ materially from those in the forward-looking statements include, but are not limited to, a material delay in the Company’s ability to execute its plans, the possibility that the Company is unable to regain compliance with, or thereafter continue to comply with, Nasdaq’s listing rules, or violates additional listing rules, the possibility that Nasdaq may delist the Company’s securities, and other factors contained in the “Risk Factors” section and elsewhere in the Company’s filings with the SEC from time to time, including, but not limited to, its Annual Reports on Form 10-K and other periodic filings. The Company does not undertake to update any forward-looking statements to reflect changed assumptions, the impact of circumstances or events that may arise after the date of the forward-looking statements, or other changes over time, except as required by law.",
+    "chars_total": 4373,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226054872/cety-20261127.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226054872/cety-20261127_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226054872/cety-20261127_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

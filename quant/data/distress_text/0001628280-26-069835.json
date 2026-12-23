@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001628280-26-069835",
+ "cik": "1372299",
+ "company": "Ocugen, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.htm",
+  "chars_total": 151177,
+  "going_concern": [
+   "xpenses. The Company used approximately $ 32.7 million of the net proceeds from this offering, to fully repay and terminate its Loan and Security Agreement (the “Avenue Capital Loan”) with the remaining proceeds available for general corporate purposes (See Notes 9 and 10). Management believes these financing transactions strengthened the Company’s financial position and, based on the Company’s current cash, cash equivalents, short-term investments, and anticipated operating plans, provide the Company with increased flexibility to fund its operations and strategic priorities. However, management’s going concern assessment requires consideration of all known and reasonably knowable conditions and events through one year from the issuance date of these unaudited condensed consolidated financial statements, including the Company’s recurring operating losses, expected negative cash flows from operations, future clinical and commercialization expenditures, and obligations and uncertainties related to the Company’s financing arrangements, including conversion terms of the Convertible Notes. After evaluating these conditions and management’s plans, the Company has concluded that there is substantial doubt about the Company’s ability to continue as a going concern within one year after the date these unaudited condensed consolidated financial statements are issued. Management continues to evaluate and pursue plans to mitigate these conditions, which may include raising additional capital, managing the timing and scope of operating expenditures, pursuing strategic partnerships or licensing arrangements, and/or other financing or corporate transactions. There can be no assurance that such plans will be successfully implemented, that additional financing will be available on acceptable terms, or at all, or that the Company will be able to execute its strategic plans within the required timeframe. If the Company is unable to obtain additional funding or otherwise successfully execute its plans when needed, it may be required to delay, reduce, or eliminate certain research and development programs and commercialization activities, consider various strategic alternatives, including a merger or sale, or cease its operations. 2. Summary of Significant Accounting Policies Basis of Presentation and Consolidation The accompanying unaudited condensed consolidated financial stat",
+   "f approximately $112.5 million after discounts, commissions, and offering expenses. We used approximately $32.7 million of the net proceeds from this offering to fully repay and terminate the Avenue Capital Loan, with the remaining proceeds available for general corporate purposes. Management believes these financing transactions strengthened our financial position and, based on our current cash, cash equivalents, and anticipated operating plans, provide us with increased flexibility to fund our operations and strategic priorities. However, management’s going concern assessment requires consideration of all known and reasonably knowable conditions and events through one year from the issuance date of these unaudited condensed consolidated financial statements, including 38 Table of Content s our recurring operating losses, expected negative cash flows from operations, future clinical and commercialization expenditures, and obligations and uncertainties related our financing arrangements, including potential settlement and share reservation considerations associated with the convertible notes. After evaluating these conditions and management’s plans, we have concluded that there is substantial doubt about our ability to continue as a going concern within one year after the date these unaudited condensed consolidated financial statements are issued. Management continues to evaluate and pursue plans to mitigate these conditions, which may include raising additional capital, managing the timing and scope of operating expenditures, pursuing strategic partnerships or licensing arrangements, and other financing or corporate transactions. There can be no assurance that such plans will be successfully implemented, that additional financing will be available on acceptable terms, or at all, or that we will be able to execute our strategic plans within the required timeframe. If we are unable to obtain additional funding or otherwise successfully execute our plans when needed, we may be required to delay, reduce, or eliminate certain research and development programs and, commercialization activities, consider various strategic alternatives, including a merger or sale, or cease our operations. Off-Balance Sheet Arrangements We did not have any off-balance sheet arrangements during the periods presented, and we do not currently have any off-balance sheet arrangements as"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-2026930x10qxex3111.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-2026930x10qxex3121.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930x10qxex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1372299/000162828026069835/ocgn-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

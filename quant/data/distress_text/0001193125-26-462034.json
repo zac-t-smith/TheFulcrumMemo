@@ -1,0 +1,46 @@
+{
+ "accession_no": "0001193125-26-462034",
+ "cik": "1832038",
+ "company": "Invivyd, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462034/ivvd-20260930.htm",
+  "chars_total": 204468,
+  "going_concern": [
+   "logy platform, the Company continues to investigate additional mAbs for protection and treatment of other important infectious diseases. The Company was incorporated in the State of Delaware in June 2020. The Company operates as a hybrid company with employees working at its corporate headquarters in New Haven, Connecticut, and remotely. The Company leases dedicated laboratory and office space in Newton, Massachusetts for research and development purposes. The Company is subject to a number of risks and uncertainties common to companies in the biopharmaceutical industry, including, but not limited to, completing clinical trials, the ability to raise additional capital to fund operations, obtaining and maintaining regulatory authorization or approval for product candidates, risks associated with market acceptance and commercialization of products, competition from other products, protection of proprietary intellectual property, compliance with government regulations, dependence on key personnel, the ability to attract and retain qualified employees, and reliance on third-party organizations for the discovery, manufacturing, clinical and commercial success of its product candidates. Substantial Doubt about Ability to Continue as a Going Concern The accompanying condensed consolidated financial statements have been prepared on the basis of continuity of operations, realization of assets, and the satisfaction of liabilities and commitments in the ordinary course of business. The Company has primarily funded its operations with proceeds from sales of convertible preferred stock, proceeds from the Company’s initial public offering (“IPO”), net proceeds received from shares of common stock sold under the Sales Agreement (as defined below) and net proceeds received from shares of common stock and pre-funded warrants sold under the Underwriting Agreements (as defined below). After receiving EUA in March 2024, the Company has also funded its operations from sales of PEMGARDA. The Company has incurred recurring losses and negative cash flows from operations since its inception, including a net loss of $ 119.3 million for the nine months ended September 30, 2026. As of September 30, 2026, the Company had an accumulated deficit of $ 1,073.7 million. The Company may continue to generate operating losses for the foreseeable future. Based on current operating plans and excl",
+   "The Company has primarily funded its operations with proceeds from sales of convertible preferred stock, proceeds from the Company’s initial public offering (“IPO”), net proceeds received from shares of common stock sold under the Sales Agreement (as defined below) and net proceeds received from shares of common stock and pre-funded warrants sold under the Underwriting Agreements (as defined below). After receiving EUA in March 2024, the Company has also funded its operations from sales of PEMGARDA. The Company has incurred recurring losses and negative cash flows from operations since its inception, including a net loss of $ 119.3 million for the nine months ended September 30, 2026. As of September 30, 2026, the Company had an accumulated deficit of $ 1,073.7 million. The Company may continue to generate operating losses for the foreseeable future. Based on current operating plans and excluding future external financing, the Company will not have sufficient cash and cash equivalents to fund its operating expenses and capital requirements beyond one year from the issuance of these condensed consolidated financial statements, and therefore, the Company has concluded that there is substantial doubt about its ability to continue as a going concern. The Company will require additional funding through a combination of contribution from revenues, equity offerings, government or private-party grants, debt financings or other capital sources, such as collaborations with other companies, strategic alliances or licensing arrangements to finance its future operations. The Company may not be able to obtain financing on acceptable terms, or at all, and the Company may not be able to enter into collaborations or other arrangements. The terms of any financing may adversely affect the holdings or rights of the Company’s stockholders. If the Company is unable to obtain sufficient capital, the Company will be forced to delay, reduce or eliminate some or all of its research and development programs, product portfolio expansion or commercialization efforts, which could adversely affect its business prospects, or the Company may be unable to continue operations. Although management continues to pursue these plans, there is no assurance that the Company will be successful in obtaining sufficient funding on terms acceptable to the Company to fund continuing operations, if at all",
+   "al funding when needed, we could be forced to curtail our planned operations and the pursuit of our growth strategy. Because of the numerous risks and uncertainties associated with pharmaceutical product development and emergence of SARS-CoV-2 variants, we are unable to accurately predict the timing or amount of increased expenses or when, or if, we will be able to achieve or maintain profitability. We may never obtain regulatory authorization or approval for any of our product candidates other than the EUA for PEMGARDA, which is set to terminate on June 29, 2027. Even with product sales, we may not become profitable. If we fail to become profitable or are unable to sustain profitability on a continuing basis, then we may be unable to continue our operations at planned levels and be forced to reduce or terminate our operations. Based on current operating plans and excluding future external financing, we will not have sufficient cash and cash equivalents to fund our operating expenses and capital requirements beyond one year from the issuance date of the condensed consolidated financial statements in this Quarterly Report on Form 10-Q, and therefore, we have concluded that there is substantial doubt about our ability to continue as a going concern. We have based this estimate on assumptions that may prove to be wrong, and we could exhaust our available capital resources sooner than we expect. See the section entitled “Liquidity and Capital Resources” for more information. 30 Components of Our Results of Operations Product Revenue, Net In March 2024, we received EUA from the FDA for PEMGARDA. Product revenue, net consists of product revenue earned on the sales of PEMGARDA in the U.S. Product revenues are recognized net of variable consideration, including discounts and allowances, trade discounts and distributor fees, chargebacks, product returns and other incentives such as co-pay assistance programs. The emergency use of PEMGARDA is only authorized for the duration of the declaration that circumstances exist justifying the authorization of the emergency use of drugs and biological products during the COVID-19 pandemic under Section 564(b)(1) of the FDCA, 21 U.S.C. § 360bbb-3(b)(1), unless the authorization is revoked sooner. On June 30, 2026, HHS provided advance notice of the termination of the declaration, which will take effect after a twelve-month transi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462034/ivvd-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462034/ivvd-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462034/ivvd-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462034/ivvd-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526462034/ivvd-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001477932-26-007049",
+ "cik": "1474167",
+ "company": "Cosmos Health Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007049/cosmos_nt10q.htm",
+  "chars_total": 3646,
+  "nt_narrative": {
+   "text": "State below in reasonable detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, 10-D, N-SAR, NCSR, or the transition report or portion thereof, could not be filed within the prescribed period. Cosmos Health Inc. (the “Company”) could not complete the filing of its Quarterly Report on Form 10-Q for the period ended September 30, 2026, due to delays in obtaining and compiling information to be included in its Form 10-Q, including, but not limited to, our XBRL filing, which delay could not be eliminated by the Company without unreasonable effort and expense.",
+   "chars_total": 560,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

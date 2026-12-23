@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-052359",
+ "cik": "1231457",
+ "company": "GENELUX Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/form10-q.htm",
+  "chars_total": 107792,
+  "going_concern": [
+   "7 Genelux Corporation Notes to Condensed Financial Statements (unaudited) (in thousands, except share amounts and per share data) NOTE 1 – BASIS OF PRESENTATION Organization and Operations Genelux Corporation (Genelux or the Company), a Delaware corporation, incorporated on September 4, 2001, is a late clinical-stage biopharmaceutical company located in Westlake Village, California. The Company is engaged in the research and development of diagnostic and therapeutic solutions for cancer for which there is no effective treatment today. The Company is focused on developing a pipeline of next-generation oncolytic immunotherapies for patients suffering from aggressive and/or difficult-to-treat tumor types. Liquidity and Capital Resources The accompanying condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. The Company has experienced recurring losses from operations since inception and incurred a net loss of $ 28.7 million and cash used in operations of $ 18.4 million during the nine months ended September 30, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. In addition, the Company’s independent registered public accounting firm has included an explanatory paragraph in its report on the Company’s December 31, 2025 financial statements with respect to substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to raise additional funds and implement its strategies. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. As of September 30, 2026, the Company had $ 9.4 million in cash, cash equivalents and restricted cash ($ 2.0 million in restricted cash) and $ 1.0 million in marketable securities. However, the Company does not have any committed external source of funds or other support for its development efforts, except for the license agreement (Newsoara License Agreement) the Company entered into with Newsoara BioPharma Co. Ltd, in September 2021 which was subsequently assigned in October 2025 to an affiliate, Newsoara HYK Biopharmaceuticals Co., Ltd. (Newsoara)",
+   "ce expenses 598 656 (58 ) Consulting and contract labor expenses 338 301 37 Other expenses 462 509 (47 ) Total general and administrative expenses $ 10,019 $ 9,605 $ 414 General and administrative expenses increased by $0.4 million for the nine months ended September 30, 2026 over the same period in 2025 primarily as a result of a $0.6 million increase in stock compensation, partially offset by a $0.2 million decrease in professional services. Other Income Other income was $0.5 million and $0.9 million for the nine months ended September 30, 2026, and 2025, respectively. The decrease of $0.4 million in 2026 is due to lower bond accretion and interest income. Liquidity and Capital Resources The accompanying condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying financial statements, we have experienced recurring losses from operations since inception and incurred a net loss of $28.7 million and cash used in operations of $18.4 million during the nine months ended September 30, 2026. These factors raise substantial doubt about our ability to continue as a going concern. In addition, our independent registered public accounting firm has included an explanatory paragraph in their report with respect to the uncertainty that accompanies our audited financial statements as of and for the year ended December 31, 2025. Our ability to continue as a going concern is dependent upon our ability to raise additional funds and implement our development strategies. The financial statements do not include any adjustments that might be necessary if we are unable to continue as a going concern. As of September 30, 2026, we had cash, cash equivalents, restricted cash and marketable securities of $10.4 million, and subsequent net proceeds of $5.1 million were received in October and November (see Note 13), representing a pro forma balance of $15.5 million. Apart from payment and reimbursement obligations of our licensing partner, Newsoara HYK Biopharmaceuticals Co., Ltd. (Newsoara), under a license agreement with Newsoara, we do not have any committed external source of funds or other support for our developmental efforts. Until we can generate sufficient product revenue to finance our cash requireme"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/gnlx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/gnlx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/gnlx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/gnlx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226052359/gnlx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

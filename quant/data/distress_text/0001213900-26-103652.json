@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-103652",
+ "cik": "2076192",
+ "company": "Westin Acquisition Corp",
+ "form": "10-Q/A",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/ea0306709-10qa1_westin.htm",
+  "chars_total": 82473,
+  "going_concern": [
+   "The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. In addition, the Company initially has until May 5, 2027 to consummate the initial Business Combination (assume no extensions). If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. Notwithstanding management’s belief that the Company would have sufficient funds to execute its business strategy, there is a possibility that business combination might not happen within the 18-month period from the issuance date of these financial statements. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that the mandatory liquidation, should a business combination not occur, and potential subsequent dissolution, raises substantial doubt about the Company’s ability to continue as a going concern. Therefore, management has determined that such additional condition raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the Company’s inability to consummate the initial Business Combination to continue as a going concern. 7 WESTIN ACQUISITION CORP NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS Note 2 - Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“US GAAP”) and pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (the “SEC”), which should be read in conjunction with the financial statements and notes thereto included in the Company’s final prospectus for its IPO as filed with the SEC on November 5, 2025. Emerging Growth Company Status The Company is an “emerging growth company,",
+   "amending its Amended and Restated Memorandum and Articles of Association) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statement does not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of March 31, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations Promissory Note — Related Party On June 3, 2025, the Sponsor agreed to loan the Company up to $500,000 to be used, in part, for transaction costs incurred in connection with the initial public offering (the “Promissory Note”). As of March 3"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/ea028859001ex10-1.htm",
+   "description": "PROMISSORY NOTE, DATED OCTOBER 30, 2025, ISSUED BY WESTIN ACQUISITION CORP. TO W"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/ea028859001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/ea028859001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/ea028859001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/ea028859001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/wstn-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/wstn-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/wstn-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/wstn-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076192/000121390026103652/wstn-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

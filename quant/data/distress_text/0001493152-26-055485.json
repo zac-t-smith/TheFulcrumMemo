@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-055485",
+ "cik": "2024203",
+ "company": "Cayson Acquisition Corp",
+ "form": "8-K",
+ "filed_date": "2026-12-07",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2024203/000149315226055485/form8-k.htm",
+  "chars_total": 5550,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 1, 2026, Cayson Acquisition Corp (the “ Company ”) received a written notice (the “ Notice ”) from the Listing Qualifications Department of The Nasdaq Stock Market (“ Nasdaq ”) indicating that the Company was not in compliance with Listing Rule 5450(b)(2)(A) (the “ MVLS Rule ”), which requires the Company to maintain a minimum market value of listed securities of $50,000,000 for continued listing on the exchange. The Notice stated that pursuant to the MVLS Rule, the Company has automatically been granted a period of 180 days (or until June 1, 2027) to regain compliance with the rule. If at any time during this period the Company’s market value of listed securities closes at $50,000,000 or more for a minimum of ten consecutive business days, the Company will be back in compliance. Accordingly, the Notice has no immediate effect on the Company’s securities. However, the Notice further stated that in the event that the Company does not regain compliance with the MVLS Rule prior to the expiration of this period, the Company will receive written notification that its securities are subject to delisting. Cautionary Note Regarding Forward Looking Statements Neither the Company nor any of its affiliates makes any representation or warranty as to the accuracy or completeness of the information contained in this Current Report on Form 8-K. This Current Report on Form 8-K is not intended to be all-inclusive and is not intended to form the basis of any investment decision or any other decision in respect of the Company or its proposed business combination. This Current Report on Form 8-K include “forward-looking statements” made pursuant to the safe harbor provisions of the United States Private Securities Litigation Reform Act of 1995. Actual results may differ from expectations, estimates and projections and consequently, you should not rely on these forward-looking statements as predictions of future events. These forward-looking statements generally are identified by the words or phrases such as “aspire,” “expect,” “estimate,” “project,” “budget,” “forecast,” “anticipate,” “intend,” “plan,” “may,” “will,” “will be,” “will continue,” “will likely result,” “could,” “should,” “believe(s),” “predicts,” “potential,” “continue,” “future,” “opportunity,” seek,” “intend,” “strategy,” or the negative version of those words or phrases or similar expressions are intended to identify such forward-looking statements. The Company cautions readers not to place undue reliance upon any forward-looking statements, which speak only as of the date made. The Company does not undertake or accept any obligation or undertaking to release publicly any updates or revisions to any forward-looking statements to reflect any change in its expectations or any change in events, conditions or circumstances on which any such statement is based.",
+    "chars_total": 2978,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024203/000149315226055485/capnu-20261201.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024203/000149315226055485/capnu-20261201_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024203/000149315226055485/capnu-20261201_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024203/000149315226055485/capnu-20261201_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

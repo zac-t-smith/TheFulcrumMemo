@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-009237",
+ "cik": "1945619",
+ "company": "Kinetic Seas Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/kinetic_i10q-093026.htm",
+  "chars_total": 103319,
+  "going_concern": [
+   "of shares of common stock outstanding during the year. Diluted earnings per common share calculations are determined by dividing net income by the weighted average number of common shares and dilutive common share equivalents outstanding. Recent Accounting Pronouncements There have been no new or material changes to the significant accounting policies discussed in the Company’s audited financial statements in its Annual Report on Form 10-K for the fiscal year ended December 31, 2024 as filed with the SEC on April 24, 2025, that are of significance, or potential significance, to the Company. 13 NOTE 3 – GOING CONCERN The accompanying unaudited financial statements have been prepared assuming that Kinetic Seas Incorporated (the “Company”) will continue as a going concern. As of September 30, 2026, the Company reported an accumulated deficit of $ 12,705,937 , a working capital deficit of $ 2,576,459 , and cash of approximately $ 61 . For the nine months ended September 30, 2026, the Company reported a net loss of $ 6,455,790 and net cash used in operating activities of $ 592,120 . These conditions, together with ongoing financing requirements and obligations as they become due, raise substantial doubt about the Company’s ability to continue as a going concern. As of September 30, 2026, current assets totaled $ 61 and current liabilities totaled $ 2,576,520 , including notes payable, accounts payable, accrued interest, lease obligations, and current deferred revenue. The balance sheet reported investments of $ 1,054,320 and total assets of $ 1,106,778 . Investment carrying values do not necessarily represent cash proceeds immediately available to satisfy obligations; realizable proceeds may be affected by market prices, trading liquidity, legal restrictions, collateral arrangements, and transaction timing. Management has evaluated these conditions in conjunction with developments during the quarter ended September 30, 2026, and its plans to address liquidity requirements. These plans include the orderly monetization or financing of eligible strategic investments, negotiation or repayment of outstanding debt obligations as resources permit, continued management of operating expenses, expansion of revenue-generating consulting and technology activities, and pursuit of additional debt or equity capital when available on acceptable terms. Implementation of these pla",
+   "th related AI-enabled products and enterprise solutions, including MaluOS. Commercialization initiatives include managed hosting, subscriptions, implementation and integration services, and enterprise deployments. Management believes these activities may support recurring subscription and service revenue, but their future financial contribution, customer adoption and cash collection remain uncertain. Revenue recognized from existing licensing arrangements, including any noncash recognition of deferred revenue, does not by itself provide cash to meet current obligations. Although management believes its strategic investments, ongoing technology commercialization efforts, consulting opportunities, potential debt restructurings and access to additional financing provide avenues to improve liquidity, these measures have not been demonstrated to be probable of fully resolving the Company’s projected liquidity needs for the twelve months following issuance of these financial statements. The Company may be unable to raise sufficient capital, monetize investment assets on anticipated terms, generate adequate operating cash flows, or satisfy its obligations as they become due. Accordingly, substantial doubt about the Company’s ability to continue as a going concern has not been alleviated. The accompanying unaudited condensed consolidated financial statements do not include any adjustments to the recoverability or classification of assets, or the amounts or classification of liabilities, that might be necessary if the Company were unable to continue as a going concern. 14 NOTE 4 – ACCRUED LIABILITIES As of September 30, 2026, and December 31, 2025, the Company had accrued liabilities of $ 0 and $ 540 , respectively. The decrease in accrued liabilities during the nine months ended September 30, 2026, reflects the settlement, adjustment, and reclassification of obligations recorded in prior periods. As of September 30, 2026, the Company had no accrued liabilities recorded on its balance sheet. NOTE 5 – RELATED PARTY TRANSACTIONS On September 18, 2021, the Company entered into a $ 30,000 Promissory Note Agreement at 24% interest with Coral Investment Partners (“CIP”). CIP’s managing director is Erik Nelson who was formerly the CEO of the Company. On June 30, 2022, CIP increased its Promissory Note to $ 50,000 by funding another $ 20,000 loan to the Company. Subsequently"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/kinetic_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/kinetic_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/kinetic_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/ksez-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/ksez-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/ksez-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/ksez-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1945619/000168316826009237/ksez-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

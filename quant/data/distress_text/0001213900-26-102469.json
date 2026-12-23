@@ -1,0 +1,52 @@
+{
+ "accession_no": "0001213900-26-102469",
+ "cik": "1726711",
+ "company": "Aditxt, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1726711/000121390026102469/ea0305776-8k_aditxt.htm",
+  "chars_total": 3540,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on June 23, 2026, the Nasdaq Hearings Panel notified Aditxt, Inc. (the “Company”) that it had denied the Company’s request to continue the listing of its common stock on The Nasdaq Stock Market LLC (“Nasdaq”) and that trading in the Company’s common stock would be suspended effective at the open of trading on June 25, 2026. Trading in the Company’s common stock on Nasdaq has been suspended since that time. On September 17, 2026, Nasdaq publicly announced that it will file a Form 25 with the Securities and Exchange Commission (the “SEC”) to complete the delisting of the Company’s common stock from Nasdaq. The delisting will become effective ten days after the filing of the Form 25. A copy of Nasdaq’s announcement is attached hereto as Exhibit 99.1. The Company’s common stock is currently quoted on the OTC Market.",
+    "chars_total": 960,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726711/000121390026102469/ea030577601ex99-1.htm",
+   "description": "NASDAQ ANNOUNCEMENT DATED SEPTEMBER 17, 2026 REGARDING THE DELISTING OF THE COMP"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726711/000121390026102469/adtx-20260917.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726711/000121390026102469/adtx-20260917_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726711/000121390026102469/adtx-20260917_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1726711/000121390026102469/ea030577601ex99-1.htm",
+   "description": "NASDAQ ANNOUNCEMENT DATED SEPTEMBER 17, 2026 REGARDING THE DELISTING OF THE COMP",
+   "text": "EX-99.1 2 ea030577601ex99-1.htm NASDAQ ANNOUNCEMENT DATED SEPTEMBER 17, 2026 REGARDING THE DELISTING OF THE COMPANY'S COMMON STOCK FROM NASDAQ Exhibit 99.1 Delisting of Securities of Aditxt, Inc. from The Nasdaq Stock Market NEW YORK, September 17, 2026— The Nasdaq Stock Market announced today that it will delist the common stock of Aditxt, Inc. Aditxt, Inc.’s common stock was suspended on June 25, 2026 and has not traded on Nasdaq since that time. Nasdaq will file a Form 25 with the Securities and Exchange Commission to complete the delisting. The delisting becomes effective ten days after the Form 25 is filed. For news and additional information about the company, including the basis for the delisting and whether the company’s common stock is trading on another venue, please review the company’s public filings or contact the company directly. For more information about The Nasdaq Stock Market, visit the Nasdaq Web site at http://www.nasdaq.com. Nasdaq’s rules governing the delisting of securities can be found in the Nasdaq Rule 5800 Series, available on the Nasdaq Web site: https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/nasdaq-5800-series Nasdaq - Internal Use: Distribution limited to Nasdaq personnel and authorized third parties subject to confidentiality obligations",
+   "chars_total": 1298,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

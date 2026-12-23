@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001689548-26-000089",
+ "cik": "1689548",
+ "company": "Praxis Precision Medicines, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930.htm",
+  "chars_total": 117582,
+  "going_concern": [
+   "ited to, risks associated with completing preclinical studies and clinical trials, receiving regulatory approvals for product candidates, development by competitors of new biopharmaceutical products, dependence on key personnel, protection of proprietary technology, compliance with government regulations and the ability to secure additional capital to fund operations. Programs currently under development may require significant additional research and development efforts, including preclinical and clinical testing and regulatory approval, prior to commercialization. These efforts require significant amounts of capital, adequate personnel and infrastructure and extensive compliance-reporting capabilities. Even if the Company’s product development efforts are successful, it is uncertain when, if ever, the Company will realize revenue from product sales. Liquidity In accordance with the Financial Accounting Standards Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40) , the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these condensed consolidated financial statements are issued. The Company has incurred recurring losses since its inception, including a net loss of $ 270.5 million for the nine months ended September 30, 2026. In addition, as of September 30, 2026, the Company had an accumulated deficit of $ 1.4 billion. The Company expects to continue to generate operating losses for the foreseeable future. The Company expects that its cash, cash equivalents and marketable securities as of September 30, 2026 of $ 1.3 billion will be sufficient to fund its operating expenditures and capital expenditure requirements necessary to 7 advance its research efforts and clinical trials for at least one year from the date of issuance of these condensed consolidated financial statements. The future viability of the Company is dependent on its ability to achieve regulatory approvals of its new drug applications, which are subject to risk and timing uncertainty, and raising additional capital to finance its operations, if needed. The Company's inability to raise capital as and when needed could hav"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/exhibit31120260930.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/exhibit31220260930.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/exhibit32120260930.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001437749-26-034780",
+ "cik": "1668243",
+ "company": "UroGen Pharma Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn20260930_10q.htm",
+  "chars_total": 479013,
+  "going_concern": [
+   "operations and cash flows of the Company at the dates and for the periods indicated. Interim results are not necessarily indicative of results for the full fiscal year. The year-end condensed consolidated balance sheet data was derived from audited financial statements but does not include all disclosures required by GAAP. The unaudited condensed consolidated financial statements should be read in conjunction with the consolidated financial statements and the notes thereto contained in the Company’s Annual Report on Form 10 -K for the year ended December 31, 2025, as filed with the U.S. Securities and Exchange Commission (“SEC”) on March 2, 2026. The Company has historically experienced net losses since its inception and had an accumulated deficit o f $ 999.1 million and $ 959.7 million as of September 30, 2026 and December 31, 2025, respectively. The success of the Company depends on its ability to successfully commercialize its technologies to support its operations and strategic plan. In accordance with the accounting guidance related to the presentation of financial statements, management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern for the next 12 months from the date the financial statements are issued. The accompanying condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern, and do not include any adjustments relating to the carrying amounts and classification of assets and liabilities that may be necessary should the Company be unable to continue as a going concern. The Company's ability to continue as a going concern is expected to be impacted by its ability to produce cash inflows from Jelmyto and Zusduri product sales, the rate of physician and patient adoption of Zusduri and the Company's ability to raise additional capital to fund its operations in the future. Based on the Company's cash and cash equivalents and marketable securities as of September 30, 2026 , together with management’s cash flow projections, the Company believes that it has sufficient cash and cash equivalents to fund its operations beyond one year from the issuance of these financial statements. If the Company is unable to generate sufficient cash inflows from Jelmyto and Zusduri product sale"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/ex_1008207.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/ex_1008209.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/ex_1008210.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/ex_1008211.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/ex_1008212.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668243/000143774926034780/urgn-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

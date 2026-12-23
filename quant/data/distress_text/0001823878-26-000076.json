@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001823878-26-000076",
+ "cik": "1823878",
+ "company": "PLAYSTUDIOS, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000076/myps-20261201.htm",
+  "chars_total": 5443,
+  "items": {
+   "2.05": {
+    "text": "Item 2.05. Costs Associated with Exit or Disposal Activities. On December 1, 2026, the Company committed to an internal reorganization plan (the “Plan”) intended to enhance efficiency and reduce operating expenses and began notifying affected employees. The Plan includes a workforce reduction and the geographic consolidation of certain operations, with the workforce reduction concentrated at the Company’s studio in Tel Aviv, Israel. The actions are expected to result in a reduction of the Company’s current total global workforce by approximately 22 percent. The Company expects to substantially complete the Plan by the end of the first quarter of 2027, although the timing of certain actions may vary based on transition needs and applicable local legal requirements. The Company currently estimates that it will incur approximately $10.0 million to $13.0 million in charges in connection with the Plan. These estimated charges are incremental to the restructuring charges previously disclosed by the Company. The Company expects to recognize substantially all of these charges in the fourth quarter of 2026. These charges primarily consist of (i) approximately $6.0 million to $8.0 million of employee transition, severance payments, and employee benefits; (ii) approximately $1.0 million of lease and other contract termination costs; and (iii) approximately $3.0 million to $4.0 million of non-cash impairment charges related to the Tel Aviv office right-of-use asset and other long-lived assets. The Company expects approximately $7.0 million to $9.0 million of the total charges to result in future cash expenditures.",
+    "chars_total": 1629,
+    "truncated": false
+   },
+   "2.06": {
+    "text": "Item 2.06. Material Impairments. On December 1, 2026, in connection with the Plan described in Item 2.05, the Company concluded that the planned reduction in its Tel Aviv operations would require a material impairment charge related to the right-of-use asset for its Tel Aviv office and other long-lived assets associated with those operations. The Company estimates that the impairment charge will be approximately $3.0 million to $4.0 million, which is included in the total estimated charges disclosed in",
+    "chars_total": 507,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000076/myps-20261201.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000076/myps-20261201_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000076/myps-20261201_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000076/myps-20261201_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

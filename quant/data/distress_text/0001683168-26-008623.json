@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001683168-26-008623",
+ "cik": "882291",
+ "company": "AETHLON MEDICAL INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_i10q-093026.htm",
+  "chars_total": 82657,
+  "going_concern": [
+   "company to have sufficient financial resources to fund its operations for at least twelve months following the closing of the Merger, based on the anticipated financing and operating plan. If the proposed merger is not consummated, the Company expects to continue operating under its current reduced operating plan, including completing its ongoing Australian oncology clinical trial. In such circumstances, the Company would not incur anticipated severance obligations or the approximately $ 1 .0 million cash success fee payable to its M&A advisory firm in connection with the proposed Merger. The Company may, however, incur other costs or obligations depending on the circumstances surrounding termination of the Merger Agreement. Following completion of the clinical trial, the Company would evaluate its future development strategy. Any resumption or expansion of clinical development activities beyond those currently contemplated would require additional capital, and there can be no assurance that such financing would be available on acceptable terms, or at all. Based on its assessment, management concluded that there are no conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern for at least twelve months from the date these financial statements are issued. Restricted Cash As of September 30, 2026, we maintained a restricted cash balance of $ 99,375 in an interest-bearing money market deposit account with JPMorgan Chase, which supports our lease obligations. This balance includes a $ 5,000 amount additionally restricted by the bank above the amount required under our lease arrangements. 2. LOSS PER COMMON SHARE Basic loss per share is computed by dividing net loss by the weighted average number of common shares outstanding during the period of computation. Diluted loss per share is computed similar to basic loss per share, except that the denominator is increased to include the number of additional dilutive common shares that would have been outstanding if potential common shares had been issued, if such additional common shares were dilutive. Since we had net losses for all periods presented, basic and diluted loss per share are the same, and additional potential common shares have been excluded, as their effect would be antidilutive. As of September 30, 2026 and 2025, an aggrega"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aethlon_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aemd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aemd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aemd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aemd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826008623/aemd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

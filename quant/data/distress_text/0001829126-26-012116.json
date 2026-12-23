@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001829126-26-012116",
+ "cik": "2010653",
+ "company": "Future Vision II Acquisition Corp.",
+ "form": "8-K",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626012116/futurevision2_8k.htm",
+  "chars_total": 3251,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 5, 2026, Future Vision II Acquisition Corp. (the “Company”) received written notification from the Listing Qualifications Department of The Nasdaq Stock Market LLC confirming that the Company has regained compliance with the minimum public holders requirement for continued listing on The Nasdaq Capital Market under Nasdaq Listing Rule 5550(a)(3). Nasdaq indicated that it has determined the Company complies with the rule and the matter is now closed.",
+    "chars_total": 576,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626012116/cik0002010653-20261105.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626012116/cik0002010653-20261105_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626012116/cik0002010653-20261105_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626012116/cik0002010653-20261105_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

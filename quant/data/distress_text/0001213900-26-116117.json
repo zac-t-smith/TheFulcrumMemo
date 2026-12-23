@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-116117",
+ "cik": "1840877",
+ "company": "Envoy Medical, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/ea0310021-10q_envoy.htm",
+  "chars_total": 156351,
+  "going_concern": [
+   "cal GmbH (Ansbach) (GmbH), which operates a sales office in Germany. All intercompany accounts and transactions have been eliminated in consolidation. Certain amounts related to direct offering expenses from the September 2025 Offering (as defined in Note 9) for the prior periods have been reclassified from general and administrative to other income (expense), net and have no corresponding impact on net loss. All amounts related to the number of shares and per share amounts of Class A Common Stock have been retrospectively restated in these unaudited condensed consolidated financial statements to reflect a one-for-ten Reverse Stock Split that occurred on October 26, 2026 (as defined in Note 9). The Series A Preferred Stock was not affected by the Reverse Stock Split, other than the adjustment to the conversion price, which has been retrospectively restated in Note 10. 2. Summary of Significant Accounting Policies Liquidity and Going Concern Since inception, the Company has historically incurred negative operating cash flows and losses from operations as the Company advances the clinical development of its products and the funding process of clinical FDA trials. These matters raise substantial doubt about the Company’s ability to continue as a going concern and although management has developed plans intended to support ongoing operations, such plans do not alleviate the substantial doubt. As of September 30, 2026, the Company has an accumulated deficit of $ 331,609 . On various dates in 2025, the Company received net proceeds of $ 414 from an at-the-market (“ATM”) offering for 30,074 shares of Class A common stock, par value $ 0.0001 per share (“Class A Common Stock”) and $ 3,111 from the exercise by the Meteora Parties of Shortfall Warrants for 207,401 shares of Class A Common Stock (see Note 9). On September 23, 2025, the Company completed the September 2025 Offering, as defined in Note 9, and received net proceeds of $ 2,187 for 190,840 shares of Class A Common Stock. On October 9, 2025, the Company completed the October 2025 Offering, as defined in Note 9, and received net proceeds of $ 3,545 for 300,752 shares of Class A Common Stock. On February 12, 2026, the Company completed the February 2026 Offering, as defined in Note 9, and received net proceeds of $ 27,782 for an aggregate of (i) 4,794,615 shares of Class A Common Stock and (ii) 27,053,850 pre-f",
+   "re is no additional funding through the exercise of any outstanding warrants and no material change to our operating expenses, we expect to have sufficient funds for our operations into the second quarter of 2027. Proceeds from the exercise of any outstanding warrants or other sources will provide us with funding beyond this timeframe. We have based our estimates as to how long we expect we will be able to fund our operations on assumptions that may prove to be wrong, and we could use our available capital resources sooner than we currently expect, in which case we would be required to obtain additional financing sooner than currently projected, which may not be available to us on acceptable terms, or at all. If we are unable to raise sufficient financing when needed or events or circumstances occur such that we do not meet our strategic plans, we may be required to reduce certain discretionary spending, be unable to develop new or enhanced production methods, or be unable to fund capital expenditures, which could have a material adverse effect on our financial position, results of operations, cash flows, and ability to achieve our intended business objectives. These matters raise substantial doubt about our ability to continue as a going concern. To the extent that we raise additional capital through additional collaborations, strategic alliances, or licensing arrangements with third parties, we may have to relinquish valuable rights to our Acclaim CI, future revenue streams, research programs or to grant licenses on terms that may not be favorable to us. If we do raise additional capital through public or private equity or convertible debt offerings, the ownership interest of our existing stockholders may be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect our stockholders’ rights. If we raise additional capital through debt financing, we may be subject to covenants limiting or restricting our ability to take specific actions, such as incurring additional debt, making capital expenditures, or declaring dividends. Our future capital requirements and the adequacy of available funds will depend on many factors, including those set forth in the section of the Form 10-K titled “Risk Factors – Risks Relating to Our Business and Operations.” Cash Flows The following table presents a summary of our cash"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/ea031002101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/ea031002101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/ea031002101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/ea031002101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/coch-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/coch-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/coch-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/coch-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840877/000121390026116117/coch-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

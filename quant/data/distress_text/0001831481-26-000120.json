@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001831481-26-000120",
+ "cik": "1831481",
+ "company": "Sable Offshore Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/socc-20260930.htm",
+  "chars_total": 214608,
+  "going_concern": [
+   "eeds from the 2026 Refinancing Transactions were used to repay the Company’s existing Senior Secured Term Loan (“Senior Secured Term Loan”) with Exxon Mobil Corporation in full (refer to Note 4—Debt ) , pay related fees and expenses, and provide additional liquidity for general corporate purposes. The Senior Revolver was entered into to support the Company’s hedging and cash management needs and had no borrowing availability at closing given its initial zero borrowing base. In conjunction with the 2026 Refinancing Transactions, the Company was required to enter into hedging agreements within five days of closing. Refer to Note 4—Debt for additional information regarding the new debt instruments and to Note 8—Derivative Instruments for additional information regarding the Company’s new commodity derivative contracts related to the Senior Revolver. Going Concern In connection with the preparation of its unaudited condensed consolidated financial statements as of and for the three months ended March 31, 2026, management evaluated the Company’s ability to continue as a going concern in accordance with ASC 205-40, Presentation of Financial Statements — Going Concern, and concluded that substantial doubt existed regarding the Company’s ability to continue as a going concern within one year of the date such financial statements were issued, due to the Company’s then current debt maturity profile and related liquidity considerations. On July 2, 2026, the Company completed the 2026 Refinancing Transactions, which extended the maturity of the Company’s debt obligations and improved its liquidity position. As a result, as reported in the Company’s Form 10-Q filing for the period ending June 30, 2026, management re-evaluated the Company’s ability to continue as a going concern and concluded that the conditions and events that previously raised substantial doubt had been alleviated. However, subsequent to September 30, 2026, conditions and events arose that again raise substantial doubt about the Company’s ability to continue as a going concern. On October 6, 2026, the Company’s single downstream purchaser of crude oil temporarily curtailed its purchases of the Company’s crude oil due to maintenance and upgrades to storage tanks at its refinery, which were expected to be resolved promptly. The curtailment of sales from our primary purchaser continued throughout October 2",
+   "e and upgrades to storage tanks at its refinery, which were expected to be resolved promptly. The curtailment of sales from our primary purchaser continued throughout October 2026 and remains ongoing as of the date of this filing. In response, the Company has reduced production to manage crude oil inventory levels at its dedicated storage facilities. In early November 2026, the Company began selling crude oil to additional purchasers, and the Company anticipates that its primary purchaser will resume purchasing barrels in the near term. However, the timing and volume of any such resumption are uncertain. As a result of these developments, the Company does not expect to have sufficient liquidity to meet its obligations as they become due in the near term. Management is actively pursuing a sale of its current crude oil inventory and additional marketing options for its future production, as well as pursuing other liquidity solutions, including equity and unsecured debt offerings. However, there can be no assurance that these efforts will be successful or that any such transactions will be completed on acceptable terms or in a timely manner. Accordingly, management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern within one year after the issuance date of the unaudited condensed consolidated financial statements contained in this Quarterly Report, which have been prepared on a basis that assumes the Company will continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. 8 Table of Contents Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information",
+   "he date of this filing. In response, the Company has reduced production to manage crude oil inventory levels at its dedicated storage facilities. In early November 2026, the Company began selling crude oil to additional purchasers, and the Company anticipates that its primary purchaser will resume purchasing barrels in the near term. However, the timing and volume of any such resumption are uncertain. Refer to the section entitled “ Part II, Item 1A. Risk Factors—We depend upon a limited 43 Table of Contents number of purchasers for the sale of most of our crude oil. The loss of one or more of these purchasers could, among other factors, limit our access to suitable markets for the crude oil we produce. ” Management is actively pursuing a sale of its current crude oil inventory and additional marketing options for its future production, as well as pursuing other liquidity solutions, including equity and unsecured debt offerings. However, there can be no assurance that these plans will be successfully implemented. In addition, the Company’s liquidity remains subject to commodity price volatility, regulatory developments, and other factors. Accordingly, management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern within one year after the date of the unaudited condensed consolidated financial statements included in this Quarterly Report are issued. The unaudited condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern and do not include any adjustments that might result from the outcome of this uncertainty, including adjustments to the carrying amounts of assets or the classification of liabilities. Refer to the section entitled “ Part II, Item 1A. Risk Factors—Our ability to meet our obligations as they become due over the next twelve months depends on our ability to sell our crude oil and obtain additional financing, which raises substantial doubt about our ability to continue as a going concern . ” Planned Expenditures. Planned expenditures, including capital, operational and general and administrative expenses across the Company’s operations, are expected to total approximately $110.0–$120.0 million for the remainder of 2026. Capital expenditures will continue to focus on facility upgrades, maintenance capital, and low–cost production optimi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/soc-09302026xex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/soc-09302026xex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/soc-09302026xex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/soc-09302026xex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/socc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/socc-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/socc-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/socc-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000120/socc-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

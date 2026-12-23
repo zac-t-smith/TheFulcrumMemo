@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-053237",
+ "cik": "1211805",
+ "company": "My Size, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-19",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/form10-q.htm",
+  "chars_total": 97942,
+  "going_concern": [
+   "ShoeSizeMe a warrant to purchase up to 3,500 shares of the Company’s common stock. In connection with the acquisition of ShoeSizeMe, certain major shareholders of ShoeSizeMe entered into (i) a voting agreement with the Company and (ii) customary six-month lock up agreements with the Company. On June 23, 2026, as part of efficiency measures, the Company initiated voluntary insolvency proceedings of its subsidiary , ShoeSize. Me AG (“SSM”). The impact of the loss of control, net of the contingent liability recognized (see Note 5), was determined to be immaterial. b. Since inception, the Company has incurred significant losses and negative cash flows from operations and has an accumulated deficit of $ 74,753 . The Company’s management expects to continue generating losses and negative cash flows for the foreseeable future. If the Company’s plans to increase equity do not restore compliance with Nasdaq’s requirements by February 21, 2027, it may face delisting, which could make future fundraising more difficult. Based on projected cash flows and balances as of September 30, 2026, management believes existing cash will be sufficient to fund operations for less than 12 months, creating substantial doubt about the Company’s ability to continue as a going concern. Management’s plans to mitigate this include continuing product commercialization, acquiring technology or intellectual property, and securing financing through equity sales, debt, or strategic partnerships. However, there is no guarantee that additional funds will be available on acceptable terms or at all. If the Company fails to successfully commercialize its products or secure sufficient financing, it may be forced to cease operations. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Furthermore, on March 2, 2026, the Company received a formal deficiency notice letter from The Nasdaq Stock Market indicating that the Company is in violation of Nasdaq Listing Rule 5550(a)(2), as the closing bid price of our common stock fell below the minimum $1.00 per share threshold for 30 consecutive trading days. The Company was granted an initial compliance period until August 31, 2026 to regain compliance and, on August 12, 2026, effected a 1-for-8 reverse stock split (see Note 1c). On August 27, 2026, the Company received written notice from Nasdaq con",
+   "loss of $5,025,000 and a $1,596,000 decrease in trade payables, partially offset by a $1,732,000 decrease in inventory and a $348,000 decrease in accounts receivable. Net cash used by investing activities was $47,000 for the nine months ended September 30, 2026, representing the purchases of property and equipment of $47,000. This compares to net cash used in investing activities of $196,000 for the nine months ended September 30, 2025. Net cash provided by financing activities was $2,931,000 for the nine months ended September 30, 2026, compared to $2,710,000 for the nine months ended September 30, 2025. Financing activities in 2026 consisted primarily of cash received of $2,148,000 from the PIPE, $682,000 from the ATM program and $215,000 from the Equity Purchase Agreement, as well as $400,000 of loan proceeds, partially offset by loan repayments of $514,000. We expect that we will continue to generate losses and negative cash flows from operations for the foreseeable future. Based on the projected cash flows and cash balances as of September 30, 2026, management believes that our existing cash will be sufficient to fund operations for less than 12 months. As a result, there is substantial doubt about our ability to continue as a going concern. We will need to raise additional capital, which may not be available on reasonable terms or at all. Additional capital would be used to accomplish the following: ● finance our current operating expenses; ● pursue growth opportunities; ● hire and retain qualified management and key employees; ● respond to competitive pressures; ● comply with regulatory requirements; and ● maintain compliance with applicable laws. Current conditions in the capital markets are such that traditional sources of capital may not be available to us when needed or may be available only on unfavorable terms. Our ability to raise additional capital, if needed, will depend on conditions in the capital markets, economic conditions, the security situation in Israel, and a number of other factors, many of which are outside our control, and on our financial performance. Accordingly, we cannot assure you that we will be able to successfully raise additional capital at all or on terms that are acceptable to us. If we cannot raise additional capital when needed, it may have a material adverse effect on our business, results of operations and financia"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/mysz-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/mysz-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/mysz-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/mysz-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226053237/mysz-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

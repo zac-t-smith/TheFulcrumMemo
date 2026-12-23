@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-052567",
+ "cik": "1582554",
+ "company": "Matinas BioPharma Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/form10-q.htm",
+  "chars_total": 117142,
+  "going_concern": [
+   "Stock Purchase Agreement, Azurity Pharmaceuticals, Inc., a Delaware corporation (“Azurity”), will acquire all of the issued and outstanding equity interests of Nanotechnologies. Following the closing of the Business Combination, the current business of GH Power (as defined below) is expected to become the primary business of the combined company, and the Company does not expect to continue its historical clinical-stage LNC Platform development activities as an independent, publicly traded company. Note 2 – Liquidity, Plan of Operations, and Going Concern The Company has experienced net losses and negative cash flows from operations each period since its inception. Through September 30, 2026, the Company had an accumulated deficit of $ 222,920 . The Company’s net loss for the nine months ended September 30, 2026 and 2025, was $ 5,012 and $ 8,433 , respectively. As of September 30, 2026, the Company had cash and cash equivalents of $ 1,936 and restricted cash of $ 50 . The Company does not believe that the cash and cash equivalents on hand are sufficient to fund planned operations for a period of at least twelve months from the filing date of these financial statements. As a result, substantial doubt exists about the Company’s ability to continue as a going concern. In July 2026, the Company announced a series of strategic transactions whereby the Company entered into the Business Combination Agreement with GH Power, and the Stock Purchase Agreement with Azurity for the sale of Nanotechnologies, owner of MAT2203. Additionally, also in July 2026, the Company received net proceeds of approximately $ 510 from the Series D Financing (as defined below) and approximately $ 2,283 from the Warrant Inducement (as defined below). See Note 12 for additional information affecting ongoing liquidity. Business Combination. On July 10, 2026, the Company, GH Power Inc., a corporation organized under the laws of Ontario (“GH Power”), 1001550000 Ontario Inc., a corporation organized under the laws of Ontario (“Pubco”), 1001550002 Ontario Inc., a corporation organized under the laws of Ontario and a wholly owned subsidiary of Pubco (“GH Power Merger Sub”), and MBH Merger Sub, Inc., a Delaware corporation and wholly owned subsidiary of Pubco (“Matinas Merger Sub”), entered into a Business Combination Agreement (the “Business Combination Agreement”) pursuant to which, subject to th",
+   "arrant liability. Investing Activities Net cash provided by investing activities was $0 and $320 for the nine-month periods ended September 30, 2026 and 2025, respectively. The $320 in cash flows from investing activities for the nine months ended September 2025 reflects the non-recurring sale of assets during the period then ended. Financing Activities Net cash provided by financing activities was $2,788 for the nine months ended September 30, 2026 as compared to $3,333 for the same period ended in 2025. The decrease in cash provided by financing activities is primarily due to the lower net proceeds realized from the sale of our Series D Preferred Stock combined with the exercise of warrants of $2,793 during the nine months ended September 30, 2026 as compared to the net proceeds realized from the sale of our Series C Preferred Stock of $3,271 during the nine months ended September 30, 2025. Funding Requirements and Other Liquidity Matters We do not believe that our existing cash and cash equivalents will be sufficient to fund our operating expenses and capital requirements for a period of at least the next twelve months from the filing date of this Quarterly Report. As a result, substantial doubt exists about our ability to continue as a going concern. As more fully described in Note 2 of the footnotes to the financial statements, on July 10, 2026 we entered into the Business Combination Agreement with GH Power and the Stock Purchase Agreement for the sale of Nanotechnologies, the owner of MAT2203. Additionally, we received net proceeds of approximately $510 from the Series D Financing and approximately $2,283 from the Warrant Inducement. There can be no assurance that the sale of Nanotechnologies and Business Combination with GH Power will be consummated. If such transactions are not consummated, the Company will need to secure substantial additional funding from other sources to continue its operations, and there can be no assurance that such funding will be available on acceptable terms, or at all. In such a case, the Board of Directors may decide to pursue a winddown, dissolution or other liquidation process. Off-Balance Sheet Arrangements We did not have during the periods presented, and we do not currently have, any off-balance sheet arrangements, as defined under SEC rules, such as relationships with unconsolidated entities or financial partnerships"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/mtnb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/mtnb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/mtnb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/mtnb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1582554/000149315226052567/mtnb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001829126-26-013566",
+ "cik": "1293818",
+ "company": "CapForce Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/capforceinc_10q.htm",
+  "chars_total": 186644,
+  "going_concern": [
+   "2026, the Company received aggregate gross proceeds of approximately $ 3.3 million under the agreement. As of September 30, 2026, approximately $ 5.7 million of capacity remained available under the agreement, and following sales of common stock to AEI Capital for gross proceeds of $ 350,000 in October 2026 and $ 180,000 in December 2026, approximately $ 5.17 million of capacity remained available. In December 2026, the securities purchase agreement was amended to extend its term by an additional twelve months, through December 31, 2027, and to increase the remaining capacity available under the agreement to $ 20.0 million (see Notes 9 and 14). As of September 30, 2026, the Company had income tax payable of $8.2 8,161,210 million, consisting of $ 5.9 million of U.S. federal and Maryland income taxes, substantially all of which relates to 2026 and is payable through April 15, 2027, and $ 2.3 million of Malaysian income taxes, as well as a liability for uncertain tax positions of $ 1.1 million (see Note 13, “Income Taxes”). The Company expects to fund these obligations primarily with proceeds from sales of common stock under the securities purchase agreement. These conditions raised substantial doubt about the Company’s ability to continue as a going concern. As a result of the increase in the remaining capacity under the agreement to $20.0 million and the extension of its term through December 31, 2027, the Company believes that its current cash resources, together with its access to additional capital under this agreement, will be sufficient to fund operations for at least 12 months from the issuance date of these financial statements, and management has concluded that these plans alleviate the substantial doubt about the Company’s ability to continue as a going concern. On June 5, 2024, the Company received a letter from the listing staff of The Nasdaq Stock Market LLC (“Nasdaq”) that the Company was no longer in compliance with the minimum stockholders’ equity requirement for continued listing on Nasdaq pursuant to Nasdaq Listing Rule 5550(b)(1) (the “Stockholders’ Equity Rule”). The Stockholders’ Equity Rule requires companies listed on the Nasdaq Capital Market to maintain stockholders’ equity of at least $ 2,500,000 or to meet alternatives of market value of listed securities or net income from continuing operations, which the Company did not meet. In r",
+   "the 2024 Securities Purchase Agreement was amended to extend its term through December 31, 2027 and to increase the remaining amount of common stock that may be sold under the agreement to $20.0 million. As of September 30, 2026, we had income tax payable of $8.2 million, consisting of $5.9 million of U.S. federal and Maryland income taxes, substantially all of which relates to 2026 and is payable through April 15, 2027, and $2.3 million of Malaysian income taxes, as well as a liability for uncertain tax positions of $1.1 million. We expect to fund these obligations primarily with proceeds from sales of common stock under the 2024 Securities Purchase Agreement. As a result of the increase in the remaining capacity under the 2024 Securities Purchase Agreement to $20.0 million and the extension of its term through December 31, 2027, we believe that our current cash resources, together with our access to additional capital under the agreement, will be sufficient to fund our operations for at least 12 months from the issuance date of the unaudited condensed consolidated financial statements included in this Quarterly Report, and management has concluded that these plans alleviate the substantial doubt about our ability to continue as a going concern. See Note 2, “Going Concern and Management’s Plans,” to the unaudited condensed consolidated financial statements. Sources and Uses of Cash The following table summarizes the net cash and cash equivalents (used in) provided by operating activities, investing activities and financing activities for the periods indicated: Nine Months Ended September 30, 2026 2025 $ Change % Change Net cash (used in) provided by: Operating activities $ (1,373,114 ) $ (978,685 ) $ (394,429 ) 40 % Investing activities - - - - Financing activities 876,219 82,243 793,976 965 % Effect of exchange rates on cash (1,167 ) - (1,167 ) NM Net decrease in cash, cash equivalents and restricted cash $ (498,062 ) $ (896,442 ) $ 398,380 -44 % Net cash used in operating activities Net cash used in operating activities for the nine months ended September 30, 2026 consists primarily of our net income of $35.0 million and noncash share-based compensation expense of $0.2 million, reduced by changes in operating assets and liabilities of $36.8 million, primarily the increase in accounts receivable related to the equity consideration earned under the Client"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/capforceinc_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/capforceinc_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/cfor-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/cfor-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/cfor-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/cfor-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1293818/000182912626013566/cfor-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

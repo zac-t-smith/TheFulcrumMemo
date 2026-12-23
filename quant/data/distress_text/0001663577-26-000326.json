@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001663577-26-000326",
+ "cik": "1931055",
+ "company": "Medinotec Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/mdnc10q_083126.htm",
+  "chars_total": 135376,
+  "going_concern": [
+   "inotec Inc. is a U.S.-based company incorporated in Nevada. The Company’s primary operations are conducted through its wholly owned subsidiaries, Medinotec Capital (Pty) Ltd and DISA Medinotec (Pty) Ltd (“DISA Medinotec”), both of which are incorporated in South Africa. Medinotec Capital (Pty) Ltd serves as an investment holding company, whilst DISA Medinotec is engaged in the design, manufacture and distribution of medical devices. The Company’s operations include the development, manufacture and commercialization of medical devices, as well as the establishment and management of related distribution channels. The Company currently has operations in South Africa and the United States, including activity conducted from our short-term office and storage space in Melville, New York. The Company conducts sales and distribution activities in South Africa and the United States and may evaluate additional markets from time to time. The Company’s unaudited consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. Management has concluded that there is no substantial doubt about the Company’s ability to continue as a going concern for at least twelve months from the date these financial statements are issued. The Company received FDA 510(k) clearance through the substantial equivalence process for its Trachealator product in November 2021. The Company also received FDA 510(k) clearance for its Outflo product in March 2025. 2. Significant Accounting Policies a. Nature of business/basis of preparation Basis of presentation The consolidated financial statements are prepared in accordance with generally accepted accounting principles in the United States. The accompanying unaudited consolidated financial statements of Medinotec Inc. and its subsidiaries have been prepared in accordance with U.S. generally accepted accounting principles for interim financial information and with the instructions to Form 10-Q and Rule 10-01 of Regulation S-X. Accordingly, they do not include all of the information and footnotes required by U.S. GAAP for complete annual financial statements. In the opinion of management, all adjustments (consisting of normal recurring accruals) considered necessary for a fair presentation have been included. Operating resu"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/ex31_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/ex31_2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/ex32_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/mdnc-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/mdnc-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/mdnc-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/mdnc-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1931055/000166357726000326/mdnc-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

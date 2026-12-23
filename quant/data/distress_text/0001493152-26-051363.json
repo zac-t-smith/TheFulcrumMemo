@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051363",
+ "cik": "2025608",
+ "company": "Soulpower Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/form10-q.htm",
+  "chars_total": 100644,
+  "going_concern": [
+   "the Company’s board of directors may approve, to consummate an initial Business Combination. If the proposed Business Combination does not close, the Company will be required to seek an alternative transaction or, if none can be completed within the Completion Window, the Company will be required to redeem its Public Shares and subsequently liquidate and dissolve, subject to applicable law. Management has evaluated the Company’s expected cash requirements for the twelve months following the issuance of these unaudited condensed financial statements in accordance with ASC 205-40, “Presentation of Financial Statements - Going Concern”. Based on this assessment, cash on hand, together with available financing arrangements, is not sufficient to fund the Company’s projected operating costs for at least the next twelve months. While the Company intends to pursue additional sources of financing, there can be no assurance that such financing will be available on acceptable terms, or at all. If a Business Combination is not consummated by the end of the Completion Window, currently April 3, 2027, there will be a mandatory liquidation and subsequent dissolution of the Company, which raises substantial doubt about the Company’s ability to continue as a going concern. Given these conditions, and the inherent uncertainty regarding both the completion of the proposed business combination and the Company’s ability to secure additional funding, management has determined that substantial doubt exists about the Company’s ability to continue as a going concern for at least one year after the date of these unaudited condensed financial statements. 9 SOULPOWER ACQUISITION CORPORATION NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 NOTE 1 - DESCRIPTION OF ORGANIZATION AND BUSINESS OPERATIONS (cont.) Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including rising trade tensions between the U.S. and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. As a result of these circumstances and broader geopolitical instability in Eastern Europe and the Middle East and/or other future global conflicts",
+   "nment, we may have insufficient funds available to operate our business prior to our initial Business Combination. Moreover, we may need to obtain additional financing either to consummate our initial Business Combination or because we become obligated to redeem a significant number of our public shares upon consummation of our initial Business Combination, in which case we may issue additional securities or incur debt in connection with such Business Combination. Subject to compliance with applicable securities laws, we would only consummate such financing simultaneously with the consummation of our initial Business Combination. Following our initial Business Combination, if cash on hand is insufficient, we may need to obtain additional financing in order to meet our obligations. Because the Company’s cash on hand and available financing are not sufficient to fund its projected operating costs for at least the next twelve months, the Company’s deadline to complete an initial Business Combination occurs within one year from the date these financial statements are issued, and the completion of the Business Combination is subject to conditions outside the Company’s control, there is substantial doubt about the Company’s ability to continue as a going concern. While management intends to consummate the initial Business Combination contemplated by the BCA, there can be no assurance that the transaction will be completed by April 3, 2027. Accordingly, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date the financial statements are issued. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, ope"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/soul-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/soul-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/soul-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/soul-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025608/000149315226051363/soul-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

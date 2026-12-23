@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050221",
+ "cik": "1269026",
+ "company": "Sintx Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/form10-q.htm",
+  "chars_total": 93962,
+  "going_concern": [
+   "the Company may be required to repurchase the receivable in the event of customer disputes or breaches of representations and warranties. The Company also retains certain obligations related to customer disputes and remittance of collections received directly. The Company may utilize similar arrangements in the future to support working capital requirements. Subsequent to September 30, 2026, the Company received aggregate gross proceeds of approximately $ 2.0 million from the exercise of certain Class B Common Stock Purchase Warrants following the Company’s exercise of its warrant call rights in October 2026. The proceeds provide additional capital to support the Company’s ongoing operations and working capital requirements. Following the completion of the warrant call, no Class B warrants remain outstanding. Despite the actions undertaken by management to improve liquidity and operating costs—including increased commercial activity, cost and pricing improvement initiatives, commercialization of newly cleared medical products, equity financing activities, proceeds from warrant exercises subsequent to quarter-end, and other working capital initiatives—management has concluded that substantial doubt remains regarding the Company’s ability to continue as a going concern for a period of one year from the date these condensed consolidated financial statements are issued. The Company’s ability to continue as a going concern will depend on its ability to generate increased revenues and operating cash flows, manage expenditures, obtain additional financing, and successfully execute its strategic business objectives. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of these uncertainties. Recent Accounting Pronouncements ASU 2024-03, Income Statement—Reporting Comprehensive Income—Expense Disaggregation Disclosures (Subtopic 220-40) In November 2024, the FASB issued ASU No. 2024-03, which requires public business entities to provide additional disclosures disaggregating certain income statement expenses into specified categories, including purchases of inventory, employee compensation, depreciation, and intangible asset amortization. The standard also requires disclosure of total selling expenses and additional qualitative information regarding expenses not separately disaggregated. In January 2025, th",
+   "generally nonrecourse for customer credit losses, although we may be required to repurchase the receivable in the event of customer disputes or breaches of representations and warranties. We also retain certain obligations related to customer disputes and remittance of collections received directly. We may utilize similar arrangements in the future to support working capital requirements. Subsequent to September 30, 2026, we received aggregate gross proceeds of approximately $2.0 million from the exercise of certain Class B Common Stock Purchase Warrants following the exercise of our warrant call rights in October 2026. The proceeds provide additional capital to support our ongoing operations and working capital requirements. Following the completion of the warrant call, no Class B warrants remain outstanding. Despite the actions undertaken by management to improve liquidity and operating costs—including increased commercial activity, cost and pricing improvement initiatives, commercialization of newly cleared medical products, equity financing activities, proceeds from warrant exercises subsequent to quarter-end, and other working capital initiatives—management has concluded that substantial doubt remains regarding our ability to continue as a going concern for a period of one year from the date these condensed consolidated financial statements are issued. Our ability to continue as a going concern will depend on our ability to generate increased revenues and operating cash flows, manage expenditures, obtain additional financing, and successfully execute our strategic business objectives. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of these uncertainties. Cash Flows The following table summarizes, for the periods indicated, cash flows from operating, investing and financing activities (in thousands) – unaudited: Nine Months Ended September 30, 2026 2025 Net cash used in operating activities $ (6,627 ) $ (6,227 ) Net cash provided by (used in) investing activities (235 ) 955 Net cash provided by financing activities 4,727 7,924 Net increase (decrease) in cash $ (2,135 ) $ 2,652 25 Net cash used in operating activities Net cash used in operating activities was $6.6 million during the nine months ended September 30, 2026, compared to $6.2 million used during the same period in 2025, an incre"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/sint-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/sint-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/sint-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/sint-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1269026/000149315226050221/sint-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

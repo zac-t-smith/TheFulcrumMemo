@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050617",
+ "cik": "1933567",
+ "company": "Neuraxis, INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/form10-q.htm",
+  "chars_total": 117285,
+  "going_concern": [
+   "sales, debt, and proceeds from the issuance of capital stock. Our future capital requirements will depend upon many factors, including progress with developing, manufacturing, and marketing our technologies, the time and costs involved in preparing, filing, prosecuting, maintaining, and enforcing patent claims and other proprietary rights, our ability to establish collaborative arrangements, marketing activities and competing technological and market developments, including regulatory changes and overall economic conditions in our target markets. Our ability to generate revenue and achieve profitability requires us to successfully market and secure purchase orders for our products from customers currently identified in our sales pipeline and to new customers as well. The primary activity that will drive all customers and revenues is the adoption of insurance coverage by commercial insurance carriers nationally, which is a top priority of the Company. These activities, including our planned research and development efforts, will require significant uses of working capital through the rest of 2026 and beyond. 13 Management evaluates whether there are conditions or events that raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date the financial statements are issued. While the Company believes in the viability of its strategy to further implement its business plan and generate sufficient revenues and in its ability to raise additional funds by way of a public or private offering of its debt or equity securities, there can be no assurance that it will be able to do so on reasonable terms, or at all. The ability of the Company to continue as a going concern is dependent upon its ability to further implement its business plan and generate sufficient revenues and its ability to raise additional funds by way of a public or private offering. Neither future cash generated from operating activities, nor management’s contingency plans to mitigate the risk and extend cash resources through the evaluation period, are considered probable. As a result, substantial doubt is deemed to exist about the Company’s ability to continue as a going concern. As the Company continues to incur losses, the transition to profitability is dependent upon achieving a level of revenues adequate to support its cost structure.",
+   "on therapies to address chronic and debilitating conditions in children. Our mission is to advance drug-free neuromodulation therapies that improve patient outcomes and reduce medication burden in complex disorders, while expanding access to effective care for populations with significant unmet needs. Our IB-Stim device is a PENFS system with FDA indications for patients 8 years and older with functional abdominal pain associated with IBS, functional dyspepsia (FD) and associated FD nausea symptoms. Our RED device is an easy-to-use, office-based, point-of-care test that identifies patients with chronic constipation due to pelvic floor dyssynergia and has FDA market clearance for adults. Other indications in our pipeline are comprised of post-concussion syndrome, cyclic vomiting syndrome, post-operative pain and fibromyalgia pain. Since our inception, we have incurred significant operating losses. Our net loss was $6,545,442 and $2,122,796 for the three months ended September 30, 2026 and 2025, respectively, and $10,392,620 and $6,091,898 for the nine months ended September 30, 2026 and 2025, respectively. Although we had stockholders’ equity of $3,622,411 as of September 30, 2026, substantial doubt is deemed to exist about the Company’s ability to continue as a going concern. We expect to incur significant expenses and operating losses for the foreseeable future as we continue to pursue widespread insurance coverage of our IB-Stim and RED devices and seek FDA clearance of our device for other indications. There are a number of milestones and conditions that we must satisfy before we are able to generate sufficient revenue to fund our operations, including FDA clearance of our IB-Stim device to treat future indications and incremental payor coverage. Factors Affecting our Business and Results of Operations Revenue Our revenue is derived from the sale of our IB-Stim device to healthcare companies, primarily hospitals and clinics. Sales generally are not seasonal and only mildly correlated with economic cycles. Our IB-Stim device sells for $1,195 per device, and each patient being treated for functional abdominal pain associated with IBS, functional dyspepsia (FD) and/or associated FD with nausea symptoms will use four devices. Our sales typically are made on a purchase order basis rather than through long-term purchase commitments. We enter into sales agreemen"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/nrxs-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/nrxs-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/nrxs-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/nrxs-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1933567/000149315226050617/nrxs-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

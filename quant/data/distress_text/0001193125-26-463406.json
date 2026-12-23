@@ -1,0 +1,46 @@
+{
+ "accession_no": "0001193125-26-463406",
+ "cik": "1888654",
+ "company": "5E Advanced Materials, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526463406/feam-20260930.htm",
+  "chars_total": 300998,
+  "going_concern": [
+   "these statements to actual results or to changes in our expectations. You should read this Quarterly Report on Form 10-Q and the documents that we reference or incorporate by reference in this Quarterly Report on Form 10-Q and have filed as exhibits to this report with the understanding that our actual future results, levels of activity, performance, and achievements may be materially different from what we expect. You are advised, however, to consult any additional disclosures we make in our reports to the U.S. 3 Securities and Exchange Commission (the “SEC”). All subsequent written and oral forward-looking statements attributable to us or persons acting on our behalf are expressly qualified in their entirety by the cautionary statements contained in our latest Annual Report on Form 10-K for the fiscal year ended June 30, 2026, and this Quarterly Report on Form 10-Q. 4 SUMMARY RISK FACTORS The following is a summary of the principal risks and uncertainties that make an investment in the Company speculative or risky. The following should be read in conjunction with the more detailed description of risk factors contained within Part II, Item 1A of this Quarterly Report. • There is substantial doubt regarding our ability to continue as a going concern. We will need to raise substantial additional funding, which may not be available on acceptable terms, if at all, to continue as a going concern, advance the Fort Cady Project, advance FEL-3 and related technical work, develop the proposed commercial-scale facility, and maintain production at our current mining operations. • We have incurred significant net operating losses since our inception and anticipate that we may incur continued losses for the foreseeable future. • Our future performance is difficult to evaluate because we have no or only a limited operating history in the minerals industry, only recently transitioned from a pre-revenue development stage company to a revenue-generating producer of boron and other industrial minerals due to the Acquisition, and our limited history as a revenue-generating company may negatively impact our ability to achieve our business objectives. • Our inability to continue to operate the SSF, complete FEL-3 and further technical and economic studies, or successfully validate and optimize our wellfield design may have a material adverse impact on the Fort Cady Project. •",
+   "or the three months ended September 30, 2026 are not necessarily indicative of the results that may be expected for the full fiscal year ending June 30, 2027. Basis of Consolidation The unaudited condensed consolidated financial statements comprise the financial statements of 5E Advanced Materials, Inc. and its wholly owned subsidiaries, American Pacific Borates Pty Limited, 5E Boron Americas LLC (formerly Fort Cady (California) Corporation (“5EBA”)), 5E SVM, LLC (“5E SVM”), 5E SVM Domestic Water Company, LLC, 5E SVM Railway Company, LLC and 5E SVM Operations Company, LLC, (collectively, the “Company”). The Company holds 100 % of the rights through ownership and lode claims filed with the United States Bureau of Land Management in the 5E Boron Americas (Fort Cady) Complex (the “Fort Cady Project”) located in southern California, through its ownership of 5EBA. In preparing the condensed consolidated financial statements, all intercompany balances and transactions, income and expenses and profit and losses resulting from intra-company transactions have been eliminated. Going Concern Management evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern for one year after the date that these condensed consolidated financial statements are issued. When substantial doubt exists, management evaluates whether the mitigating effect of its plans sufficiently alleviates substantial doubt about the Company’s ability to continue as a going concern. The mitigating effect of management’s plans, however, is only considered if both (1) it is probable that the plans will be effectively implemented within one year after the date that the financial statements are issued, and (2) it is probable that the plans, when implemented, will mitigate the relevant conditions or events that raise substantial doubt about the Company’s ability to continue as a going concern for one year after the date that the condensed consolidated financial statements are issued. In performing this analysis, management concluded there continues to exist substantial doubt regarding the Company’s ability to continue as a going concern. As of September 30, 2026, the Company was a pre-revenue development stage company dependent on debt and equity financing transactions to fund its continued development",
+   "bilizing production and implementing its business plan for the acquired operations will require additional working capital and capital investment. Because the acquired operations are in the early stages of integration under the Company’s ownership, cash flows expected to be generated by the acquired operations were not considered a mitigating factor in management’s evaluation of the Company’s ability to continue as a going concern. Refer to Note 13- Subsequent Events for further details regarding these debt obligations. While the Company has continued to execute a number of financing transactions, as described in this footnote and Note 8- Equity , each of which has improved the Company’s cash position, and while the Company continues to operate under a business plan with fiscal discipline, management anticipates the need for additional financing to maintain its operations, carry out its business objectives and repay the bridge facility at maturity. The receipt of potential funding cannot be considered probable at this time because these plans are not entirely within 10 management’s control as of the date of these condensed consolidated financial statements. Therefore, there exists substantial doubt regarding the Company’s ability to continue as a going concern. Even if additional financing is successfully consummated, available liquidity may still not be sufficient to eliminate the aforementioned substantial doubt regarding the Company’s ability to continue as a going concern. If the Company is unable to raise additional capital or generate cash flows necessary to fund its operations and business objectives, the Company will need to curtail planned activities, discontinue certain operations, or sell certain assets, which could materially and adversely affect its business, financial condition, results of operations, and prospects. These financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business and do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of the uncertainties described above. Financial Instruments The Company’s financial instruments consist of cash and cash equivalents, reclamation bond deposits"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526463406/feam-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526463406/feam-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526463406/feam-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526463406/feam-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312526463406/feam-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

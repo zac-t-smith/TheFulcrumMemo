@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001683168-26-008994",
+ "cik": "1412126",
+ "company": "RemSleep Holdings Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/remsleep_i10q-093026.htm",
+  "chars_total": 58043,
+  "going_concern": [
+   "e any material impact on the financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations. F- 8 NOTE 3 – GOING CONCERN The accompanying unaudited financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has an accumulated deficit of $ 18,696,159 as of September 30, 2026, had a net loss of $ 405,103 and net cash used in operating activities of $ 403,915 for the Nine months ended September 30, 2026. The Company’s ability to raise additional capital through the future issuances of common stock and/or debt financing is unknown. The obtainment of additional financing, the successful development of the Company’s contemplated plan of operations, and its transition, ultimately, to the attainment of profitable operations are necessary for the Company to continue operations. These conditions and the ability to successfully resolve these factors over the next twelve months raise substantial doubt about the Company’s ability to continue as a going concern. The financial statements of the Company do not include any adjustments that may result from the outcome of these aforementioned uncertainties. On or about June 1, 2026, the Company began implementing certain operational and administrative changes in connection with its transition plan under new management. The Company has closed its former office located in Georgia and has relocated its principal office operations to Florida. In connection with the relocation, the Company has also established a new warehouse facility in Florida to support its ongoing business operations located at 1900 6th Ave, South Lake Worth, FL 33461. The Company is transitioning its business model away from the prior retail “cash and carry” walk-in traffic model in the rural town of Blackshear, Georgia, toward a business model focused more heavily based on Internet e-commerce and e-retail sales channels such as eBay and similar e- tailers launching nationwide and then moving on to international markets. NOTE 4 – PROPERTY & EQUIPMENT Long lived assets, including property and equipment and certain intangible assets to be held and used",
+   "s of September 30, 2026, we had total stockholders’ deficit of $159,693. Cash Flows from Operating Activities. Net cash used in operating activities was $403,915 for the nine months ended September 30, 2026, compared to $373,395 for the nine months ended September 30, 2025. Cash used in the current period reflects our net loss of $405,103, adjusted for non-cash items, together with an increase in inventory of $24,052 and a decrease in accounts payable of $9,529. Cash Flows from Investing Activities. We had no investing activities during the nine months ended September 30, 2026 or 2025. 6 Cash Flows from Financing Activities. Net cash provided by financing activities was $213,348 for the nine months ended September 30, 2026, attributable to common stock issued of $167,827 and additional paid-in capital of $45,521, compared to $254,000 for the nine months ended September 30, 2025 from proceeds of convertible notes payable. During 2026, we also issued a $68,125 convertible note to Quick Capital, LLC, which the holder converted in full on August 17, 2026, and entered into a $40,000 convertible loan agreement with Fransys Consulting Inc. Going Concern As of September 30, 2026, there is substantial doubt regarding our ability to continue as a going concern, as we have not generated sufficient cash flow from revenue to fund our proposed business. We have suffered recurring losses from operations since our inception. In addition, we have yet to generate internal cash flow from our business operations or to successfully raise the financing required to develop our proposed business. As a result of these and other factors, our independent auditor has expressed substantial doubt about our ability to continue as a going concern. Our future success and viability are dependent upon our ability to generate capital financing. The failure to generate sufficient revenues or raise additional capital may have a material adverse effect upon us and our shareholders. Management plans to seek additional capital through private placements and public offerings of our common stock and through debt financing, and to grow revenue through our e-commerce sales channels; however, there can be no assurance that such efforts will be successful. Off-Balance Sheet Arrangements We have no off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/remsleep_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/remsleep_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/rmsl-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/rmsl-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/rmsl-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/rmsl-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1412126/000168316826008994/rmsl-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

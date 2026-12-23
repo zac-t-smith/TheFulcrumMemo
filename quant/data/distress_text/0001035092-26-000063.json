@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001035092-26-000063",
+ "cik": "1035092",
+ "company": "SHORE BANCSHARES INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930.htm",
+  "chars_total": 189539,
+  "going_concern": [
+   ". Cash needs may come from loan demand, deposit withdrawals or acquisition opportunities. Potential obligations, resulting from the issuance of standby letters of credit and commitments to fund future borrowings to our loan customers, are other factors affecting our liquidity needs. Many of these obligations and commitments are expected to expire without being drawn upon; therefore, the total commitment amounts do not necessarily represent future cash requirements affecting our liquidity position. Shore Bancshares’ principal sources of liquidity are cash on hand and dividends received from the Bank. The Bank’s most liquid assets are cash, cash equivalents and federal funds sold. The levels of such assets are dependent upon the Bank’s operating, financing and investment activities at any given time. The variations in levels of cash and cash equivalents are influenced by deposit flows and anticipated future deposit flows. Customer deposits are considered the primary source of funds supporting the Bank’s lending and investment activities. Based on management’s going concern evaluation, management believes that there are no conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year of the date of the issuance of the financial statements. The Bank’s principal sources of funds for investment and operations are net income, deposits, sales of loans, borrowings, principal and interest payments on loans, principal and interest received on investment securities and proceeds from the maturity and sale of investment securities. The Bank’s principal funding commitments are for the origination or purchase of loans, the purchase of securities and the payment of maturing deposits. The Bank’s most liquid assets are cash, cash equivalents and federal funds sold. The levels of such assets are dependent on the Bank’s operating, financing and investment activities at any given time. The variations in levels of cash and cash equivalents are influenced by deposit flows and anticipated future deposit flows. Liquidity is provided by access to funding sources, which include core deposits and brokered deposits. Other sources of funds include our ability to borrow, such as purchasing federal funds from correspondent banks, sales of securities under agreements to repurchase and advances from t"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930xexx311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930xexx312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930xexx32.htm",
+   "description": "EX-32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000063/shbi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

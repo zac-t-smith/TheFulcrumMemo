@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-460871",
+ "cik": "1745648",
+ "company": "Apnimed, Inc.",
+ "form": "10-Q/A",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460871/apmd-20260630.htm",
+  "chars_total": 603796,
+  "going_concern": [
+   "ended December 31, 2023. Apnimed is subject to risks and uncertainties common to early-stage companies in the pharmaceutical industry, including, but not limited to, development by competitors of new therapies, dependence on key personnel, protection of proprietary technology, compliance with government regulations and ability to secure additional capital to fund operations. Oxnimbi may, and other product candidates will, require significant additional research and development efforts, prior to, and potentially after regulatory approval. There are also significant efforts associated with preparing for and commercializing any approved product. These efforts require significant amounts of additional capital, adequate personnel and infrastructure and extensive compliance-reporting capabilities. Even if the Company believes its research and development efforts are successful and that it is prepared to commercialize a product candidate, it is uncertain when, if ever, the Company will obtain necessary regulatory approvals and realize significant revenue from product sales. The Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company's ability to continue as a going concern within the twelve months after the date that these consolidated financial statements are issued. The Company believes that its existing cash and cash equivalents of $ 172.8 million as of June 30, 2026, together with the additional proceeds received from the IPO, will be sufficient to allow the Company to fund operations at least twelve months from the date that the financial statements are issued. 2. Restatement The Company filed its Quarterly Report on Form 10-Q for the quarterly period ended June 30, 2026 on September 8, 2026 (the “Original Form 10-Q”). During the Company’s review of discontinued operations accounting and related disclosure in connection with the preparation of its Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2026, the Company identified that, under Accounting Standards Codification 205-20, Discontinued Operations, the $ 85.4 million gain on the SASS Disposition 5 should have been classified within income (loss) from discontinued operations together with the results of SASS. The Company’s previously issued unaudited condensed consolidated financial statement"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460871/apmd-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460871/apmd-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460871/apmd-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460871/apmd-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1745648/000119312526460871/apmd-20260630.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

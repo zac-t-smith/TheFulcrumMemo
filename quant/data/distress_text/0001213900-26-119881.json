@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119881",
+ "cik": "2107724",
+ "company": "Metals Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/ea0309836-10q_metals2.htm",
+  "chars_total": 96636,
+  "going_concern": [
+   "nsor, shareholders, officers, directors, or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs (see Note 5). Accordingly, the Company may not be able to obtain additional financing. Management is developing plans to mitigate these conditions, which may include obtaining Working Capital Loans from the Sponsor or its affiliates (see Note 5), managing the Company’s costs and completing a Business Combination. These plans have not been finalized, and there is no assurance that they will be implemented or that a Business Combination will be completed. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. These conditions raise substantial doubt about the Company’s ability to continue as a going concern through one year from the date of issuance of these unaudited condensed financial statements. These unaudited condensed financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flo",
+   "sentation of Financial Statements - Going Concern , management has determined that we may not have sufficient liquidity to meet our anticipated obligations, including the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination, through one year from the date of issuance of the unaudited condensed financial statements included in this Quarterly Report. The Sponsor, or certain of our officers and directors or their affiliates, may, but are not obligated to, loan us funds, and we cannot provide any assurance that new financing will be available to us on commercially acceptable terms, if at all. If we are unable to raise additional capital, we may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. Management is developing plans to mitigate these conditions, which may include obtaining Working Capital Loans from our Sponsor or its affiliates, managing our costs and completing a Business Combination. These plans have not been finalized. These conditions raise substantial doubt about our ability to continue as a going concern. The unaudited condensed financial statements included in this Quarterly Report do not include any adjustments that might result from our inability to continue as a going concern. Moreover, we may need to obtain additional financing either to complete our Business Combination or because we become obligated to redeem a significant number of our Public Shares upon consummation of our Business Combination, in which case we may issue additional securities or incur debt in connection with such Business Combination. 20 Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any no"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/ea030983601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/ea030983601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/ea030983601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/ea030983601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/mac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/mac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/mac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/mac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2107724/000121390026119881/mac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

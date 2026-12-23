@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001493152-26-049305",
+ "cik": "1584693",
+ "company": "SafeSpace Global Corp",
+ "form": "NT 10-K",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1584693/000149315226049305/formnt10-k.htm",
+  "chars_total": 4807,
+  "nt_narrative": {
+   "text": "SafeSpace Global Corporation (the “Company”) has determined that it is unable to file, without unreasonable effort or expense, its Annual Report on Form 10-K for the year ended July 31, 2026 (the “Form 10-K”) by the prescribed due date because it requires additional time to compile, review, and finalize its financial statement data, disclosures, and accounting policies due to unanticipated accounting delays around accounting for executive non-cash compensation valuation. The Company intends to file the Form 10-K within the grace period provided by Exchange Act Rule 12b-25.",
+   "chars_total": 579,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

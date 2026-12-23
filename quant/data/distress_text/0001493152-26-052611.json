@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-052611",
+ "cik": "1938046",
+ "company": "MANGOCEUTICALS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/form10-q.htm",
+  "chars_total": 250548,
+  "going_concern": [
+   "ted stock warrants have a weighted average remaining life of 3.81 years. NOTE 6 – GOING CONCERN These condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the discharge of liabilities in the normal course of business for the next twelve months. As reflected in the accompanying condensed consolidated financial statements, the Company had a net loss of $ 3,553,519 and $ 8,269,591 for the three and nine months ended September 30, 2026, respectively, and an accumulated deficit of $ 48,916,795 as of September 30, 2026. The Company will need to raise additional capital to successfully execute its business plan of which there can be no assurance. The sources of this capital are expected to be the sale of equity and debt, which may not be available on favorable terms, if at all, and may, if sold, cause significant dilution to existing shareholders. If we are unable to access additional capital moving forward, it may hurt our ability to grow and to generate future revenues, our financial position, and liquidity, or force us to abandon our business plan. These factors raise substantial doubt about the ability of the Company to continue as a going concern. Unless management is able to obtain additional financing, it is unlikely that the Company will be able to meet its funding requirements during the 12 months from date of issuance of this filing. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 7 – COMMITMENTS AND CONTINGENCIES In the ordinary course of business, the Company may become a party to lawsuits involving various matters. The impact and outcome of litigation, if any, is subject to inherent uncertainties, and an adverse result in these or other matters may arise from time to time that may harm its business. On February 18, 2025, Boustead brought an arbitration action against the Company with the Financial Industry Regulatory Authority (“ FINRA ”) claiming fees for services owed to Boustead pursuant to its original Engagement Agreement and Advisory Services Agreement entered into with Boustead on June 21, 2022 (the “ Boustead Agreement ”). Specifically, Boustead is claiming the Company owes Boustead in excess of $ 1,000,000 in cash and warrants for vario"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/mgrx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/mgrx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/mgrx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/mgrx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/mgrx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

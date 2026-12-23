@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-056505",
+ "cik": "27093",
+ "company": "U.S. GOLD CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/form10-q.htm",
+  "chars_total": 95348,
+  "going_concern": [
+   "business. As of October 31, 2026, the Company had cash of approximately $ 22.5 million, working capital of approximately $ 22.4 million, which consists primarily of cash and prepaid expenses and other current assets, and an accumulated deficit of approximately $ 119.7 million. The Company recognized a net loss for the six months ended October 31, 2026, of approximately $ 9.1 million and reported cash used in operating activities during the period of approximately $ 6.6 million. As a result of the utilization of cash in its operating activities, and the pre-development of its assets, the Company has incurred losses since it commenced operations. The Company’s primary source of operating funds since inception has been equity financing. As of the date of filing the quarterly report on Form 10-Q for the three months ended October 31, 2026, the Company has sufficient cash to fund its corporate activities and general and administrative costs and has undertaken project activities related to permitting and continued engineering studies. However, in order to advance any of its projects past the aforementioned objectives, the Company will need to raise additional funds. These matters raise substantial doubt about the Company’s ability to continue as a going concern for the twelve months following the issuance of these unaudited condensed consolidated financial statements. The unaudited condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of asset amounts or the classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 4 — MINERAL RIGHTS As of the dates presented, mineral properties consisted of the following: SCHEDULE OF MINERAL RIGHTS October 31, 2026 April 30, 2026 CK Gold Project $ 3,091,738 $ 3,091,738 Keystone Project 1,028,885 1,028,885 Challis Gold Project 10,249,632 10,249,632 Total $ 14,370,255 $ 14,370,255 12 U.S. GOLD CORP. AND SUBSIDIARIES NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS OCTOBER 31, 2026 NOTE 5 — PROPERTY AND EQUIPMENT As of the dates presented, property and equipment consisted of the following: SCHEDULE OF PROPERTY AND EQUIPMENT October 31, 2026 April 30, 2026 Site costs $ 203,320 $ 203,320 Land 2,226,730 1,459,286 Building and building improvements 1,903,911 817,311 Computer equipment 13,256",
+   "d financial statements are prepared using the accrual method of accounting in accordance with U.S. GAAP and have been prepared assuming that we will continue as a going concern, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. For the six months ended October 31, 2026 and 2025, we incurred net losses in the amounts of approximately $9.1 million and $6.6 million, respectively. For the six months ended October 31, 2026, cash used in operating activities was approximately $6.6 million. As of October 31, 2026, we had cash of approximately $22.5 million, working capital of approximately $22.4 million, and an accumulated deficit of approximately $119.7 million. Our primary source of operating funds since inception has been equity financings. As of October 31, 2026, we expect to have sufficient cash to fund our corporate activities, general and administrative costs, and currently undertaken project activities related to permitting and engineering studies over the next twelve months. However, in order to advance any of our projects past the aforementioned objectives, we will need to raise additional funds. These matters raise substantial doubt about our ability to continue as a going concern for the twelve months following the issuance of the financial statements included in this Quarterly Report on Form 10-Q for the period ended October 31, 2026. We intend to continue pursuing additional sources of capital, which may include debt financing, equity financing, royalty or streaming arrangements, project-level financing, joint ventures, or a combination thereof. There can be no assurance that additional financing will be available on acceptable terms, or at all. If we are unable to obtain additional financing or otherwise improve our liquidity, we may be required to significantly reduce operating expenditures, delay or abandon our projects, restructure obligations or pursue other strategic alternatives. See Item 1A. “Risk Factors—Risks Related to Our Financial Circumstances” in our Annual Report on Form 10-K for the fiscal year ended April 30, 2026. 25 Cash Used in Operating Activities Net cash used in operating activities totaled approximately $6,558,000 and $7,110,000 for the six months ended October 31, 2026 and 2025, respectively. The year-over-year decrease of approximately ($552,000) is primarily due"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/usau-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/usau-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/usau-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/usau-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/27093/000149315226056505/usau-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,35 @@
+{
+ "accession_no": "0001575872-26-000809",
+ "cik": "1851491",
+ "company": "AMASS BRANDS",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000809/amass053_10q.htm",
+  "chars_total": 199934,
+  "going_concern": [
+   "erivative recognized on amendment of Series C Convertible Preferred Stock, net of derivative removed 514,622 - Series C placement fee included in accounts payable 123,419 - Reclassification of securities pledged as collateral to investments at fair value upon De Soi collateral release 3,347,564 - Issuance of SAFE for reduction of promissory note principal - 500,000 See accompanying notes to these unaudited condensed consolidated financial statements. 5 A mass Brands Inc Notes to Condensed Consolidated Financial Statements (Unaudited) Note 1 – Organization and Nature of Business Amass Brands Inc (“Amass” or the “Company”), is a corporation formed on September 22, 2016, under the laws of the State of Delaware. Headquartered in Santa Maria, California, the Company sells primarily alcoholic and non-alcoholic beverages through wholesale and online platforms globally. On May 20, 2026, the Company’s Common Stock commenced trading on the Nasdaq Global Market under the ticker symbol “AMSS” pursuant to a direct listing (the “Direct Listing”). See Note 12. Note 2 – Going Concern The Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred losses and used cash in operations since inception and has limited available capital. At September 30, 2026, the Company had cash and cash equivalents of $ 818,937 , a working capital deficit of $ 10,146,974 , and it used $ 7,612,731 of cash in operating activities during the nine months then ended. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. The Company’s ability to continue as a going concern for the next twelve months is dependent upon its ability to generate sufficient cash flows from operations to meet its obligations, which it has not been able to accomplish to date, and/or to obtain additional working c",
+   "); the lender’s borrowing-base calculation at that date showed approximately $0.3 million of additional availability; the ABL renewed automatically through September 30, 2027, and we were in compliance with its financial covenants at September 30, 2026. Our remaining debt service consists principally of the Secured Promissory Note ($50,000 monthly through May 2027 plus a $417,000 balloon payment), $1.4 million of promissory notes bearing interest at 12%, of which $0.55 million had passed its maturity date at September 30, 2026 ($1.25 million as of the date of this Report) and the remainder matures between October 2026 and March 2027, and the $200,000 Mezzanine Secured Notes, which are past due. See Note 9. We also have long-term bulk wine purchase contracts, under which approximately $4.1 million owed at September 30, 2026 was past its contractual payment dates (see Note 15 to our unaudited condensed consolidated financial statements). Based on our recurring losses from operations incurred since inception, expectation of continuing operating losses for the foreseeable future, and the need to raise additional capital to finance our future operations, we have concluded that there is substantial doubt regarding our ability to continue as a going concern within one year after the date these financial statements are issued. The conditions we considered include the unpaid Preferred Return on our Series C Convertible Preferred Stock (see “Streeterville facility” below), the Nasdaq continued-listing notices, the past-due Mezzanine Secured Notes and promissory notes described above, and our bulk wine purchase commitments, including approximately $4.1 million owed at September 30, 2026 that was past its contractual payment dates, our remaining purchase obligations and the recoverability of the related wine inventory. Cash Flows Nine months ended September 30, 2026 Nine months ended September 30, 2025 Dollar Change Net cash used in operating activities (7,612,731 ) (822,955 ) (6,789,776 ) Net cash (used in) provided by investing activities (1,790,427 ) 743,945 (2,534,372 ) Net cash provided by (used in) financing activities 9,502,133 216,777 9,285,356 Net change in cash, cash equivalents and restricted cash 98,975 137,767 (38,792 ) Operating activities. Net cash used in operating activities was $7.6 million for the nine months ended September 30, 2026, compared with $0"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000809/amass053_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000809/amass053_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000809/amss-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  }
+ ],
+ "exhibits": []
+}

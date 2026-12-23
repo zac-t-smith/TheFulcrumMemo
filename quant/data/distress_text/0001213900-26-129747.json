@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-129747",
+ "cik": "2030522",
+ "company": "Marwynn Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea0315284-10q_marwynn.htm",
+  "chars_total": 190462,
+  "going_concern": [
+   "ments for the three and six months ended October 31, 2025. 5 As of October 31, 2026, the unaudited condensed consolidated financial statements of the Company of continuing operation include the following entities: Place and date of % of ownership Name of entities incorporation Direct Indirect Principal activities Marwynn Holdings, Inc. February 27, 2024 , state of Nevada Parent Investment Holding FuAn Enterprise, Inc. April 18, 2016 , State of California 100 % Food and beverage supply chain and brand management services EcoLoopX Corporation November 25, 2025 , State of California 100 % E-waste reverse supply chain NexaCore Technologies, Inc. March 27, 2026 , State of Delaware 100 % AI computing infrastructure, high-performance computing (“HPC”), and cloud infrastructure services Liquidity and Going Concern As reflected in the accompanying unaudited condensed consolidated financial statements, the Company incurred net loss of $ 395,735 and $ 504,662 from continuing operations for the three and six months ended October 31, 2026 and had cash outflow from operating activities of $ 0.61 million from continuing operations for the six months ended October 31, 2026. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year from the issuance date of the unaudited condensed consolidated financial statements. The management plans to increase its revenue of FuAn by diversifying its markets from major mass market channels to ethnic supermarkets chains. In addition, FuAn has already finished the setup process to become a vendor to some major food distributors. The Company completed the disposal of Grand Forest Cabinetry Inc. during fiscal year 2026, allowing management to focus on its core supply chain consulting and food distribution business. The Company started the e-waste reverse supply chain business through its new subsidiary EcoLoopX during fiscal year 2026, to better align with its long-term growth objectives and enhance its ability to capture emerging market opportunities. In addition, the Company recently incorporated NexaCore on March 27, 2026, focusing on providing AI computing infrastructure, high-performance computing (“HPC”), and cloud infrastructure services. The Company had $ 17,063 cash on hand and working capital of approximately $ 6.25 million as of October 31, 2026. The Company has historically",
+   "waste reverse supply chain business through its new subsidiary EcoLoopX during fiscal year 2026, to better align with its long-term growth objectives and enhance its ability to capture emerging market opportunities. The Company also recently incorporated NexaCore on March 27, 2026, focusing on providing AI computing infrastructure, high-performance computing (“HPC”), and cloud infrastructure services. The Company has historically funded its working capital needs primarily from operations and shareholder loans. The working capital requirements are affected by the efficiency of operations and depend on the Company’s ability to increase its revenue. However, the Company may need additional cash resources in the future if the Company experiences changed business conditions or other developments and may also need additional cash resources in the future if the Company wishes to pursue opportunities for investment, acquisition, strategic cooperation or other similar actions. If it is determined that the cash requirements exceed the Company’s amounts of cash on hand, the Company may seek to issue debt or equity securities or obtain a credit facility. Based on the above reasons, there is a substantial doubt about the Company’s ability to continue as a going concern for the next 12 months from the issuance of the unaudited condensed consolidated financial statements. The following table summarizes our cash flows for the six months ended October 31, 2026 and 2025, respectively. Six Months Ended October 31 2026 2025 Net cash used in operating activities for continuing operations $ (614,733 ) $ (486,753 ) Net cash provided by operating activities for discontinued operations - 149,343 Net cash used in operating activities (614,733 ) (337,410 ) Net cash provided by (used in) investing activities for continuing operations 402,546 (330,000 ) Net cash used in investing activities for discontinued operations - (11,900 ) Net cash provided by (used in) investing activities 402,546 (341,900 ) Net cash provided by financing activities for continuing operations 77,000 1,607,213 Net cash used in financing activities for discontinued operations - (658,461 ) Net cash provided by financing activities 77,000 948,752 Increase (decrease) in cash (135,187 ) 269,442 Cash, beginning of the period 152,250 1,261,874 Cash, end of the period $ 17,063 $ 1,531,316 42 Net cash used in operating act"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea031528401ex10-2.htm",
+   "description": "SUPPLEMENTAL DEVELOPMENT AGREEMENT TO SOFTWARE PURCHASE AND INTELLECTUAL PROPERT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea031528401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea031528401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea031528401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/ea031528401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/mwyn-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/mwyn-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/mwyn-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/mwyn-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030522/000121390026129747/mwyn-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051628",
+ "cik": "2025942",
+ "company": "Curanex Pharmaceuticals Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/form10-q.htm",
+  "chars_total": 94856,
+  "going_concern": [
+   "d cash in operating activities of approximately $ 3.39 million. As of September 30, 2026, the Company had cash and cash equivalents of $ 1,579,689 and an accumulated deficit of $ 14,104,350 . The Company’s operating expenses for the nine months ended September 30, 2026 were partially funded through the utilization of prepaid research and development balances, which declined from $ 6,166,294 as of December 31, 2025 to $ 314,783 as of September 30, 2026. As these prepaid balances are consumed, the Company expects its cash used in operating activities to increase materially. The Company further expects research and development expenditures to increase in connection with its planned Investigational New Drug application submission and subsequent clinical trial activities. The September 30, 2026 prepaid R&D balance includes $ 265,682 of noncash consulting service prepayments for Australian clinical trial feasibility activities. 10 Based on its current operating plan, the Company does not expect its existing cash and cash equivalents to be sufficient to fund operations for at least twelve months from the date these unaudited interim financial statements are issued. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans to address these conditions include raising additional capital through the issuance of equity or debt securities, pursuing strategic collaborations or out-licensing arrangements for its product candidates, and reducing or deferring discretionary operating and development expenditures. There can be no assurance that the Company will be able to obtain additional financing on acceptable terms, or at all. The Company regained compliance with the Nasdaq minimum bid price requirement on September 3, 2026; its ability to obtain additional financing remains uncertain. Because these plans are not considered probable of being effectively implemented within the meaning of ASC 205-40, they do not alleviate the substantial doubt. The accompanying unaudited interim financial statements have been prepared assuming the Company will continue as a going concern and do not include any adjustments to the carrying amounts or classification of assets and liabilities that might result from the outcome of this uncertainty. Cash The Company maintains balances with multiple financial institutions, with balances",
+   "any revenue since inception and have incurred recurring net losses and negative cash flows from operations. For the nine months ended September 30, 2026, we incurred a net loss of $9,256,795 and used cash in operating activities of $3,393,445. As of September 30, 2026, we had cash and cash equivalents of $1,579,689 and an accumulated deficit of $14,104,350. As described above, our cash used in operating activities during the nine months ended September 30, 2026 was substantially lower than our operating expenses because a significant portion of those expenses was funded through prepaid balances paid in prior periods. As those balances are consumed, we expect our cash requirements to increase materially, and we expect our research and development expenditures to increase further in connection with our planned Investigational New Drug application submission and subsequent clinical trial activities. Based on our current operating plan, we do not expect our existing cash and cash equivalents to be sufficient to fund our operations for at least twelve months from the date of issuance of the unaudited interim financial statements included in this Quarterly Report. These conditions raise substantial doubt about our ability to continue as a going concern. 25 Our plans to address these conditions include raising additional capital through the issuance of equity or debt securities, pursuing strategic collaborations or out-licensing arrangements for our product candidates, and reducing or deferring discretionary operating and development expenditures. We have no committed sources of additional capital, and there can be no assurance that we will be able to obtain additional financing on acceptable terms, or at all. Because these plans are not considered probable of being effectively implemented, they do not alleviate the substantial doubt about our ability to continue as a going concern. If we are unable to obtain sufficient amount of additional capital, we may be required to reduce the scope of our planned development, If we are unable to raise additional capital when needed, we would be required to delay, reduce or eliminate certain of our development programs and could harm our business, financial condition and operating results. If we obtain additional funds by selling any of our equity, the percentage ownership of our stockholders will be reduced, stockholders may"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/curx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/curx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/curx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/curx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2025942/000149315226051628/curx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

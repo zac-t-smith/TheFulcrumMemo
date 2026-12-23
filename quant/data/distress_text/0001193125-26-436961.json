@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-436961",
+ "cik": "1783183",
+ "company": "Phathom Pharmaceuticals, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-20260930.htm",
+  "chars_total": 136331,
+  "going_concern": [
+   "mpany's plans and expectations, could continue to incur additional net losses in the future. The Company has funded its operations primarily through commercial bank debt, the revenue interest financing debt and various equity offerings, including the Company's at-the-market, or ATM, offerings. From inception through September 30, 2026 , the Company sold 41,612,032 shares of common stock and 3,859,000 pre-funded warrants, generating net proceeds of approximately $ 665.3 million, after deducting underwriting discounts, commissions and offering costs. The accompanying unaudited interim condensed financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business, and do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or amounts and classification of liabilities in accordance with GAAP. Management is required to perform a two-step analysis over the Company’s ability to continue as a going concern. Management must first evaluate whether there are conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern (Step 1). If management concludes that substantial doubt is raised, management is also required to consider whether its plans alleviate that doubt (Step 2). Management believes that it has sufficient working capital on hand to fund operations through at least the next twelve months from the date these unaudited interim condensed financial statements were issued. There can be no assurance that the Company’s projections of its future working capital needs will prove accurate, that the Company will be successful in acquiring additional funding, if needed, or that any additional funding, if needed, would be sufficient to continue operations in future years. Basis of Presentation The unaudited interim condensed financial statements included herein have been prepared by the Company in accordance with GAAP, and pursuant to the rules and regulations of the Securities and Exchange Commission, or the SEC. In the opinion of management, the accompanying unaudited interim condensed financial statements include all adjustments, consisting of normal recurring adjustments, which are necessary to present fairly the Company",
+   "nd the terms of these securities may include liquidation or other preferences that adversely affect the rights of our common stockholders. Debt financing and equity financing, if available, may involve agreements that include covenants limiting or restricting our ability to take specific actions, such as incurring additional debt, making capital expenditures or declaring dividends. If we raise funds through collaborations, or other similar arrangements with third parties, we may have to relinquish valuable rights to our technologies, future revenue streams, research programs, products or product candidates or grant licenses on terms that may not be favorable to us and/or may reduce the value of our common stock. If we are unable to raise additional funds through equity or debt financings when and if needed, we may be required to delay, limit, reduce or terminate our product development or future commercialization efforts or grant rights to develop and market our products or product candidates that we would otherwise prefer to retain. Including our existing cash and cash equivalents, we believe that we have sufficient working capital on hand to fund operations such that there is no substantial doubt as to our ability to continue as a going concern at the date the unaudited interim condensed financial statements were issued. There can be no assurance that we will be successful in acquiring additional funding, that our projections of future revenues or working capital needs will prove accurate, or that any additional funding would be sufficient to continue operations in future years. 30 Cash Flows The following table sets forth a summary of the net cash flow activity for each of the periods indicated (in thousands): Nine Months Ended September 30, 2026 2025 Change Net cash provided by (used in): Operating activities $ (15,738 ) $ (161,774 ) $ 146,036 Investing activities (215 ) (142 ) (73 ) Financing activities 70,542 (191 ) 70,733 Net increase (decrease) in cash $ 54,589 $ (162,107 ) $ 216,696 Operating Activities Net cash used in operating activities was approximately $15.7 million and $161.8 million for the nine months ended September 30, 2026 and 2025, respectively. The net cash used in operating activities for the nine months ended September 30, 2026 was due to approximately $24.0 million spent on ongoing research and development and selling, general and a"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526436961/phat-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

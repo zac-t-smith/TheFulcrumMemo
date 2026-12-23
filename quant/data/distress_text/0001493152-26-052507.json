@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052507",
+ "cik": "1994214",
+ "company": "Nomadar Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/form10-q.htm",
+  "chars_total": 146368,
+  "going_concern": [
+   "do not have any activity. The Company intends to organize the HPT training and the Sportech Project activities through each one of these two entities. The Company engaged in limited operations until 2025 when the Company began generating revenue from providing services under commercial contracts and purchase orders entered into in the ordinary course of business. On October 31, 2025 the Company completed the direct listing of its Class A common stock (the “Direct Listing”). Substantially all activity for the period from August 8, 2023 (inception) through October 31, 2025 related to the Company’s formation and the registered direct listing, as well as the Company’s efforts to execute the exclusive license agreements further described in Note 3. Liquidity and Going Concern As of September 30, 2026, the Company had $ 312,872 in cash and working capital of $ 4,035,500 . The Company incurred a net loss of $ 2,835,997 during the nine months ended September 30, 2026. As of September 30, 2026, the Company had an accumulated deficit of $ 7,015,868 . Further, the Company expects to continue to incur significant costs in pursuit of its financing and acquisition plans. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year after the date these unaudited condensed consolidated financial statements are issued. The continuation of the Company as a going concern is dependent upon the continued financial support from its stockholders and debt holders. Specifically, continuation is contingent on the Company’s ability to obtain necessary equity or debt financing to continue operations, and ultimately the Company’s ability to generate profit from future sales and positive operating cash flows, which is not assured. As a result, management’s plans cannot be considered probable and thus do not alleviate the substantial doubt about the Company’s ability to continue as a going concern. Management’s plans to address this uncertainty include obtaining additional debt and equity financing. The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern and do not include any adjustments that might result from the outcome of this uncertainty. 5 NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Unaudited Financial Information The Co",
+   "in the timing and volume of our training contracts. Operating Expenses We had operating expenses of $3,267,358 and $1,341,162 during the nine months ended September 30, 2026 and 2025, respectively. The increase of $1,926,196 or 144%, was driven by the expansion of our operational activities following our direct listing, including increases in general and administrative expenses of $1,235,804 (including $289,658 of non-cash director stock-based compensation, consisting of $167,163 for warrants and $122,495 for options), sales and marketing expenses of $198,363 and transaction costs of $265,453, and an increase in loss on foreign currency transactions, net of $245,800, partially offset by a $19,224 decrease in professional fees. 26 Liquidity and Capital Resources As of September 30, 2026, we had $312,872 in cash and working capital of $4,035,500. We have incurred a net loss for the nine months ended September 30, 2026 of $2,835,997, and had cash outflow from operations of $1,573,392. As of September 30, 2026, we had an accumulated deficit of $7,015,868. Further, we expect to continue to incur significant costs in pursuit of our financing and acquisition plans. These conditions raise substantial doubt about our ability to continue as a going concern for a period of one year after the date the unaudited condensed consolidated financial statements included in this report are available to be issued. We have historically funded our operations through the financial support of our stockholders and debt holders. Our ability to continue as a going concern depends on our ability to obtain equity or debt financing, and ultimately to generate profit from future sales and positive operating cash flows, which is not assured. Our plans to address this uncertainty include obtaining additional debt and equity financing. During the nine months ended September 30, 2026, we raised $9.2 million through the sale of our Class A common stock under our capital contribution and subscription agreements (see Notes 4 and 9 to the unaudited condensed consolidated financial statements). As of September 30, 2026, approximately $1.14 million remained available for purchase under the July 2026 Purchase Agreement. We continue to pursue additional investment agreements with new and existing investors to support our operations and planned growth. In addition, we expect the repayment of the loan r"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/noma-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/noma-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/noma-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/noma-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1994214/000149315226052507/noma-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

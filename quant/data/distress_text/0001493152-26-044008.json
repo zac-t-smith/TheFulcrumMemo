@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-044008",
+ "cik": "1963088",
+ "company": "AtlasClear Holdings, Inc.",
+ "form": "10-K",
+ "filed_date": "2026-09-24",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/form10-k.htm",
+  "chars_total": 464391,
+  "going_concern": [
+   "nt of the post-combination company are former officers of Quantum. AtlasClearing is a securities broker and dealer, dealing in over-the-counter listed securities and clears for one other broker-dealer on a fully disclosed basis. AtlasClearing is required to comply with all applicable rules and regulations of the Securities and Exchange Commission (the “SEC”), Financial Industry Regulatory Authority, Inc. (“FINRA”), and the various securities exchanges in which it maintains a membership. Revenue is derived principally from AtlasClearing’s operations in four areas: commission revenue, fee revenue, security locates and interest revenue. AtlasClearing has operations in Utah, Arizona, California, Florida, New York, Oklahoma and Nevada. Transactions for customers are principally in the states where the Company operates, however, some customers are located in other states in which the Company is registered. Principal trading activities are conducted with other broker dealers throughout the United States. Liquidity and Going Concern Consideration Since inception, the Company has incurred recurring operating losses and negative cash flows from operations. These conditions previously raised substantial doubt about the Company’s ability to continue as a going concern within one year following the financial statement issuance date. During October 2025, management successfully executed a series of financing transactions designed to address the Company’s liquidity needs and alleviate this uncertainty: Debt Restructuring: On October 8, 2025, the Company entered into an amended and restated securities purchase agreement (the “Restated SPA”) with Funicular Funds, LP (“Funicular”). Pursuant to the Restated SPA, the Company issued and sold an amended and restated secured convertible promissory note in the principal amount of $ 10,097,782 (the “Restated Note”) for a purchase price of $ 10.0 million. The Restated Note amended and restated the Company’s original $ 6.0 million secured convertible note issued in February 2024. The Restated Note bears interest at 11 % per annum (payable semi-annually in cash or in-kind at the Company’s option), matures on October 8, 2030 , and is secured by a perfected security interest in substantially all of the Company’s and its subsidiaries’ assets. F- 8 Equity Financing: On October 8, 2025, the Company entered into a securities purchase agreeme",
+   "A, the Company issued and sold units (“Units”) at $ 0.60 per Unit for aggregate gross proceeds of $ 10.0 million (including $ 4.15 million converted from existing convertible notes). Each Unit consists of one share of common stock and one warrant to purchase one share of common stock at an exercise price of $ 0.75 per share, subject to cashless exercise terms as set forth in the warrant agreement. The closings for the Restated Note and Units occurred between October 9, 2025, and October 14, 2025, yielding aggregate gross net-new cash proceeds of approximately $ 15.85 million (after giving effect to debt conversions and prior to deducting transaction fees). Management evaluated these implemented financing plans in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) Subtopic 205-40, Presentation of Financial Statements – Going Concern. Based on the capital raised and management’s operational cash flow forecasts, the Company expects to have sufficient liquidity to satisfy its obligations as they become due for at least twelve months following the issuance date of these financial statements. Accordingly, management has concluded that substantial doubt regarding the Company’s ability to continue as a going concern has been alleviated. Inflation Reduction Act of 2022 On August 16, 2022, the Inflation Reduction Act of 2022 (the “IR Act”) was signed into federal law. The IR Act provides for, among other things, a new U.S. federal 1% excise tax on certain repurchases of stock by publicly traded U.S. domestic corporations and certain U.S. domestic subsidiaries of publicly traded foreign corporations occurring on or after January 1, 2023. The excise tax is imposed on the repurchasing corporation itself, not its shareholders from which shares are repurchased. The amount of the excise tax is generally 1% of the fair market value of the shares repurchased at the time of the repurchase. However, for purposes of calculating the excise tax, repurchasing corporations are permitted to net the fair market value of certain new stock issuances against the fair market value of stock repurchases during the same taxable year. In addition, certain exceptions apply to the excise tax. The U.S. Department of the Treasury (the “Treasury”) has been given authority to provide regulations and other guidance to carry out and prevent the abu"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/atch-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/atch-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/atch-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/atch-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226044008/atch-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

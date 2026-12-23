@@ -1,0 +1,52 @@
+{
+ "accession_no": "0001662991-26-000171",
+ "cik": "1662991",
+ "company": "Sezzle Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930.htm",
+  "chars_total": 128552,
+  "going_concern": [],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/sezl-20260930ex1004.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/sezl-20260930ex1005.htm",
+   "description": "EX-10.5"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

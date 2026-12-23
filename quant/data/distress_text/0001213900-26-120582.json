@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-120582",
+ "cik": "1191070",
+ "company": "Neuphoria Therapeutics Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/ea0311969-10q_neuphoria.htm",
+  "chars_total": 136521,
+  "going_concern": [
+   "he Company had working capital of $ 18.5 million, an accumulated deficit of $ 193.2 million, and cash and cash equivalents of $ 18.7 million. The Company has not generated any product revenues and has not achieved profitable operations. There is no assurance that profitable operations will ever be achieved, and, if achieved, could be sustained on a continuing basis. Any resumption of development, clinical or non-clinical testing, or commercialization of the Company’s product candidates would require significant additional financing. The Company is subject to a number of risks similar to other life science companies, including, but not limited to, risks related to the successful discovery, development, and commercialization of product candidates, raising additional capital, development of competing drugs and therapies, protection of proprietary technology, and market acceptance of the Company’s products. As a result of these and other factors and the related uncertainties, there can be no assurance of the Company’s future success. In accordance with ASC 205-40, Going Concern , the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed consolidated financial statements are issued. The Company incurred a net loss of $ 1.4 million and $ 9.9 million for the three months ended September 30, 2026 and 2025, respectively. The Company also had $ 1.1 million of cash used in operating activities during the three months ended September 30, 2026. 6 Based upon the Company’s current operating plans reflective of recent cost curtailments, the Company believes that its existing cash and cash equivalents will be sufficient to continue funding its operating activities beyond the third quarter of fiscal year 2028, which is more than twelve months from the date these condensed consolidated financial statements are issued. Consequently, management has determined there is no substantial doubt regarding the Company’s ability to continue as a going concern for the twelve-month period from the date these financial statements are issued. The accompanying condensed consolidated financial statements do not include adjustments that might result from the outcome of uncertainties and assumes the Company will continue as a",
+   "perating expenses is impacted by the timing of when we pay these expenses, as reflected in the change in our trade and other payables. We expect to continue to incur net losses for the foreseeable future. Since inception, we have had significant operating losses and have an accumulated deficit of $193.2 million at September 30, 2026. The Company incurred net losses of $1.4 million and $9.9 million for the three months ended September 30, 2026 and 2025, respectively. The Company also had $1.1 million of cash used in operating activities during the three months ended September 30, 2026. The results of operations for the three months ended September 30, 2026 are not necessarily indicative of the results of operations to be expected for the year ending June 30, 2027. Based upon the Company’s current operating plans, reflective of recent cost curtailments, the Company believes that its existing cash and cash equivalents will be sufficient to continue funding its operating activities beyond the third quarter of fiscal year 2028, which is more than twelve months from the date these condensed consolidated financial statements are issued. Consequently, management has determined there is no substantial doubt regarding the Company’s ability to continue as a going concern for the twelve-month period from the date these financial statements are issued. The accompanying condensed consolidated financial statements do not include adjustments that might result from the outcome of uncertainties and assumes the Company will continue as a going concern through the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. Licenses and Collaborations The Company became a multi-party participant in the Australian Government-supported Cancer Therapeutics Cooperative Research Centre (“CTx CRC” or “CRC”) in 2007. The CRC collaborative arrangement was established to support oncology research, development, and commercialization activities. Approximately seventeen participants contributed cash, personnel, intellectual property, and in-kind resources during the initial phases of CRC’s existence. The Company holds a blended 4.65% entitlement to certain distributions from CRC. On May 21, 2026, the Company received a revenue distribution payment of AUD $1.4M from its participation in the former CTx CRC related to CTx CRC’s licensing of the KAT",
+   "raising approximately $3.3 million in proceeds from the sale of equity during the comparative period ended in 2025, associated with the utilization of the at-the-market (“ATM”) facility. Funding Requirements Our current funding needs principally relate to transaction costs, public-company obligations, contractual commitments and maintaining our assets. If the Merger is not completed and we decide to resume development of BNC210 or another program, substantial additional financing would be required. We may seek equity or debt financing, collaborations, licenses or other arrangements, but financing may not be available on acceptable terms, if at all. Any future development would remain subject to clinical and regulatory risks, and commercialization may never occur. Based upon the Company’s current operating plans, reflective of recent cost curtailments, the Company believes that its existing cash and cash equivalents will be sufficient to continue funding its operating activities beyond the third quarter of fiscal year 2028, which is more than twelve months from the date these condensed consolidated financial statements are issued. Consequently, management has determined there is no substantial doubt regarding the Company’s ability to continue as a going concern for the twelve-month period from the date these financial statements are issued. The Company has based projections of operating capital requirements on the current operating plan, which management believes can be effectively implemented. The operating plan incorporates several assumptions that may prove to be incorrect, and the Company may use all available capital resources sooner than the Company expects. The accompanying condensed consolidated financial statements do not include adjustments that might result from the outcome of uncertainties and assumes the Company will continue as a going concern through the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. With respect to the proposed Scancell merger and Merger Agreement related thereto, our cash runway estimate does not assure satisfaction of the separate minimum Closing Net Cash condition thereunder. Closing Net Cash reflects specified adjustments and deductions and must be at least $10 million on December 31, 2026 or, if earlier, the closing date pursuant to the terms of the Merger Agreeme"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/ea031196901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/ea031196901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/ea031196901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/ea031196901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/neup-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/neup-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/neup-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/neup-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1191070/000121390026120582/neup-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

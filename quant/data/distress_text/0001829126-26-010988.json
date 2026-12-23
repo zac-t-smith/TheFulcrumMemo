@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-010988",
+ "cik": "2047455",
+ "company": "Quartzsea Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-10-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/quartzsea_10q.htm",
+  "chars_total": 106872,
+  "going_concern": [
+   "t 26, 2026, Quartzea received written confirmation from Nasdaq confirm that the deficiency under Nasdaq Listing Rule 5250(f) has been cured and that the delisting determination has been withdrawn. Going Concern Consideration As of August 31, 2026, the Company had $ 848 of cash and a working capital deficit of $ 1,804,077 . The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. On June 23, 2026, the Company’s shareholders approved amendments to the Company’s governing documents and Investment Management Trust Agreement to extend the deadline to consummate an initial business combination from June 19, 2026 to October 19, 2026, with the ability to extend such deadline on a month-to-month basis for up to four additional one-month periods. If the Company does not complete a business combination within the prescribed timeline, it will be required to cease operations and liquidate in accordance with its Amended and Restated Memorandum and Articles of Association. In accordance with ASC 205-40, Presentation of Financial Statements—Going Concern , management evaluated whether conditions and events raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. Management concluded that, due to the Company’s liquidity condition and requirement to complete a business combination within the prescribed period to avoid liquidation, substantial doubt exists about the Company’s ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. 9 Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“U.S. GAAP”) and pursuant to the rules and regulations of the SEC. Accordingly, they do not include all of the information and footnotes required by the U.S. GAAP. In the opinion of management, the unaudited condensed consolidated financial statements reflect all adjustments, which include only normal recurring adjustments necessary for the fair statement of the balances and results for the periods presented.",
+   "$564,800. For the nine months ended August 31, 2025, we had net income of $260,445, which consisted of interest income of $1,586,496, offset by general and administrative expenses of $1,326,051. Liquidity and Capital Resources As of August 31, 2026, the Company had $848 of cash and a working capital deficit of $1,804,077. The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. On June 23, 2026, the Company’s shareholders approved amendments to the Company’s governing documents and Investment Management Trust Agreement to extend the deadline to consummate an initial business combination from June 19, 2026 to October 19, 2026, with the ability to extend such deadline on a month-to-month basis for up to four additional one-month periods. If the Company does not complete a business combination within the prescribed timeline, it will be required to cease operations and liquidate in accordance with its Amended and Restated Memorandum and Articles of Association. In accordance with ASC 205-40, Presentation of Financial Statements—Going Concern , management evaluated whether conditions and events raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. Management concluded that, due to the Company’s liquidity condition and requirement to complete a business combination within the prescribed period to avoid liquidation, substantial doubt exists about the Company’s ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of August 31, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 22 Contractual Obligatio"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/quartzsea_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/quartzsea_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/quartzsea_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/quartzsea_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/cik0002047455-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/cik0002047455-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/cik0002047455-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/cik0002047455-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626010988/cik0002047455-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

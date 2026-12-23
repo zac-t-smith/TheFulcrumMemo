@@ -1,0 +1,80 @@
+{
+ "accession_no": "0001591956-26-000030",
+ "cik": "1591956",
+ "company": "DarkHorse Technologies Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/drk-20260930.htm",
+  "chars_total": 147965,
+  "going_concern": [
+   "transaction (the “Arrangement Agreement”). On June 1, 2026, the business combination was effected by way of a plan of arrangement under the Business Corporations Act (British Columbia), pursuant to which S3D Acquisition Corp., the Company’s wholly-owned subsidiary, acquired all of the issued and outstanding shares of Cathedra in a share-for-share transaction, and Cathedra became a wholly-owned subsidiary of the Company (the “Combination”). Share Consolidation On February 9, 2026, the Company filed an Articles of Amendment to effect a share consolidation (also known as a reverse stock split) of its issued and outstanding common shares in the ratio of 1-for-10. The share consolidation was effective on February 9, 2026. The Company’s common shares began trading on an adjusted basis on Nasdaq at the opening of trading on February 10, 2026. All share and per share amounts have been restated for all periods presented to reflect the share consolidation. Going Concern Management has projected that based on our recurring losses and negative cash flows from operating activities at September 30, 2026, cash on hand may not be sufficient to allow the Company to continue operations and there is substantial doubt about our ability to continue as a going concern within 12 months from the date of issuance of our financial statements if we are unable to raise additional funding for operations. We expect our working capital needs to increase in the future as we continue to expand and enhance our operations. Our ability to raise additional funds for working capital through equity or debt financings or other sources may depend on the financial success of our business and successful implementation of our key strategic initiatives, financial, economic and market conditions and other factors, some of which are beyond our control. We require additional capital and if we are unsuccessful in raising that capital at a reasonable cost and at the required times, or at all, we may not be able to continue our business operations or we may be unable to advance our growth initiatives, either of which could adversely impact our business, financial condition and results of operations. To mitigate these risks, we expect that recently contracted hosting agreements should further support these efforts. 8 Significant changes from our current forecasts, including but not limited to: (i) shortfalls",
+   "anges related thereto. The Amended ATM Agreement otherwise retains all material terms of the original ATM Agreement. The Amended ATM Agreement provides for the sale of common shares having an aggregate offering price of up to $10.3 million (the “Placement Shares”) in transactions that are deemed to be “at the market offerings” as defined in Rule 415 under the Securities Act of 1933, as amended. The Amended ATM Agreement can be terminated by either party by giving two days written notice. We expect that any proceeds received from the facility will be used primarily for working capital and general corporate purposes and in furtherance of our corporate strategy. Neither we nor the Sales Agents are obligated to sell any Placement Shares pursuant to the Amended ATM Agreement. For the three and nine months ended September 30, 2026, under the ATM Agreement the Company issued and sold 911,274 and 2,059,998 common shares, respectively, for $1.7 million and $4.2 million of net proceeds, respectively. Management has projected that based on our recurring losses and negative cash flows from operating activities, cash on hand may not be sufficient to allow us to continue operations and there is substantial doubt about our ability to continue as a going concern within 12 months from the date of issuance of our financial statements if we are unable to raise additional funding for operations. We expect our working capital needs to increase in the future as we continue to expand and enhance our operations. Our ability to raise additional funds for working capital through equity or debt financings or other sources may depend on the financial success of our business and successful implementation of our key strategic initiatives, financial, economic and market conditions and other factors, some of which are beyond our control. We require additional capital and if we are unsuccessful in raising that capital at a reasonable cost and at the required times, or at all, we may not be able to continue our business operations or we may be unable to advance our growth initiatives, either of which could adversely impact our business, financial condition and results of operations. To mitigate these risks, we expect that recently contracted hosting agreements should further support these efforts. Significant changes from our current forecasts, including but not limited to: (i) shortfalls fr"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit41certificateeviden.htm",
+   "description": "EX-4.1"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit105subleaseterminat.htm",
+   "description": "EX-10.5"
+  },
+  {
+   "type": "EX-10.6",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit106bindingtermsheet.htm",
+   "description": "EX-10.6"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit3119302026.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit3129302026.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit3219302026.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/exhibit3229302026.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/drk-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/drk-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/drk-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/drk-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591956/000159195626000030/drk-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

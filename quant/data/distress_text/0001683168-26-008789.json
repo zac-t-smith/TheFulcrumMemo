@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001683168-26-008789",
+ "cik": "803097",
+ "company": "Sparxx Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/sparxx_i10q-093026.htm",
+  "chars_total": 90693,
+  "going_concern": [
+   "that there are no events to disclose. 13 ITEM 2. MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS Overview The following discussion should be read in conjunction with our financial statements, including the notes thereto, appearing elsewhere in this annual report. The following discussion contains forward-looking statements that reflect our plans, estimates and beliefs. Our actual results could differ materially from those discussed in the forward-looking statements. Our audited financial statements are stated in United States Dollars and are prepared in accordance with United States Generally Accepted Accounting Principles. Results of Operations For the period ended September 30, 2026, the Company reported: · Net loss of ($84,061) Operating expenses consisted primarily of administrative expenses, consulting services, and interest expense. Liquidity and Capital Resources As of September 30, 2026: · Cash: $4,814 · Working capital deficit: ($544,066) The Company has funded operations primarily through convertible notes and equity issuances. Going Concern The Company has incurred recurring losses and has limited cash resources. These factors raise substantial doubt about its ability to continue as a going concern. Segment Reporting The company operates as a single operating and reportable segment. Operating segments are defined as components of an enterprise for which separate financial information is available and regularly reviewed by the chief operating decision maker (“CODM”) in allocating resources and assessing performance. The Company’s chief operating decision maker, its Chief Executive Officer, evaluates the Company’s performance and allocates resources on a consolidated basis. Accordingly, the Company has determined that it operates in a single operating and reportable segment, and therefore, all required financial segment information is presented in the financial statements. 14 ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK The Company has limited exposure to market risk due to its minimal operations. However, it may be subject to interest rate risk related to outstanding debt. ITEM 4. CONTROLS AND PROCEDURES Management evaluated the effectiveness of the Company’s disclosure controls and procedures as of September 30, 2026 and concluded that they were effective. Due to the Company’s size, inter"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/sparxx_ex3101.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/sparxx_ex3102.htm",
+   "description": "CERTIFICATION OF PRINCIPAL FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/sparxx_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/spxr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/spxr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/spxr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/spxr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/803097/000168316826008789/spxr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

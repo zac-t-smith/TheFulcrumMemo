@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008560",
+ "cik": "1496690",
+ "company": "BlueOne Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/blueone_i10q-093026.htm",
+  "chars_total": 110327,
+  "going_concern": [
+   "rominent payment hub and prepaid debit card provider, significantly expanding its reach and capabilities globally in the fintech sector. The acquisition includes ownership of the MEI Payment Hub, an advanced payment orchestration and modernization platform that efficiently manages payments across multiple networks. This strategic move will enhance the Company’s ability to deliver a unified payment hub platform for small and medium-sized financial institutions worldwide. Going Concern These condensed consolidated financial statements have been prepared on a going concern basis which contemplates the realization of assets and settlement of liabilities and commitments in the normal course of business. The Company has not yet generated any significant revenues and has suffered operating losses since July 6, 2007 (Inception Date) to date. The Company recorded for the six months ended September 30, 2026, a net loss attributable to common stockholders of $ 392,708 , net cash flows used in operating activities of $ 168,185 and has an accumulated deficit and working capital deficit of $ 8,260,908 and $ 2,391,504 , respectively, as of September 30, 2026. These factors, among others, raise a substantial doubt regarding the Company’s ability to continue as a going concern operation for a period of 12 months from the issuance date of these condensed consolidated financial statements. The continuation of the Company as a going concern is dependent upon the continued financial support from its shareholders, the ability of the Company to obtain necessary financing to continue operations, and the attainment of profitability. If the Company is unable to obtain adequate capital, it could be forced to cease operations. The accompanying condensed consolidated financial statements do not include any adjustments to reflect the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. 8 Basis of Presentation The interim unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and include the accounts of the Company and its subsidiary. The preparation of interim condensed financial statements requires management to make assumptions and estimates tha",
+   "perations which could have a material adverse effect on our business, financial condition and results of operations. Inflation The amounts presented in our consolidated financial statements do not provide for the effect of inflation on our operations or financial position. The net operating losses shown would be greater than reported if the effects of inflation were reflected either by charging operations with amounts that represent replacement costs or by using other inflation adjustments. Going Concern These condensed consolidated financial statements have been prepared on a going concern basis which contemplates the realization of assets and settlement of liabilities and commitments in the normal course of business. The Company has not yet generated any significant revenues and has suffered operating losses since July 6, 2007 (Inception Date) to date. The Company recorded for the six months ended September 30, 2026, a net loss attributable to common stockholders of $392,708, net cash flows used in operating activities of $168,185 and has an accumulated deficit and working capital deficit of $8,260,908 and $2,391,504 as of September 30, 2026. These factors, among others, raise a substantial doubt regarding the Company’s ability to continue as a going concern operation for a period of 12 months from the issuance date of these condensed consolidated financial statements. The continuation of the Company as a going concern is dependent upon the continued financial support from its shareholders, the ability of the Company to obtain necessary financing to continue operations, and the attainment of profitability. If the Company is unable to obtain adequate capital, it could be forced to cease operations. The accompanying condensed consolidated financial statements do not include any adjustments to reflect the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. 34 Development Stage and Capital Resources We have devoted substantially all of our efforts to business planning since our inception on July 6, 2007. Accordingly, we are considered to be in the development stage. We have not generated any significant revenues from our operations on a commercial scale, and we will not commence generating revenues on a commercial scale until sometime"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/blueone_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/blueone_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/blueone_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/bcrd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/bcrd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/bcrd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/bcrd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1496690/000168316826008560/bcrd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

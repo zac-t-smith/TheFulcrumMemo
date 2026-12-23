@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001185185-26-005331",
+ "cik": "2126043",
+ "company": "Cartesian Growth Corp IV",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgciv10q093026.htm",
+  "chars_total": 102165,
+  "going_concern": [
+   "ne 26, 2026 had been satisfied through the loan under an unsecured promissory note from the Sponsor of up to $ 750,000 . As of September 30, 2026, the Company had $ 56,598 in cash and a working capital deficit of $ 95,981 . In order to fund working capital deficiencies or finance transaction costs in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors may, but is not obligated to, loan the Company funds as may be required (the “Working Capital Loans”). If the Company completes a Business Combination, the Company would repay such loaned amounts at that time. Up to $ 1,500,000 of such Working Capital Loans may be converted into warrants upon consummation of the Business Combination at a price of $ 2.00 per warrant. The warrants would be identical to the Private Placement Warrants. As of September 30, 2026, the Company had no borrowings under the Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements—Going Concern,” management has determined that the Company's liquidity condition raises substantial doubt about its ability to continue as a going concern for a period of at least one year from the date these unaudited condensed financial statements are issued. The Company expects to incur significant costs in pursuing its initial Business Combination, and the funds available outside the Trust Account are not sufficient to fund operations for the next twelve months. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be unable to continue as a going concern. Segment Reporting The Company complies with ASU 2023-07, Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures (“ASU 2023-07”), which improves reportable segment disclosure requirements, primarily through enhanced disclosures about significant segment expenses among other disclosure requirements. The Company adopted ASU 2023-07 on February 20, 2026 (see Note 9). Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requiremen"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcivex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcivex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcivex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcivex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcf-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcf-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcf-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcf-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526005331/cgcf-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

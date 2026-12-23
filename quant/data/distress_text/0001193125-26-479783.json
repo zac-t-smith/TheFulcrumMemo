@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001193125-26-479783",
+ "cik": "1585608",
+ "company": "Jaguar Health, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526479783/d190435d8k.htm",
+  "chars_total": 5788,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 20, 2026, Jaguar Health, Inc. (the “Company”) received a written notification (the “Notice”) from the staff of the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that the Staff has determined to delist the Company’s common stock, par value $0.0001 per share (the “Common Stock”), pursuant to its authority under Nasdaq Listing Rule 5101 based on public interest concerns raised by (i) the Company effecting a reverse stock split on September 17, 2026 to avoid noncompliance with Nasdaq Listing Rule 5550(a)(2) only to shortly thereafter declare a special share dividend of Series R convertible preferred stock, which in the Staff’s view had the effect of a forward stock split and resulted in the Company’s bid price again falling below the $1 minimum, and (ii) the substantial dilution imposed on the Company’s shareholders since January 2023. The Notice stated that unless the Company requests a hearing before the Nasdaq Hearings Panel (the “Panel”) by November 27, 2026, the Company’s common stock would be scheduled for delisting from Nasdaq. Accordingly, the Company has requested a hearing pursuant to the procedures set forth in the Nasdaq rules, which will stay the suspension of the Company’s common stock pending the Panel’s decision. The Company can provide no assurance that, following the hearing, the Panel will grant the Company’s request for continued listing or that the Company can maintain compliance with the other Nasdaq Listing Rules. The Company also plans to apply for trading on the OTCQB market maintained by OTC Markets Group Inc. to address the risk of delisting from Nasdaq in the event of an unfavorable Panel decision. This Current Report on Form 8-K contains “forward-looking” statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934, including statements related to the Company’s ability to regain and remain in compliance with Nasdaq’s continued listing standards and the Company’s plan to apply for trading on the OTCQB. The words “may,” “will,” “could,” “would,” “should,” “expect,” “intend,” “plan,” “anticipate,” “believe,” “estimate,” “predict,” “project,” “potential,” “continue,” “ongoing” and similar expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these identifying words. While the Company believes its plans, intentions and expectations reflected in those forward-looking statements are reasonable, these plans, intentions or expectations may not be achieved. The Company’s actual results, performance or achievements could differ materially from those contemplated, expressed or implied by the forward-looking statements. For information about the factors that could cause such differences, please refer to the Company’s Annual Report on Form 10-K for the year ended December 31, 2025, including the information discussed under the captions “Item 1 Business,” “Item 1A. Risk Factors” and “Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations,” as well as the Company’s various other filings with the SEC. Given these uncertainties, you should not place undue reliance on these forward-looking statements. The Company assumes no obligation to update any forward-looking statement.",
+    "chars_total": 3497,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526479783/jagx-20261120.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526479783/jagx-20261120_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526479783/jagx-20261120_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

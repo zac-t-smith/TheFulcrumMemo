@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-007044",
+ "cik": "2040475",
+ "company": "Drugs Made In America Acquisition II Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii_10q.htm",
+  "chars_total": 110194,
+  "going_concern": [
+   "independent registered public accounting firm), prospective target businesses and other entities with which the Company does business, execute agreements with the Company waiving any right, title, interest or claim of any kind in or to monies held in the Trust Account. Going Concern Consideration As of September 30, 2026 and December 31, 2025, the Company had $ 118,232 and $ 223 cash, respectively and a working capital deficit of $ 503,761 and $ 274,827 , respectively. The Company expects to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of an initial business combination. The Company’s business plan is dependent on the completion of a business combination within a prescribed period of time and if not completed will cease all operations except for the purpose of liquidating. In connection with our assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited financial statements include all adjustments, consisting of a normal recurring nature, which are necessary for a fair pres",
+   "ted into shares of the combined entity at a conversion price equal to a 35% discount to the market price of such shares at the time of conversion. As of September 30, 2026, the total amounts outstanding under the Bridge Note and Second Note (together, the “Alpha Promissory Notes”) is $450,000 with a potential $1,250,000 available if the contemplated LOI is executed. 20 Table of Contents Going Concern The Company expects to incur significant professional costs to remain as a publicly traded company and significant transaction costs in pursuit of the consummation of an initial business combination. The Company’s business plan is dependent on the completion of an initial business combination within the Combination Period. If an initial business combination is not completed within the Combination period, the Company will cease all operations except for the purpose of liquidating. In connection with our assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than to pay the sponsor $10,000 per month for office space, and administrative and support services pursuant to an administrative services agreement"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2040475/000147793226007044/dmii-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

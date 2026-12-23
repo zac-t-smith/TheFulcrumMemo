@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-053823",
+ "cik": "1580490",
+ "company": "I-ON Digital Corp.",
+ "form": "10-Q/A",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/form10-qa.htm",
+  "chars_total": 79551,
+  "going_concern": [
+   "Corp. (collectively, the “Company”). All significant intercompany transactions and balances have been eliminated in consolidation. Subsidiaries are entities over which the Company has control, typically through a majority voting interest. The Company consolidates entities in which it holds a controlling financial interest, as defined by Accounting Standards Codification (“ASC”) 810, Consolidation. 8 Going Concern The accompanying consolidated financial statements have been prepared in conformity with U.S. GAAP, which contemplates continuation of the Company as a going concern. For the quarter ended March 31, 2026, as restated, the Company reported net income of $ 7,274,178 , primarily attributable to non-recurring gains, including the gain on the exchange of intangible assets and digital assets received as an investment return. However, the Company continued to experience recurring losses from operations and negative operating cash flows. The net income recognized during the current period is non-recurring in nature and does not reflect an improvement in the Company’s underlying operating performance. Accordingly, these factors, when considered in the aggregate, continue to raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The accompanying financial statements do not include any adjustments that might result from the outcome of this uncertainty. As of March 31, 2026, the Company continues to invest in the development of the ION Digital Hybrid Blockchain Platform and believes such investments will support future revenue growth through fee-based digitization activities involving both closely held and third-party gold claims. During 2025, the Company entered into multiple revenue-generating commercial agreements, which contributed to increased revenues; however, such revenues have not yet been sufficient to achieve sustained profitability from operations. The Company’s business strategy has evolved since new management assumed control in January 2023, including a focus on technology development and strategic acquisitions. Management intends to pursue additional capital raising activities, including potential private placements, to support ongoing operations and growth initiatives. There can be no assurance that the Company will be successful in obtaining a"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ioni-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ioni-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ioni-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ioni-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053823/ioni-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

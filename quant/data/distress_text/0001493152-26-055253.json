@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-055253",
+ "cik": "1979005",
+ "company": "Aimei Health Technology Co., Ltd.",
+ "form": "8-K",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/form8-k.htm",
+  "chars_total": 5379,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Nasdaq Delisting Determination On December 1, 2026, Aimei Health Technology Co., Ltd, a Cayman Islands company (the “Company”), received a delisting determination notice (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that the Company was not in compliance with Nasdaq Listing Rule IM-5101-2, which requires a special purpose acquisition company to complete one or more business combinations within 36 months of the effectiveness of its initial public offering (“IPO”) registration statement. The Company’s IPO registration statement became effective on November 30, 2023. Since the Company failed to complete its initial business combination by November 30, 2026, the Company did not comply with IM-5101-2, which triggered the issuance of a delisting determination from Nasdaq to delist the Company’s securities. The Notice also states that the Company did not comply with Nasdaq Listing Rule 5450(b)(2)(B), which requires companies listed on The Nasdaq Global Market to maintain at least 1,100,000 publicly held shares. As of the date of this Current Report on Form 8-K, the Company has 267,703 publicly held shares outstanding. Nasdaq staff identified this deficiency as an additional basis for delisting the Company’s securities. According to the Notice, trading of the Company’s ordinary shares, rights, and units will be suspended at the opening of business on December 8, 2026, and a Form 25-NSE will be filed with the U.S. Securities and Exchange Commission (the “SEC”), which will remove the Company’s securities from listing and registration on Nasdaq. The Company does not intend to appeal this ruling. The Company plans to transfer its securities, including ordinary shares, rights and units, to OTC Pink for quotation under the ticker symbols to be assigned by the Financial Industry Regulatory Authority (“FINRA”) following the suspension of trading on Nasdaq on December 8, 2026. Cautionary Statement Regarding Forward-Looking Statements Certain statements in this Current Report on Form 8-K are “forward-looking statements” within the meaning of the “safe harbor” provisions of the United States Private Securities Litigation Reform Act of 1995. When used in this Current Report on Form 8-K, words such as “may”, “should”, “expect”, “intend”, “will”, “estimate”, “anticipate”, “believe”, “predict”, “potential” or “continue”, or variations of these words or similar expressions (or the negative versions of such words or expressions) are intended to identify forward-looking statements. All statements other than statements of historical fact contained in this Current Report on Form 8-K are forward-looking statements. The Company does not undertake any obligation to update forward-looking statements as a result of new information, future events or developments or otherwise.",
+    "chars_total": 2968,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/afjk-20261201.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/afjk-20261201_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/afjk-20261201_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226055253/afjk-20261201_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

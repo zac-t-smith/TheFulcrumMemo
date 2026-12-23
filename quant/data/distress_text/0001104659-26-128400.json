@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-128400",
+ "cik": "2100125",
+ "company": "Cambridge Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-20260930x10q.htm",
+  "chars_total": 123140,
+  "going_concern": [
+   "siness Combination, the Company intends to repay any Working Capital Loans received. In the event that a Business Combination does not close, the Company may use a portion of the working capital held outside the Trust Account to repay the Working Capital Loans, but no proceeds from the Trust Account will be used to repay the Working Capital Loans. Up to $ 1,500,000 of such Working Capital Loans may be convertible into Private Placement-equivalent units of the post-Business Combination entity at a price of $ 10.00 per unit at the option of the lender. As of September 30, 2026, no such Working Capital Loans were outstanding. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements – Going Concern,” the Company’s management has determined that the Company currently lacks the liquidity it needs to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the accompanying unaudited condensed financial statements are issued as it expects to continue to incur significant costs in pursuit of its acquisition plans. This condition raises substantial doubt about the Company’s ability to continue as a going concern. The Sponsor or certain of the Company’s officers and directors may, but are not obligated to, loan the Company funds as may be required. Management plans to consummate an initial Business Combination prior to the end of the Combination Period. No adjustments have 7 Table of Contents ​ been made to the carrying amounts of assets or liabilities as a result of this uncertainty. There can be no assurance that the Company’s plans to raise capital or to consummate an initial Business Combination will be successful. Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the auditor attestation requirements of Section 404 of the Sarbanes-Oxley Act of 2002, as amended, reduced disclosure obligations regarding executive compensation in",
+   "Business Combination, we intend to repay such Working Capital Loans. In the event that a Business Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such Working Capital Loans, but no proceeds from our Trust Account will be used for such repayment. Up to $1,500,000 of such Working Capital Loans may be converted into units of the post-Business Combination entity at a price of $10.00 per unit. Such units (and underlying securities) would be identical to the Private Placement Units (and underlying securities). As of September 30, 2026, we did not have any borrowings under any Working Capital Loans. In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements — Going Concern,” our management has determined that we currently lack the liquidity needed to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the accompanying unaudited condensed financial statements are issued as we expect to continue to incur significant costs in pursuit of our acquisition plans. This condition raises substantial doubt about our ability to continue as a going concern. Our Sponsor or certain of our officers and directors may, but are not obligated to, loan us funds as may be required. Our management plans to consummate an initial Business Combination prior to the end of the Combination Period. No adjustments have been made to the carrying amounts of assets or liabilities as a result of this uncertainty. There can be no assurance that our plans to raise capital or to consummate an initial Business Combination will be successful. 21 Table of Contents ​ Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: Administrative Services Agreement Commencing on February 5, 2026, and until the completion of our Business Combination or liquidation, we reimburse the Sponsor $10,000 per month for office space, utilities, and secretarial and administrative support pursuant to the Administrative Services Agreement. For the three and nine months ended September 30, 2026, we incurred and paid $30,000 and $80,000, respectively, in fees for these services. Advisory Service Agreement s On Febru"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100125/000110465926128400/caq-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

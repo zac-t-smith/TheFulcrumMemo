@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-051550",
+ "cik": "1857044",
+ "company": "Indaptus Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/form10-q.htm",
+  "chars_total": 90741,
+  "going_concern": [
+   "pital (or financing) to fund operations (see below), competition from substitute products and services from larger companies, protection of proprietary technology, patent litigation, and dependence on key individuals. In addition, the Company is subject to risks related to its ability to realize the anticipated benefits of the Investment Transaction in the event it is not able to identify and/or pursue a Post-Investment Transaction. Going concern and management’s plans The Company has incurred net losses and negative cash flows from operations since inception and had an accumulated deficit of $ 86.7 million as of September 30, 2026. The Company has not generated any revenue to date. It expects to continue to incur losses as it advances its research and development activities. These include early-stage research and preclinical evaluation of a potential neurotechnology and neural-network-based device for certain sleep-related conditions, with a view toward a potential future submission to the U.S. Food and Drug Administration. The Company will require significant additional financing prior to any commercialization. In prior periods, the Company disclosed that these conditions raised substantial doubt about its ability to continue as a going concern. During 2026, the Company completed two private placements of its common stock. In June 2026, the Company sold 20,000,000 shares at $ 0.60 per share for gross proceeds of approximately $ 12.0 million. In September 2026, the Company entered into a stock purchase agreement to sell 20,338,974 shares for gross proceeds of approximately $ 24.0 million. Of that amount, $ 20.5 million was received prior to September 30, 2026 and the remaining $ 3.5 million was received in October 2026. The transaction closed on October 16, 2026. F- 5 As of September 30, 2026, the Company had cash of $ 26.6 million and short-term investments of $ 4.0 million. Based on its current operating plan, management believes that existing cash and short-term investments, together with the $ 3.5 million received in October 2026, will be sufficient to fund the Company’s operations for at least one year from the date these condensed consolidated financial statements are issued. This evaluation does not assume proceeds from any future financing. As a result, the conditions that previously raised substantial doubt about the Company’s ability to continue a"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/indp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/indp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/indp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/indp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1857044/000149315226051550/indp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

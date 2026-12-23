@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001554855-26-002191",
+ "cik": "1823652",
+ "company": "Eve Holding, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-26",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1823652/000155485526002191/evex-20261021.htm",
+  "chars_total": 3732,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 21, 2026, the New York Stock Exchange (the “NYSE”) notified Eve Holding, Inc. (the “Company”), and, on October 22, 2026, publicly announced, that the NYSE has determined to (a) commence proceedings to delist the Company’s public warrants which are traded under the ticker symbol “EVEXW” (the “Warrants”), and (b) immediately suspend trading in the Warrants due to “abnormally low selling price” levels pursuant to Section 802.01D of the NYSE Listed Company Manual. Each Warrant is presently exercisable for one share of the Company’s common stock at an exercise price per share of $11.50. To effect the delisting, the NYSE will apply to the Securities and Exchange Commission (the “SEC”) to delist the Warrants upon completion of all applicable procedures. Trading in the Company’s common stock will be unaffected by the delisting of the Warrants and will continue on the NYSE under the symbol “EVEX,” subject to the Company’s continued compliance with the NYSE’s other continued listing requirements.",
+    "chars_total": 1124,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823652/000155485526002191/evex-20261021.xsd",
+   "description": "SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823652/000155485526002191/evex-20261021_cal.xml",
+   "description": "CALCULATION"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823652/000155485526002191/evex-20261021_def.xml",
+   "description": "DEFINITION"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823652/000155485526002191/evex-20261021_lab.xml",
+   "description": "LABEL"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823652/000155485526002191/evex-20261021_pre.xml",
+   "description": "PRESENTATION"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

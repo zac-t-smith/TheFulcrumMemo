@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-130985",
+ "cik": "1023994",
+ "company": "OLENOX INDUSTRIES INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/ea0316049-8k_olenox.htm",
+  "chars_total": 4652,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review On December 14, 2026, executive management of the Company, in conjunction with the Audit Committee of the Corporation’s Board of Directors, concluded that its unaudited condensed consolidated financial statements as of September 30, 2026 and for the three and nine months then ended, included in its Form 10-Q filed on November 20, 2026, should no longer be relied upon. The Company identified an error in the classification of approximately $1.475 million in hosting deposit and import-duty refunds as Crypto Mining revenue. The Company expects to reclassify the $810,066 import-duty refund to Other Income and recognize the $664,521 hosting deposit as an acquired asset in the purchase price allocation, with a corresponding reduction in goodwill. The Company expects to account for the subsequent settlement as a recovery of the deposit. The correction is expected to reduce revenue and goodwill and increase net loss. The Company has discussed this matter with Urish Popeck & Company, LLC (“Urish”), its independent registered public accounting firm, and the Company intends to file an amended Form 10-Q/A after Urish completes its review of the restated financial statements. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are subject to risks and uncertainties that could cause actual results to differ materially, including, without limitation, the risks that: (i) the Company does not have sufficient cash to fund its operations and continue as a going concern; and (ii) the other risks described in the Company’s filings with the SEC, including its most recent Annual Report on Form 10-K and Quarterly Reports on Form 10-Q. Forward-looking statements speak only as of the date of this Current Report on Form 8-K, and the Company undertakes no obligation to update or revise any forward-looking statement, whether as a result of new information, future events or otherwise, except as required by law.",
+    "chars_total": 2178,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/olox-20261214.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/olox-20261214_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/olox-20261214_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

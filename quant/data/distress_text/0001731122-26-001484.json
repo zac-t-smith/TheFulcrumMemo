@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001731122-26-001484",
+ "cik": "1553788",
+ "company": "Endovia Health Sciences, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/e8078_10-q.htm",
+  "chars_total": 158184,
+  "going_concern": [
+   "net loss $ 1,356 and $ 1,277 for the three months ending September 30, 2026 and 2025 respectively. The Company incurred foreign currency translation net loss of $ 22,467 and $ 41,179 for the nine months ending September 30, 2026 and 2025 respectively. Liquidity, Capital Resources and Going Concern Considerations The Company’s consolidated financial statements have been prepared on the basis of US GAAP for a going concern, on the premise that the Company is able to meet its obligations as they come due in the normal course of business. The Company historically has incurred significant losses and negative cash flows from operation since inception and had net-loss of approximately $3.8 million for nine-month period ended September 30, 2026 and accumulated deficit of approximately $186.7 million through September 30, 2026. During the nine-month period ended September 30, 2026, the Company’s net cash used in operating activities totaled approximately $ 4.1 million. Additionally, the Company’s current liabilities exceed its current assets, and it has a working capital deficit. To date the Company has generated cash flows from issuances of equity and indebtedness. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. 15 Endovia Health Sciences, Inc. Notes to the Condensed Consolidated Financial Statements Note 2 – Summary of Significant Accounting Policies, continued The Company received approximately $ 5.7 million from the issuance of common stocks for the nine months ending September 30, 2026. Management’s plans in regard to these matters include actions to sustain the Company’s operations, such as seeking additional funding to meet its obligations and implement its business plan. The Company has issued preferred stock as part of its strategy to regain compliance with the NYSE American listing standards and reduce debt. These preferred shares, specifically Series B 12% convertible preferred stock, were issued in exchange for promissory notes. The preferred stock offers a 12% cumulative dividend and potential conversion to common stock, subject to shareholder approval and an increase in authorized common stock. In June 2025, the company exchanged approximately $12.67 million outstanding promissory notes and accrued interest for 126,710 shares of Series B Preferred Stock. By converting debt into equity, the Company en",
+   "ntain an audit opinion from its independent registered public accounting firm that includes an explanatory paragraph regarding the Company’s ability to continue as a going concern. We have sustained recurring losses, and we have had working capital and stockholders’ equity deficits. These prior losses and expected future losses have had, and will continue to have, an adverse effect on our financial condition. In addition, continued operations and our ability to continue as a going concern may be dependent on our ability to obtain additional financing in the near future and thereafter, and there are no assurances that such financing will be available to us at all or will be available in sufficient amounts or on reasonable terms. Our financial statements do not include any adjustments that may result from the outcome of this uncertainty. If we are unable to generate additional funds in the future through sales of our products, financing or from other sources or transactions, we will exhaust our resources and will be unable to continue operations. As the date of the filing of this report the Company had total cash and cash equivalents of approximately $496,000. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for the next 12 months. If our common stock is delisted by the NYSE American, it will hinder our ability to raise capital. 34 Net cash used in operating activities remained relatively consistent at approximately $3.8 million for the nine months ended September 30, 2026 compared to $3.8 million in the prior-year period, as lower net losses, reduced stock-based compensation expense, and lower debt discount amortization were largely offset by a $1.2 million non-cash loss from the change in fair value of derivative liabilities, a $250,000 investment impairment charge, and unfavorable changes in working capital, including accrued interest payable and accounts payable. Net cash used for investing activities for the period ending September 30, 2026 we sold a company-owned vehicle and invested $0.2 million in Avicanna and for the period of September 30, 2025 had no capital asset transactions. Net cash provided by financing activities during the nine months ended September 30, 2026 was $4.8 million compared to $4.1 million provided from financing activities for the nine months ended September 30, 2025. During the n"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/e8078_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/e8078_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/e8078_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/e8078_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/sbev-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/sbev-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/sbev-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/sbev-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001484/sbev-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

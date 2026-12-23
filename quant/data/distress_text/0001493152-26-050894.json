@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050894",
+ "cik": "1763660",
+ "company": "AleeanPeace Group Holdings Ltd",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/form10-q.htm",
+  "chars_total": 63904,
+  "going_concern": [
+   "ome in the period that includes the enactment date. ASC 740 prescribes a comprehensive model for how companies should recognize, measure, present, and disclose in their financial statements uncertain tax positions taken or expected to be taken on a tax return. Under ASC 740, tax positions must initially be recognized in the financial statements when it is more likely than not the position will be sustained upon examination by the tax authorities. Such tax positions must initially and subsequently be measured as the largest amount of tax benefit that has a greater than 50% likelihood of being realized upon ultimate settlement with the tax authority assuming full knowledge of the position and relevant facts. Going concern The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying financial statements, for the period ended September 30, 2026 the Company incurred a net loss of $ 29,355 , had an accumulated deficit of $ 1,122,531 and experienced negative operating cash flow of $ 21 . These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year of the date that the financial statements are issued. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Company is currently in an early stage of development and has not yet generated sufficient revenues to support its operations. The Company’s ability to continue as a going concern is dependent upon its ability to generate profitable operations and/or obtain additional financing to meet its obligations and sustain its operations. Management has evaluated the significance of these conditions in relation to the Company’s ability to meet its obligations as they become due within one year after the date that the financial statements are issued. To address these conditions, Management is actively pursuing several strategic initiatives to improve our liquidity and capital position, especially after transition period of management. These plans include but not limited to seeking additional private placements of equity, implementing cost-reduction measures in our operations, and leveraging our recent expansio",
+   "erations. Management has evaluated the significance of these conditions in relation to the Company’s ability to meet its obligations as they become due within one year after the date that the financial statements are issued. To address these conditions, Management is actively pursuing several strategic initiatives to improve our liquidity and capital position, especially after transition period of management. These plans include but not limited to seeking additional private placements of equity, implementing cost-reduction measures in our operations, and leveraging our recent expansion into corporate advisory services and family office management in Hong Kong and Southeast Asia to generate immediate fee-based revenue. While there is no guarantee that these efforts will be successful, Management believes these actions will provide the necessary capital to sustain operations through the 2026 fiscal year. While management believes that these plans, if successfully implemented, will provide the Company with sufficient liquidity to meet its obligations, there can be no assurance that such financing or business opportunities will be available on acceptable terms, or at all. Accordingly, substantial doubt about the Company’s ability to continue as a going concern remains. The financial statements do not include any adjustments relating to the recoverability and classification of recorded assets or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. F- 8 ALEEANPEACE GROUP HOLDINGS LIMITED NOTES TO CONDENSED FINANCIAL STATEMENTS FOR THE NINE MONTHS ENDED SEPTEMBER 30, 2026 (Currency expressed in United States Dollars (“US$”), except for number of shares) (UNAUDITED) Net income/(loss) per share The Company calculates net income/(loss) per share in accordance with ASC Topic 260, “Earnings per Share.” Basic income/(loss) per share is computed by dividing the net income/(loss) by the weighted-average number of common shares outstanding during the period. Diluted income per share is computed similar to basic income/(loss) per share except that the denominator is increased to include the number of additional common shares that would have been outstanding if the potential common stock equivalents had been issued and if the additional common shares were dilutive. Foreign currencies translation The"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/apgh-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/apgh-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/apgh-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/apgh-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763660/000149315226050894/apgh-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

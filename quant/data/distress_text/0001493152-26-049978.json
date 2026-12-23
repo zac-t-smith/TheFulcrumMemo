@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-049978",
+ "cik": "1001601",
+ "company": "MGT CAPITAL INVESTMENTS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/form10-q.htm",
+  "chars_total": 97327,
+  "going_concern": [
+   "Company has a history of recurring losses from operations and continues to generate losses from operations. For the nine months ended September 30, 2026, the Company had a net loss of $3,126 and cash used in operating activities of $683. As of September 30, 2026, the Company had an accumulated deficit of $429,863, cash and cash equivalents of $105, and our working capital deficit was $607. Following the cessation of digital-asset mining operations in March 2025 and the sale of the LaFayette, Georgia facility in May 2025, the Company currently does not have active revenue-generating operations. Our cash of $105 at September 30, 2026, together with the $100 raised in October 2026, is expected to fund operating cash requirements, which averaged approximately $51 per month during the third quarter, for only a limited period. Our material cash requirements over the next twelve months consist of general and administrative expenses and the settlement of accounts payable and accrued liabilities, and we expect to fund them through additional equity issuances; beyond twelve months, our funding needs will depend on the outcome of our strategic alternatives. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern for a period of at least one year from the date of the issuance of the unaudited condensed financial statements included in this report. Management’s plans to mitigate these conditions include continuing to raise capital through debt and equity issuances and pursuing strategic initiatives, including potential business combinations or partnerships. However, there can be no assurance that the Company will be able to raise additional capital or execute these plans on acceptable terms, if at all. Since January 2023, we have raised approximately $3,000 through convertible notes, the sale of equity and warrants, proceeds from asset sales, and related-party financing. Management also implemented certain modifications to simplify our capital structure and extend debt maturities to provide additional near-term financial and strategic flexibility. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. For further information regarding the Company’s ability to continue as a going concern and management’s plans, see Note 2, “Going Concern and"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/ex31.htm",
+   "description": "EX-31"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/ex32.htm",
+   "description": "EX-32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/mgti-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/mgti-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/mgti-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/mgti-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1001601/000149315226049978/mgti-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

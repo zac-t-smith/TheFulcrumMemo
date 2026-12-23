@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001654954-26-009783",
+ "cik": "87802",
+ "company": "SCIENTIFIC INDUSTRIES INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd_10q.htm",
+  "chars_total": 59936,
+  "going_concern": [
+   "the audited Consolidated Financial Statements and include all adjustments necessary for the fair presentation of the Company’s financial condition, results of operations and cash flows for the interim periods presented. Such adjustments are of a normal, recurring nature. The results of operations and cash flows for the interim periods presented may not necessarily be indicative of full-year results. Reference should be made to the Consolidated Financial Statements contained in our 2025 Form 10-K. The accompanying unaudited interim condensed consolidated financial statements include the accounts of Scientific Industries, Inc., Scientific Bioprocessing Holdings, Inc. (“SBHI”), a Delaware corporation and wholly-owned subsidiary, which holds 100% of the outstanding stock of Scientific Bioprocessing, Inc. (“SBI”), a Delaware corporation, and aquila biolabs GmbH (“Aquila”), a German corporation (all collectively referred to as the “Company”). All material intercompany balances and transactions have been eliminated in consolidation. Liquidity and Going Concern Considerations The Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern for at least one year after the date the Unaudited Condensed Consolidated Financial Statements are issued. The Company has recorded recurring losses from operations and continued cash outflow from operating activities as a result of its strategic focus on the Bioprocessing Systems Operations, which is still in its start-up stage. Historically the Company has relied on equity financings to support its business operations. For the nine months ended September 30, 2026, the Company generated negative cash flows from operations of $ 2,475,000 , while reporting net income of $ 470,000 for the three months ended September 30, 2026, with improved operating margins. The Company has an accumulated deficit of $ 37,504,000 as of September 30, 2026, and expects to continue to generate negative cash flows from operations in the foreseeable future; however, based on management’s current operating plan to decrease expenses and increase revenues with new product offerings, in addition to the cash generated from the Laboratory Equipment Operations’ Genie Division sale during fiscal 2025 (refer to Note 11), plus other cash r"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426009783/scnd-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

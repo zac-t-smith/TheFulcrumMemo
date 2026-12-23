@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001104659-26-128424",
+ "cik": "1586554",
+ "company": "Target Group Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-20260930x10q.htm",
+  "chars_total": 99379,
+  "going_concern": [
+   "rants. The combined impact of both transactions resulted in debt issuance cost of $ 251,518 . This debt issuance cost will be amortized over the term of the debt on a straight-line basis. The transactions contemplated by the Debt Agreement and the Amendment closed on August 14, 2020. Going Concern During the nine months ended Septemeber 30, 2026, the company has generated revenue but has also incurred operating losses for the nine months ended September 30, 2026. The Company had a working capital deficit of $ 11,317,427 and an accumulated deficit of $ 33,264,975 as of September 30, 2026. The Company’s continuation as a going concern is dependent on its ability to generate sufficient cash flows from operations to meet its obligations and/or obtaining additional financing from its members or other sources, as may be required. F-9 Table of Contents ​ TARGET GROUP INC. NOTES TO THE UNAUDITED CONDENSED CONSOLIDATED INTERIM FINANCIAL STATEMENTS The unaudited accompanying condensed consolidated interim financial statements have been prepared assuming that the Company will continue as a going concern up to at least 12 months from the balance sheet date; however, the above condition raises substantial doubt about the Company’s ability to do so. The unaudited condensed consolidated interim financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result should the Company be unable to continue as a going concern. In order to maintain its current level of operations, the Company will require additional working capital from either cash flow from operations, sale of its equity or issuance of debt. If the Company is unable to acquire additional working capital, it will be required to significantly reduce its current level of operations. ​ 2. Summary of Significant Accounting Policies Basis of Presentation and Consolidation The unaudited condensed consolidated interim financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“US GAAP”) for interim financial information and the rules and regulations of the SEC and are expressed in United States Dollars (“USD”). Accordingly, the unaudited condensed consolidated interim financial statements do not include all in"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1586554/000110465926128424/tmb-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

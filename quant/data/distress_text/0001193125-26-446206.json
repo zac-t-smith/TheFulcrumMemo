@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-446206",
+ "cik": "1661998",
+ "company": "Q32 Bio Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-20260930.htm",
+  "chars_total": 422599,
+  "going_concern": [
+   "ompliance-reporting capabilities. Even if the Company’s product development 5 efforts are successful, it is uncertain when, if ever, the Company will realize revenue from product sales. Since its inception, the Company’s operations have been focused on organizing and staffing, business planning, raising capital, establishing the Company’s intellectual property portfolio and performing research and development of its product candidates, programs and platform. The Company has primarily funded its operations through public and private offerings of its common stock and with proceeds from the sale of convertible preferred stock, convertible notes, venture debt, the Company’s reverse merger (the “Merger”) with Homology Medicines, Inc. (“Homology”) and accompanying pre-closing financing and its former collaboration arrangement with Horizon. Liquidity and Going Concern In accordance with the Financial Accounting Standards Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, Disclosure of Uncertainties about an Entity’s ability to Continue as a Going Concern (Subtopic 205-40) , the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. As of September 30, 2026, the Company had an accumulated deficit of $ 230.5 million and cash and cash equivalents of $ 289.6 million. The Company expects that its cash and cash equivalents will be sufficient to fund its operating expenditures and capital expenditure requirements necessary to advance its research efforts and clinical trials for at least one year from the date of issuance of these unaudited condensed consolidated financial statements. The Company has incurred recurring operating losses since its inception. During the nine months ended September 30, 2026, the Company incurred a net loss of $ 25.5 million. The Company expects its operating losses and negative operating cash flows to continue into the foreseeable future. The future viability of the Company is dependent on its ability to raise additional capital to finance its operations. The Company’s inability to raise capital as and when needed could have a negative impact on its financial condition and ability to pursue its business strategies. Th"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661998/000119312526446206/qttb-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119007",
+ "cik": "2098707",
+ "company": "Burtech Acquisition Corp II",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/ea0310178-10q_burtech2.htm",
+  "chars_total": 103395,
+  "going_concern": [
+   "e to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. In addition, if the Company is unable to complete a Business Combination by August 26, 2027, the Company will cease all operations except for the purpose of winding up, redeem the Public Shares and, subject to the approval of the remaining shareholders and the Company’s directors, liquidate and dissolve. There can be no assurance that the Completion Window will be extended. Management has determined that the liquidity condition and the mandatory liquidation, should a Business Combination not be consummated within the Completion Window, and subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern for one year from issuance of these unaudited condensed financial statements. Management plans to address this uncertainty through a Business Combination. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Completion Window. Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including wars and other forms of conflict, including rising trade tensions between the United States and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries, terrorist acts, security operations and catastrophic events such as fires, floods, earthquakes, tornadoes, hurricanes and global health epidemics), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. Specifically, the rising conflict between Russia and Ukraine, and the rising conflicts in the Middle East, and resulting market volatility could adversely affect the Company’s ability to complete a Busine",
+   "e to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. In addition, if the Company is unable to complete a Business Combination by August 26, 2027, the Company will cease all operations except for the purpose of winding up, redeem the Public Shares and, subject to the approval of the remaining shareholders and the Company’s directors, liquidate and dissolve. There can be no assurance that the Completion Window will be extended. Management has determined that the liquidity condition and the mandatory liquidation, should a Business Combination not be consummated within the Completion Window, and subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern for one year from issuance of these unaudited condensed financial statements. Management plans to address this uncertainty through a Business Combination. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Completion Window. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: General and Administrative Ser"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/ea031017801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/ea031017801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/ea031017801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/ea031017801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/brkhu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/brkhu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/brkhu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/brkhu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026119007/brkhu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

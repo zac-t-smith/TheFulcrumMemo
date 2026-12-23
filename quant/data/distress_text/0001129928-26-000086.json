@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001129928-26-000086",
+ "cik": "1129928",
+ "company": "ONCOLYTICS BIOTECH INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/oncy-20260930.htm",
+  "chars_total": 98121,
+  "going_concern": [
+   "action of liabilities in the normal course of business. Accordingly, these condensed consolidated financial statements do not include any adjustments relating to the recoverability of assets and classification of liabilities that might be necessary should we be unable to continue as a going concern. Such adjustments could be material. We have incurred operating losses since inception and expect to continue to incur losses for the foreseeable future as we advance the development of pelareorep and incur research and development, manufacturing, and general and administrative expenses. We do not expect to generate significant revenues unless and until pelareorep receives regulatory approval and becomes commercially viable. As of September 30, 2026, we had cash and cash equivalents of $ 2,430 . Based on our current operating plan, we expect that our existing cash resources, even when considered together with capital that may be raised under our equity distribution arrangements, are not sufficient to fund our planned operations for at least twelve months from the date of issuance of our condensed consolidated financial statements included in this quarterly report. These conditions raise substantial doubt about our ability to continue as a going concern. Our ability to continue as a going concern depends on our ability to obtain additional financing to fund ongoing operations. Management has plans to raise additional capital, including through the use of our at‑the‑market equity sales agreement and potential strategic collaborations or other financing arrangements. However, there can be no assurance that we will be able to obtain additional financing when needed, on acceptable terms, or at all. If we are unable to obtain additional funding as required, we may need to reduce or delay research and development activities, scale back operations, or pursue strategic alternatives. Liquidity and Capital Resources To date, we have funded our operations mainly through issuing share capital via public offerings, equity distribution arrangements, and the exercise of warrants. Until such time as we can generate revenue from product licensing or sales, if ever, we expect to finance our operations through public or private equity or debt financings or other capital sources, which may include strategic collaborations or other arrangements with third parties. If we are unable to r",
+   "ponsored trials in second-line Rat Sarcoma (“RAS”)-mutant microsatellite stable (“MSS”) metastatic colorectal cancer, second-line or later anal cancer, metastatic pancreatic cancer, and HPV-associated tumors. We expect to continue discussions with strategic partners and collaborators to efficiently advance pelareorep’s development. Going Concern We have incurred operating losses since inception and expect to continue to incur losses for the foreseeable future as we advance the development of pelareorep and incur research and development, manufacturing, and general and administrative expenses. We do not expect to generate significant revenues unless and until pelareorep receives regulatory approval and becomes commercially viable. As of September 30, 2026, we had cash and cash equivalents of $2,430. Based on our current operating plan, we expect that our existing cash resources, even when considered together with available capital under our equity distribution arrangements, are not sufficient to fund our planned operations for at least twelve months from the date of issuance of our condensed consolidated financial statements included in this quarterly report. These conditions raise substantial doubt about our ability to continue as a going concern. Our ability to continue as a going concern depends on our ability to obtain additional financing to fund ongoing operations. Management has plans to raise additional capital, including through the use of our at‑the‑market equity sales agreement and potential strategic collaborations or other financing arrangements, as discussed under “ Capital Requirements .” However, there 19 can be no assurance that additional financing will be available when needed, on acceptable terms, or at all. If we are unable to obtain additional funding as required, we may need to reduce or delay research and development activities, scale back operations, or pursue strategic alternatives. The accompanying condensed consolidated financial statements have been prepared on a going‑concern basis and do not include any adjustments that might result from the outcome of these uncertainties. Such adjustments could be material. Program Development Updates and Outlook The following are the development updates and outlook for our program for the three months ended September 30, 2026, through to the date of this quarterly report. Clinical Trial Progra"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/ex311q32026ceocertification.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/ex312q32026cfocertification.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/ex321q32026ceocertification.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/ex322q32026cfocertification.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/oncy-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/oncy-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/oncy-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/oncy-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000086/oncy-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

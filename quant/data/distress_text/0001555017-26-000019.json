@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001555017-26-000019",
+ "cik": "1555017",
+ "company": "Sky Century Investment, Inc.",
+ "form": "10-K",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831_10k.htm",
+  "chars_total": 122654,
+  "going_concern": [
+   "ompany used $75,575 of cash in operating activities due to its net loss of $117,225; amortization of $51,859; prepaid expenses of $24,400; accounts payable and accrued liabilities of $88,991 and deferred income of $27,550. Investing activities used $48,080 of cash in 2026 compared with $92,140 in 2025. During the year ended August 31, 2026, the Company had $48,080 of cash in investing activities consisting of the acquisition of RSS feeds. During the year ended August 31, 2025, the Company had $92,140 of cash in investing activities consisting of capitalized website update costs, capitalized API code optimization costs and the acquisition of RSS feeds and API. 10 Financing activities generated $33,527 of cash in 2026 and used $17,042 in 2025. During the year ended August 31, 2026, the Company generated $33,527 of cash in financing activities, made up of $33,527 of proceeds from related party loans. During the year ended August 31, 2025, the Company generated $17,042 of cash in financing activities, which came from proceeds from related party loans of $23,173, offset by $6,131 in repayments to related parties. Our auditors have issued a “going concern” opinion, meaning that there is substantial doubt we can continue as an on-going business for the next twelve months unless we obtain additional capital. Our only sources for cash during the period were selling our services and loans from our director. Critical Accounting Policies and Significant Judgments and Estimates Use of Estimates and Assumptions In preparing these financial statements, management makes estimates and assumptions that affect the reported amounts of assets and liabilities in the balance sheet and revenues and expenses during the period reported. Actual results may differ from these estimates. Revenue Recognition The Company recognizes revenue in accordance with Accounting Standards Update (“ASU”) 2014-09, “Revenue from contracts with customers (Topic 606)”. Revenue is recognized when a customer obtains control of promised goods or services. In addition, the standard requires disclosure of the nature, amount, timing, and uncertainty of revenue and cash flows arising from contracts with customers. The amount of revenue that is recorded reflects the considerations that the Company expects to receive in exchange for those goods or services. Our primary revenue streams are: · RSS Feeds : The Compa",
+   "nt Registered Public Accounting Firm To the shareholders and the Board of Directors of Sky Century Investment, Inc. Opinion on the Financial Statements We have audited the accompanying balance sheet of Sky Century Investment, Inc. as of August 31, 2026, and 2025 and the related statements of operations, changes in stockholders’ equity, and cash flows for each of the two years in the period ended August 31, 2026, and 2025 and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of August 31, 2026, and 2025 and the results of its operations and its cash flows for each of the two years in the period ended August 31, 2026, and 2025 in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming the Company will continue as a going concern as disclosed in Note 2 to the financial statement, the Company suffered an accumulated deficit of $(1,249,214), net loss of $(326,523) and negative working capital of $(351,084). These factors raise substantial doubt about the Company ability to continue as a going concern, the continuation of the Company as a going concern, is dependent upon improving the profitability and the continuing financial support from its stockholders. Management believes the existing shareholders will provide additional cash to meet the Company’s obligations as they become due. These financial statements do not include any adjustments that might result from the outcome of the uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial stat",
+   "TURE OF BUSINESS Sky Century Investment, Inc. (“SKYI” or the “Company”) was incorporated in the State of Nevada as a for-profit Company on May 4, 2012 and established a fiscal year end of August 31. The Company has evolved in the direction of IT services recently. The Company is in start-up stage and has incurred losses since inception. NOTE 2 - GOING CONCERN These financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the discharge of liabilities in the normal course of business for the foreseeable future. For the year ended August 31, 2026, the Company has generated a net loss of $ 326,523 with an accumulated deficit of $ 1,249,214 as of that date. The continuation of the Company is dependent upon the continuing financial support of its shareholders. Management believes this funding will continue, and is also actively seeking new investors. Management will provide the additional cash to meet the Company’s obligations as they become due. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain the operations. These and other factors raise substantial doubt about the Company’s ability to continue as a going concern. These financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classification. NOTE 3 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America. The Company’s year-end is August 31. Use of Estimates and Assumptions In preparing these financial statements, management makes estimates and assumptions that affect the reported amounts of assets and liabilities in the balance sheet and revenues and expenses during the period reported. Actual results may differ from these estimates. Cash and Cash Equivalents The Company considers all highly liquid investments with the original maturities of three months or less to be cash equivalents. Income Taxes The Company accounts for income taxes in accordance with ASC 740, Income Taxes, using the asset and liability method. Deferred tax assets and liabilities are recognized for the future tax consequences of tempora"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-14.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi_ex141.htm",
+   "description": "CODE OF ETHICS"
+  },
+  {
+   "type": "EX-19.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi_ex191.htm",
+   "description": "INSIDER TRADING POLICY"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi_ex311.htm",
+   "description": "302 CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi_ex321.htm",
+   "description": "906 CERTIFICATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831_cal.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831_def.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831_lab.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831_pre.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1555017/000155501726000019/skyi-20260831.xsd",
+   "description": ""
+  }
+ ],
+ "exhibits": []
+}

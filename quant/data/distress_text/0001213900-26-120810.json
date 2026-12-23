@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001213900-26-120810",
+ "cik": "2067627",
+ "company": "Terra Innovatum Global N.V.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/ea0312348-10q_terra.htm",
+  "chars_total": 132320,
+  "going_concern": [
+   "with U.S. GAAP have been omitted pursuant to the rules of the SEC. The Company believes the disclosures made are adequate to keep the information presented from being misleading. Prior to the closing of the Business Combination, Legacy Terra completed a series of restructuring transactions (the “Terra Pre-Closing Reorganization”) to establish a holding company structure. The Terra Pre-Closing Reorganization was accounted for as a transaction between entities under common control in accordance with ASC 805-50. Accordingly, assets and liabilities were recorded at historical carrying amounts, and no goodwill, gain, or loss was recognized. As the reorganization resulted in a change in the reporting entity, the interim consolidated financial statements have been retrospectively adjusted to include the historical financial results of Legacy Terra, the Company’s predecessor, for all periods presented, as if the current corporate structure had been in effect since the earliest period presented. Going Concern In accordance with ASC 205-40, Presentation of Financial Statements—Going Concern, management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. The Company has not generated revenue, has incurred recurring losses from operations and negative cash flows from operating activities, including net cash used in operating activities of $ 19,626 for the nine months ended September 30, 2026, and expects to continue to incur operating losses as it advances the development and licensing of SOLO. As of September 30, 2026, the Company had cash and cash equivalents of $ 82,372 and no outstanding borrowings. Based on its cash and cash equivalents and its budgeted cash flows for the twelve months following November 16, 2026, the date these interim consolidated financial statements were issued, management has concluded that these conditions and events do not raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the interim consolidated financial statements are issued. Accordingly, the interim consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/ea031234801ex10-4.htm",
+   "description": "TERRA INNOVATUM GLOBAL N.V. 2025 EQUITY INCENTIVE PLAN"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/ea031234801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/ea031234801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/ea031234801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/ea031234801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/nklr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/nklr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/nklr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/nklr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000121390026120810/nklr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

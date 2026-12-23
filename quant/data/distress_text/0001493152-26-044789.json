@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-044789",
+ "cik": "1392694",
+ "company": "SurgePays, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226044789/form8-k.htm",
+  "chars_total": 5386,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On September 28, 2026, SurgePays, Inc. (the “Company”) received a letter from the Nasdaq Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”), granting the Company an additional 180-calendar-day period, or until March 22, 2027, to regain compliance with Nasdaq’s minimum $1.00 bid price per share requirement. Nasdaq previously notified the Company of its bid price deficiency on March 23, 2026, and provided an initial compliance period that expired on September 21, 2026. Nasdaq’s determination to grant the additional compliance period was based on the Company meeting the continued listing requirement for market value of publicly held shares and all other applicable requirements for initial listing on The Nasdaq Capital Market, except for the bid price requirement, and the Company’s written notice of its intention to cure the deficiency during the second compliance period by effecting a reverse stock split if necessary. If the Company does not regain compliance by March 22, 2027, Nasdaq will provide written notification that the Company’s securities will be delisted. The Company may appeal that determination to a Nasdaq Hearings Panel; however, a timely request for a hearing following the expiration of the second 180-day compliance period would not stay the suspension of trading in the Company’s securities. The additional compliance period relates exclusively to the bid price deficiency, and the Company remains subject to Nasdaq’s other applicable listing requirements. There can be no assurance that the Company will regain compliance with the bid price requirement or maintain compliance with Nasdaq’s other listing requirements. In a separate letter dated September 28, 2026, Nasdaq notified the Company that, based on the Company’s Current Report on Form 8-K dated September 10, 2026, Nasdaq had determined that the Company complies with the minimum stockholders’ equity requirement under Nasdaq Listing Rule 5550(b)(1). This determination addresses the deficiency described in Nasdaq’s March 18, 2026 letter. Nasdaq further advised that, if the Company fails to evidence compliance with Nasdaq’s continued listing criteria upon filing its next periodic report, it may be subject to delisting, at which time Nasdaq would provide written notification and the Company could appeal the determination to a Nasdaq Hearings Panel. If the Company’s common stock ultimately were to be delisted for any reason, it could negatively impact the Company by (i) reducing the liquidity and market price of the Company’s common stock; (ii) reducing the number of investors willing to hold or acquire the Company’s common stock, which could negatively impact the Company’s ability to raise equity financing; (iii) limiting the Company’s ability to use a registration statement to offer and sell freely tradable securities, thereby preventing the Company from accessing the public capital markets; and (iv) impairing the Company’s ability to provide equity incentives to its employees.",
+    "chars_total": 3127,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226044789/surg-20260928.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226044789/surg-20260928_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226044789/surg-20260928_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

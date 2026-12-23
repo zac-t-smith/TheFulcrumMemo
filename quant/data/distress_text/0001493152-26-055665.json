@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001493152-26-055665",
+ "cik": "2096362",
+ "company": "AIAI Holdings Corp",
+ "form": "8-K",
+ "filed_date": "2026-12-07",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/form8-k.htm",
+  "chars_total": 3985,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 1, 2026, AIAI Holdings Corporation (the “Company”) was notified by the Nasdaq Stock Market LLC (“Nasdaq”) that, since the Company has not yet filed its Form 10-Q for the period ended September 30, 2026 (the “Filing”), as required by Nasdaq Listing Rule5250(c)(1), the Company no longer complies with the Nasdaq listing rules. As required by the Nasdaq rules, the Company has 60 calendar days to submit a plan to regain compliance; if the plan is accepted, Nasdaq can grant an exception of up to 180 calendar days from the due date of the Filing to regain compliance. The Company intends to make the Filing as soon as practicable and, if necessary, to submit a plan with Nasdaq to regain compliance. The notice has no immediate impact on the listing of the Company’s Class A Common Stock, which will continue to trade on the Nasdaq Global Market under the symbol “AIAI”. The Nasdaq notification does not directly affect the Company’s business operations or its SEC reporting requirements and does not conflict with or cause an event default under any of the Company’s material agreements.",
+    "chars_total": 1210,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events. As required under the Nasdaq rules, on December 7, 2026, the Company issued a press release announcing it had received a notice of noncompliance. A copy of the press release is attached as Exhibit 99.1 to this Current Report on Form 8-K.",
+    "chars_total": 261,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/ex99-1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/aiai-20261204.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/aiai-20261204_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/aiai-20261204_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/ex99-1.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 AIAI Holdings Announces Receipt of Nasdaq Listing Delinquency Notification Letter DALLAS, TX / ACCESS NEWSWIRE / December 7, 2026 / AIAI Holdings Corporation (NASDAQ: AIAI) (“Ai²” or the “Company”), an AI-enabled diversified holding company utilizing Transformational AI to enhance portfolio performance, today announced it has received a delinquency notification letter (the “Notice”) from the Nasdaq Listing Qualifications Department of the Nasdaq Stock Market LLC (“Nasdaq”) December 1 2026,due to the Company’s non-compliance with Nasdaq Listing Rule 5250(c)(1) (the “Listing Rule”) as a result of the Company’s failure to file its Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2026 (the “Q3 2026 Form 10-Q”). The Listing Rule requires listed companies to timely file all required periodic financial reports with the U.S. Securities and Exchange Commission (the “SEC”). The Notice has no immediate effect on the listing of the Company’s securities on Nasdaq. However, if the Company fails to timely regain compliance with the rule, the Company’s securities will be subject to delisting from Nasdaq. The Notice provides that the Company has 60 calendar days to submit a plan to Nasdaq to regain compliance; if the plan is accepted, Nasdaq can grant an exception of up to 180 days from the due date of the Q3 2026 Form 10-Q, to regain compliance. The Company intends to file the Q3 2026 Form 10-Q as soon as practicable and, if necessary, to submit a plan with Nasdaq to regain compliance. About AIAI Holdings Corporation AIAI Holdings Corporation (Ai²) (NASDAQ:AIAI) is an AI-enabled diversified holding company that acquires and grows companies across multiple industries. We expect to drive revenue and earnings growth throughout our portfolio by applying exclusively licensed Transformational AI to enhance operational efficiency and financial performance. Ai² is building a next-generation model for technology-enabled business operations, which is expected to create sustainable value for shareholders through the strategic integration of artificial intelligence across diverse industries. More information can be found at: www.aiaiholdings.com Cautionary Note Regarding Forward Looking Statements This press release contains “forward-looking statements” or “forward-looking information” within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the plans, intentions, beliefs, and current expectations of the Company with respect to future business activities and plans of the Company, including, without limitation, M42’s projections of revenues that it expects to be generated by the business relationships subject to the Services Agreement. All statements contained in this press release that do not relate to matters of historical fact should be considered forward-looking statements, including without limitation statements regarding our expectations, intentions, beliefs, plans, objectives, goals, strategies, future events or performance, and underlying assumptions. Forward-looking statements are often identified by the use of words such as “may,” “will,” “expect,” “believe,” “anticipate,” “intend,” “would,” “could,” “should”, “estimate,” “plan,” “predict,” “project,” “estimate”, or “continue,” or similar expressions, including the negative of these terms or other comparable terminology. Forward-looking statements are based on the Company’s current expectations regarding its strategy, plans, intentions, performance, or future occurrences or results, the information on which such expectations were based may change. These forward-looking statements rely on a number of assumptions concerning future events, including the third-party revenue projections described herein, and are subject to a number of known and unknown risks, uncertainties, and other factors, many of which are outside of the Company’s control, that could cause actual results, performance, or achievements to materially differ from any future results, performance, or achievements expressed or implied by the forward-looking statements. Such risks, uncertainties and other factors include, but are not limited to our lack of operating history, our ability to attract new investments, our failure to manage growth effectively, our acquisition activities may pose risks that could harm our business, and our licensed AI may not perform up to the expected standards, as well as general business and economic conditions, competitive pressures, regulatory changes, technological developments, and other factors identified in the Company’s most recent filings with the U.S. Securities and Exchange Commission, including our Registration Statement on Form S-1, which are available for review at www.sec.gov . Furthermore, the Company operates in a competitive environment where new and unanticipated risks may arise. Accordingly, investors should not place any reliance on forward-looking statements as a prediction of actual results. The forward-looking statements in this press release are based on information available to us as of the date hereof, and we disclaim any intention to, and, except as may be required by law, undertake no obligation to, update or revise forward-looking statements to reflect events or circumstances that subsequently occur or of which the Company hereafter become aware. These forward-looking statements should not be relied upon as representing our views as of any date subsequent to the date of this press release. Investor Relations Matthew Selinger, Senior Partner Integrous Communications Email: mselinger@integcom.us Phone: 415-572-8152 Visit and follow AIAI Holdings Corporation online: Website: www.aiaiholdings.com LinkedIn: https://www.linkedin.com/company/aiaiholdings/ X/Twitter: https://x.com/aiaiholdings Instagram: https://www.instagram.com/_aisquared/ Facebook: https://www.facebook.com/aiaiholdings",
+   "chars_total": 5954,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

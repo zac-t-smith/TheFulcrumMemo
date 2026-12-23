@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120230",
+ "cik": "2094919",
+ "company": "Tribeca Strategic Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/ea0312047-10q_tribeca.htm",
+  "chars_total": 115648,
+  "going_concern": [
+   "d to the Company for general capital purposes. Further, the Company has incurred and expects to continue to incur significant costs in pursuit of its financing and acquisition plans. 7 TRIBECA STRATEGIC ACQUISITION CORP. NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (Unaudited) Based on the foregoing, management does not believe that the Company will have sufficient working capital and borrowing capacity to meet its needs through the earlier of the consummation of a Business Combination or one year from this filing. Over this time period, the Company will be using these funds to pay existing accounts payable, identifying and evaluating prospective initial Business Combination candidates, performing due diligence on prospective target businesses, paying for travel expenditures, selecting the target business to merge with or acquire, and structuring, negotiating and consummating the Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements – Going Concern” (“ASC 205-40”), management has determined that the Company’s projected future liquidity position raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these unaudited condensed financial statements are issued. To mitigate this condition, management may seek Working Capital Loans from the Sponsor or its affiliates, officers or directors. However, none of these parties is obligated to lend, and there is no assurance that such financing will be available on acceptable terms or at all. Management is actively evaluating potential target businesses and pursuing activities necessary to consummate a Business Combination within the Completion Window. The Company intends to complete its initial Business Combination before the mandatory liquidation date; however, there can be no assurance that the Company will be able to consummate any Business Combination by March 1, 2028. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after March 1, 2028. The Company’s financial statements do not include any adjustment that might be necessary if the Company is unable to continue as a going concern. Emerging Growth Company The Company is an “emerging growth company,” as",
+   "t businesses, and structure, negotiate and complete a Business Combination. In order to fund working capital deficiencies or finance transaction costs in connection with a Business Combination, the Sponsor, or certain of our officers and directors or their affiliates may, but are not obligated to, loan us funds as may be required. If we complete a Business Combination, we would repay such loaned amounts. In the event that a Business Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts but no proceeds from our Trust Account would be used for such repayment. Up to $1,200,000 of such Working Capital Loans may be convertible into Private Placement Units of the post-Business Combination entity at a price of $10.00 per Private Placement Unit at the option of the applicable lender. The units would be identical to the Private Placement Units. 23 In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements – Going Concern” (“ASC 205-40”), management has determined that the Company’s projected future liquidity position raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these unaudited condensed financial statements are issued. To mitigate this condition, management may seek Working Capital Loans from the Sponsor or its affiliates, officers or directors. However, none of these parties is obligated to lend, and there is no assurance that such financing will be available on acceptable terms or at all. Management is actively evaluating potential target businesses and pursuing activities necessary to consummate a Business Combination within the Completion Window. The Company intends to complete its initial Business Combination before the mandatory liquidation date; however, there can be no assurance that the Company will be able to consummate any Business Combination by March 1, 2028. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after March 1, 2028. The Company’s financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be con"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/ea031204701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/ea031204701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/ea031204701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/ea031204701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/bid-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/bid-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/bid-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/bid-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094919/000121390026120230/bid-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

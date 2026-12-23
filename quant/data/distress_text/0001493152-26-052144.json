@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052144",
+ "cik": "720762",
+ "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/form10-q.htm",
+  "chars_total": 45237,
+  "going_concern": [
+   "nine months ended September 30, 2026, are not necessarily indicative of the results for a full year. Certain information and footnote disclosure normally included in financial statements prepared in accordance with GAAP have been condensed or omitted. The Company’s accounting policies continue unchanged from December 31, 2025. These financial statements should be read in conjunction with the consolidated financial statements and notes thereto included in the Company’s transition report on Form 10-KT for the period ended December 31, 2025. Going Concern . The Company’s condensed consolidated financial statements have been prepared and presented on a basis assuming it will continue as a going concern. As reflected in the accompanying condensed consolidated financial statements, the Company had net losses of approximately $ 729,000 for the nine months ended September 30, 2026, and has experienced continuous cash outflows from operating activities. The Company also has an accumulated deficit of approximately $ 29,847,000 as of September 30, 2026. The Company had approximately $ 101,000 of cash and a total shareholders’ deficit of $ 1,725,000 at September 30, 2026. These matters raise substantial doubt about the Company’s ability to continue as a going concern. 7 The Company is seeking potential mergers, acquisitions and strategic collaborations. The Company is also exploring obtaining additional promissory notes from related parties. There is no assurance that the Company will be successful in this regard, and, if not successful, that it will be able to continue its business activities. The accompanying condensed consolidated financial statements do not include any adjustments that might be necessary from the outcome of this uncertainty. Merger Agreement . On March 6, 2026, the Company entered into an Agreement and Plan of Merger and Reorganization with Gravitics Merger Sub, Inc., a Delaware corporation and direct wholly owned subsidiary of the Company, and Gravitics, Inc., a Delaware corporation, providing for, among other things, and subject to the terms and conditions therein, an all-stock merger transaction (the “Merger”). The Merger Agreement was amended on June 30, 2026, to, among other things, extend the outside closing date for the Merger to September 30, 2026. As of the date these condensed consolidated financial statements were issues, the Merger had",
+   "Note described in Note 6 to the accompanying unaudited condensed consolidated financial statements. Net loss. Net loss was $282,000 and $729,000 for the three and nine months ended September 30, 2026, respectively, as compared to $57,000 and $138,000 for the three and nine months ended September 30, 2025, respectively. The $225,000 and $591,000 increase for the three and nine months ended September 30, 2026, respectively, was primarily due to increased G&A and, to a lesser extent, increased interest expense. Going Concern . The Company’s condensed consolidated financial statements have been prepared and presented on a basis assuming it will continue as a going concern. As reflected in the accompanying condensed consolidated financial statements, the Company had net losses of approximately $729,000 and $138,000 for the nine months ended September 30, 2026 and 2025, respectively, and has experienced continuous cash outflows from operating activities. The Company also has an accumulated deficit of approximately $29,847,000 as of September 30, 2026. The Company had approximately $101,000 of cash and a total shareholders’ deficit of $1,725,000 at September 30, 2026. These matters raise substantial doubt about the Company’s ability to continue as a going concern. Liquidity and Capital Resources The Company’s operations have been primarily financed through private sales of its equity securities and advances under promissory notes. At September 30, 2026, we had approximately $101,000 of cash and accumulated deficit of approximately $29,847,000. We believe that the cash on hand at September 30, 2026 is not sufficient to meet our anticipated cash requirements for the next 12 months. No assurance can be given that such additional financing will be available on acceptable terms or at all. We expect to incur losses for the foreseeable future. It is likely that we will be required to obtain additional external financing through public or private equity offerings, debt financings from shareholders or collaborative agreements. No assurance can be given that such additional financing will be available on acceptable terms or at all. Current economic conditions have been, and continue to be, volatile and continued instability in these market conditions may limit our ability to access the capital in a timely manner. Additionally, the sales of equity or convertible debt securiti"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/nimu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/nimu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/nimu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/nimu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226052144/nimu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001683168-26-008835",
+ "cik": "1070050",
+ "company": "AppTech Payments Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apptech_i10q-093026.htm",
+  "chars_total": 98793,
+  "going_concern": [
+   "ith ASC 805, Business Combinations . The acquisition enhances the Company’s Banking-as-a-Service (BaaS) and digital commerce offerings by integrating IP’s technology platform and customer relationships. Total consideration transferred was $ 3,555 , consisting of $ 2,000 in cash, $ 800 in common stock (valued at the closing market price on the acquisition date), $ 365 in equity-classified warrants (recorded in additional paid-in capital at fair value using an option pricing model), and $ 390 related to contingent consideration. The purchase price was allocated to the identifiable assets acquired and liabilities assumed based on estimated fair values at the acquisition date. Net identifiable assets totaled $ 1,760 , resulting in goodwill of $ 1,795 . Net intangible assets acquired totaled $ 3,504 , including $ 1,387 related to software, which is being amortized on a straight-line basis over five years. Liquidity and Going Concern Considerations The Company has experienced recurring operating losses and net cash used in operating activities and has a working capital deficit. Although revenues have increased, they remain insufficient to cover operating expenses. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for one year from the date of these financial statements. During the third quarter of 2026, the Company further reorganized leadership, abandoned the FinZeo platform, and implemented additional cost-cutting measures to reduce ongoing expenses and align operations with its business strategy. Management continues to monitor liquidity, manage expenditures, and evaluate additional cost reductions while pursuing additional financing and revenue growth opportunities. However, there can be no assurance that these efforts will generate sufficient cash flows or that additional financing will be available when needed or on acceptable terms. 9 NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and the rules and regulations of the Securities and Exchange Commission (“SEC”). In the opinion of the Company’s management, the accompanying financial statements reflect all adj",
+   "the convertible debt incurred. Other income (expenses) Other income was approximately $15 for the three months ended September 30, 2026 and $93 expense for the three months ended September 30, 2025. For the nine months ended September 30, 2026 compared to September 30, 2025, other income (expense) changed to an income of $11 from an expense of $63. The change was primarily driven by an adjustment to the state and federal taxes credit. Liquidity and Capital Resources The Company routinely evaluates its immediate working capital needs and liquidity sources. For the nine months ended September 30, 2026 and September 30, 2025, the Company maintained its liquidity sources primarily through cash and cash equivalents, convertible notes, and proceeds received from equity and equity-linked instruments to pay for services and compensation. Cash and cash equivalents at September 30, 2026 and December 31, 2025 were $510 and $244, respectively. 28 Management's Plan to Address Going Concern Considerations The Company has experienced recurring operating losses, primarily due to limited revenues and net cash used in operations. The Company's current financial conditions and recurring losses raise substantial doubt about its ability to continue as a going concern. Management is actively pursuing additional funding options and new revenue streams that may contribute additional cash flows over the twelve months following the issuance date of these financial statements. Management intends to maintain adequate working capital and adhere to prudent financial forecasting. In early 2026, management began implementing comprehensive expense reduction strategies across the Company’s operations to enhance financial stability. Cash Flows The following table presents a summary of cash flows from operating, investing and financing activities for the following comparative periods ($ in thousands). Nine Months Ended September 30, 2026 2025 Net cash used in operating activities $ (2,121 ) $ (3,829 ) Net cash used in investing activities $ (460 ) $ – Net cash provided by financing activities $ 2,847 $ 3,400 Cash Flow from Operating Activities Net cash used in operating activities during the nine months ended September 30, 2026, was approximately $2,121, which is comprised of (i) a net loss of $9,657, adjusted for non-cash expenses totaling $7,490 (which includes adjustments for equity-based c"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apptech_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apptech_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apcx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apcx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apcx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apcx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070050/000168316826008835/apcx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

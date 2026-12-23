@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-049482",
+ "cik": "1668010",
+ "company": "Digital Brands Group, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226049482/form8-k.htm",
+  "chars_total": 5803,
+  "items": {
+   "2.04": {
+    "text": "Item 2.04 have the meanings ascribed to them in the Note or the Registration Rights Agreement, as applicable. In the Notice, the Holder asserted that, pursuant to Sections 2.1 and 2.2 of the Note, the Note is immediately due and payable in full at the Mandatory Default Amount, equal to 120% of outstanding principal, accrued interest and other amounts owing, plus additional amounts, including liquidated damages under the Registration Rights Agreement, arising from the alleged failure to timely file the registration statement and to repay the Note when due. The Note bears default interest of 20% per annum on amounts not paid when due. During an Event of Default, the Holder may convert the Note at the default conversion price, which is the greater of 90% of the lowest closing price in the prior five trading days and the floor price, subject to the beneficial ownership limitations and the Nasdaq 19.99% cap. The Notice states that there is no cure period under the Note and that the default is effective immediately, and that, unless the Holder receives an acceptable proposal for an extension by the end of the day on October 29, 2026, the Holder intends to engage counsel and commence legal proceedings against the Company. The Company disputes certain of the assertions in the Notice and is evaluating potential resolution alternatives, including engaging with the Holder regarding a consensual resolution or extension, while preserving all rights, remedies and defenses available to the Company under the transaction documents and applicable law. No assurance can be given that the Company will reach an agreement with the Holder on acceptable terms or at all, or as to the timing or outcome of this matter. An acceleration of the Note, or any legal proceedings commenced by the Holder, could have a material adverse effect on the Company’s liquidity, financial condition and results of operations. The foregoing description of the Note and the Registration Rights Agreement is qualified in its entirety by reference to the full text of such documents, copies of which were filed as Exhibits 10.2 and 10.4, respectively, to the Prior Form 8-K and are incorporated herein by reference.",
+    "chars_total": 2197,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226049482/dbgi-20261029.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226049482/dbgi-20261029_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226049482/dbgi-20261029_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

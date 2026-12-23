@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001493152-26-044953",
+ "cik": "1973056",
+ "company": "Bowen Acquisition Corp",
+ "form": "10-K",
+ "filed_date": "2026-09-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/form10-k.htm",
+  "chars_total": 166185,
+  "going_concern": [
+   "the costs of identifying a target business, undertaking in-depth due diligence and negotiating an initial business combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our initial business combination. Moreover, we may need to obtain additional financing either to complete our initial business combination or because we become obligated to redeem a significant number of our public shares upon completion of our initial business combination, in which case we may issue additional securities or incur debt in connection with such business combination. As of December 31, 2025, we had cash and cash equivalents of $12,280 and a working capital deficit of $2,37 0,459 . We have incurred and expect to continue to incur significant professional costs to remain as a publicly traded company and to incur transaction costs in pursuit of a Business Combination. In connection with our assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” we believe that these conditions raise substantial doubt about our ability to continue as a going concern. In addition, if we are unable to complete a Business Combination within the Combination Period and such period is not extended, there will be a liquidation and subsequent dissolution. As a result, we have determined that such additional condition also raises substantial doubt about our ability to continue as a going concern. In response to these conditions, we have adopted plans intended to address the substantial doubt about our ability to continue as a going concern. We intend to continue to pursue the consummation of the Business Combination with Qianzhi. We have obtained shareholder approvals to extend the date by which we must consummate an initial business combination to as late as December 31, 2026. Prior to the consummation of a Business Combination, we intend to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, we are seeking alternative ways to complete the Business Combination, including applying to have our securities quoted on the OTC market, in order to maintain our public trading status and facilitate the completion of the Business Combination",
+   "condition also raises substantial doubt about our ability to continue as a going concern. In response to these conditions, we have adopted plans intended to address the substantial doubt about our ability to continue as a going concern. We intend to continue to pursue the consummation of the Business Combination with Qianzhi. We have obtained shareholder approvals to extend the date by which we must consummate an initial business combination to as late as December 31, 2026. Prior to the consummation of a Business Combination, we intend to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, we are seeking alternative ways to complete the Business Combination, including applying to have our securities quoted on the OTC market, in order to maintain our public trading status and facilitate the completion of the Business Combination. Notwithstanding these plans, we cannot conclude that it is probable that the plans will be effectively implemented within one year after the date that the consolidated financial statements are available to be issued, or that, if implemented, the plans will mitigate the conditions and events that raise substantial doubt about our ability to continue as a going concern. Accordingly, we have concluded that our plans do not alleviate the substantial doubt about our ability to continue as a going concern. The consolidated financial statements do not include any adjustments that might result from the outcome of the uncertainty. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of December 31, 2025. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Related Party Transactions Please refer to Financial Statement Note 4 - Related Parties. Other Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilit",
+   "of Operations F-4 Consolidated Statements of Changes in Shareholders’ Deficit F-5 Consolidated Statements of Cash Flows F-6 Notes to Consolidated Financial Statements F-7 to F-16 F- 1 REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM INBERGO CPA LLP 626 RXR Plaza, Uniondale, New York 11566, USA T +1 (516) 774-4790 www.inbergocpallp.com To the Board of Directors and Shareholders of Bowen Acquisition Corp and its subsidiary Opinion on the Financial Statements We have audited the accompanying consolidated balance sheets of Bowen Acquisition Corp and its wholly owned subsidiary (the “Company”) as of December 31, 2025 and 2024, and the related consolidated statements of operations, changes in shareholders’ equity (deficit), and cash flows for each of the years then ended and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2025 and 2024, and the results of its operations and its cash flows for each of the years then ended, in conformity with accounting principles generally accepted in the United States of America . Substantial Doubt about the Company’s Ability to Continue as a Going Concern The accompanying consolidated financial statements have been prepared to assume the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company has no revenue, and incurred and expects to continue to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in the pursuit of the consummation of a business combination. The Company’s cash and working capital as of December 31, 2025, are not sufficient to complete its planned activities for the upcoming year. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management’s evaluation of the events and conditions and management’s plans regarding these matters are also described in Note 1 to the financial statements. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our opinion is not modified with respect to that matter. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibilit"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/bown-20251231.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/bown-20251231_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/bown-20251231_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/bown-20251231_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226044953/bown-20251231_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

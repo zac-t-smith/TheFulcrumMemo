@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001640334-26-001826",
+ "cik": "1519472",
+ "company": "SolarMax Technology, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_10q.htm",
+  "chars_total": 240444,
+  "going_concern": [
+   "s and provisions for income taxes. Actual results could differ materially from those estimates. 12 Table of Contents SolarMax Technology, Inc. and Subsidiaries Notes to Unaudited Condensed Consolidated Financial Statements For the Nine Months Ended September 30, 2026 and 2025 Liquidity and Going Concern The accompanying condensed consolidated financial statements have been prepared in conformity with U.S. GAAP, which contemplate the continuation of the Company as a going concern. The Company’s history of net losses and negative cash flow from operating activities, including its net loss for the three and nine months ended September 30, 2026, along with its increased accumulated deficit and stockholders’ deficit, its default on payments of principal and interest since 2023 on convertible notes in the principal amount of $ 13.2 million as of September 30, 2026, and the increased difficulty in raising funds for operations due to the low price of the Company’s common stock and the fact that the market value of the Company’s common stock is below the Nasdaq continued listing requirement of $ 35.0 million and the possibility of the Company’s common stock being delisted from Nasdaq raise substantial doubt about the Company’s ability to continue as a going concern. Any decline in the market price of the Company’s common stock will adversely affect the market value of listed securities. At September 30, 2026, the Company reported a working capital deficit of approximately $ 4.4 million. In addition, the Company’s accumulated deficit was approximately $ 119.1 million and the stockholders’ deficit was approximately $ 20.3 million, and the Company was in default on convertible debt obligations in the aggregate amount of $ 13.2 million at September 30, 2026. The improvement in the Company’s working capital deficit was primarily due to a current liability related to the Longfellow project at December 31, 2025 which subsequently met the criteria of a noncurrent liability as of September 30, 2026 due to a change in expected timing of payment. Additionally, approximately $ 13.5 million, or 90%, of the Company’s accounts receivable at September 30, 2026 experienced collection delays, of which $ 9.4 million is related to the large-scale EPC project with Longfellow, and $ 4.1 million is related to sales generated from California’s Self-Generation Incentive Program (“SGIP”), whi",
+   "idity at September 30, 2026 is negatively impacted by the outstanding accounts receivable from Longfellow and SGIP discussed above, the default on convertible notes, the $ 19.7 million of debt due in the next twelve months and the possible delisting of the Company’s common stock from Nasdaq. Management is focused on expanding the Company’s business, as well as its customer base to expand its marketing to commercial solar installations in the United States. The Company cannot predict whether it will be successful in these efforts or whether it will be necessary to change the proposed terms of any debt exchanges. During the nine months ended September 30, 2026, the Company raised a total of approximately $ 1.1 million from the sale of common stock at a 25 % discount from market. Under the Nasdaq regulations, the Company may not be able to raise any significant funding from the sale of common stock at a discount from market in the near future without stockholder approval. 13 Table of Contents SolarMax Technology, Inc. and Subsidiaries Notes to Unaudited Condensed Consolidated Financial Statements For the Nine Months Ended September 30, 2026 and 2025 As a result of the above, there is substantial doubt regarding the Company’s ability to continue as a going concern within one year from the date of issuance of these financial statements. The Company cannot give assurance that it will be able to pay or refinance its current debt, including convertible notes in the principal amount of $ 13.7 million, of which the Company is in default on convertible notes in the aggregate principal amount of $ 13.2 million, can increase its cash balances or limit its cash consumption, or obtain the exchange of any of its current debt for secured convertible debt and thus maintain sufficient cash balances for its planned operations. Future business demands may lead to cash utilization at levels greater than recently experienced. If the Company cannot refinance or pay its current debt obligations, including convertible notes in the principal amount of $ 13.7 million, on which the Company is in default on convertible notes in the aggregate principal amount of $ 13.2 million at September 30, 2026 with respect to which the holders have the right to accelerate payment of principal and interest, or if it cannot raise the funding it requires for its business, it may not be able to continue"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001826/solarmax-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

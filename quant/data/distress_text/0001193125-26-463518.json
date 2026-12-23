@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-463518",
+ "cik": "1620463",
+ "company": "LeonaBio, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-20260930.htm",
+  "chars_total": 455709,
+  "going_concern": [
+   "ompany raised approximately $ 90 million in a Private Placement (as defined below), excluding placement agent fees and offering expenses. Refer to Note 8 for more information. As of September 30, 2026, the Company had cash, cash equivalents and investments of $ 32.3 million. The Company’s net loss for the nine months ended September 30, 2026 was $ 73.1 million and cash used in operations for the nine months ended September 30, 2026 was $ 56.8 million. Since the Company’s inception, it has devoted substantially all of its resources to its research and development efforts such as small molecule compound discovery, nonclinical studies and clinical trials, as well as manufacturing activities, establishing and maintaining the Company’s intellectual property portfolio, hiring personnel, raising capital, and providing general and administrative support for these operations. Based upon the Company’s current operating plan, it estimates that its $ 32.3 million of cash, cash equivalents and investments at September 30, 2026 will not be sufficient to fund its operating expenses and capital expenditure requirements under its current operating plan for at least the next 12 months, which raises substantial doubt as to the Company's ability to continue as a going concern following the date of this Quarterly Report on Form 10-Q. Historically, the Company has incurred net losses from continuing operations and negative operating cash flows. The Company has not yet established an ongoing source of revenue sufficient to cover its operating costs; therefore, the Company expects it will need to continue to raise additional capital to accomplish its operating plan. Additionally, t he Company has a sales agreement in place with Cantor Fitzgerald & Co. and BTIG, LLC for an “at the market” equity offering facility through which it may offer and sell shares of its common stock, however, the Company is currently unable to offer and sell shares under this facility due to its ineligibility to use a Registration Statement on Form S-3 through December 2026. The Company has no t sold any securities pursuant to this ATM offering. Should it be determined to be strategically advantageous, the Company could pursue public and private offerings of its equity securities similar to those the Company has previously completed, debt financings, or other strategic transactions, which could include inco",
+   "eased research and development expenses for the foreseeable future as we continue to engage in research and development activities related to 35 developing our drug candidates, including lasofoxifene and brelgometon, our drug candidates advance into later stages of development, we conduct larger clinical trials, we seek regulatory approvals for any drug candidates that successfully complete clinical trials, we expand or advance our drug product pipeline, we maintain, expand, protect and enforce our intellectual property portfolio, and we incur expenses associated with hiring or retaining personnel to support our research and development efforts. We expect to continue to incur increased general and administrative expenses for the foreseeable future, subject to our ability to obtain additional funding, as we support our continued research activities and development of our programs. Based upon our current operating plan, we estimate that our $32.3 million of cash, cash equivalents and investments at September 30, 2026 will not be sufficient to fund our operating expenses and capital expenditure requirements under our current operating plan for at least the next 12 months which raises substantial doubt as to our ability to continue as a going concern following the date of this report. We will need to raise substantial additional capital to fund the development of our drug candidates. Until such time as we can generate significant revenue from drug product sales, we expect to finance our operations through the sale of equity securities, debt financings, or other capital, which could include income from collaboration, licensing or similar arrangements with third parties, or receiving research contributions, or grants. The Series A Common Warrants issued in connection with the Private Placement became exercisable on the Series A Common Warrant Initial Exercise Date and, by their terms, remained exercisable only until the 30th day thereafter. No Series A Common Warrants were exercised, and they expired and terminated in accordance with their terms on October 19, 2026. As a result, the Series A Common Warrants did not provide, and will not provide, any additional capital to us. See Note 8 to our unaudited condensed consolidated financial statements included elsewhere in this report. If we are unsuccessful in raising additional capital, or we do not raise sufficient c"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526463518/lona-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

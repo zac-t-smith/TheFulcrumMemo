@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-123056",
+ "cik": "2087087",
+ "company": "Black Spade Acquisition III Co",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-20260930x10q.htm",
+  "chars_total": 122898,
+  "going_concern": [
+   "discretion, up to $ 3,500,000 of the notes may be converted upon completion of a Business Combination into warrants at a price of $ 0.50 per warrant. Such warrants would be identical to the Private Placement Warrants. In the event that a Business Combination does not close, the Company may use a portion of proceeds held outside the Trust Account to repay the Working Capital Loans but no proceeds held in the Trust Account would be used to repay the Working Capital Loans. As of September 30, 2026 and December 31, 2025, there were no amounts outstanding under the Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements - Going Concern,” the Company believes it may need to raise additional funds in order to meet the expenditures required for operating its business. While the Company expects to have sufficient access to additional sources of capital if necessary, there is no current commitment on the part of any financing source to provide additional capital and no assurances can be provided that such additional capital will ultimately be available. This condition raises substantial doubt about the Company’s ability to continue as a going concern for a period of time within one year after the date that the unaudited condensed financial statements are issued. There is no assurance that the Company’s plans to raise additional capital (to the extent ultimately necessary) will be successful. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012, as amended (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the independent registered public accounting firm attestation requirements of Section 404 of the Sarbanes-Oxley Act, reduced disclosure obligations regarding executive compensation in its periodic reports and proxy statements, and exemptions from the requirements of holding a nonbinding advisory vo",
+   "ness Combination, the Sponsor may, but is not obligated to, loan us funds as may be required. If we complete a Business Combination, we would repay such loaned amounts. In the event that a Business Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts but no proceeds from our Trust Account would be used for such repayment. Up to $3,500,000 of the notes may be converted upon completion of a Business Combination into warrants at a price of $0.50 per warrant. Such warrants would be identical to the Private Placement Warrants. In connection with our assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements - Going Concern,” management believes that we may need to raise additional funds in order to meet the expenditures required for operating our business. While we expect to have sufficient access to additional sources of capital if necessary, there is no current commitment on the part of any financing source to provide additional capital and no assurances can be provided that such additional capital will ultimately be available. This condition raises substantial doubt about our ability to continue as a going concern for a period of time within one year after the date that the unaudited condensed financial statements are issued. There is no assurance that our plans to raise additional capital (to the extent ultimately necessary) will be successful. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liab"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926123056/biii-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

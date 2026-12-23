@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-012405",
+ "cik": "2033122",
+ "company": "Berto Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/bertoacquisition_10q.htm",
+  "chars_total": 124127,
+  "going_concern": [
+   "ss Combination, the Company would repay such Working Capital Loans. In the event that the Initial Business Combination does not close, the Company may use a portion of proceeds held outside the Trust Account to repay the Working Capital Loans but no proceeds held in the Trust Account would be used to repay the Working Capital Loans. If the Sponsor makes any Working Capital Loans, up to $1.5 million of such loans may be convertible into warrants of the post Initial Business Combination entity at a price of $1.00 per warrant at the option of the lender. The warrants and their underlying securities would be identical to the Sponsor Private Placement Warrants. As of September 30, 2026, the Company had no borrowings under Working Capital Loans. 8 BERTO ACQUISITION CORP. NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements – Going Concern, Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern”, management evaluated whether conditions and events, considered in the aggregate, raise substantial doubt about the Company's ability to continue as a going concern within one year after the date these unaudited condensed consolidated financial statements are issued. Management has determined that the Company’s liquidity, mandatory liquidation should a business combination not occur, and potential subsequent dissolution raise substantial doubt about its ability to continue as a going concern through the earlier of the liquidation date of May 1, 2027 or the completion of the Initial Business Combination. There is no assurance that the Company’s plans to consummate the Initial Business Combination will be successful or successful within the Completion Window. These unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 2 — Summary of Significant Accounting Policies Basis of Consolidation and Presentation The consolidated financial statements for the nine months ended September 30, 2026 includes the accounts of the Company and its subsidiaries: Berto Merger Sub, Inc., a Delaware incorporation and wholly-owned subsidiary of the Company (“Merger Sub”) and formed solely for the purpos",
+   "or our officers and directors may, but are not obligated to, provide Working Capital Loans to us. If we complete our Initial Business Combination, we would repay such Working Capital Loans. In the event that the Initial Business Combination does not close, we may use a portion of proceeds held outside the Trust Account to repay the Working Capital Loans but no proceeds held in the Trust Account would be used to repay the Working Capital Loans. If the Sponsor makes any Working Capital Loans, up to $1.5 million of such loans may be convertible into warrants of the post Initial Business Combination entity at a price of $1.00 per warrant at the option of the lender. The warrants and their underlying securities would be identical to the Sponsor Private Placement Warrants. As of September 30, 2026, we had no borrowings under Working Capital Loans. 26 In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40 - Presentation of Financial Statements – Going Concern, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern”, management evaluated whether conditions and events, considered in the aggregate, raise substantial doubt about the Company's ability to continue as a going concern within one year after the date these unaudited condensed consolidated financial statements are issued. Management has determined that our liquidity, mandatory liquidation, should a business combination not occur, and potential subsequent dissolution raises substantial doubt about our ability to continue as a going concern through the earlier of the liquidation date of May 1, 2027 or the completion of the Initial Business Combination. There is no assurance that our plans to consummate the Initial Business Combination will be successful or completed within the Completion Window. These unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Risks and Uncertainties Various macroeconomic, geopolitical and regulatory uncertainties and challenges pose risks to economic conditions in the U.S. and globally, including, among others, any resurgence in inflation; changes to trade and tariffs, immigration, energy and other policies; changes in interest rate policies; the Russia-Ukraine war; conflicts in the Middle East; and economic co"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/bertoacquisition_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/bertoacquisition_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/bertoacquisition_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/bertoacquisition_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/tacou-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/tacou-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/tacou-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/tacou-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626012405/tacou-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

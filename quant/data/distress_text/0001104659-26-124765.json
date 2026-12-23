@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001104659-26-124765",
+ "cik": "1279704",
+ "company": "Cellectar Biosciences, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930x10q.htm",
+  "chars_total": 149209,
+  "going_concern": [
+   "pany entered into a securities purchase agreement with certain institutional investors, and an additional securities purchase agreement with certain members of management, to issue and sell an aggregate of approximately $ 35 million of securities upfront and up to an additional $ 105 million of securities upon the exercise of milestone-based warrants. See Note 2. To improve the Company’s liquidity, management plans to secure additional outside capital via the sale of equity and/or debt securities or execute a strategic transaction. Management also plans to preserve liquidity, as needed, by implementing temporary cost saving measures. While management believes their plans will be successful, no assurance can be provided such plans will be effectively implemented over the next twelve months beyond the issuance date. In the event management’s plans are not effectively implemented, the Company will be required to seek other alternatives which may include, among others, the sale of the Company or its assets, a merger or other strategic business combination, discontinuance of certain operations, a wind-down of operations and/or filing for bankruptcy protection. These uncertainties raise substantial doubt about the Company’s ability to continue as a going concern. The accompanying financial statements have been prepared on the basis that the Company will continue to operate as a going concern, which contemplates it will be able to realize assets and settle liabilities and commitments in the normal course of business for the foreseeable future. Accordingly, the accompanying consolidated financial statements do not include any adjustments that may result from the outcome of these uncertainties. The condensed consolidated financial statements have been prepared by Cellectar Biosciences, Inc. in accordance with accounting principles generally accepted in the United States of America (U.S. GAAP) for interim financial information and with the instructions to Form 10-Q and Article 10 of Regulation S-X. Accordingly, they do not include all of the information and footnotes required by U.S. GAAP for complete financial statements. Management believes the disclosures made in this document are adequate with respect to interim reporting requirements. 9 Table of Contents ​ The accompanying Condensed Consolidated Balance Sheet as of December 31, 2025, has been derived from the Com",
+   "operations over the next twelve months beyond the issuance date was limited to approximately $21 million of unrestricted cash and cash equivalents. Absent further action taken by management to increase its liquidity, the Company may be unable to fund its operations under normal course beyond the second quarter of 2027. To improve the Company’s liquidity, management plans to secure additional outside capital via the sale of equity and/or debt securities or execute a strategic transaction. Management also plans to preserve liquidity, as needed, by implementing temporary cost saving measures. While management believes their plans will be successful, no assurance can be provided such plans will be effectively implemented over the next twelve months beyond the issuance date. In the event management’s plans are not effectively implemented, the Company will be required to seek other alternatives which may include, among others, strategic alternatives such as mergers, acquisitions, partnerships, joint ventures, licensing arrangements or other strategic transactions, the sale of assets, discontinuance of certain operations, and/or filing for bankruptcy protection. These uncertainties raise substantial doubt about the Company’s ability to continue as a going concern. The accompanying financial statements have been prepared on the basis that the Company will continue to operate as a going concern, which contemplates it will be able to realize assets and settle liabilities and commitments in the normal course of business for the foreseeable future. Accordingly, the accompanying consolidated financial statements do not include any adjustments that may result from the outcome of these uncertainties. ​ Item 3. Quantitative and Qualitative Disclosures about Market Risk We are a smaller reporting company as defined by Rule 12b-2 of the Exchange Act and are not required to provide the information otherwise required under this item. ​ Item 4. Controls and Procedures Evaluation of Disclosure Controls and Procedures Under the supervision, and with the participation of our management, including our principal executive officer and principal financial officer, we conducted an evaluation of the effectiveness of our disclosure controls and procedures as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended (the “Exchange Act”), in connection w"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1279704/000110465926124765/clrb-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

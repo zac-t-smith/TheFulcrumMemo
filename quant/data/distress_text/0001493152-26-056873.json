@@ -1,0 +1,81 @@
+{
+ "accession_no": "0001493152-26-056873",
+ "cik": "2026353",
+ "company": "Aether Holdings, Inc.",
+ "form": "10-K",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/form10-k.htm",
+  "chars_total": 523719,
+  "going_concern": [
+   "drawn that we will make additional updates with respect to those or other forward-looking statements. Page 4 KEY DEFINITIONS Unless the context requires otherwise, references in this Annual Report to “we,” “us,” “our,” “the Company,” “ATHR,” “Aether,” or similar terminology refer to Aether Holdings, Inc. and its consolidated subsidiaries. Unless the context requires otherwise, references in this Annual Report to “common stock” refer to the Company’s common stock, par value $0.001 per share. SUMMARY OF SIGNIFICANT RISKS The following is a summary of some of the material risks and uncertainties as of the date of the filing of this Annual Report on Form 10-K that could materially adversely affect our business, financial condition and results of operations. You should read this summary in conjunction with the more detailed description of each risk factor contained in the section of this Annual Report entitled “Risk Factors.” Risks Related to our Business, Strategy, and Industry ● Our secured indebtedness, redemption obligations and continuing financing needs could materially affect our liquidity. Our consolidated financial statements for the fiscal year ended September 30, 2026 report substantial doubt about our ability to continue as a going concern. ● Our business depends on our ability to attract new customers, retain existing customers and sell them additional products and services across our businesses, including AEM’s financial media and newsletter products, our research and analytics platforms, Noviant’s managed technology services and Aether Compute’s AI infrastructure offerings. If we are unable to do so, our revenue and operating results may be adversely affected. ● We hold a 60% interest in Noviant, whose revenue is concentrated among a small number of customers and carries lower margins than our subscription businesses. Integrating Noviant may strain our management, systems and internal controls, and the interests of Noviant’s minority owners may differ from ours. ● Aether Compute and AetherHub are at an early stage and depend on third parties, including Virtual Grid for licensed technology, supply and support. As of September 30, 2026, we had not deployed any AetherPod units and AetherHub had no significant operations, and these initiatives may require additional investment and may not achieve commercial deployment or customer adoption as expected.",
+   "plementary businesses, and developing enhanced technologies. We will need to generate and sustain increased revenue levels in future periods in order to become consistently profitable, and, even if we do, we may not be able to maintain or increase our level of profitability. We may incur losses in the future for a number of reasons, including the risks described herein, unforeseen expenses, difficulties, complications and delays, and other unknown risks. Page 25 Our indebtedness and continuing financing needs could adversely affect our liquidity and ability to operate. Our 2026 financings added secured debt with redemption obligations, prepayment premiums, restrictive covenants and remedies upon default. Servicing this debt reduces the funds available for operations. If we fail to comply with these obligations, the debt may be accelerated or enforced against our collateral. Additional equity financing, including sales under our ATM program, may dilute existing stockholders, and financing may not be available on acceptable terms or at all. In connection with our consolidated financial statements for the year ended September 30, 2026, management concluded that these conditions raise substantial doubt about our ability to continue as a going concern within one year after the date the financial statements are issued, and that its plans do not alleviate that doubt. Our newer compute and data initiatives and acquired businesses may not produce the expected benefits. Our Aether Compute and AetherHub initiatives are at an early stage and depend on third parties. The AetherPod VG100 is a white-labeled version of Virtual Grid Inc.’s NovaPod technology, and we rely on Virtual Grid for licensed technology, supply and support. AetherHub relies on technology and development services contributed by its 30% member. As of September 30, 2026, AetherHub had no significant operations and we had not deployed any AetherPod units. These initiatives may require additional investment and may not achieve commercial deployment or customer adoption as expected. Integrating Noviant, in which we acquired a 60% interest on August 7, 2026, and other acquisitions may strain management, systems and internal controls. Our Virtual Grid relationship also presents potential conflicts of interest because Timothy Murphy, our General Counsel and a director, holds positions and an ownership interest",
+   "the year ended September 30, 2026. As of September 30, 2025, our current assets totaled $4,783,242, which included cash of $4,418,169 and prepaid expenses of $365,073. Our current liabilities amounted to $519,078, which consisted of accounts payable and accrued liabilities of $123,257, amounts due to related parties of $37,193, and contract liabilities of $358,628. This resulted in positive working capital of $4,264,164. No dividends were declared or paid to stockholders for the year ended September 30, 2025. Our historical sources of liquidity have included the net proceeds from our April 2025 IPO, secured promissory notes issued in May 2026 and August 2026, sales of common stock under our ATM program established in June 2026, and cash generated from our business. We completed our IPO on April 11, 2025 and the closing of the underwriters’ over-allotment option on April 16, 2025, which collectively generated aggregate gross proceeds of approximately $8,901,000 (before underwriting discounts and offering expenses). We continue to incur operating losses and expect to require additional capital in the near term to fund operations and execute our business plan. These conditions raise substantial doubt about our ability to continue as a going concern within one year after the date these consolidated financial statements are issued. Management intends to fund operating costs over the next twelve months primarily through existing cash, sales of common stock under our ATM program and, most likely, additional financing from public or private offerings of equity or debt securities. However, there can be no assurance that such financing will be available on acceptable terms, or at all. Accordingly, management has concluded that substantial doubt about our ability to continue as a going concern has not been alleviated. The accompanying consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Material Cash Requirements Our material cash requirements over the next twelve months and beyond include: (i) potential cash redemptions of up to $250,000 per month under the May 2026 Note (beginning November 14, 2026) and up to $125,000 per month under the August 2026 Note (beginning February 5, 2027), and repayment at maturity of the May 2026 Note ($3,240,000 original principal, maturing November 13, 2027) and the Au"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex21-1.htm",
+   "description": "EX-21.1"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex23-1.htm",
+   "description": "EX-23.1"
+  },
+  {
+   "type": "EX-23.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex23-2.htm",
+   "description": "EX-23.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/athr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/athr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/athr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/athr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/athr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

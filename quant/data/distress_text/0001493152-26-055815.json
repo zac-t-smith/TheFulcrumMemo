@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001493152-26-055815",
+ "cik": "1265521",
+ "company": "Polomar Health Services, Inc.",
+ "form": "10-Q/A",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/form10-qa.htm",
+  "chars_total": 128944,
+  "going_concern": [
+   "recoverability by comparing the projected undiscounted net cash flows associated with the related asset or group of assets over their remaining lives against their respective carrying amounts. Impairments, if any, are based on the excess of the carrying amount over the fair value of those assets. If the useful life is shorter than originally estimated, we would accelerate the rate of amortization and amortize the remaining carrying value over the new shorter useful life. The carrying value of Other Intangible Assets as of March 31, 2026, was $ 0 which is included within “Other assets” in the condensed consolidated balance sheets. Going Concern The accompanying consolidated condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. Management evaluated all relevant conditions and events that are reasonably known or reasonably knowable, in the aggregate, as of the date the consolidated condensed financial statements are issued and determined that substantial doubt exists about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent on the Company’s ability to generate revenues and raise capital. The Company has not generated revenues to provide sufficient cash flows to enable the Company to finance its operations internally. As of March 31, 2026, the Company had $ 87,818 cash on hand. As of March 31, 2026, the Company has an accumulated deficit of $ 14,031,196 . For the three months ended March 31, 2026, the Company had a net loss of $ 418,928 and cash provided by operations of $ 26,723 . These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date of filing. Over the next twelve months management plans to raise additional capital and to invest its working capital resources in its existing business and other potential business opportunities. However, there is no guarantee the Company will raise sufficient capital to continue operations. The condensed unaudited financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. F- 10",
+   "h 31, 2026, was funded primarily through increases in accounts payable and accrued liabilities. We anticipate adding consultants or employees for the corresponding operations of the Company, but this will not occur prior to generating significant revenues or obtaining additional capital. Management is currently in the process of looking for additional investors. Currently, loans from banks or other traditional lending sources for lines of credit or similar short-term borrowings are not available to us. We have been able to raise working capital to fund operations through related party debt or through the issuance of our restricted common stock. The accompanying consolidated condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. Management evaluated all relevant conditions and events that are reasonably known or reasonably knowable, in the aggregate, as of the date the consolidated condensed financial statements are issued and determined that substantial doubt exists about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent on the Company’s ability to generate revenues and raise capital. The Company has not generated revenues to provide sufficient cash flows to enable the Company to finance its operations internally. As of March 31, 2026, the Company had $87,818 cash on hand and had an accumulated deficit of $14,031,196. For the three months ended March 31, 2026, the Company had a net loss of $418,928 and cash provided by operations of $26,723. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date of filing. Over the next twelve months management plans to raise additional capital and to invest its working capital resources in its existing business and other potential business opportunities. However, there is no guarantee the Company will raise sufficient capital to continue operations. The condensed unaudited financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Recently Issued Accounting Pronouncements"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-14.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/ex14-1.htm",
+   "description": "EX-14.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/pmhs-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/pmhs-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/pmhs-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/pmhs-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226055815/pmhs-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

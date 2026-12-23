@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001096906-26-001773",
+ "cik": "889353",
+ "company": "Sentinel Holdings Ltd.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001773/sntl_nt10q.htm",
+  "chars_total": 3783,
+  "nt_narrative": {
+   "text": "without unreasonable effort and expense. Additional time is required for the Company and its independent registered public accounting firm to complete the preparation and review, respectively, of the financial statements contained therein. The Company anticipates that the Form 10-Q will be filed on or before the fifth calendar day following the prescribed due date.",
+   "chars_total": 367,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001683168-26-008864",
+ "cik": "1709628",
+ "company": "CLOUDASTRUCTURE, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/cloud_i10q-093026.htm",
+  "chars_total": 175516,
+  "going_concern": [
+   "mpact our ability to timely access potential sources of liquidity. If we are unable to raise additional capital when desired, or on terms that are acceptable to us, our business, financial condition and results of operations could be adversely affected. The accompanying unaudited condensed consolidated interim financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of the uncertainties described below. As of September 30, 2026, the Company had cash and cash equivalents of $ 2.2 million, an accumulated deficit of approximately $ 61.4 million, and net cash used in operating activities of $ 6.6 million for the nine months ended September 30, 2026. The Company has incurred recurring operating losses and negative cash flows from operations since inception, and management expects these trends to continue for the foreseeable future. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans to address these conditions include accessing financing pursuant to the Equity Line and/or the ATM Facility, as both such terms are defined and described in “Note 5 - Share Capital” below. However, the Company’s ability to access both the Equity Line and the ATM Facility is conditioned on, among other things, the Company’s Class A common stock continuing to be listed on the Nasdaq Capital Market and the effectiveness of applicable registration statements. In addition, the 24-month term of the Equity Line is scheduled to expire in November 2026, the ATM Facility terminates no later than February 2, 2027, and, while the Company’s public float remains below $75 million, sales under the ATM Facility are limited by General Instruction I.B.6 of Form S-3 to one-third of the Company’s public float in any 12-month period. The Company’s continued Nasdaq listing remains subject to material uncertainty. The Company received a notification of non-compliance with Nasdaq’s minimum bid price requirement in February 2026 and effected a 1-for-30 reverse stock split on July 31, 2026. On August 14, 2026, t",
+   "irement of Listing Rule 5550(b)(1), and the Company does not satisfy the alternative market value or net income standards. The Company’s estimated Market Value of Listed Securities (MVLS) as of September 30, 2026, was approximately $3.1 million, which is below the $5 million minimum MVLS requirement approved by the SEC on July 22, 2026, the effectiveness of which has been stayed pending further SEC review. If the MVLS rule becomes operative, it would trigger immediate suspension and delisting proceedings without any cure period. This creates a circular dependency: the Company’s primary plan to address its going concern conditions — accessing the Equity Line and ATM Facility — requires maintaining Nasdaq listing, but maintaining Nasdaq listing may itself require the additional capital that can only be obtained through those facilities. Because the conditions to accessing the Equity Line and ATM Facility include factors that are substantially outside of management’s control and subject to material uncertainty, management is unable to conclude that it is probable that these plans will be effectively implemented within the next twelve months. Accordingly, management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern, and that such substantial doubt has not been alleviated by management’s plans. 27 In addition, a delisting of the Company’s Class A common stock from Nasdaq would constitute an event of default under the Exchange Note issued to Streeterville Capital, LLC (“Streeterville”) on June 30, 2026, in the outstanding principal amount of approximately $1.1 million (plus accrued interest of $29,371) as of September 30, 2026, potentially accelerating the outstanding balance and increasing it by 10%. Management continues to evaluate all available alternatives to address these uncertainties, including seeking alternative sources of financing that are not conditioned on Nasdaq listing, pursuing cost-reduction measures, and monitoring the SEC’s review of the MVLS rule. However, there can be no assurance that any alternative financing will be available on acceptable terms, if at all. Note 3 – Revenue from Contracts with Customers The following tables present the Company’s revenue disaggregated by the nature of the goods or services and the timing of revenue recognition for the three and nine months ended September",
+   "00 compared to $11.74 million of cash provided by financing activities for the same period in 2025. The cash provided by financing activities during the nine months ended September 30, 2026 was principally attributed to $849,000 of proceeds from issuance of Class A common shares, most of it from sales under the ATM Facility, offset by $210,000 of issuance costs. On July 7, 2026, pursuant to the terms of our Series 2 Shares, we issued Streeterville an additional 120 Series 2 Shares as dividend payments. Funding Requirements We anticipate incurring additional losses for the foreseeable future, and we may never become profitable. We expect our operating expenses to continue to increase as we expand our business, particularly as we continue development of our existing and new products and services. In addition, we expect to continue to incur additional costs and expenses associated with being a public company. 48 As of September 30, 2026, we had approximately $2.2 million of cash on hand and approximately $1.7 million of working capital. As described in Note 2 to the condensed consolidated interim financial statements, our recurring losses and negative cash flows from operations raise substantial doubt about our ability to continue as a going concern, and management has concluded that its plans to access the Equity Line and ATM Facility do not alleviate that substantial doubt. Without additional financing, we do not expect that our cash on hand and anticipated cash flows from operations will be sufficient to meet our liquidity and capital resource requirements for at least 12 months from the date the financial statements included in this report are issued. Our ability to draw on the Equity Line and the ATM Facility is subject to a number of conditions, many of which are outside of our control, including continued listing of our Class A common stock on Nasdaq, the effectiveness of applicable registration statements, share price thresholds, beneficial ownership limitations, and other closing conditions. There is no assurance that such financing will be available when needed or on terms acceptable to us. If we are unable to access these facilities or raise alternative financing, it would be necessary to seek other sources of debt or equity capital, which may not be available or may only be available on terms that would have a material adverse effect on our results"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/cloud_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/cloud_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/cloud_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/cloud_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/csai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/csai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/csai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/csai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826008864/csai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

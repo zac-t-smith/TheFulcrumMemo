@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001628280-26-074207",
+ "cik": "1844971",
+ "company": "Vulcan Infrastructure & Power Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.htm",
+  "chars_total": 203534,
+  "going_concern": [
+   "year after the date these financial statements have been issued. The Company’s consolidated financial statements have been prepared assuming that it will continue as a going concern. The Company has historically incurred operating losses and negative cash flows from operations. At September 30, 2026, the Company had cash of $ 43.7 million, digital assets of $ 5.4 million and accounts payable and accrued expenses of 9 $ 8.3 million, while also having an aggregate of $ 34.1 million of principal indebtedness and contractual interest payments due over the next 12 months, including the remaining $ 33.1 million in aggregate principal amount of the Company’s 8.50 % Senior Notes due in October 2026 (the “2026 Notes”), which were scheduled to mature on October 31, 2026 (see Note 5, “ Debt ”). To date, the Company has primarily relied on debt and equity financings to fund its operations and meet its ongoing working capital needs . In the Company’s Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, it disclosed that its projected operating cash flows were not sufficient to meet its then-existing debt obligations and that its potential inability to meet such obligations raised substantial doubt about its ability to continue as a going concern for a period of at least one year from the date of issuance of the condensed consolidated financial statements included therein. In an effort to alleviate these conditions and improve liquidity, management has taken a number of actions, including, among other things, asset sales, privately negotiated exchanges, public tender/exchange offers to reduce outstanding indebtedness and the PIPE Transaction(see Note 5, “ Debt ” and Note 9, “ Stockholders ’ Deficit ”). At the closing of the PIPE Transaction, the Company issued 17,146,190 shares of Class A common stock (the “ PIPE Shares ”) at a purchase price of $ 1.71 per share. The Company also issued MIG REF II INFR, LLC (“MIG”) a senior secured convertible promissory note with an original principal amount of $ 10.0 million (the “MIG Convertible Note”) and a three year warrant (the “MIG Warrant”) to purchase up to 1,754,386 shares of Class A common stock (the ” MIG Warrant Shares ”) at an initial exercise price of $ 1.71 per share. The Company received aggregate gross proceeds of approximately $ 39.3 million from the PIPE Transaction, before deducting transaction-related",
+   "d. To the extent any other cryptocurrency datacenters are public or may go public, the cost of revenue (exclusive of depreciation) per MWh metric may not be comparable because some competitors may include depreciation in their cost of revenue figures. Liquidity and Capital Resources We have historically incurred operating losses and negative cash flows from operations. At September 30, 2026, we had cash of $43.7 million, digital assets of $5.4 million and accounts payable and accrued expenses of $8.3 million, while also having an aggregate of $34.1 million of principal indebtedness and contractual interest payments due over the next 12 months, including the remaining $33.1 million in aggregate principal amount of the 2026 Notes, which were scheduled to mature on October 31, 2026 (see Note 5, “ Debt ”). To date, we have primarily relied on debt and equity financings to fund our operations and meet our ongoing working capital needs. In our Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, we disclosed that our projected operating cash flows were not sufficient to meet our then-existing debt obligations and that our potential inability to meet such obligations raised substantial doubt about our ability to continue 48 as a going concern for a period of at least one year from the date of issuance of the condensed consolidated financial statements included therein. In an effort to alleviate these conditions and improve our liquidity, management has taken a number of actions, including, among other things, asset sales, privately negotiated exchanges, public tender/exchange offers to reduce outstanding indebtedness (see Note 5, “ Debt ” and Note 9, “ Stockholders' Deficit ”) and the PIPE Transaction. At the closing of the PIPE Transaction, we issued 17,146,190 PIPE Shares at a purchase price of $1.71 per share. We also issued to MIG the $10.0 million MIG Convertible Note and the MIG Warrant to purchase up to 1,754,386 MIG Warrant Shares at an initial exercise price of $1.71 per share. We received aggregate gross proceeds of approximately $39.3 million from the PIPE Transaction, before deducting transaction-related expenses. On October 1, 2026, we closed a privately negotiated exchange agreement, pursuant to which we exchanged approximately $2.8 million aggregate principal amount of the 2026 Notes for approximately $2.8 million aggregate principal am"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930x10qex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930x10qex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930x10qex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930x10qex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/gree-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

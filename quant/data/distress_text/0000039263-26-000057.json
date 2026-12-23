@@ -1,0 +1,62 @@
+{
+ "accession_no": "0000039263-26-000057",
+ "cik": "39263",
+ "company": "CULLEN/FROST BANKERS, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/cfr-20261029.htm",
+  "chars_total": 4478,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 29, 2026, Cullen/Frost Bankers, Inc. (the “Company”), acting pursuant to authorization from its Board of Directors (the “Board”), notified the New York Stock Exchange (“NYSE”) of its intention to voluntarily withdraw the listing of: (i) its common stock, par value $0.01 per share (the “Common Stock”) and (ii) its depositary shares each representing 1/40 th interest in a share of 4.450% non-cumulative perpetual preferred stock, Series B (the “Depositary Shares”) and transfer the listings to the Texas Stock Exchange (“TXSE”). The Common Stock and the Depositary Shares will trade on TXSE under the symbols “CFR” and “CFR.PrB,” respectively. The Company expects that listing and trading of the Common Stock and Depositary Shares on the NYSE will end at market close on November 11, 2026, and that listing and trading of the Common Stock and Depositary Shares will begin trading on TXSE at market open on November 12, 2026.",
+    "chars_total": 1047,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure. Attached as Exhibit 99.1 and incorporated into this item by reference is a press release issued by the Company on October 29, 2026. The information furnished by the Company pursuant to this item, including Exhibit 99.1, shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, or otherwise subject to the liability of that section, and shall not be deemed to be incorporated by reference into any filing under the Securities Act of 1933 or the Securities Exchange Act of 1934.",
+    "chars_total": 550,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1 - TXSE TRANSFER",
+   "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/a4q26formxex991xtxsepressr.htm",
+   "description": "EX-99.1 - TXSE TRANSFER"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/cfr-20261029.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/cfr-20261029_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/cfr-20261029_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/cfr-20261029_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1 - TXSE TRANSFER",
+   "url": "https://www.sec.gov/Archives/edgar/data/39263/000003926326000057/a4q26formxex991xtxsepressr.htm",
+   "description": "EX-99.1 - TXSE TRANSFER",
+   "text": "EX-99.1 2 a4q26formxex991xtxsepressr.htm EX-99.1 - TXSE TRANSFER Document Exhibit 99.1 A.B. Mendez Investor Relations 210.220.5234 or Bill Day Media Relations 210.220.5427 FOR IMMEDIATE RELEASE Oct. 29, 2026 CULLEN/FROST BANKERS TO MOVE PRIMARY STOCK EXCHANGE LISTINGS TO TEXAS STOCK EXCHANGE Ticker symbols “CFR” and “CFR.PrB” to remain unchanged SAN ANTONIO -- Cullen/Frost Bankers, Inc. (NYSE: CFR) (the “Company” or “Cullen/Frost”) today announced that it will voluntarily transfer its primary stock exchange listings from the New York Stock Exchange (“NYSE”) to the Texas Stock Exchange (“TXSE”). The transfer applies to both the Company’s common stock (ticker: CFR) and its depositary shares, each representing 1/40 th interest in a share of 4.450% non-cumulative perpetual preferred stock, Series B (ticker: CFR.PrB). Both securities are expected to cease trading on the NYSE at the market close on Wednesday, Nov. 11, 2026, and commence trading on the TXSE at the market open on Thursday, Nov. 12, 2026, retaining their existing trading symbols. No action is required on the part of Cullen/Frost shareholders in connection with the transfer of the Company’s listings to the TXSE. “Since 1868, Frost has played a key role in supporting the growth of the Texas economy,” said Cullen/Frost Chairman and CEO Phil Green. “We believe we are passing through a significant time in the state’s economic history, as more and more businesses and people in the finance sector continue to migrate into Texas, and especially towards the ‘Y’all Street’ financial district that is emerging in Dallas. We believe moving our listing to the Texas Stock Exchange helps reinforce Cullen/Frost’s position as the preeminent Texas-based financial institution.” \"America's economic center of gravity is shifting to Texas, and Cullen/Frost has been helping lay the foundation for over 150 years,” said James H. Lee, Chairman and CEO of the Texas Stock Exchange. “Their decision to list with TXSE reflects a shared conviction — that a strong, Texas-based exchange strengthens the flow of capital and the growth of financial-sector jobs across our state. We are proud to have earned the primary listing of the largest Texas-headquartered bank and look forward to a long and productive partnership.\" About Cullen/Frost Bankers, Inc. Cullen/Frost Bankers, Inc. (NYSE: CFR) is a financial holding company, headquartered in San Antonio, with $54.5 billion in assets at Sept. 30, 2026. One of the 50 largest U.S. banks, Frost provides a wide range of banking, investments and insurance services to businesses and individuals across Texas in the Austin, Dallas, Fort Worth, Gulf Coast (which includes Corpus Christi, Victoria and the Rio Grande Valley), Houston, Permian Basin, and San Antonio regions. Founded in 1868, Frost has helped clients with their financial needs during three centuries. Additional information is available at www.frostbank.com . 2",
+   "chars_total": 2930,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

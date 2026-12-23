@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001185185-26-005675",
+ "cik": "832489",
+ "company": "GeoVax Labs, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm",
+  "chars_total": 7719,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, GeoVax Labs, Inc. (the “Company”) received notices from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that the Company was not in compliance with Nasdaq Listing Rule 5550(a)(2) (the “Bid Price Rule”), which requires a minimum bid price of $1.00 per share, and Nasdaq Listing Rule 5550(b)(1) (the “Equity Rule”), which requires stockholders’ equity of at least $2.5 million. The Company timely requested a hearing before the Nasdaq Hearings Panel (the “Panel”), and the hearing was held on October 13, 2026. At the hearing, the Company presented its plan to regain compliance with the Bid Price Rule and the Equity Rule, which included effecting a reverse stock split of the Company’s common stock and completing one or more capital raising transactions. On November 24, 2026, the Company received a written decision from the Panel granting the Company’s request for an exception and continued listing on Nasdaq, subject to the following conditions: ● on or before November 24, 2026, the Company shall demonstrate compliance with the Bid Price Rule; and ● on or before February 23, 2027, which represents the full extent of the Panel’s discretion in this matter, the Company shall demonstrate compliance with the Equity Rule. The Panel will maintain jurisdiction over the Company until February 23, 2027. If the Company becomes non-compliant with any Nasdaq listing rule during the term of the exception, the Company will have seven calendar days to advise the Panel of its plan to cure the deficiency, and the Panel will then determine whether to grant an exception to cure the deficiency or delist the Company. During the exception period, the Company is required to provide prompt notification to the Panel of any significant events that may affect its compliance with Nasdaq requirements, and the Panel may reconsider the terms of the exception based on any event, condition or circumstance that, in the opinion of the Panel, would make continued listing of the Company’s securities on Nasdaq inadvisable or unwarranted. In addition, pursuant to Nasdaq Listing Rule 5815(d)(4)(A), the Company will be subject to a one-year discretionary Panel Monitor commencing on the date on which the Staff confirms that the Company has regained compliance with all applicable listing requirements. If, during the one-year monitoring period, the Staff determines that the Company fails to satisfy any listing standard, the Company will not be permitted to provide the Staff with a plan of compliance with respect to that deficiency, the Staff will not be permitted to grant additional time to regain compliance, and the Company will not be afforded an applicable cure or compliance period pursuant to Nasdaq Listing Rule 5810(c)(3). Instead, the Staff will promptly issue a delisting determination. The Company effected a 1-for-24 reverse stock split of its common stock on November 11, 2026 and believes it has satisfied the Bid Price Rule. The Company intends to provide evidence of compliance to the Panel and will disclose the Panel’s determination as required. The Company is diligently working to regain compliance with the Equity Rule, including through the completion of a proposed underwritten public offering. However, there can be no assurance that the Company will be able to regain compliance with the Equity Rule by February 23, 2027, satisfy the other conditions of the Panel’s decision, or maintain compliance with all other applicable Nasdaq listing requirements, including during the Panel Monitor period. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the Company’s plans to regain and maintain compliance with Nasdaq listing requirements, its anticipated capital raising activities and the continued listing of its securities on Nasdaq. These statements are based on current expectations and are subject to risks and uncertainties that could cause actual results to differ materially, including the Company’s ability to complete financings on acceptable terms or at all, market conditions, the Panel’s discretion and the other risks described in the Company’s filings with the Securities and Exchange Commission, including its most recent Annual Report on Form 10-K and subsequent Quarterly Reports on Form 10-Q. The Company undertakes no obligation to update any forward-looking statement, except as required by law.",
+    "chars_total": 4677,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On November 13, 2026, Robert T. McNally Ph.D. resigned as a member of the Company’s Board of Directors (the “Board”), effective immediately as of that date. At the time of his resignation, Dr. McNally served as a member of the Board’s Audit, Compensation and Nominating and Corporate Governance Committees. Dr. McNally’s decision to resign was not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices.",
+    "chars_total": 628,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx-20261113.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx-20261113_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx-20261113_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

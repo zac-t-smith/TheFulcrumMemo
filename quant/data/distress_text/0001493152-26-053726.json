@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-053726",
+ "cik": "1119643",
+ "company": "NUTRA PHARMA CORP",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/form10-q.htm",
+  "chars_total": 150942,
+  "going_concern": [
+   "Designer Diagnostics Inc. and ReceptoPharm (collectively “the Company”, “us”, “we” or “our”). We operate as one reportable segment. Designer Diagnostics Inc. has been inactive since June 2011. All intercompany transactions and balances have been eliminated in consolidation. The results for the interim period presented are not necessarily indicative of the results that may be expected for the full fiscal year. Reclassification of Prior Year Presentation Reclassification occurred to certain prior period amounts in order to conform to the current period classifications. The reclassifications have no effect on the reported net loss. Liquidity and Going Concern Our Unaudited Condensed Consolidated Financial Statements are presented on a going concern basis, which contemplate the realization of assets and satisfaction of liabilities in the normal course of business. We have experienced recurring, significant losses from operations, and have an accumulated deficit of $ 80,063,148 at September 30, 2026. In addition, we have a significant amount of indebtedness in default, a working capital deficit of $ 18,610,582 and a stockholders’ deficit of $ 18,581,925 at September 30, 2026. There is substantial doubt regarding our ability to continue as a going concern which is contingent upon our ability to secure additional financing, increase ownership equity and attain profitable operations. In addition, our ability to continue as a going concern must be considered in light of the problems, expenses and complications frequently encountered in established markets and the competitive environment in which we operate. We do not have sufficient cash to sustain our operations for a period of twelve months from the filing date of this quarterly report and will require additional financing in order to execute our operating plan and continue as a going concern. Since our sales are not currently adequate to fund our operations, we continue to rely principally on debt and equity funding; however, proceeds from such funding have not been sufficient to execute our business plan. The Company’s common stock is presently on the OTC Market Group’s Expert Market, which means that the Company’s common stock is not eligible for proprietary broker-dealer quotes. As this limits our ability to raise capital, our plan is to attempt to secure adequate funding through notes payable until sales of o",
+   "ment is tainted, and all additional convertible debt, options and warrants are included in the value of the derivative liabilities. For the nine months ended September 30, 2026 and 2025, the liability related to these hybrid instruments fluctuated, resulting in a loss of $387,232 and $351,386, respectively. Interest expense on these debentures is included in the change in fair value of convertible notes and derivatives in the accompanying unaudited condensed consolidated statements of operations. Gain on settlement of debt and accrued expenses for the nine months ended September 30, 2026 was $140,500, compared to a gain of $53,526 for the corresponding period in 2025. The higher gain in 2026 was primarily attributable to differences in the terms and resulting gains recognized on debt settlements during the respective periods. As a result of the foregoing, our net loss increased by $225,753 or 14.48%, from net loss of $1,558,866 for the nine months ended September 30, 2025 to a net loss of $1,784,619 for the nine months ended September 30, 2026. 8 Liquidity and Capital Resources We have incurred significant losses from operations and working capital and stockholders’ deficits raise substantial doubt about our ability to continue as a going concern. Further, as stated in Note 1 to our condensed consolidated unaudited financial statements for the period ended September 30, 2026, we have an accumulated deficit of $80,063,148 at September 30, 2026. In addition, we have a significant amount of indebtedness in default, a working capital deficit of $18,610,582 and a stockholders’ deficit of $18,581,925 at September 30, 2026. Our ability to continue as a going concern is contingent upon our ability to secure additional financing, increase ownership equity, and attain profitable operations. In addition, our ability to continue as a going concern must be considered in light of the problems, expenses and complications frequently encountered in established markets and the competitive environment in which we operate. As of the date of the filing of this report, we do not believe that our source of cash is adequate for the next 12 months of operation and there is substantial doubt about our ability to continue as a going concern. In addition, our common stock is presently on the OTC Market Group’s Expert Market, which means that the Company’s common stock is not eligible f"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/nphc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/nphc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/nphc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/nphc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1119643/000149315226053726/nphc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

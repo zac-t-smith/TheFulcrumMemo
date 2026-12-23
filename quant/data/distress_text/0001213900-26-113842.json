@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001213900-26-113842",
+ "cik": "2075336",
+ "company": "AA Mission Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ea0309544-10q_aamission2.htm",
+  "chars_total": 90124,
+  "going_concern": [
+   "ny), subject to applicable law, and (iii) as promptly as reasonably possible following such redemption, subject to the approval of its remaining shareholders and its Board of Directors, liquidate and dissolve, subject in each case to its obligations under Cayman Islands law to provide for claims of creditors and the requirements of other applicable law. There will be no redemption rights or liquidating distributions with respect to its public warrants or private placement warrants, which will expire worthless if the Company fails to complete its initial Business Combination within the 18-month (or 24-month) period from the closing of the Initial Public Offering. Going Concern Consideration In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” we have determined that mandatory liquidation, should we not complete a Business Combination and an extension of our deadline to do so not be approved by the shareholders of the Company, and potential subsequent dissolution and the liquidity issue raise substantial doubt about the Company’s ability to continue as a going concern if it does not complete a Business Combination. As of September 30, 2026, the Company had $ 151,254 in cash and cash equivalents and a working capital of $ 25,573 . The Company has incurred and expects to continue to incur significant costs as a publicly traded company, to evaluate business opportunities, and to close on a Business Combination. Such costs will be incurred prior to generating any operating revenues. These factors also raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Management plans to complete a Business Combination before the mandatory liquidation date. The Company may need to obtain Working Capital Loans from the Sponsor to fund its operations until then; however, the Sponsor is not obligated to provide such loans. There can be no assurance that the Company will be able to consummate a Business Combination within the Completion Window or that liquidity will be sufficient to fund operations. The financial statements do not include any adjustments relating to the recovery of the recor",
+   "t businesses. If our estimates of the costs of identifying a target business, undertaking in-depth due diligence and negotiating an initial business combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our initial business combination. Moreover, we may need to obtain additional financing either to complete our initial business combination or because we become obligated to redeem a significant number of our public shares upon completion of our initial business combination, in which case we may issue additional securities or incur debt in connection with such business combination. Going Concern Consideration In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” we have determined that mandatory liquidation, should we not complete a business combination and an extension of our deadline to do so not be approved by the shareholders of the Company, and potential subsequent dissolution and the liquidity issue raise substantial doubt about the Company’s ability to continue as a going concern if it does not complete a business combination. As of September 30, 2026, the Company had cash and cash equivalents of $151,254 and a working capital of $25,573. The Company has incurred and expects to continue to incur significant costs as a publicly traded company, to evaluate business opportunities, and to close on a business combination. Such costs will be incurred prior to generating any operating revenues. These factors also raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Management plans to complete a business combination before the mandatory liquidation date. The Company may need to obtain Working Capital Loans from the Sponsor to fund its operations until then; however, the Sponsor is not obligated to provide such loans. There can be no assurance that the Company will be able to consummate a business combination within the completion window or that liquidity will be sufficient to fund operations. The financial statements do not include any adjustments relating to the recovery of the recorded"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ea030954401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ea030954401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ea030954401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ycy-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ycy-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ycy-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ycy-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2075336/000121390026113842/ycy-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

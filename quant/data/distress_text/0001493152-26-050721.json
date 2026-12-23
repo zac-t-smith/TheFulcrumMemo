@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-050721",
+ "cik": "1843714",
+ "company": "Zapata Quantum, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/form10-q.htm",
+  "chars_total": 100339,
+  "going_concern": [
+   "025 is derived from the Company’s audited financial statements. Liquidity The accompanying condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. For the nine months ended September 30, 2026, the Company recorded a net loss of $ 6,040 , used cash in operations of $ 4,484 , and had stockholders’ equity of $ 1,527 as of that date. As of September 30, 2026, the Company had a cash balance of $ 11,244 . Cash used in operations was primarily due to the Company’s operating losses, working capital needs, and investment in strategic growth initiatives. The Company has incurred significant losses and negative cash flows from operations since inception and expects to continue to incur losses and negative cash flows for the foreseeable future as the Company expands its penetration of the quantum computing application development market. In accordance with Accounting Standards Codification (“ASC”) 205-40, Going Concern , the Company’s management has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. In April 2026, the Company sold and issued to accredited investors a total of 15,000 shares of Series D preferred stock (which are convertible into 34,160,784 shares of Common Stock, subject to adjustment) and Warrants to purchase up to 17,080,392 shares of Common Stock (representing 50% warrant coverage on an as-converted basis) for total gross proceeds of $ 15,000 . The Company received net proceeds of $ 13,838 after deducting commissions and fees (see Note 6). The Company intends to use the net proceeds for working capital and general corporate purposes. As of the issuance date of these financial statements, management now expects that the Company’s existing cash will be sufficient to fund the Company’s current operating plan for at least twelve months from the date of issuance of these financial statements. The Company is subject to risks and uncertainties similar to those of other companies of similar size in its industry, including, but not limited to, the need for successful development of products, compe"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/zpta-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/zpta-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/zpta-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/zpta-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1843714/000149315226050721/zpta-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

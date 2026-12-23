@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-051382",
+ "cik": "1854445",
+ "company": "Brightline Interactive, Inc./NV",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/form10-q.htm",
+  "chars_total": 76059,
+  "going_concern": [
+   "2016 under the name The Glimpse Group, Inc. In June 2026, the Company initiated the transformation from a portfolio of businesses into a focused technology company centered on its Brightline Interactive (“BLI Sub”) subsidiary and SpatialCore, its interoperability infrastructure platform for Physical AI. In connection therewith, the Company commenced divestiture or wind down of all subsidiaries at that time except BLI Sub. This culminated in August 2026 with the merger of all remaining subsidiaries into the parent The Glimpse Group, Inc. (“Glimpse”) and renaming Glimpse to Brightline Interactive, Inc. The Company is listed on the Nasdaq Capital Market Exchange (“Nasdaq”) under the ticker BTLN. NOTE 2. GOING CONCERN At each reporting period, the Company evaluates whether there are conditions or events that raise doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company’s evaluation entails analyzing expectations for the Company’s cash needs and comparing those needs to the current cash and cash equivalent balances. The Company is required to make certain additional disclosures if it concludes substantial doubt exists and it is not alleviated by the Company’s plans or when its plans alleviate substantial doubt about the Company’s ability to continue as a going concern. The Company has incurred recurring losses since its inception, including a net loss of approximately $ 1.44 million for the three months ended September 30, 2026. In addition, as of September 30, 2026, the Company had an accumulated deficit of approximately $ 83.66 million. The Company’s cash and cash equivalents as of September 30, 2026 may not be sufficient to fund operations and other commitments for at least the next twelve months from the date of issuance of these condensed consolidated financial statements. Accordingly, the Company has concluded that substantial doubt exists about the Company’s ability to continue as a going concern for a period of at least 12 months from the date of issuance of these condensed consolidated financial statements. Until the Company can generate sufficient revenue, if ever, to fund its operations and other commitments, the Company may take actions to finance future cash needs which could include, but are not limited to, equity or debt financings. There is no assurance t",
+   "eptember 30, 2025. This reflects the 2026 revenue reduction. Going Concern The Company evaluated whether there are conditions or events that raise doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company’s evaluation entails analyzing expectations for the Company’s cash needs and comparing those needs to the current cash and cash equivalent balances. This evaluation initially does not take into consideration the potential mitigating effect of management’s plans that have not been fully implemented as of the date the financial statements are issued. The Company has incurred recurring losses since its inception, including a net loss of approximately $1.44 million for the three months ended September 30, 2026. In addition, as of September 30, 2026, the Company had an accumulated deficit of $83.66 million. The Company’s cash and cash equivalents as of the date of this filing may not be sufficient to fund operations and other commitments for at least the next twelve months from the date of issuance of these condensed consolidated financial statements. Accordingly, the Company has concluded that substantial doubt exists about the Company’s ability to continue as a going concern for a period of at least 12 months from the date of issuance of these condensed consolidated financial statements. Until we can generate sufficient revenue, if ever, to fund our operations and other commitments, we may take actions to finance future cash needs or other commitments which could include, but are not limited to equity or debt financings. There is no assurance that these actions will be taken or be successful if pursued. The financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of the uncertainties described. 26 Liquidity and Capital Resources For the Three Months Ended September 30, Change 2026 2025 $ % (in millions) Net cash used in continuing operating activities $ (1.31 ) $ (0.92 ) $ (0.39 ) -42 % Net cash used in investing activities (0.01 ) (0.01"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/btln-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/btln-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/btln-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/btln-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226051382/btln-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

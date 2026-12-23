@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-120480",
+ "cik": "1741489",
+ "company": "Elvictor Group, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/ea0311673-10q_elvictor.htm",
+  "chars_total": 75904,
+  "going_concern": [
+   "g common stock. The total number of authorized shares of common stock was not adjusted as a result of the Reverse Stock Split. Accordingly, the authorized share count remained at 700,000,000 shares of common stock, $ 0.0001 par value per share. All share and per share data presented in these consolidated financial statements and accompanying notes, including earnings per share and weighted-average shares outstanding, have been retroactively adjusted to reflect the Reverse Stock Split for all periods presented, in accordance with ASC 260-10-55-12. The accompanying unaudited condensed consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred substantial operating losses in prior periods up to December 31, 2025 and had a working capital deficit as of September 30, 2026. While the Company generated net income of $ 181,467 for the nine-month period ended September 30, 2026, and total stockholders’ equity increased to $ 538,541 , management has determined that the accumulated deficit and working capital deficit continue to raise substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the date these financial statements are issued. In response to these conditions, management has developed and is actively executing a plan intended to alleviate substantial doubt. The principal elements of management’s plan are as follows: (i) Revenue Growth: During the first quarter of 2026, the Company entered into nine new crew management contracts with a shipping client, with billing commencing in Q1 2026. These contracts represented a material improvement to the Company’s revenue base and represent an addition to the Company’s revenue base. Management continues to pursue additional contracts with counterparties that it believes may contribute to the Company’s revenues during the twelve-month assessment period. (ii) Cost Rationalization : The Company is implementing an operational enhancement program, which may include the use of technology-based tools, that it believes could result in a reduction in operating costs. There can be no assurance that such initiatives will achieve the anticipated results or that any cost reductions will be realized within the timeframes c",
+   "ts receivable. Cash flows for the nine-month periods ended September 30, 2026, and September 30, 2025 Net cash used in operating activities was $164,065 for the nine-month period ended September 30, 2026. For the nine-month period ended September 30, 2025, operating activities provided net cash of $160,309. The change was mainly due to increases in related-party receivables and accounts receivable, partly offset by an increase in other payables. Net cash used in investing activities was $54,834 for the nine-month period ended September 30, 2026, compared with $15,123 for the nine-month period ended September 30, 2025. This was primarily related to purchases of office equipment and software. There were no cash flows from financing activities in either period. Cash Requirements The Company has incurred substantial operating losses in prior periods up to December 31, 2025 and had a working capital deficit as of September 30, 2026. While the Company generated net income of $181,467 for the nine-month period ended September 30, 2026, and total stockholders’ equity increased to $538,541, management has determined that the accumulated deficit and working capital deficit continue to raise substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the date these financial statements are issued. Since the commencement of our crew management business, we have funded our operations primarily through equity financings. We expect that we will continue to fund our business through equity and debt financing, either alone or through strategic alliances. Additional funding may be unavailable on favorable terms, if at all, which could harm our business plans, financial condition and operating results. We intend to continue to fund our business by way of equity or debt financing along with revenues to support us. If we raise additional capital through the issuance of equity or convertible debt securities, the percentage ownership held by our existing shareholders will be reduced and those shareholders may experience significant dilution. In addition, new securities may contain certain rights, preferences or privileges that are senior to those of our common stock. 16 Off-Balance Sheet Arrangements We have no off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial co"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/ea031167301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/ea031167301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/elvg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/elvg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/elvg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/elvg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026120480/elvg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

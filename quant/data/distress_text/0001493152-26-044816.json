@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-044816",
+ "cik": "2034288",
+ "company": "Rocky Mountains Group Ltd",
+ "form": "10-Q",
+ "filed_date": "2026-09-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/form10-q.htm",
+  "chars_total": 46085,
+  "going_concern": [
+   "0.015 . On August 20, 2026, the sole officer and director of the Company, Zonghan Wu, tendered his resignations as Director, President, Chief Executive Officer, Secretary, and Treasurer of the Company, and appointed Ya Deng as new President, Chief Executive Officer, Secretary, Treasurer, and Director of the Company, effective August 20, 2026. 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements of the Company are prepared for the period ended August 31, 2026 pursuant to the rules and regulations of the U.S. Securities and Exchanges Commission (“ SEC ”) and in conformity with generally accepted accounting principles in the U.S. (“ US GAAP ”). The Company has adopted May 31 as its fiscal year end. Going Concern The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying financial statements, for the period ended August 31, 2026, the Company suffered an accumulated deficit of $ 51,493 and negative operating cash flow of $ 14,416 . This factor raises substantial doubt about the Company’s ability to continue as a going concern within one year of the date that the financial statements are issued. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon improving its profitability and the continuing financial support from its major shareholders. Management believes the existing shareholders or external financing will provide the additional cash to meet the Company’s obligations as they become due. No assurance can be given that any future financing, if needed, will be available or, if available, that it will be on terms that are satisfactory to the Company. Even if the Company is able to obtain additional financing, if needed, it may contain undue restrictions on its operations, in the case of debt financing, or cause substantial dilution for its stock holders, in the case of equity financing. F- 5 Use of estimates Management uses estimates and assumptions in preparing these financial statements in accordance with US GAAP. Those estimates and assumptions affect the reported amounts"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/rmgl-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/rmgl-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/rmgl-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/rmgl-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034288/000149315226044816/rmgl-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

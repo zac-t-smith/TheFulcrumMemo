@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050372",
+ "cik": "847942",
+ "company": "STRATEGIC ACQUISITIONS INC /NV/",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/form10-q.htm",
+  "chars_total": 60960,
+  "going_concern": [
+   "er 2023, Income Tax Disclosure Improvements (ASU 2023-09) - Requires clearer details on income taxes paid (by federal, state, and foreign) and better breakdowns of rate reconciliations. Helps investors better understand a company’s tax situation. This standard applies to the Company but is not currently applicable to current period financials, as we have incurred losses and have no tax expense. Subsequent Events The Company follows the guidance in section 855-10-50 of the FASB Accounting Standards Codification for the disclosure of subsequent events. The Company evaluates subsequent events through the date when the financial statements were issued. Note 3 - Going Concern Considerations The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. As of September 30, 2026, the Company had cash of $ 20,607 , positive working capital of $ 27,907 , and a stockholders’ deficit of $( 32,093 ). For the three and nine months ended September 30, 2026, the Company incurred net losses of $ 12,882 and $ 76,162 , respectively. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date these financial statements are issued. Management plans to seek debt and/or equity financing to operate until the Company has established sufficient ongoing revenues to cover its costs and obtains additional capital through public or private financing arrangements. Management is pursuing capital raising efforts and implementing its business plan. However, there is no assurance that management will be successful in accomplishing its plan. These financial statements do not include any adjustments relating to the recoverability and classification of assets or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Note 4 - Commitment and Contingencies Legal contingencies From time to time, the Company may be a defendant in pending or threatened legal proceedings arising in the normal course of business. Management is not aware of any pending, threatened, or asserted claims as of September 30, 2026. Other Commitments The Company may enter into financing arrangements in the normal course of its lending activ",
+   "financing activities during the nine months ended September 30, 2026, was $100,000. This influx consisted of $40,000 from the issuance of common stock and $60,000 in non-recourse related party notes. The $60,000 non-recourse related party note remains outstanding as of September 30, 2026. Going Concern The unaudited condensed consolidated financial statements contained in this Quarterly Report on Form 10- Q have been prepared assuming that the Company will continue as a going concern. The Company has an accumulated deficit as of September 30, 2026 of $557,825. During the nine months ended September 30, 2026, the Company received $60,000 in non-recourse related party loans and $40,000 from the sale of common stock. If the Company does not generate additional revenue or equity and other debt financing from third parties, it will not have sufficient cash to meet its obligations for the next twelve months following the date of this Quarterly Report on Form 10-Q. There currently are no other arrangements or agreements for financing, and there can be no assurances that any other debt or equity financing will be available, or if available, on favorable terms. As such, these matters raise substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the date of this Quarterly Report on Form 10-Q. The condensed consolidated financial statements in this Quarterly Report on Form 10-Q do not include any adjustments that might be necessary should the Company be unable to continue as a going concern. Management cannot guarantee any other potential debt of equity financing will be available, or if available, on favorable terms. As such, these matters raise substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the issuance date of this report. If adequate funds are not available on acceptable terms, or at all, the Company will need to curtail operations or cease operations completely. Subsequent Events Subsequent to the quarter end, on October 25, 2026, the Company executed a corporate resolution for an additional $20,000 related-party loan from John P. O’Shea. Management believes that our current cash balance, combined with the subsequent $20,000 related-party loan executed in October 2026, provides sufficient capital resources to sustain our operations for the next"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/stqn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/stqn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/stqn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/stqn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/847942/000149315226050372/stqn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

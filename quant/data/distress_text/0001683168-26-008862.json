@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001683168-26-008862",
+ "cik": "1103795",
+ "company": "QS Energy, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsenergy_i10q-093026.htm",
+  "chars_total": 99681,
+  "going_concern": [
+   "ure. Results of operations for the fiscal periods presented herein are not necessarily indicative of the full fiscal year-end results. The accompanying consolidated financial statements of QS Energy Inc. include the accounts of QS Energy Inc. (the Parent) and its wholly owned subsidiaries, QS Energy Pool, Inc. and STWA Asia Pte. Limited. Intercompany transactions and balances have been eliminated in consolidation. 2. Summary of Significant Accounting Policies Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying consolidated financial statements, during the nine-months ended September 30, 2026, the Company incurred a net loss of $ 3,837,000 , used cash in operations of $ 1,569,000 and had a stockholders’ deficit of $ 5,947,000 as of September 30, 2026. In addition, as of September 30, 2026, 46 notes payable with an aggregate balance of $ 1,229,000 , license agreement payables of $ 3,167,000 and certain obligations to a former officer are past due. These factors raise substantial doubt about the Company’s ability to continue as a going concern. In addition, the Company's independent registered public accounting firm, in its report on the Company's December 31, 2025, financial statements, has raised substantial doubt about the Company's ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to raise additional funds and implement its business plan. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. 9 At September 30, 2026, the Company had cash on hand in the amount of $ 8,000 . In October and November 2026, the Company issued convertible promissory notes in the aggregate of $ 160,000 for cash proceeds of $ 145,000 , net of OID $ 15,000 (see Note 11, below). Management estimates that the current funds on hand will be sufficient to continue operations through approximately November 2026. Management is currently seeking additional funds, primarily through the issuance of debt and equity securities for cash to operate our business, including without limitation the expenses it will inc",
+   "25. Liquidity and Capital Resources Going concern As reflected in the accompanying condensed consolidated financial statements, the Company has not yet generated revenues and has incurred recurring net losses. We have incurred negative cash flow from operations since our inception in 1998 and a stockholders’ deficit of $5,947,000 as of September 30, 2026. Our negative operating cash flow for the period ended September 30, 2026 was funded primarily through execution of options and warrants to purchase common stock. 26 The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying condensed consolidated financial statements, the Company had a net loss of $3,837,000 and a negative cash flow from operations of $1,569,000 for the nine-month period ended September 30, 2026. In addition, as of September 30, 2026, 46 notes payable with an aggregate balance of $1,229,000, license agreement payables of $3,167,000 and certain obligations to a former officer are past due. These factors raise substantial doubt about our ability to continue as a going concern. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s December 31, 2025 financial statements, has raised substantial doubt about the Company’s ability to continue as a going concern. Our ability to continue as a going concern is dependent upon our ability to raise additional funds and implement our business plan. The consolidated financial statements do not include any adjustments that might be necessary if we are unable to continue as a going concern. Summary During the period ended September 30, 2026, we received cash from financing activities of $1,571,000 from the exercise of options and warrants, and used cash in operating activities of $1,569,000. At September 30, 2026, we had cash on hand in the amount of $8,000. We will need additional funds to operate our business, including without limitation the expenses we will incur in connection with the license agreements with Temple University; costs associated with product development and commercialization of the AOT and related technologies; costs to manufacture and ship our products; costs to design and implement",
+   "g the Black-Scholes Option Pricing model, which uses certain assumptions related to risk-free interest rates, expected volatility, expected life of the common stock options, and future dividends. Compensation expense is recorded based upon the value derived from the Black-Scholes Option Pricing model, and based on actual experience. The assumptions used in the Black-Scholes Option Pricing model could materially affect compensation expense recorded in future periods. Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying consolidated financial statements, during the nine-months ended September 30, 2026, the Company incurred a net loss of $3,837,000, used cash in operations of $1,569,000 and had a stockholders’ deficit of $5,947,000 as of September 30, 2026. In addition, as of September 30, 2026, 46 notes payable with an aggregate balance of $1,229,000, license agreement payables of $3,167,000 and certain obligations to a former officer are past due. These factors raise substantial doubt about the Company’s ability to continue as a going concern. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s December 31, 2025, financial statements, has raised substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to raise additional funds and implement its business plan. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Recent Accounting Polices See Part I, Note 2, above, in the accompanying financial statements for a discussion of recent accounting policies. 28 Item 3. Quantitative and Qualitative Disclosure about Market Risk We are a smaller reporting company and are not required to provide information under this Item 3. Item 4. Controls and Procedures 1. Disclosure Controls and Procedures Evaluation of Disclosure Controls and Procedures The Company's management, with the participation of the Company's Chief Executive and Financial Officer, evaluated, as of September 30, 2026, the effectiveness of th"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsenergy_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsenergy_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsenergy_ex3200.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsep-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsep-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsep-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsep-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103795/000168316826008862/qsep-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

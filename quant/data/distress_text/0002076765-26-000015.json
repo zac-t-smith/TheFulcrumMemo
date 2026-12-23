@@ -1,0 +1,55 @@
+{
+ "accession_no": "0002076765-26-000015",
+ "cik": "2076765",
+ "company": "Elventix Technology Corp",
+ "form": "10-Q",
+ "filed_date": "2026-10-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/elventix10q31082026.htm",
+  "chars_total": 43027,
+  "going_concern": [
+   "opment and commercialization of “Smarterest,” a mobile news aggregation and content-curation application designed to aggregate and deliver current news content, with functionality supporting personalized information delivery. In addition, the Company offers subscription-based access to an API that provides a selection of news sources, which are personalized and filtered. The API is designed to integrate into third-party platforms and workflows, providing structured and continuously updated access to news content. The Company has adopted a May 31 fiscal year end. NOTE 2 – GOING CONCERN The financial statements have been prepared on a going concern basis, which contemplates that the Company will be able to settle its obligations and make use of its assets in the ordinary course of business in the foreseeable future. The Company incurred a net loss of $11,828 for the three months ended August 31, 2026, has an accumulated deficit of $120,583 and a working capital deficit of $173,127 as of August 31, 2026. In addition, the Company's promissory note payable of $163,000 matures on November 14, 2026. Further losses are anticipated in the development of its business. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The Company’s capacity to operate as a going concern is reliant on its ability to generate profitable operations in the future and/or to secure the required funding to meet its obligations and settle liabilities resulting from standard business operations when they become due. Management plans to finance operational expenses for the next twelve months by using available cash on hand and revenues from API subscriptions, as well as loans from its director and/or a private offering of common stock. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Interim Financial Statements The unaudited condensed interim financial statements of the Company have been prepared in accordance with accounting principles generally accepted in the United States (“U.S. GAAP”) for interim financial information and the instructions to Form 10-Q and Rule 8-03 of Regulation S-X. Accordingly, they do not include all of the information and footnotes requir",
+   "the three months ended August 31, 2025. The change reflects cash collected from API subscriptions in advance of the subscription periods (an increase in deferred revenue of $10,720), partially offset by the net loss adjusted for non-cash amortization and an increase in prepaid expenses of $4,400. Cash used in investing activities. Net cash used in investing activities for the three months ended August 31, 2026 was $35,640, consisting of capitalized API development costs, compared to $15,300 of capitalized website development costs for the three months ended August 31, 2025. Cash provided by financing activities. Net cash provided by financing activities for the three months ended August 31, 2026 was $24,200, consisting of advances under the Loan Agreement with our CEO and director, which were paid directly to vendors on behalf of the Company, compared to $21,805 of related party advances for the three months ended August 31, 2025. Going Concern The Company has an accumulated deficit of $120,583 as of August 31, 2026, and further losses are anticipated in the development of its business. These conditions, together with the working capital deficit and upcoming debt maturities, raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to finance operational expenses for the next twelve months by using available cash on hand and subscription revenues, as well as loans from its director and/or a private offering of common stock. Off-Balance Sheet Arrangements We have no off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources. Critical Accounting Estimates The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and the reported amounts of revenues and expenses. We believe the most significant estimates relate to the estimated useful lives of intangible assets, the assessment of the recoverability of long-lived assets and the determination of the amount of revenue to be deferred at each reporting date. There have been no material changes to our critical accounting estimates from those disclosed in ou"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/exhibit31.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/exhibit32.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/elvx-20260831.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/elvx-20260831_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/elvx-20260831_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/elvx-20260831_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2076765/000207676526000015/elvx-20260831_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

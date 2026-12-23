@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-121316",
+ "cik": "1912582",
+ "company": "Thunder Power Holdings, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1912582/000121390026121316/ea0312641-nt10q_thunder.htm",
+  "chars_total": 4312,
+  "nt_narrative": {
+   "text": "Thunder Power Holdings, Inc. (the “Company”) is unable to file its Form 10-Q for the quarter ended September 30, 2026, within the prescribed time period without unreasonable effort or expense because the Company and its auditors require additional time to complete the consolidation of Electric Power Technology Limited.",
+   "chars_total": 320,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-052056",
+ "cik": "1892322",
+ "company": "HeartCore Enterprises, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/form10-q.htm",
+  "chars_total": 160798,
+  "going_concern": [
+   "HeartCore Luvina unless otherwise noted. All significant intercompany accounts and transactions have been eliminated. These unaudited interim consolidated financial statements do not include all of the information and disclosures required by the U.S. GAAP for complete consolidated financial statements. Interim results are not necessarily indicative of results for a full year. In the opinion of management, all adjustments consisting of normal recurring nature considered necessary for a fair presentation of the financial position and the results of operations and cash flows for the interim periods have been included. The unaudited consolidated financial statements should be read in conjunction with the audited consolidated financial statements and related notes for the year ended December 31, 2025. Liquidity and Going Concern The unaudited consolidated financial statements have been prepared in accordance with U.S. GAAP assuming the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The Company assesses whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited consolidated financial statements are issued. The Company incurred net loss from continuing operations of $ 0.6 million and $ 3.1 million for the three and nine months ended September 30, 2026, respectively, and net cash flows used in operating activities of continuing operations of $ 3.3 million for the nine months ended September 30, 2026, primarily due to the macroeconomic downturn environment. As of September 30, 2026, the Company had cash and cash equivalents of $ 1.0 million, working capital of $ 1.5 million and accumulated deficit of $ 16.6 million. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s plan is to continue exploring strategic alternatives for raising additional funding for future operations through a combination of obtaining equity financing, entering into debt or other financing arrangements, and restructuring of operations to grow revenues and decrease expenses to supplement the Company’s liquidity. The Company’s ability to raise capital may be constrained by the price of",
+   "um. Accordingly, we recorded dividends accrued on Series A convertible preferred shares of $62,530 and $56,833 for the nine months ended September 30, 2026 and 2025, respectively. Net Loss Attributable to HeartCore Enterprises, Inc. Common Shareholders As a result of the foregoing, we reported a net loss attributable to HeartCore Enterprises, Inc. common shareholders of $3,737,907 for the nine months ended September 30, 2026, representing a $2,128,056, or 132.2%, increase from a net loss attributable to HeartCore Enterprises, Inc. common shareholders of $1,609,851 for the nine months ended September 30, 2025. Liquidity and Capital Resources As of September 30, 2026, we had $976,594 in cash and cash equivalents, as compared to $1,530,967 as of December 31, 2025. We also had $32,853 in accounts receivable as of September 30, 2026. As of September 30, 2026, our working capital was $1,482,524. In assessing our liquidity, management monitors and assesses our cash and cash equivalents, our ability to generate sufficient revenues in the future, and our operating and capital expenditure commitments. We assess whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited consolidated financial statements are issued. We incurred net loss from continuing operations for the three and nine months ended September 30, 2026 and incurred net cash flows used in operating activities of continuing operations for the nine months ended September 30, 2026, primarily due to the macroeconomic downturn environment. We also had accumulated deficit as of September 30, 2026. The Company’s plan is to continue exploring strategic alternatives for raising additional funding for future operations through a combination of obtaining equity financing, entering into debt or other financing arrangements, and restructuring of operations to grow revenues and decrease expenses to supplement the Company’s liquidity. The Company’s ability to raise capital may be constrained by the price of and demand for the Company’s equity shares. Additional funding may not be available on favorable terms or at all, and could further dilute the Company’s current shareholders. Management cannot conclude as of the date of this report that its plans are probable of being suc"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/htcr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/htcr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/htcr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/htcr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892322/000149315226052056/htcr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

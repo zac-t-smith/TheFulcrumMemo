@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119840",
+ "cik": "1889983",
+ "company": "Keen Vision Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/ea0311051-10q_keen.htm",
+  "chars_total": 108612,
+  "going_concern": [
+   "7, 2027 (unless further extended), the Company will, as promptly as possible but not more than ten business days thereafter, redeem 100 % of the Company’s outstanding public shares for a pro rata portion of the funds held in the Trust Account, including a pro rata portion of any interest earned on the funds held in the Trust Account and not necessary to pay taxes, and then seek to liquidate and dissolve. However, the Company may not be able to distribute such amounts as a result of claims of creditors which may take priority over the claims of the Company’s public shareholders. In the event of dissolution and liquidation, the Company’s warrants will expire and will be worthless. Additionally, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. These conditions raise substantial doubt about the Company’s ability to continue as a going concern if a Business Combination is not consummated by January 27, 2027 (unless further extended). These unaudited condensed consolidated financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES ● Basis of presentation These accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial statements and Article 8 of Regulation S-X. They do not include all of the information and notes required by U.S. GAAP for complete financial statements. The unaudited condensed consolidated financial statements should be read in conjunction with the Company’s financial statements and notes thereto for the year ended December 31, 2025 included in the Company’s Form 10-K filed with the SEC on March 25, 2026. Certain information or footnote disclosures normally includ",
+   "ucts. Such funds could also be used to repay any operating expenses or finders’ fees which we had incurred prior to the completion of our Business Combination if the funds available to us outside of the Trust Account were insufficient to cover such expenses. 22 We intend to use the funds held outside the Trust Account primarily to identify and evaluate target businesses, perform business due diligence on prospective target businesses, travel to and from the offices, plants or similar locations of prospective target businesses or their representatives or owners, review corporate documents and material agreements of prospective target businesses, and structure, negotiate and complete a Business Combination. Accordingly, we may not be able to obtain additional financing. If we are unable to raise additional capital, we may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing will be available to us on commercially acceptable terms, if at all. These conditions raise substantial doubt about our ability to continue as a going concern if a Business Combination is not consummated January 27, 2027 (unless further extended). These unaudited condensed consolidated financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should we be unable to continue as a going concern. Off-balance sheet financing agreements We have no obligations, assets or liabilities which would be considered off-balance sheet arrangements as of September 30, 2026 and December 31, 2025. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities. Registration Rights Pursuant to a"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/ea031105101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/ea031105101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/ea031105101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/ea031105101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/kvac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/kvac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/kvac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/kvac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889983/000121390026119840/kvac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

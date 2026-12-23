@@ -1,0 +1,86 @@
+{
+ "accession_no": "0001213900-26-103514",
+ "cik": "2033770",
+ "company": "CID Holdco, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-09-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea0306501-10q_cidhold.htm",
+  "chars_total": 172194,
+  "going_concern": [
+   "ire SUAC Class A Common Stock and instead represents a right to acquire shares of the Company’s Common Stock pursuant to the terms and conditions of the Existing Warrant Agreement (as amended by the Warrant Assumption Agreement). As such, the holders of each whole warrant to purchase SUAC Class A Common Stock received one warrant to purchase the Company’s Common Stock at an exercise price of $ 11.50 per share. In connection with the Business Combination, CID Holdco filed a registration statement on Form S-4 (File No. 333-282600) with the U.S. Securities and Exchange Commission (“SEC”), as amended (the “Registration Statement”). The Registration Statement was declared effective by the SEC on June 18, 2025. Subsequently, the Company filed a registration statement on Form S-1 (File No. 333-290052), as amended, which was declared effective by the SEC on September 18, 2025. Liquidity and Going Concern The Company follows Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) Topic 205-40, Presentation of Financial Statements — Going Concern , which requires that management evaluate whether there are relevant conditions and events that in aggregate raise substantial doubt about the entity’s ability to continue as a going concern and to meet its obligations as they become due within one year after the date that the condensed consolidated financial statements are issued. Under the guidance, the Company must first evaluate whether there are conditions and events that raise substantial doubt about the entity’s ability to continue as a going concern (step 1). If the Company concludes substantial doubt is raised, management also is required to consider whether its plans alleviate that doubt (step 2). The Company has a limited operating history, has incurred significant operating losses since its inception, and the revenue and income potential of the Company’s business and market are unproven. The preparation of these condensed consolidated financial statements does not include any adjustments that may result from the outcome of this uncertainty. The Company’s condensed consolidated financial statements are prepared using the generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and liquidation of liabilities in the normal course of business. As of June 30, 2026, the Company h",
+   "esulting in the issuance of 65,596 shares of common stock. On June 23, 2026, the Company entered into a note purchase agreement with Phillips Equities & Trust, LLC (“Phillips”), pursuant to which Phillips agreed to provide $ 500,000 of financing in the form of secured convertible debt. The note matures 12 months from the issuance date and bears interest at 6 % per annum. The note is convertible, at the holder’s option, into shares of the Company’s common stock at a conversion price equal to 80 % of the applicable market price, subject to the exchange cap, beneficial ownership limitations, applicable securities laws, and trading market requirements. The Company expects to use the proceeds primarily for general corporate purposes, including supporting liquidity and servicing existing debt obligations. 7 If the Company is unable to obtain necessary funds through its business operations and the proceeds realized through the Business Combination, significant reductions in spending and the delay or cancellation of planned activities may be necessary. These actions would have a material adverse effect on the Company’s business, results of operations, and prospects. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date these condensed consolidated financial statements are issued. The accompanying quarterly condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of these uncertainties. Note 2 - Summary of Significant Accounting Policies The Company’s significant accounting policies are described in Note 2 – Summary of Significant Accounting Policies to the consolidated financial statements in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025. There have been no material changes in these policies or their application. Principles of Consolidation The accompanying condensed consolidated financial statements include the accounts of CID Holdco, and its wholly-owned subsidiaries, Dot Ai and Dot Works, which are collectively referred to as the “Company” in these condensed consolidated financial statements. All intercompany balances and transactions have been eliminated upon consolidation.",
+   "ness. In connection with the Company’s assessment of going concern considerations in accordance with the Financial Accounting Standards Board (“FASB”) ASC Topic 205-40, Presentation of Financial Statements — Going Concern, management anticipates the Company will continue to incur substantial operating losses for the next several years and will need to obtain additional near-term financing in order to continue its research and development activities. Our ability to continue as a going concern is dependent on our ability to raise additional capital to fund research and development activities and meet obligations on a timely basis; however, there can be no assurance that sufficient funding will be available to allow us to successfully continue our research and development activities and commercialize our products. If the Company is unable to obtain necessary funds through its business operations and the proceeds realized through the Business Combination, significant reductions in spending and the delay or cancellation of planned activities may be necessary. These actions would have a material adverse effect on our business, results of operations, and prospects. These conditions raise substantial doubt about our ability to continue as a going concern within one year from the date these condensed consolidated financial statements are issued. 35 As of June 30, 2026 and December 31, 2025, we had cash of $456,069 and $865,624, respectively, deficits in working capital of $9,475,752 and $1,730,095, respectively, and accumulated deficits of $69,687,375 and $61,451,334, respectively. Sources of Liquidity To date, we have funded our operations primarily through proceeds from the issuance of common shares to PIPE investors in connection with the closing of the Business Combination, totaling $10,837,643, proceeds from bridge loans and other short-term borrowings. In the future, we expect to finance our cash needs through a combination of equity, debt financings, and improvement of cash from operations derived from selling subscriptions to our platform. As part of its funding efforts, on June 18, 2025, the Company entered into a Standby Equity Purchase Agreement (“SEPA”) with New Circle Principal Investment LLC (“New Circle”), which provides the Company the right, but not the obligation, to direct New Circle from time to time to purchase up to $50 million of shares of the"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex10-3.htm",
+   "description": "AMENDMENT TO THE CID HOLDCO INC. 2024 EQUITY INCENTIVE PLAN"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex10-4.htm",
+   "description": "NOTE PURCHASE AGREEMENT, DATED AS OF JUNE 23, 2026 BETWEEN CID HOLDCO, INC., AND"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex10-5.htm",
+   "description": "JUNIOR SECURED CONVERTIBLE PROMISSORY NOTE, DATED JUNE 26, 2026 ISSUED TO PHILLI"
+  },
+  {
+   "type": "EX-10.6",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex10-6.htm",
+   "description": "REGISTRATION RIGHTS AGREEMENT DATED JUNE 26, 2026 BETWEEN CID HOLDCO, INC. AND P"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/ea030650101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/daic-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/daic-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/daic-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/daic-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026103514/daic-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

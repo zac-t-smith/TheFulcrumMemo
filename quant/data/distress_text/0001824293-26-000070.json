@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001824293-26-000070",
+ "cik": "1824293",
+ "company": "GRI Bio, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ck0001824293-20260930.htm",
+  "chars_total": 88681,
+  "going_concern": [
+   "xpenses and capital expenditure requirements through the second quarter of 2027. However, this estimate assumes that the Company only continues the preliminary work towards the initiation of additional clinical studies of GRI-0621; the Company would not be able to complete the additional dose-ranging and other clinical studies for GRI-0621, which will require substantial additional capital or resources. The Company’s ability to continue as a going concern is dependent on its ability to raise additional capital to fund its business activities, including its research and development program. The Company intends to raise capital through additional issuances of equity securities and/or short-term or long-term debt arrangements and potentially through strategic partner and collaboration agreements, but there can be no assurances any such financing will be available when needed, even if the Company’s research and development efforts are successful. If the Company is not able to obtain additional financing on acceptable terms and in the amounts necessary to fully fund its future operating requirements, it may be forced to reduce or discontinue its operations entirely. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the issuance of these unaudited interim consolidated financial statements. These unaudited interim consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts and classification of liabilities that might result from this uncertainty. Separately, on July 22, 2026, the SEC’s Division of Trading and Markets, acting under delegated authority, approved a new Nasdaq continued listing requirement (the “MVLS Requirement”) under which companies listed on The Nasdaq Capital Market must maintain a Market Value of Listed Securities (“MVLS”) of at least $5,000. On July 29, 2026, the SEC stayed the approval order after receiving petitions for Commission-level review pursuant to Rule 431(e) of the SEC’s Rules of Practice, and the MVLS Requirement is not currently in effect. If the MVLS Requirement becomes effective, a company whose MVLS remains below $5,000 for 30 consecutive business days would be subject to immediate suspension from trading and delisting proceedings, with no cure or compliance perio",
+   "through additional issuances of equity securities and/or short-term or long-term debt arrangements, and potentially through strategic partner and collaboration agreements, but there can be no assurances any such financing, collaborations or partnering opportunities will be available when needed on acceptable terms, or at all, even if our research and development efforts are successful. If we are unable to secure adequate additional funding when needed or on acceptable terms, we will need to reevaluate our operating plans and may be forced to make reductions in spending, extend payment terms with suppliers, liquidate assets where possible, delay, scale back or eliminate some or all of our development programs, or relinquish rights to our technology on less favorable terms than we would otherwise choose or cease operations entirely. These actions could materially impact our business, results of operations and future prospects and the value of shares of our Common Stock. In addition, attempting to secure additional financing may divert the time and attention of management from day-to-day activities and distract from our discovery and product development efforts. As a result, there is substantial doubt about our ability to continue as a going concern. We expect to continue to incur significant and increasing operating losses at least for the foreseeable future. We do not expect to generate product revenue unless and until we successfully complete development, obtain regulatory approval for and successfully commercialize our current, or any future, product candidates. In addition, as described in Part II, Item 1A, “Risk Factors” in our Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, although the new MVLS continued listing requirement approved on July 22, 2026 has been stayed pending Commission-level review, our MVLS is currently less than $5 million. If the requirement becomes effective and our Common Stock is suspended from trading or delisted from The Nasdaq Capital Market, our ability to raise capital under the ATM Offering or otherwise access the public markets would be impaired, which would further exacerbate the risks described above and our substantial doubt about our ability to continue as a going concern. Off-Balance Sheet Arrangements We are not party to any off-balance sheet transactions. We have no guarantees or obligations other th"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ex311_ceo302cert93026.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ex312_cfo302cert93026.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ex321_ceosection906cert930.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ex322_cfosection906cert930.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ck0001824293-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ck0001824293-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ck0001824293-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ck0001824293-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1824293/000182429326000070/ck0001824293-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

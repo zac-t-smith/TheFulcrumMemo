@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001929980-26-000601",
+ "cik": "1946021",
+ "company": "Horizon Space Acquisition I Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo_10q.htm",
+  "chars_total": 122872,
+  "going_concern": [
+   "warrant will be assumed by PubCo and converted into a warrant to purchase one PubCo ordinary share on substantially the same terms. At the effective time of the merger involving ArcheNova, each outstanding ArcheNova ordinary share will be exchanged for PubCo ordinary shares based on an exchange ratio reflecting an aggregate equity value of ArcheNova of $2.0 billion at $10.00 per PubCo ordinary share. The consummation of the ArcheNova Business Combination is subject to customary closing conditions, including the required shareholder and regulatory approvals . Going Concern Consideration As of September 30, 2026, the Company had cash of $ 37,003 and a working capital deficit of $ 3,986,865 . The Company’s cash and working capital as of September 30, 2026 are not sufficient to complete its planned activities to consummate a Business Combination for the upcoming year. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. Currently, pursuant to the Company’s amended and restated memorandum and articles of association, the Company has extended the deadline to consummate its initial business combination to June 12, 2027, with no extension fee required to be deposited into the Trust Account. If the Company is unable to complete a Business Combination by the Termination Date, the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful by the Termination Date. As a result, management has determined that such additional conditions also raise substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“GAAP",
+   "ome obligated to redeem a significant number of our public shares upon consummation of our initial business combination, in which case we may issue additional securities or incur debt in connection with such business combination. Subject to compliance with applicable securities laws, we would only consummate such financing simultaneously with the consummation of our initial business combination. Following our initial business combination, if cash on hand is insufficient, we may need to obtain additional financing in order to meet our obligations. 26 Table of Contents As of September 30, 2026, we had cash of $37,003 and a working capital deficit of $3,986,865. We have incurred and expect to continue to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of a business combination. In connection with our assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about our ability to continue as a going concern. Our management’s plan in addressing this uncertainty is through the funds loaned from our Sponsor, officers, directors or their affiliates. In addition, if we are unable to complete a business combination by June 12, 2027 (the “Combination Period”), our board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of us. There is no assurance that our plans to consummate a business combination will be successful within the Combination Period. As a result, management has determined that such additional conditions also raise substantial doubt about our ability to continue as a going concern. Our financial statement does not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities that would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the pu"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946021/000192998026000601/hspo-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

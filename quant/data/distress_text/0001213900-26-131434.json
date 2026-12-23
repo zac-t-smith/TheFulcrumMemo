@@ -1,0 +1,75 @@
+{
+ "accession_no": "0001213900-26-131434",
+ "cik": "2086412",
+ "company": "DRC Medicine Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea0316122-10q_drcmedicine.htm",
+  "chars_total": 120261,
+  "going_concern": [
+   "gh our Japanese operating subsidiary, DRC Japan, which was established in 2007 and designs and sells hygiene products, mainly protective masks, and licenses its brand and patents. We earn revenue from merchandise sales and royalty fees. Our goal is to become a diversified medical company in therapeutic face masks, artificial intelligence-driven healthcare applications and pharmaceuticals. Our main development programs are the Hydro Silver Titanium® (“HST”) Sheet therapeutic mask, which we are developing as a medical device in Japan, and AI-powered in vitro diagnostic (“IVD”) test kits. For the three months ended October 31, 2026, our revenues were $49,381 and our net loss was $1,071,010, compared with revenues of $69,043 and a net loss of $567,565 for the same period in 2025. The larger loss mainly reflects higher research and development expenses as we prepare for clinical trials of the HST Sheet. We have incurred recurring losses and negative operating cash flows, and we depend on borrowings to fund our operations. The report of our independent registered public accounting firm on our financial statements for the fiscal year ended July 31, 2026 states that these conditions raise substantial doubt about our ability to continue as a going concern. See “Liquidity and Capital Resources.” Recent Developments Business combination with Ribbon. We expect to complete our business combination with Ribbon once the conditions in the Business Combination Agreement are met, including approval of the listing of our common stock on Nasdaq. Our registration statement on Form S-4 was declared effective on August 10, 2026, and Ribbon’s shareholders approved the business combination and each of the other proposals presented at Ribbon’s extraordinary general meeting on September 10, 2026. As of November 13, 2026, holders of approximately 3.42 million of Ribbon’s 3.56 million public shares, or about 96%, had elected to redeem their shares, and those redemptions had not yet been processed. As a result, we expect to receive limited cash from Ribbon’s trust account at closing. Ribbon may extend its deadline to complete a business combination in monthly increments through January 16, 2027. We have applied to list our common stock on Nasdaq, and Nasdaq’s review is ongoing. There can be no assurance that the listing will be approved or that the business combination will be completed.",
+   "July 31, 2028, unless either party gives notice of non-renewal at least one month before it expires. No amounts have been drawn under this agreement. After closing of the business combination, we expect our sources of funding to include the cash remaining in Ribbon’s trust account, the FPA, the standby equity purchase agreement, the convertible note and the ¥300 million loan facility from Ichihiro Co., Ltd. Each of these is subject to conditions and limits, and because of the high level of redemptions by Ribbon’s public shareholders, the cash we receive from the trust account will be limited. Our cash on hand is not sufficient to fund our operations or to repay our borrowings as they fall due, and our ability to continue operating depends on drawing on the financial support agreement, extending our borrowings as they mature, completing the business combination and obtaining other financing. The report of our independent registered public accounting firm on our consolidated financial statements for the fiscal year ended July 31, 2026 includes an explanatory paragraph stating that our net losses, negative operating cash flows, net current liabilities and shareholders’ deficit raise substantial doubt about our ability to continue as a going concern. Based on the financial support agreement and our plans described above, management has concluded that our current assets and available lines of credit will be sufficient to meet our obligations as they fall due for at least one year from the date of the financial statements included in this Quarterly Report (see Note 3 to those financial statements). There can be no assurance that these plans will succeed. If we cannot obtain sufficient funding, we may need to delay, reduce or stop our development programs and other operations. Cash flows (In U.S. dollars) Three months ended October 31, 2025 Three months ended October 31, 2026 Net cash used in operating activities (472,249 ) (758,627 ) Net cash used in investing activities (15,148 ) — Net cash provided by financing activities 264,320 384,070 Effect of exchange rate changes (5,257 ) 35,170 Net decrease in cash and cash equivalents (228,334 ) (339,387 ) Cash and cash equivalents, beginning of period 284,303 350,979 Cash and cash equivalents, end of period 55,969 11,592 Operating activities. Net cash used in operating activities was $758,627 for the three months ended"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea031612201ex10-1.htm",
+   "description": "MONETARY LOAN AGREEMENT, DATED AUGUST 26, 2026, AMONG ICHIHIRO CO., LTD., DRC ME"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea031612201ex10-2.htm",
+   "description": "MONETARY LOAN AGREEMENT, DATED SEPTEMBER 4, 2026, AMONG TOWEL MUSEUM CO., LTD.,"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea031612201ex10-5.htm",
+   "description": "SHARE ESCROW AGREEMENT, DATED OCTOBER 26, 2026, AMONG RIBBON ACQUISITION CORP.,"
+  },
+  {
+   "type": "EX-10.6",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea031612201ex10-6.htm",
+   "description": "LOAN FACILITY AGREEMENT, DATED NOVEMBER 25, 2026, BETWEEN ICHIHIRO CO., LTD. AND"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea031612201ex31-1.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER AND PRINCIPAL FINANCIAL OFFICER PUR"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ea031612201ex32-1.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER AND PRINCIPAL FINANCIAL OFFICER PUR"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ck0002086412-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ck0002086412-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ck0002086412-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ck0002086412-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086412/000121390026131434/ck0002086412-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

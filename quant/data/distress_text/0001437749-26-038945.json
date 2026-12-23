@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001437749-26-038945",
+ "cik": "1096275",
+ "company": "Worksport Ltd",
+ "form": "8-K",
+ "filed_date": "2026-12-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/wksp20261204_8k.htm",
+  "chars_total": 4534,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 2, 2026, Worksport Ltd., a Nevada corporation (the “Company”), received written notice (the “Notification Letter”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) that stated the Company had not complied with Nasdaq’s shareholder approval requirements as set forth in Listing Rule 5635(d) (the “Rule”). The Rule requires shareholder approval for transactions, other than public offerings, involving the issuance of 20% or more of the outstanding shares of the Company’s common stock, par value $0.001 per share (the “Common Stock”), on a pre-transaction basis, at less than the applicable Minimum Price, as defined in the Rule. As disclosed in a current report on Form 8-K filed by the Company on August 27, 2026, on that date the Company entered into a warrant inducement agreement (the “Agreement”) with a certain holder of pre-existing warrants to purchase shares of Common Stock at an exercise price of $2.90 (the “Existing Warrants”). Pursuant to the Agreement, the Existing Warrants were exercised for cash at a reduced exercise price of $0.60 and new warrants were issued to the same holder at an exercise price of $0.60. The Notification Letter asserts that the Company’s issuance of Common Stock pursuant to the Agreement, at a price less than the Minimum Price, required prior shareholder approval. It further states that the Company has 45 days to submit a plan to Nasdaq to regain compliance (a “Compliance Plan”), after which Nasdaq may grant an extension of up to 180 days from the date of the Notification Letter to evidence such compliance. The Company will submit a Compliance Plan to Nasdaq within the specified period, but there can be no assurance that the Compliance Plan will be accepted by Nasdaq or that the Company will regain compliance with the Rule. The Company’s receipt of the Notification Letter does not impact the listing of the Common Stock on Nasdaq. The filing of this current report on Form 8-K is being made to satisfy both disclosure rules relating to material events promulgated by the Securities & Exchange Commission and Nasdaq Listing Rule 5810(b).",
+    "chars_total": 2252,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/wksp-20261202.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/wksp-20261202_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/wksp-20261202_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1096275/000143774926038945/wksp-20261202_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

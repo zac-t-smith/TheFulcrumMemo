@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-049021",
+ "cik": "1371128",
+ "company": "NewHydrogen, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/form10-q.htm",
+  "chars_total": 57971,
+  "going_concern": [
+   "of preferred shares $ 39,200 $ - Issuance of common shares for commitment fees $ 16,476 $ 30,000 The accompanying notes are an integral part of these condensed financial statements. 4 NEWHYDROGEN, INC. CONDENSED NOTES TO FINANCIAL STATEMENTS AS OF SEPTEMBER 30, 2026 (Unaudited) 1. ORGANIZATION AND NATURE OF BUSINESS Organization NewHydrogen, Inc. (the “Company”) was incorporated in the state of Nevada on April 24, 2006. The Company, based in Santa Clarita, California, began operations on April 25, 2006 to develop and market Photovoltaic solar technology products. Nature of Business We are a developer of clean energy technologies. Our current focus is on developing a clean hydrogen production technology that uses water and heat rather than electricity to potentially produce the world’s cheapest clean hydrogen. Going Concern The accompanying financial statements have been prepared assuming the Company will continue as a going concern. As of September 30, 2026 the Company has an accumulated deficit of $ 183,402,872 . During the nine months ended September 30, 2026 the company had a net loss of $ 2,613,382 and used $ 1,963,639 of cash from operating activities. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. In order to continue as a going concern, the Company will need, among other things, additional capital resources. The Company is significantly dependent upon its ability, and will continue to attempt, to secure additional equity and/or debt financing. There are no assurances that the Company will be successful in obtaining additional capital. The financial statements do not include any adjustments relating to the recoverability and classification of recorded assets, or the amounts of and classification of liabilities that might be necessary in the event the Company cannot continue in existence. 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Accounting The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America for interim financial information and with the instructions to Form 10-Q and Rule 10-01 of Regulation S-X. Accordingly, they do not include all of the information and footnotes required by generally accepted accounti",
+   "028 compared to $1,433,163 for the year ended December 31, 2025. This decrease in working capital was due primarily to a decrease in cash and an increase in accounts payable. During the nine months ended September 30, 2026, we used $1,963,639 in cash for operating activities, as compared to $1,413,695 for the prior period ended September 30, 2025. The increase in the use of cash for operating activities for the current period was a result of an increase in research and development, and general and administrative costs. During the nine months ended September 30, 2026, the Company used $608 in cash for investing activities as compared to $0 for the prior period ended September 30, 2025. The increase relates to purchase of fixed assets. During the nine months ended September 30, 2026, we received $828,827 in cash for financing activities as compared to $615,445 for the prior period ended September 30, 2025. Cash received during both periods was for shares issued through an equity financing agreement. Due to the Company not yet generating any significant revenue, recurring net losses, negative cashflows from operating activities and an accumulated deficit, management believes there is substantial doubt about the Company’s ability to continue as a going concern without additional capital. Our financial statements as of September 30, 2026, have been prepared under the assumption that we will continue as a going concern. Our ability to continue as a going concern, ultimately is dependent upon our ability to generate revenue, which is dependent upon our ability to obtain additional equity or debt financing, attain further operating efficiencies and, ultimately, to achieve profitable operations. Our financial statements do not include any adjustments that might result from the outcome of this uncertainty. PLAN OF OPERATION AND FINANCING NEEDS We are engaged in the development of clean energy technologies to lower the cost of producing clean hydrogen. The Company’s current focus is on developing ThermoLoop®™, a breakthrough technology that uses water and heat rather than electricity to potentially produce the world’s lowest cost clean hydrogen. Our plan of operation within the next twelve months is to utilize our cash balances and additional cash investment received during Q4 2026 to maintain the existing ThermoLoop®™ technology development program at UCSB. We believe"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/newh-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/newh-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/newh-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/newh-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226049021/newh-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001493152-26-052670",
+ "cik": "1506983",
+ "company": "Glucotrack, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1506983/000149315226052670/formnt10-q.htm",
+  "chars_total": 6754,
+  "nt_narrative": {
+   "text": "The Company was unable to file its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 within the prescribed time period without unreasonable effort or expense. The delay primarily relates to the completion of accounting analyses, valuation procedures, and financial statement disclosures associated with derivative liabilities and embedded derivative features contained in certain financing instruments issued by the Company. Management is working with external valuation specialists and accounting advisors to complete the fair value measurements and related accounting analyses required under ASC 815, Derivatives and Hedging, and ASC 820, Fair Value Measurement. The valuation process requires significant judgment regarding volatility assumptions, probability-weighted outcomes, expected term assumptions, market inputs, and other factors relevant to the determination of fair value. Additional time is required to complete these analyses, finalize the accounting treatment, complete management review procedures, and allow the Company’s independent registered public accounting firm sufficient time to complete its review of the Company’s interim financial statements and related disclosures. The Company expects to file its Form 10-Q within the five-calendar-day extension period provided by Rule 12b-25. The Company does not currently expect that the delay will result in any material change to previously announced financial information, although its financial statements remain subject to completion and review.",
+   "chars_total": 1540,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001477932-26-007375",
+ "cik": "1775194",
+ "company": "UPEXI, INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/upxi_8k.htm",
+  "chars_total": 5902,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 30, 2026, Upexi, Inc. (the “Company”) received a notification letter from the Listing Qualifications Staff of The Nasdaq Stock Market LLC (“Nasdaq”) confirming that, following the shareholder approvals obtained on November 24, 2026, the Company has regained compliance with the shareholder approval requirements set forth in Nasdaq Listing Rule 5635(a) and that the matter is now closed. Separately, on November 30, 2026, the Company received a notification letter from Nasdaq indicating that the Company is not in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5550(a)(2). Nasdaq Listing Rule 5550(a)(2) requires listed securities to maintain a minimum bid price of $1.00 per share. Nasdaq’s determination was based on the closing bid price of the Company’s common stock being below $1.00 per share for 30 consecutive business days from October 16, 2026 through November 27, 2026. The notification letter does not result in the immediate delisting of the Company’s common stock. The Notification Letter provides that pursuant to Nasdaq Listing Rule 5810(c)(3)(A), the Company has been provided an initial compliance period of 180 calendar days, or until June 1, 2027, to regain compliance with the minimum bid price requirement. To regain compliance, the closing bid price of the Company’s common stock must be at least $1.00 per share for a minimum of ten consecutive business days during the compliance period, although Nasdaq may, in its discretion, require the Company to maintain a closing bid price of at least $1.00 per share for a longer period. If the Company elects to implement a reverse stock split to regain compliance, the reverse stock split must be completed no later than ten business days before the expiration of the compliance period. If the Company does not regain compliance by June 1, 2027, the Company may be eligible for an additional 180-calendar-day compliance period, provided that the Company satisfies the applicable Nasdaq Capital Market continued-listing requirement for the market value of publicly held shares and all other applicable initial-listing standards, other than the minimum bid price requirement, and provides written notice of its intention to cure the deficiency during the second compliance period, including by effecting a reverse stock split, if necessary. If the company does not regain compliance following or is not eligible for a second 180-period Nasdaq would issue a delisting determination, and the Company could appeal this determination to a Hearings Panel. Following the 360-day total period, a hearing request may not stay suspension of trading. The Company intends to actively monitor the closing bid price of its common stock and evaluate available alternatives to regain compliance with Nasdaq’s minimum bid price requirement within the applicable compliance period. These alternatives may include, if appropriate, effecting a reverse stock split. However, there can be no assurance that the Company will regain compliance with the minimum bid price requirement within the applicable compliance period or otherwise maintain compliance with the other continued-listing requirements of Nasdaq.",
+    "chars_total": 3316,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/upxi-20261130.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/upxi-20261130_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/upxi-20261130_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/upxi-20261130_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226007375/upxi-20261130_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001437749-26-039502",
+ "cik": "1649096",
+ "company": "Clipper Realty Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr20261211_8k.htm",
+  "chars_total": 8099,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01. Entry into a Material Definitive Agreement. 250 Livingston Owner LLC (“Borrower”), a subsidiary of Clipper Realty Inc. (the “Company”), entered into the Loan Agreement, dated as of May 31, 2019 (the “Loan Agreement”), with Citi Real Estate Funding Inc., related to a loan in the principal amount of $125.0 million (the “Loan”). The Loan is evidenced by certain promissory notes (collectively, the “Note”) and secured by the Company’s 250 Livingston Street property in Brooklyn, New York (the “Property”). The Note matures on June 6, 2029, bears interest at 3.63% and requires interest-only payments for its entire term. The Company and its operating subsidiary, Clipper Realty L.P., serve as guarantors (collectively, “Guarantors”) of certain obligations under the Loan. As previously disclosed, Wells Fargo Bank, National Association, as trustee for benefit of the registered holders of the GS Mortgage Securities Trust 2019-GC40 Commercial Mortgage Pass-Through Certificates, Series 2019-GC40, and the Pooled RR Interest Owner, as lead lender (the “Lender”), entered into the Consent and Cooperation Agreement with the Borrower and Guarantors, effective as of June 4, 2026, pursuant to which the Borrower has the right to submit an offer to purchase the Loan. On December 10, 2026, the Borrower and the Lender entered into a letter agreement (the “Agreement”) that provides that the Lender will forbear from exercising remedies in connection with the default until January 25, 2027 (“Forbearance Period”) in exchange for the Borrower depositing a non-refundable $6.6 million (the “Deposit”) with the Lender. The Deposit will serve as a down payment on a discounted pay-off of the Loan that will total $44.0 million (“DPO”). The Company must pay the remaining DPO amount by the end of Forbearance Period unless it exercises a one-time option to extend the Forbearance Period to February 24, 2027, not less than 15 days before the expiration of the Forbearance Period and deposits an additional $3.0 million with the Lender before the expiration of the Forbearance Period. During the Forbearance Period the Lender will release up to $1.5 million from the cash management account or other reserve funds to reimburse the Company for certain expenses of or related to the Property. The Borrower remains obligated to pay all monthly expenses of or related to the Property regardless of the amounts released by the Lender. Upon completion of the DPO payment, the Lender will release its security interests in the Property. The Lender will deliver into escrow (i) a release or satisfaction of the recorded Loan documents (or, at the Borrower’s request, assignments of those documents without recourse or any representation or warranty), (ii) the original Note and allonges in the Lender’s possession (or a lost note affidavit for any it does not hold), (iii) the documentation needed to discharge the receiver, cancel the lis pendens and discontinue the foreclosure action, and (iv) a notice terminating the deposit account control agreement for the restricted account. If there is a sale, financing, transfer, lease, license, occupancy agreement, conveyance or encumbrance of the Property or of any direct or indirect interest in the Borrower or any Guarantor following the date that is 6 months following the payment of the DPO that results in the receipt of net proceeds exceeding the sum of the DPO and certain costs and expenses incurred by the Borrower with respect to the Property and/or the related transaction, the Borrower is required to pay to the Lender an amount equal to such excess. The foregoing description of the Agreement does not purport to be complete and is qualified in its entirety by reference to the Agreement, which will be filed as an exhibit to the Annual Report on Form 10-K for the year ending December 31, 2026 to be filed with the Securities and Exchange Commission. Cautionary Note Concerning Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements contained in this Current Report on Form 8-K that do not relate to matters of historical fact should be considered forward-looking statements, including, but not limited to, statements regarding the resolution of the matters related to the Note issued by the Borrower and its ability to comply with any terms, conditions, obligations or covenants contained in the Agreement. These forward-looking statements are based on management’s current beliefs, intentions and expectations. These statements are neither promises nor guarantees and involve risks and uncertainties that may cause the Company’s actual results, performance or achievements to be materially different from any results, performance or achievements expressed or implied by the forward-looking statements. These risks and uncertainties include, but are not limited to, risk factors or uncertainties discussed under the caption “Risk Factors” in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025, and subsequent reports filed with the SEC. Any such forward-looking statements represent management’s beliefs, intentions and expectations as of the date of this Current Report on Form 8-K. These forward-looking statements speak only as of the date of this report, and the Company undertakes no obligation to revise or update these statements to reflect subsequent events or circumstances.",
+    "chars_total": 5503,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information set forth in Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 237,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr-20261210.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr-20261210_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr-20261210_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649096/000143774926039502/clpr-20261210_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

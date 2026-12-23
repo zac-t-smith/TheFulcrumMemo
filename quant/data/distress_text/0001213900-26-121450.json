@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-121450",
+ "cik": "1859199",
+ "company": "reAlpha Tech Corp.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859199/000121390026121450/ea0312566-nt10q_realpha.htm",
+  "chars_total": 7631,
+  "nt_narrative": {
+   "text": "reAlpha Tech Corp. (the “Company”) is unable, without unreasonable effort or expense, to file its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 (the “Form 10-Q”) by the prescribed due date. InstaMortgage Inc. (“InstaMortgage”), a wholly-owned subsidiary that the Company acquired in August 2026, did not satisfy the minimum tangible net worth and minimum liquidity covenants under its mortgage loan warehouse facility with First Bank as of September 30, 2026. On November 16, 2026, First Bank delivered a reservation of rights letter to InstaMortgage providing notice that an event of default exists under the warehouse facility for the reporting period ended September 30, 2026. The letter states that First Bank is not declaring an event of default at this time, but that it has not waived the event of default and expressly reserves all of its rights and remedies, including the right to terminate the facility, declare all obligations under the facility immediately due and payable, and sell the mortgage loans it has purchased under the facility. Because the letter was received on the due date of the Form 10-Q, the Company requires additional time to evaluate the effect of the letter on its condensed consolidated financial statements and the related disclosures in the Form 10-Q. The Company currently expects to file the Form 10-Q within the five-calendar-day extension period provided by Rule 12b-25 under the Securities Exchange Act of 1934, as amended. 2",
+   "chars_total": 1492,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

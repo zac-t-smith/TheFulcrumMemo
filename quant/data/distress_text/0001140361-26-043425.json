@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001140361-26-043425",
+ "cik": "1506492",
+ "company": "Nuwellis, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/ef20080551_10q.htm",
+  "chars_total": 84435,
+  "going_concern": [
+   "rice (including transaction costs) to the individual assets acquired and liabilities assumed on a relative fair value basis. Direct acquisition-related costs are capitalized as part of the purchase price. Acquired In-Process Research and Development Expenses: Acquired in-process research and development activities include payments pursuant to the Company’s asset acquisition. In-process research and development that is acquired in a transaction that does not qualify as a business combination under U.S. GAAP and that does not have an alternative future use is recorded as Research and Development expense in the consolidated statements of operations in the period in which it is acquired. Intangible Assets: Intangible assets comprise non-competition agreements and website development costs. Intangible assets with finite lives are amortized over the period the assets are expected to contribute directly or indirectly to future cash flows. Intangible assets are reviewed for impairment annually or more frequently if indicators of impairment exist. Going Concern: The Company’s condensed consolidated financial statements have been prepared assuming it will continue as a going concern, though substantial doubt exists about the Company’s ability to continue as a going concern for at least twelve months. As of September 30, 2026, the Company had an accumulated deficit of $ 327.7 million and expects to continue incurring losses in the near term. To date, the Company has been funded primarily through equity financings. The Company believes its existing capital resources will be sufficient to support its operating plan through the second quarter of 2027. It will also continue to evaluate opportunities to raise additional capital through debt, equity, or a combination thereof to support growth initiatives and strengthen its balance sheet. While the Company is confident in its ability to fund operations and execute on its strategic plan, there can be no assurance that additional capital will be available on favorable terms, or at all, or that the Company will achieve profitability. 7 Table of Contents These conditions, including continued operating losses, negative cash flows from operations, an accumulated deficit of $ 327.7 million, and the need for additional capital to fund ongoing operations and growth initiatives (including the integration of Rendiatech Ltd., an Israeli",
+   "a going concern for at least twelve months. As of September 30, 2026, the Company had an accumulated deficit of $ 327.7 million and expects to continue incurring losses in the near term. To date, the Company has been funded primarily through equity financings. The Company believes its existing capital resources will be sufficient to support its operating plan through the second quarter of 2027. It will also continue to evaluate opportunities to raise additional capital through debt, equity, or a combination thereof to support growth initiatives and strengthen its balance sheet. While the Company is confident in its ability to fund operations and execute on its strategic plan, there can be no assurance that additional capital will be available on favorable terms, or at all, or that the Company will achieve profitability. 7 Table of Contents These conditions, including continued operating losses, negative cash flows from operations, an accumulated deficit of $ 327.7 million, and the need for additional capital to fund ongoing operations and growth initiatives (including the integration of Rendiatech Ltd., an Israeli company (“Rendiatech”) following the Company’s acquisition), raise substantial doubt about the Company’s ability to continue as a going concern for at least twelve months from the date these financial statements are issued. On March 17, 2026, the Company acquired 100 % of the outstanding stock of Rendiatech Ltd. The acquisition was accounted for as an asset acquisition under ASC 805-50 because the acquired set did not meet the definition of a business. While management’s plans, including recent financing activities, cost discipline initiatives, and contingency measures, are intended to address these conditions, such plans do not alleviate the substantial doubt. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Segment Information : Operating segments are defined as components of an enterprise about which separate discrete information is available for evaluation by the chief operating decision-maker in deciding how to allocate resources and assess performance. The Company and the Company’s chief operating decision-maker (the “CODM”), the chief executive officer, view the Company’s operations and manages its business as a single operating segment. On September 30, 2"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/ef20080551_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/ef20080551_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/ef20080551_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/ef20080551_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/ef20080551_ex10-4.htm",
+   "description": "EXHIBIT 10.4"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/nuwe-20260930.xsd",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/nuwe-20260930_def.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/nuwe-20260930_lab.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/nuwe-20260930_pre.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126043425/nuwe-20260930_cal.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - CALCULATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

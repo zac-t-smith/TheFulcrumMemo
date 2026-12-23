@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001214659-26-014425",
+ "cik": "1437283",
+ "company": "REGO PAYMENT ARCHITECTURES, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/rpmt-20260930.htm",
+  "chars_total": 85584,
+  "going_concern": [
+   "th early adoption permitted. The adoption of ASU 2023-09 had no impact on the Company’s consolidated financial statement disclosures. Recently Issued Accounting Pronouncements Not Yet Adopted In November 2024, the FASB issued ASU 2024-03, Disaggregation of Income Statement Expenses (Topic 220), which requires disclosure in the notes to financial statements about specific types of expenses included in the expense captions presented on the face of the statement of operations. The requirements of the ASU are effective for annual periods beginning after December 15, 2026, and for interim periods beginning after December 15, 2027, with early adoption permitted. The requirements will be applied prospectively with the option for retrospective application. The Company is currently evaluating the impact related to the adoption of ASU 2024-03 on its consolidated financial statement disclosures . NOTE 2 – MANAGEMENT PLANS The accompanying condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company has incurred significant losses and experienced negative cash flow from operations since inception. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Since inception, the Company has focused on developing and implementing its business plan. The Company believes that its existing cash resources will not be sufficient to sustain operations during the next twelve months. The Company currently needs to generate additional revenues in order to sustain its operations. In the event that the Company cannot generate sufficient revenue to sustain its operations, the Company will need to reduce expenses or obtain financing through the sale of debt and/or equity securities. The issuance of additional equity would result in dilution to existing shareholders. If the Company is unable to obtain additional funds when they are needed or if such funds cannot be obtained on terms acceptable to the Company, the Company would be unable to execute upon the business plan or pay costs and expenses as they are incurred, which would have a material, adverse effect on the business, financial condition and results of operations. The Company’s current monetization model"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/ex10_1.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/ex31_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/ex31_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/ex32_1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/ex32_2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/rpmt-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/rpmt-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/rpmt-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/rpmt-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437283/000121465926014425/rpmt-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120664",
+ "cik": "2027708",
+ "company": "Cantor Equity Partners I, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/ea0310993-10q_cantor1.htm",
+  "chars_total": 125952,
+  "going_concern": [
+   "riods presented. Certain information and disclosures normally included in unaudited condensed consolidated financial statements prepared in accordance with U.S. GAAP have been omitted pursuant to such rules and regulations. Interim results are not necessarily indicative of results for a full year or any future period. The unaudited condensed consolidated financial statements should be read in conjunction with the Company’s audited consolidated financial statements and notes thereto for the fiscal year ended December 31, 2025, included in the Company’s Annual Report on Form 10-K filed by the Company with the SEC on March 2, 2026. Principles of Consolidation The unaudited condensed consolidated financial statements of the Company include its wholly-owned subsidiaries. All intercompany accounts and transactions are eliminated in consolidation. Going Concern In connection with the Company’s going concern considerations in accordance with guidance in ASC 205-40, Presentation of Financial Statements–Going Concern , the Company has until January 8, 2027 to consummate the Business Combination. The Company’s mandatory liquidation date, if the Business Combination is not consummated, raises substantial doubt about the Company’s ability to continue as a going concern. These unaudited condensed consolidated financial statements do not include any adjustments related to the recovery of the recorded assets or the classification of the liabilities should the Company be unable to continue as a going concern. As discussed above, in the event of a mandatory liquidation, within ten business days , the Company will redeem the Public Shares, at a per share price, payable in cash, equal to the aggregate amount then on deposit in the Trust Account, including interest earned on the funds held in the Trust Account and not previously released to the Company to pay taxes, if any, and including $ 0.15 per redeemed share to be funded pursuant to the Sponsor Note, divided by the number of then outstanding Public Shares. As of September 30, 2026 and December 31, 2025, the redemption value per Public Share was $ 10.81 and $ 10.53 , respectively. Emerging Growth Company The Company is an “emerging growth company”, as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions",
+   "accounting estimates require the use of assumptions about matters, some of which are highly uncertain at the time of estimation. Management bases its estimates on historical experience and on various other assumptions it believes to be reasonable under the circumstances, the results of which form the basis for making judgments, and we evaluate these estimates on an ongoing basis. To the extent actual experience differs from the assumptions used, our consolidated balance sheets, unaudited condensed consolidated statements of operations, unaudited condensed consolidated statements of shareholders’ deficit and unaudited condensed consolidated statements of cash flows could be materially affected. We believe that the following accounting policies involve a higher degree of judgment and complexity. Going Concern In connection with our going concern considerations in accordance with guidance in Financial Accounting Standards Board’s Accounting Standards Codification (“ASC”) 205-40, Presentation of Financial Statements–Going Concern , we have until January 8, 2027 to consummate the Business Combination. Our mandatory liquidation date if the Business Combination is not consummated raises substantial doubt about our ability to continue as a going concern. Our unaudited condensed consolidated financial statements included in this Report do not include any adjustments related to the recovery of the recorded assets or the classification of the liabilities should we be unable to continue as a going concern. In the event of a mandatory liquidation, within ten business days, we will redeem the Public Shares, at a per share price, payable in cash, equal to the aggregate amount then on deposit in the Trust Account, including interest earned on the funds held in the Trust Account and not previously released to us to pay taxes, if any, and including $0.15 per redeemed share to be funded pursuant to the Sponsor Note, divided by the number of then outstanding Public Shares. As of September 30, 2026 and December 31, 2025, the redemption value per Public Share was $10.81 and $10.53, respectively. Emerging Growth Company Section 102(b)(1) of the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”) exempts emerging growth companies from being required to comply with new or revised financial accounting standards until private companies (that is, those that do not have an eff"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/ea031099301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/ea031099301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/ea031099301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/ea031099301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/cepo-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/cepo-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/cepo-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/cepo-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026120664/cepo-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

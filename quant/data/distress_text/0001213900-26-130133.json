@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-130133",
+ "cik": "1963685",
+ "company": "RICHTECH ROBOTICS INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/ea0315789-8k_richtech.htm",
+  "chars_total": 4874,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 14, 2026, Richtech Robotics Inc., a Nevada corporation (the “ Company ”) received a notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“ Nasdaq ”), notifying the Company that, because the closing bid price for the Company’s Class B common stock has fallen below $1.00 per share for 30 consecutive business days, the Company no longer complies with the minimum bid price requirement for continued listing on the Nasdaq Capital Market under Rule 5550(a)(2) of Nasdaq Listing Rules. Nasdaq’s notice has no immediate effect on the listing of the Company’s Class B common stock on the Nasdaq Capital Market. Pursuant to Nasdaq Listing Rule 5810(c)(3)(A), the Company has been provided an initial compliance period of 180 calendar days, or until June 14, 2027, to regain compliance with the minimum bid price requirement. To regain compliance, the closing bid price of the Company’s Class B common stock must meet or exceed $1.00 per share for a minimum of 10 consecutive business days prior to June 14, 2027. If the Company does not regain compliance by June 14, 2027, the Company may be eligible for an additional compliance period. To qualify, the Company would be required to meet the continued listing requirements for market value of publicly held shares and all other initial listing standards for the Nasdaq Capital Market, with the exception of the minimum bid price requirement, and to provide written notice of its intention to cure the minimum bid price deficiency during the second compliance period. If the Company meets these requirements, the Nasdaq staff will grant an additional 180 calendar days for the Company to regain compliance with the minimum bid price requirement. If the Nasdaq staff determines that the Company will not be able to cure the deficiency, or if the Company is otherwise not eligible for such additional compliance period, Nasdaq will provide notice that the Company’s Class B common stock will be subject to delisting. The Company would have the right to appeal a determination to delist its Class B common stock, and the Class B common stock would remain listed on the Nasdaq Capital Market until the completion of the appeal process.",
+    "chars_total": 2326,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/rr-20261214.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/rr-20261214_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1963685/000121390026130133/rr-20261214_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

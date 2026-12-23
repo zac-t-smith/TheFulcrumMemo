@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001437749-26-036901",
+ "cik": "1659617",
+ "company": "Moleculin Biotech, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/mbrx20260930_10q.htm",
+  "chars_total": 113176,
+  "going_concern": [
+   "ss may result in actual results differing materially from those estimated amounts used in the preparation of financial statements. Estimates are used in the following areas, among others: fair value estimates on intangible assets, warrants, and stock-based compensation expense, as well as accrued expenses and taxes. Going Concern and Liquidity - These condensed consolidated financial statements have been prepared on a going concern basis, which assumes the Company will continue to realize its assets and discharge its liabilities in the normal course of business. The continuation of the Company as a going concern is dependent upon the ability of the Company to obtain necessary financing to continue operations and the attainment of profitable operations. As of September 30, 2026 , the Company had an accumulated defici t of $ 233.0 million since inception and had not yet generated any revenues from operations. Additionally, management anticipates that its cash on hand of $ 7.3 million a s of September 30, 2026 , is not sufficient to fund its planned operations for a period of at least one year from when these condensed consolidated financial statements are issued. These factors raise substantial doubt regarding the Company's ability to continue as a going concern. These unaudited condensed consolidated financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. The Company intends to seek additional funding through one or more of the following: a combination of equity offerings, debt financings, government or other third -party funding, commercialization, marketing and distribution arrangements, other collaborations, strategic alliances and licensing arrangements and delay planned cash outlays or a combination thereof. There can be no assurance that such events or a combination thereof can be achieved. Cash and Cash Equivalents - Financial instruments that potentially subject the Company to a concentration of credit risk consist of cash and cash equivalents. The Company maintains cash accounts principally at one financial institution in the US, which at times, may exceed the Federal Deposit Insurance Corporation’s limit. The Company has not experienced any losses from cash balances in e"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/ex_1009333.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/ex_1009334.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/ex_1009335.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/ex_1009336.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/mbrx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/mbrx-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/mbrx-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/mbrx-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926036901/mbrx-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

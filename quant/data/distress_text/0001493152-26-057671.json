@@ -1,0 +1,62 @@
+{
+ "accession_no": "0001493152-26-057671",
+ "cik": "1378140",
+ "company": "Ocean Power Technologies, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/form8-k.htm",
+  "chars_total": 7219,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02. Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review. (a) On December 16, 2026, the Audit Committee of the Board of Directors (the “Audit Committee”) of Ocean Power Technologies, Inc. (the “Company”), after discussion with management and with the Company’s independent registered public accounting firm, Carr, Riggs & Ingram, L.L.C. (“CRI”), concluded that the Company’s previously issued unaudited consolidated financial statements as of and for the three months ended July 31, 2026, included in the Company’s Quarterly Report on Form 10-Q filed with the Securities and Exchange Commission (the “SEC”) on September 14, 2026 (the “Original Filing”), should no longer be relied upon because of an error in those financial statements. Similarly, the Company’s earnings release and other communications describing its results for the three months ended July 31, 2026, including the press release issued on September 14, 2026, should no longer be relied upon. In connection with the preparation of its financial statements for the quarter ended October 31, 2026, the Company identified that installation costs of approximately $2.7 million, which were properly accrued at April 30, 2026 were recognized a second time in May 2026 when the related vendor invoice was recorded without reversing the accrual. As a result, for the three months ended July 31, 2026, cost of revenues and net loss were each overstated by approximately $2.7 million, and at July 31, 2026, accrued expenses were overstated and total shareholders’ equity was understated by the same amount. The error did not affect revenue, total assets, cash, or net cash used in operating, investing or financing activities, and it had no effect on the Company’s audited consolidated financial statements for the fiscal year ended April 30, 2026. The following table summarizes the expected effect of the restatement on selected line items (in thousands, except per share data; per share amounts reflect the 1-for-30 reverse stock split effected September 11, 2026 and the 1-for-6.6 reverse stock split effected December 11, 2026): Three months ended / as of July 31, 2026 As previously reported Adjustment As restated Cost of revenues 4,534 (2,673 ) 1,861 Net loss (10,537 ) 2,673 (7,864 ) Basic and diluted net loss per share (8.44 ) 2.14 (6.30 ) Accrued expenses 4,608 (2,673 ) 1,935 Total shareholders’ equity 8,453 2,673 11,126 Net cash used in operating activities (10,240 ) — (10,240 ) The Company intends to file an amendment to the Original Filing on Form 10-Q/A as soon as practicable to restate the unaudited consolidated financial statements as of and for the three months ended July 31, 2026. The correction, which the Company had initially recorded in the three months ended October 31, 2026, will be reflected in the restated three months ended July 31, 2026, and the Company’s Quarterly Report on Form 10-Q for the quarter ended October 31, 2026 will present results for that quarter excluding the correction. The restatement does not affect results for the six months ended October 31, 2026 or the balance sheet at October 31, 2026. Management has concluded that the error resulted from a material weakness in the Company’s internal control over financial reporting relating to the review and reconciliation of period-end accruals. This material weakness is in addition to the material weaknesses previously disclosed in the Original Filing. The Company’s remediation plans will be described in the Form 10-Q/A and in its Quarterly Report on Form 10-Q for the quarter ended October 31, 2026. The Audit Committee and management have discussed the matters disclosed in this",
+    "chars_total": 3710,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events. On December 15, 2026, the Company issued a press release announcing an update on its strategic alternatives process. A copy of the press release is attached hereto as Exhibit 99.1 and is hereby incorporated by reference.",
+    "chars_total": 244,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/ex99-1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/optt-20261216.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/optt-20261216_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/optt-20261216_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/optt-20261216_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/ex99-1.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Ocean Power Technologies Advances Strategic Alternatives Process Leaner cost structure and focused PowerBuoy® strategy position OPT for its next chapter MONROE TOWNSHIP, N.J., December 15, 2026 — Ocean Power Technologies, Inc. (NYSE American: OPTT) (“OPT” or the “Company”) (NYSE American: OPTT), a leader of maritime operational infrastructure and autonomous ocean systems today announced that it continues to explore strategic alternatives to maximize shareholder value. OPT’s exclusivity period with Nauticus Robotics, Inc. (Nasdaq: KITT) under the non-binding letter of intent for the WAM-V® unmanned surface vessel business has concluded without a definitive agreement. The end of exclusivity gives OPT the flexibility to engage freely with the broader set of parties that have expressed interest in the Company and its assets. OPT enters this process from a position of greater strength and focus. Following the plan it announced on November 23, 2026, the Company has: ● Reduced ongoing operating expenses by 65%, creating a leaner and more efficient organization. ● Sharpened its focus on its U.S. PowerBuoy® business, which serves government customers including the Department of Homeland Security. ● Begun work under its consulting agreement with Stratum Holdings to evaluate PowerBuoy® technology for powering and connecting offshore data centers, an exciting new market opportunity. “We’re encouraged by the level of interest we’re seeing in OPT and our technology,” said Tracy Pagliara, Acting President and Chief Executive Officer of OPT. “ With a streamlined cost structure, strong relationships with U.S. Government customers, and promising new applications like offshore data centers, we believe OPT is well positioned, and we look forward to pursuing the path that delivers the greatest value for our shareholders.” The Company has not set a timetable for completing its review, and there can be no assurance that the process will result in any transaction. OPT does not intend to disclose further developments unless and until it determines that disclosure is appropriate or required. About Ocean Power Technologies Ocean Power Technologies, Inc. (NYSE American: OPTT) provides intelligent maritime systems and services for defense and security, offshore energy, science and research, and offshore wind. Its PowerBuoy® platforms deliver clean, renewable power and real-time data communications through its MDAS software for remote maritime and subsea applications. The company also offers the WAM-V® autonomous surface vehicle. For more information, visit www.oceanpowertechnologies.com. Forward-Looking Statements This release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements about the Company’s review of strategic alternatives and its business plans. These statements involve risks and uncertainties that could cause actual results to differ materially. Those risks include whether any transaction is identified or completed, the terms of any such transaction, and the other risks described in the Company’s filings with the SEC. OPT undertakes no obligation to update these statements except as required by law. Contact Investors: 609-730-0400 x401 or InvestorRelations@oceanpowertech.com Media: 609-730-0400 x402 or MediaRelations@oceanpowertech.com",
+   "chars_total": 3398,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

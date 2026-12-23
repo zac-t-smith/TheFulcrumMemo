@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001199835-26-000403",
+ "cik": "1936756",
+ "company": "Next Bridge Hydrocarbons, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-10q.htm",
+  "chars_total": 118063,
+  "going_concern": [
+   "s its business through nine wholly owned subsidiaries Torchlight Energy, Inc., a Nevada corporation (“TEI”), Hudspeth Oil Corporation, a Texas corporation (“Hudspeth”), Torchlight Hazel, LLC, a Texas limited liability company (“Torchlight Hazel”), Wolfbone Investments, LLC, a Texas limited liability company (“Wolfbone”), Hudspeth Operating, LLC, a Texas limited liability company and wholly owned subsidiary of Hudspeth (“Hudspeth Operating”), Wildcat Panther, LLC, a Texas limited liability company (“Panther”), Wildcat Valentine, LLC, a Texas limited liability company (“Valentine”), Wildcat Cowboy, LLC, a Texas limited liability company (“Cowboy”), Wildcat Packer, LLC, a Texas limited liability company (“Packer”). All intercompany transactions have been eliminated in these condensed consolidated financial statements. 2. GOING CONCERN At September 30, 2026, the Company had not yet achieved profitable operations. The Company had a net loss of $ 5,432,008 for the nine months ended September 30, 2026. The Company expects to incur further losses in the development of its business. The Company had a working capital deficit as of September 30, 2026, of $ 66,920,239 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent on its ability to generate future profitable operations or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management’s plan to address the Company’s ability to continue as a going concern includes: (1) obtaining debt or equity funding from private placement, institutional, or public sources; (2) obtaining loans from financial institutions, where possible, or (3) participating in joint venture transactions with third parties. Although management believes that it will be able to obtain the necessary funding to allow the Company to remain a going concern through the methods discussed above, there can be no assurances that such methods will prove successful. These condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern and therefore, the financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-ex31_1.htm",
+   "description": "CERTIFICATIONS (PURSUANT TO RULE 13A-14(A)/15D-14(A) OF THE EXCHANGE ACT) BY THE"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-ex31_2.htm",
+   "description": "CERTIFICATIONS (PURSUANT TO RULE 13A-14(A)/15D-14(A) OF THE EXCHANGE ACT) BY THE"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-ex32_1.htm",
+   "description": "SECTION 1350 CERTIFICATION (PURSUANT TO SARBANES-OXLEY SECTION 906) BY PRINCIPLE"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1936756/000119983526000403/nbh-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

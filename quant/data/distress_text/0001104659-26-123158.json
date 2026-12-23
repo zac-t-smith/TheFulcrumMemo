@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001104659-26-123158",
+ "cik": "1158324",
+ "company": "COGENT COMMUNICATIONS HOLDINGS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-20260930x10q.htm",
+  "chars_total": 213170,
+  "going_concern": [
+   "existing stockholders may result. The Company may need to, or elect to, refinance all or a portion of its other indebtedness at or before maturity and it cannot provide assurances that the Company will be able to refinance any such indebtedness on commercially reasonable terms or at all. In addition, the Company may elect to secure additional capital in the future, at acceptable terms, to improve liquidity or fund acquisitions or for general corporate purposes. In addition, in an effort to reduce future cash interest payments as well as future amounts due at maturity or to extend debt maturities, the Company or its affiliates may, from time to time, issue new debt, enter into debt for debt or debt for equity exchanges, or cash transactions to purchase outstanding debt securities in the open market, through privately negotiated transactions or otherwise. The Company will evaluate any such transactions in light of the existing market conditions. The amounts involved in any such transaction, individually or in the aggregate, may be material. Notwithstanding our plans to improve liquidity and address the Company’s 2027 Notes and the Company’s 2027 Mirror Notes prior to their maturity, substantial doubt exists about our ability to continue as a going concern over the next twelve months. Gain on debt extinguishment – 2032 Notes In the three months ended September 30, 2026, the Company paid $ 106.7 million to repurchase $ 118.4 million of its 2032 Notes at an average price of $ 90.071 . In connection with these purchases, the Company recognized a gain of $ 11.3 million in the three months ended September 30, 2026. In the nine months ended September 30, 2026, the Company paid $ 125.4 million to repurchase $ 138.8 million of its 2032 Notes at an average price of $ 90.348 . In connection with these purchases, the Company recognized a gain of $ 12.9 million in the nine months ended September 30, 2026. Page 16 of 55 Table of Contents ​ Gain on debt extinguishment – 2027 Notes In the three months ended September 30, 2026, the Company paid $ 49.6 million to repurchase $ 50.0 million of its 2027 Notes at an average price of $ 99.250 . In connection with these purchases the Company recognized a gain of $ 0.1 million in the three and nine months ended September 30, 2026. Supplemental indenture – 2032 Notes In the second quarter of 2026, the Company began to solicit consents"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465926123158/ccoi-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

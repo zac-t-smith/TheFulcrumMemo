@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001214659-26-011950",
+ "cik": "1642363",
+ "company": "SEGUIN NATURAL HAIR PRODUCTS INC.",
+ "form": "10-K",
+ "filed_date": "2026-09-24",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/snh10k03312023.htm",
+  "chars_total": 74377,
+  "going_concern": [
+   "ssion should be read along with our financial statements and notes thereto. This section includes a number of forward-looking statements that reflect our current views with respect to future events and financial performance. Forward-looking statements are often identified by words like believe, expect, estimate, anticipate, intend, project and similar expressions, or words which, by their nature, refer to future events. You should not place undue certainty on these forward-looking statements. These forward-looking statements are subject to certain risks and uncertainties that could cause actual results to differ materially from our predictions. Plan of Operations At the present time, the Company has no business operations. The Company will continue to seek other business opportunities either through the acquisition of, or merger with, an existing company with ongoing business operations. As of March 31, 2023, the Company had not generated any revenues and had no income or cash flows from operations since inception. At March 31, 2023, the Company sustained net loss of $21,584 and had an accumulated deficit of $328,093. The Company’s independent auditors have issued a report raising substantial doubt about the Company’s ability to continue as a going concern. The continuation of the Company as a going concern is dependent upon these operations successfully generating cash flow for the Company, financial support from its stockholders, its ability to obtain necessary equity financing to continue operations and/or to successfully locate and negotiate with a business entity for the combination of the target company with the Company. Balance sheet at March 31, 2023 and 2022 Cash At March 31, 2023 we had cash of $0 compared to $0 as of March 31, 2022. Prepaid Assets At March 31, 2023 we had prepaid expenses of $0 compared to $3,146 as at March 31, 2022. Accrued Liabilities Accrued liabilities at March 31, 2023 totaled $1,464 compared to $277 as at March 31, 2022. Accrued compensation totaled $17,500 for the year ended March 31, 2023 and 2022 as the liability relates to service in a prior year period. Payable to Related Parties From time to time, the Company has received advances from its CEO to meet short-term working capital needs. As of March 31, 2023 and March 31, 2022, a total of $95,521 and $78,270 in advances from related parties are outstanding. These advance",
+   "$17,500, related party loan payable of $95,521, and advances from related stockholders of $236. Total liabilities at March 31, 2022 were $96,283 including accrued expenses of $277, outstanding contractual obligations of $17,500, related party loan payable of $78,270, and advances from related stockholders of $236. Advances from stockholders are due on demand with interest due on the outstanding balance. Unless our officers/related stockholders continue to advance funds to the Company, of which there can be no assurance, or the Company receives an infusion of capital, it is unlikely that the Company will continue operations. At March 31, 2023, we had an accumulated deficit of $328,093 as compared to $306,509 at March 31, 2022. Going Concern The Company’s financial statements have been prepared assuming that it will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. As reflected in the financial statements, the Company had an accumulated deficit at March 31, 2023, a net loss, and net cash used in operating activities for the reporting period then ended. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The Company is attempting to commence operations and generate sufficient revenue; however, the Company’s cash position may never be sufficient to commence and support its daily operations. While the Company believes in the viability of its strategy to commence operations and generate sufficient revenue and in its ability to raise additional funds, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon its ability to further implement its business plan and generate sufficient revenue and on its ability to raise additional funds. The financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Critical Accounting Policies and Estimates The preparation of our accompanying financial statements in accordance with generally accepted accounting principles is based on the selection and application of accounting policies that require us to make significan",
+   "OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the Board of Directors and Stockholders of Seguin Natural Hair Products, Inc. Opinion on the Financial Statements We have audited the accompanying balance sheets of Seguin Natural Hair Products, Inc. (“the Company”) as of March 31, 2023 and 2022, and the related statements of operations, stockholders’ deficit, and cash flows for each of the years in the two-year period ended March 31, 2023, and the related notes (collectively referred to as the financial statements). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of March 31, 2023 and 2022 and the results of its operations and its cash flows for each of the years in the two-year period ended March 31, 2023, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 3 to the financial statements, the Company has an accumulated deficit, net losses, and negative cash flows from operations. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 3. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part o"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/ex31_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/ex31_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/snhp-20230331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/snhp-20230331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/snhp-20230331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/snhp-20230331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1642363/000121465926011950/snhp-20230331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

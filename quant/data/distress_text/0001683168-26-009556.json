@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-009556",
+ "cik": "2074643",
+ "company": "Somitos Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-12-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/somitos_10q-113026.htm",
+  "chars_total": 59281,
+  "going_concern": [
+   "Wyoming. We are a company, focused on providing innovative educational tools through our educational language-learning application. We have purchased an educational application “Ronekt Learning”, which is already working and available as a web application, with users also able to download the APK file for mobile installation. Currently, we have no employees, only our officer and director Mrs. Gvantsa Chumburidze. Our executive and business office is located at 34 Pekini Ave, Tbilisi, Georgia 0160, and our telephone number is +13072416300. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States (“GAAP”), which contemplate continuation of the Company as a going concern. The Company had $ 15,498 revenues for the six months ended November 30, 2026. The Company currently has losses and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. The Company had an accumulated deficit of $ 97,052 on November 30, 2026, a net loss of $ 18,144 for the six months ended November 30, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses The Company intends to position itself so that it will be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFCANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements have been prepared in accordance with GAAP. The Company’s year-end is May 31. Development Stage Company The Company is a development stage company and devoting substantially all of its efforts on establishing the business and its planned principal operations have not commenced. All losses accumulated since Inception has been considered as part of the Company's development stage activities. Use of Estimates The preparation of financial statements in conformity wit",
+   "be required to expand our business. The exact amount of funding will depend on the scale of our development and expansion. We do not currently have planned our expansion, and we have not decided yet on the scale of our development and expansion and on exact amount of funding needed for our long-term financing. Our independent registered public accountant has issued a going concern opinion. This means that there is a doubt that we can continue as an on-going business for the next twelve months unless we obtain additional capital to pay our bills. This is because we have not generated revenues, and no revenues are anticipated until we complete our initial business development. There is no assurance we will ever reach that stage. To meet our need for cash we are attempting to raise money from the offering. We believe that we will be able to raise enough money through the offering to continue our proposed operations, but we cannot guarantee that once we continue operations we will stay in business after doing so. We have not attained profitable operations and are dependent upon obtaining financing to pursue our business plan and our business operations. So, for these reasons, there is substantial doubt that we will be able to continue as a going concern. LIQUIDITY AND CAPITAL RESOURCES Our cash balance is $48,125 as of November 30, 2026. We believe our cash balance is not sufficient to fund our operations for any period of time. We have been utilizing and may utilize funds from Gvantsa Chumburidze, our director, who entered into a Loan Agreement for providing funds required to maintain the reporting status and to implement our business plan in a form of a non-secured loan until minimum required proceeds are obtained by the Company. Management believes that if the Company cannot maintain its reporting status with the SEC and implements even a part of the Company’s business plan, they will have to cease all efforts directed towards the company. As such, your investment previously made may be lost in its entirety. We have entered into the Educational Application Purchase Agreement with Ronekt Inc. (the “Developer”) for the amount of $42,000. Currently, we have a working educational application (at the link https://app.ronekt.online/), where users can also download the APK file for installation on mobile devices, known as \"Ronekt Learning\", designed to facilitate ef"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/somitos_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/somitos_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/somitos_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/none-20261130.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/none-20261130_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/none-20261130_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/none-20261130_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074643/000168316826009556/none-20261130_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

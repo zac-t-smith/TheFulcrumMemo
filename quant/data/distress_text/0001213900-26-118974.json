@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-118974",
+ "cik": "2077954",
+ "company": "Evolution Global Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/ea0311659-10q_evolution.htm",
+  "chars_total": 100219,
+  "going_concern": [
+   "hough current cash flow projections indicate that the Company has sufficient funds to meet its anticipated operating and working capital requirements during this period, projected remaining cash resources are expected to be nominal. Accordingly, the Company has limited liquidity to absorb unanticipated expenditures or additional costs associated with pursuing a Business Combination and may require additional financing. However, pursuant to the Company’s Amended and Restated Memorandum and Articles of Association, the Company has until November 12, 2027 to consummate an initial Business Combination, unless such period is extended with shareholder approval in accordance with the Company’s governing documents. If the Company does not complete a Business Combination within the required period and no extension is obtained, the Company will be required to cease operations except for the purpose of winding up, redeem the outstanding Public Shares, and subsequently liquidate and dissolve. The Company’s limited liquidity, together with the mandatory liquidation date of November 12, 2027 falling within one year after the date these unaudited condensed financial statements are issued, raises substantial doubt about the Company’s ability to continue as a going concern. Management intends to pursue the completion of a Business Combination before the mandatory liquidation date and may seek shareholder approval for an extension of the Completion Window, if necessary. However, there can be no assurance that the Company will successfully consummate a Business Combination or obtain the required shareholder approval for an extension. Accordingly, substantial doubt exists about the Company’s ability to continue as a going concern within one year after the date these unaudited condensed financial statements are issued. The accompanying unaudited condensed financial statements have been prepared on a going concern basis and do not include any adjustments to the carrying amounts or classification of assets and liabilities that might be necessary if the Company is required to liquidate. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applica",
+   "iderations As of September 30, 2026, we had cash and cash equivalents of $767,533 and a working capital surplus of $359,666. Although our current cash flow projections indicate sufficient funds to meet anticipated operating and working capital requirements for one year following the issuance of our unaudited condensed financial statements, our projected remaining cash balance is expected to be nominal, limiting our ability to absorb unexpected expenditures or additional transaction-related costs. Notwithstanding our anticipated liquidity position, we have until November 12, 2027 to complete an initial Business Combination, unless an extension is approved by our shareholders in accordance with our governing documents. If we do not complete a Business Combination within the required period and no extension is obtained, we will be required to cease operations except for the purpose of winding up, redeem our outstanding Public Shares, and subsequently liquidate and dissolve. 18 Our limited liquidity, together with the mandatory liquidation date of November 12, 2027 falling within one year after November 12, 2026, the date our unaudited condensed financial statements are issued, raises substantial doubt about our ability to continue as a going concern. We intend to continue pursuing an initial Business Combination before the mandatory liquidation date and may seek shareholder approval to extend the period available to complete a Business Combination, if necessary. However, there can be no assurance that we will be able to complete a Business Combination or obtain such an extension. Our unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. Contractual Obligations Underwriting Agreement The underwriters were entitled to a deferred fee of $0.40 per Unit, or $9,600,000 in the aggregate. The deferred fee will become payable to the Underwriters from the amounts held in the Trust Account solely in the event that the Company completes a Business Combination, subject to the terms of the underwriting agreement. Critical Accounting Estimates and Policies The preparation of condensed financial statements and related disclosures in conformity wi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/ea031165901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/ea031165901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/ea031165901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/ea031165901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/evoxu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/evoxu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/evoxu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/evoxu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077954/000121390026118974/evoxu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

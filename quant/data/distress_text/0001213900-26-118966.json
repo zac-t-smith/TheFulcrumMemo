@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-118966",
+ "cik": "2074872",
+ "company": "Rice Acquisition Corp 3",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/ea0311053-10q_rice3.htm",
+  "chars_total": 118342,
+  "going_concern": [
+   "nsideration events occur as defined in ASC 810. Non-controlling Interest Non-controlling interest represents the portion of equity not attributable to the Company and is reported as a separate component of equity on the unaudited condensed consolidated balance sheets. Net income (loss) for the consolidated VIE is attributed to the Company and to a non-controlling interest holder on the unaudited condensed consolidated statements of operations based on respective capital balances. Liquidity and Capital Resources The Company’s liquidity needs up to September 30, 2026 had been satisfied through the loan under an unsecured promissory note from the Sponsor of up to $ 300,000 (the “Note”) (see Note 4) and the proceeds from the sale of Private Placement Warrants in a private placement to the Sponsor. At September 30, 2026, the Company had cash of $ 2,131,131 and a working capital surplus of $ 2,056,865 . In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements — Going Concern” (“ASC 205-40”), management has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these unaudited condensed consolidated financial statements are issued. 9 RICE ACQUISITION CORPORATION 3 NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) Management believes that the Company has sufficient cash and working capital to fund its operating needs and meet its obligations for a period of at least one year from the date these unaudited condensed consolidated financial statements are issued. Accordingly, management has determined that there is no liquidity shortfall within the assessment period. However, the Company has a limited period of time (until the end of the Combination Period) to consummate an initial Business Combination. The Combination Period ends on the date that is 24 months (or 27 months if the Sponsor exercises its three-month extension option) from the closing of the Initial Public Offering (i.e., the Combination Periods ends on October 2, 2027 or, if the Sponsor exercises its three-month extension option, January 2, 2028). It is uncertain that the Company will be able to complete an initial Business Combinatio",
+   "that is 24 months (or 27 months if the Sponsor exercises its three-month extension option) from the closing of the Initial Public Offering (i.e., the Combination Periods ends on October 2, 2027 or, if the Sponsor exercises its three-month extension option, January 2, 2028). It is uncertain that the Company will be able to complete an initial Business Combination within the Combination Period. If the Company does not complete an initial Business Combination by October 2, 2027 (or January 2, 2028 if the Sponsor exercises its three-month extension option) and does not obtain an extension in accordance with its governing documents, the Company will be required to cease all operations except for the purpose of winding up, redeem the Public Shares, and liquidate. Because the mandatory liquidation date of October 2, 2027 (assuming the Sponsor does not exercise its three-month extension option) falls within the one-year assessment period following the issuance of these unaudited condensed consolidated financial statements, and the requirement to liquidate and dissolve if a Business Combination is not completed by that date is outside of the Company’s control, management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern within one year after the date these unaudited condensed consolidated financial statements are issued. Management’s plans to complete an initial Business Combination before the mandatory liquidation date are intended to mitigate these conditions; however, such plans are not considered probable of being effectively implemented within the meaning of ASC 205-40. Accordingly, substantial doubt about the Company’s ability to continue as a going concern has not been alleviated. The accompanying unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the independent registered public accounting fi",
+   "ficient cash and working capital to fund our operating needs and meet our obligations for a period of at least one year from the date the unaudited condensed consolidated financial statements included in this Quarterly Report are issued, and that there is no liquidity shortfall within the assessment period. However, we have until October 2, 2027 to consummate an initial Business Combination, and it is uncertain that we will be able to complete an initial Business Combination by that date. If we do not complete an initial Business Combination by October 2, 2027 or, if the Sponsor exercises its three-month extension option, January 2, 2028 and do not obtain an extension in accordance with our governing documents, we will be required to cease all operations except for the purpose of winding up, redeem the Public Shares and liquidate. Because the mandatory liquidation date falls within one year after the date the unaudited condensed consolidated financial statements included in this Quarterly Report are issued (assuming the Sponsor does not exercise its three-month extension option), and the requirement to liquidate and dissolve is outside of our control, management has concluded that substantial doubt exists about our ability to continue as a going concern. Management’s plans to complete an initial Business Combination before the mandatory liquidation date are not considered probable of being effectively implemented within the meaning of ASC 205-40, and accordingly, such substantial doubt has not been alleviated. The unaudited condensed consolidated financial statements included in this Quarterly Report do not include any adjustments that might result from the outcome of this uncertainty. 26 Off-Balance Sheet Arrangements We have no obligations, assets or liabilities that would be considered off-balance sheet arrangements, as defined in Item 303(a)(4)(ii) of Regulation S-K, as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial asset"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/ea031105301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/ea031105301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/ea031105301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/ea031105301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/krsp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/krsp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/krsp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/krsp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074872/000121390026118966/krsp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

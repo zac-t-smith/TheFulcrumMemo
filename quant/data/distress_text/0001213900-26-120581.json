@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120581",
+ "cik": "2070887",
+ "company": "Crown Reserve Acquisition Corp. I",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/ea0310495-10q_crown1.htm",
+  "chars_total": 88236,
+  "going_concern": [
+   "ry 10, 2027 (the “Combination Period”). The Combination Period was originally 12 months from the closing of the IPO, or November 10, 2026, and was automatically extended by three months upon the execution of the Business Combination Agreement on March 30, 2026. Under the Second Amendment to the Business Combination Agreement, the Outside Date is the later of February 10, 2027 and any later date by which the Company is required to consummate a Business Combination following an extension of the Combination Period approved by the Company’s shareholders. The Company intends to seek shareholder approval to extend the Combination Period; there can be no assurance that such approval will be obtained. If the Company does not complete a Business Combination within the Combination Period, the Company will cease all operations except for winding up and will redeem 100 % of the outstanding Class A ordinary shares subject to possible redemption. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, management has determined that the mandatory liquidation, should a Business Combination not occur, and the potential subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern for one year from the date these condensed financial statements are issued. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. In order to fund working capital deficiencies or finance transaction costs in connection with a Business Combination, the Sponsor, members of the Company’s management team or any of their affiliates may, but are not obligated to, loan the Company funds as may be required (“Working Capital Loans”). If the Company completes a Business Combination, the Company would repay such Working Capital Loans at that time. In the event that a Business Combination does not close, the Company may use a portion of the proceeds held outside the Trust Account to repay such Working Capital Loans, but no proceeds held in the Trust Account would be used to repay such Working Capital Loans. Up to $ 5,000,000 of such Working Capital Loans may be convertible into Private Placement Units at a price of $ 8.00 per unit, at the option of the lender. As of September 30, 2026, there were no amounts outstanding u",
+   "th the Registration Statement on Form S-4 and the Closing, are expected to be paid at or following the Closing from the funds released from the Trust Account. The Sponsor is not obligated to advance funds to us, and no amounts are outstanding under any Working Capital Loans. If the Sponsor were to discontinue funding our operating costs, or if our actual costs exceed our estimates, we would need to obtain additional financing, which may take the form of Working Capital Loans of up to $5,000,000 convertible into Private Placement Units at $8.00 per unit at the option of the lender, or the issuance of additional securities or the incurrence of debt in connection with the Business Combination. There can be no assurance that such financing would be available on acceptable terms, or at all. These conditions are among the factors considered in our going concern assessment described below. Going Concern In connection with our assessment of going concern considerations in accordance with ASC 205-40, “Presentation of Financial Statements — Going Concern,” management has determined that the mandatory liquidation date and subsequent dissolution, should a Business Combination not occur, raise substantial doubt about our ability to continue as a going concern. Because we entered into the Business Combination Agreement on March 30, 2026, the Combination Period was automatically extended by three months from November 10, 2026, and we must complete a Business Combination by February 10, 2027. Under the Second Amendment to the Business Combination Agreement, the Outside Date is the later of February 10, 2027 and any later date by which we are required to consummate a Business Combination following a shareholder-approved extension of the Combination Period. We intend to seek shareholder approval to extend the Combination Period; there can be no assurance that such approval will be obtained. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities that would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, whi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/ea031049501ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/ea031049501ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/ea031049501ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/ea031049501ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/crac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/crac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/crac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/crac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070887/000121390026120581/crac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

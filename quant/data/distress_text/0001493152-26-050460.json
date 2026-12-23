@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-050460",
+ "cik": "2094712",
+ "company": "ARC Group Securities Acquisition I",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/form10-q.htm",
+  "chars_total": 110620,
+  "going_concern": [
+   "urplus of $ 668,758 . In addition, the Company initially has until August 5, 2027 (or November 5, 2027 if the Company has executed a definitive agreement for a Business Combination by August 5, 2027) to consummate the initial Business Combination (assume no extensions). If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. Notwithstanding management’s belief that the Company would have sufficient funds to execute its business strategy, there is a possibility that business combination might not happen within the 12-month period from the issuance date of these financial statements. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that the mandatory liquidation, should a business combination not occur, and potential subsequent dissolution, raises substantial doubt about the Company’s ability to continue as a going concern. Therefore, management has determined that such additional conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the Company’s inability to consummate the initial Business Combination to continue as a going concern. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements are presented in U.S. Dollars and conformity with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to the rules and regulations of the SEC. In the opinion of management, the accompanying unaudited condensed financial statements include all adjustments, consisting of a normal recurring nature, which are necessary for a fair presentation of the financial position, operating results, changes in shareholders’ deficit and cash flows for the periods presented. The December 31, 2025 balance sheet was derived from the"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/fjdi-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/fjdi-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/fjdi-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/fjdi-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094712/000149315226050460/fjdi-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

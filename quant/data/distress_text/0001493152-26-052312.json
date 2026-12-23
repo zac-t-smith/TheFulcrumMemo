@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-052312",
+ "cik": "34285",
+ "company": "RELIABILITY INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/form10q.htm",
+  "chars_total": 69452,
+  "going_concern": [
+   "rations and realize its assets and discharge its liabilities in the normal course of business. For the nine months ended September 30, 2026, the Company incurred a net loss of $ 417 and used $ 788 in cash from operating activities. As of September 30, 2026, the Company had cash of $ 130 and a working capital deficit of $ 222 . The Company’s operations require significant working capital to fund payroll and related obligations before collecting client receivables, and the Company relies on timely collections and receivables-based financing arrangements to meet its obligations. Management’s plans to address these conditions include continued cost containment and operating expense reductions, improved working capital management, evaluation of alternative receivables financing arrangements, and pursuit of additional debt or equity financing. Management is also focused on expanding higher-margin service offerings, developing new customer relationships, and pursuing opportunities to increase revenue and improve operating profitability. These initiatives are intended to strengthen the Company’s financial position and support its long-term sustainability. These conditions and events raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. Although management’s plans are intended to mitigate these conditions, their successful execution is not assured, and certain financing alternatives depend on third parties. Accordingly, substantial doubt remains. The accompanying unaudited condensed consolidated financial statements do not include any adjustments to the recoverability or classification of assets or the amounts or classification of liabilities that might result from the resolution of this uncertainty. NOTE 3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The unaudited condensed consolidated interim financial statements include the accounts of the Company and all wholly owned divisions, including its 100 % owned subsidiaries, MMG and RWS. All significant intercompany accounts and transactions have been eliminated in consolidation. All dollar amounts presented in this Form 10-Q, unless otherwise specified, are expressed in thousands. The accompanying unaudited condensed consolidated interim financial statements have been prepared in accordance with U.S. GA",
+   "nover and reductions in operating expenses. Net cash used in investing activities was $15 for the nine months ended September 30, 2026, compared with $11 for the corresponding period in 2025, primarily reflecting purchases of property and equipment. Net cash provided by financing activities was $450 for the nine months ended September 30, 2026, compared with net cash used in financing activities of $2,204 for the corresponding period in 2025, an improvement of $2,654. The change was primarily attributable to reduced net repayments under the Company’s factoring facility, which provided net financing of $439 during the current period compared with net repayments of $2,217 during the prior-year period, together with additional short-term borrowing activity. As a result, cash and cash equivalents decreased by $353 during the nine months ended September 30, 2026, compared with a decrease of $293 during the corresponding period in 2025. Cash and cash equivalents totaled $130 on September 30, 2026, compared with $229 on September 30, 2025. As discussed in Note 2 to the accompanying unaudited consolidated financial statements, the Company’s liquidity constraints and other conditions raise substantial doubt about its ability to continue as a going concern within one year after the financial statements are issued. Receivables Financing and Factoring Arrangements The Company maintains a factoring and security agreement with Gulf Coast Business Credit (“Gulf”) to provide working capital liquidity through advances against eligible accounts receivable. Under this arrangement, Gulf advances up to 93% of the face value of eligible invoices, with financing costs based on the prime rate plus 2% and an additional advance fee of 15 basis points. The arrangement is structured on a full-recourse basis and is accounted for as a secured borrowing. In 2025, the Company also began utilizing receivables purchase programs administered by JPMorgan Chase Bank, N.A. (“JPM”) and MUFG Bank, Ltd. (“MUFG”) for eligible receivables from certain major customers. Under these programs, eligible invoices are purchased at a discount, providing accelerated access to cash without the full-recourse obligations associated with the Gulf arrangement. Under the JPM arrangement, eligible receivables are purchased at a discount based on CME Term SOFR plus 80 basis points, applied over the period from the pu"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/rlby-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/rlby-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/rlby-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/rlby-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/34285/000149315226052312/rlby-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

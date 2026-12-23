@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052353",
+ "cik": "1926314",
+ "company": "Ocean Capital Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/form10-q.htm",
+  "chars_total": 96449,
+  "going_concern": [
+   "er extended), the Company will, as promptly as possible but not more than ten business days thereafter, redeem 100% of the Company ’ s outstanding public shares for a pro rata portion of the funds held in the Trust Account, including a pro rata portion of any interest earned on the funds held in the Trust Account and not necessary to pay taxes, and then seek to liquidate and dissolve. However, the Company may not be able to distribute such amounts as a result of claims of creditors which may take priority over the claims of the Company ’ s public shareholders. In the event of dissolution and liquidation, the Company ’ s rights will expire and will be worthless. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that if the Company is unsuccessful in consummating an initial business combination within the prescribed period of time from the closing of the IPO, the requirement that the Company cease all operations, redeem the public shares and thereafter liquidate and dissolve raises substantial doubt about the ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Management has determined that the Company has funds that are sufficient to fund the working capital needs of the Company until the consummation of an initial business combination or the winding up of the Company as stipulated in the Company’s amended and restated memorandum and articles of association. The accompanying financial statements have been prepared in conformity with generally accepted accounting principles in the United States of America (“U.S. GAAP”), which contemplate continuation of the Company as a going concern. NOTE 2 – SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation These accompanying financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) and pursuant to the rules and regulations of the SEC. The accompanying unaudited financial statements as of September 30, 2026, and for the three months ended September 30, 2026 have been prepared in accordance with U.S. GAAP for interim financial informati",
+   "to use substantially all of the funds held in the Trust Account, including interest earned thereon, net of permitted withdrawals, to complete our initial Business Combination. For the three months ended September 30, 2026, net cash used in operating activities was $103,983, primarily attributable to operating expenses and changes in working capital, including a $30,000 increase in accrued administrative service fees due to the Sponsor. As of September 30, 2026, we had cash of $67,396 held outside the Trust Account. As of September 30, 2026, we had cash of $67,396 held outside the Trust Account and a working capital deficit of $9,230. We expect to continue to incur significant costs in connection with operating as a public company and pursuing our initial Business Combination. In addition, we are required to complete an initial Business Combination by June 10, 2027, unless the Combination Period is extended in accordance with our amended and restated memorandum and articles of association. If we are unable to complete an initial Business Combination within the applicable period, we will be required to cease operations, redeem the Public Shares and liquidate. These conditions raise substantial doubt about our ability to continue as a going concern. In order to fund working capital deficiencies or finance transaction costs in connection with an initial business combination, our sponsor, officers, directors, or their affiliates may, but are not obligated to, loan us funds as may be required. If we complete our initial business combination, we will repay such loaned amounts. In the event that the initial business combination does not close, we may use a portion of the working capital held outside the trust account to repay such loaned amounts, but no proceeds from our trust account would be used for such repayment. Up to $300,000 of such loans may be convertible upon consummation of the initial business combination into private units at a price of $10.00 per unit. 21 Table of Contents Off-Balance Sheet Financing Arrangements As of September 30, 2026, we had no off-balance sheet arrangements as described in Instruction 8 to Item 303(b) of Regulation S-K. Contractual Obligations Underwriting Agreement The underwriters are entitled to deferred underwriting commissions of $4,025,000, which are held in the Trust Account and remained unpaid as of September 30, 2026. T"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ocac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ocac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ocac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ocac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1926314/000149315226052353/ocac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

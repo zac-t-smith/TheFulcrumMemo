@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-050462",
+ "cik": "1540684",
+ "company": "Atlas Lithium Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/form10-q.htm",
+  "chars_total": 90724,
+  "going_concern": [
+   "ed to meet our working capital or capital expenditure requirements, we may access the ATM Agreement described in Note 5 to the Financial Statements, which allows us to raise capital over time as needed, subject to market conditions and the terms of the agreement. However, our future short- and long-term capital requirements will depend on several factors, including but not limited to, the rate of our growth, our ability to identify areas for mineral exploration and the economic potential of such areas, the exploration and other drilling campaigns needed to verify and expand our mineral resources and reserves, the successful installation of our lithium processing facilities and availability of reserves at the estimated volume and grade, and our ability to attract talent. To the extent that our current resources are insufficient to satisfy our cash requirements, we may need to seek additional equity or debt financing. If the needed financing is not available, or if the terms of financing are less desirable than we expect, we may be forced to scale back our existing operations and growth plans, which could have an adverse impact on our business and financial prospects and could raise substantial doubt about our ability to continue as a going concern. Currency Risk We operate primarily in Brazil, which exposes us to currency risks. Our business activities may generate intercompany receivables or payables that are in a currency other than the functional currency of the entity. Changes in exchange rates from the time the activity occurs to the time payments are made may result in it receiving either more or less in local currency than the local currency equivalent at the time of the original activity. Our condensed consolidated financial statements are denominated in U.S. dollars. 24 Table of Contents Critical Accounting Policies and Estimates The discussion and analysis of our financial condition and results of operations are based upon our financial statements, which have been prepared in accordance with the accounting principles generally accepted in the United States of America (“U.S. GAAP”). Preparing financial statements requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenue, and expenses. These estimates and assumptions are affected by management’s application of accounting policies. We believe"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/atlx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/atlx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/atlx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/atlx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226050462/atlx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

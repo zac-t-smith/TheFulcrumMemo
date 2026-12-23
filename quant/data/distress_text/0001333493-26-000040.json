@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001333493-26-000040",
+ "cik": "1333493",
+ "company": "eHealth, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349326000040/ehth-20261014.htm",
+  "chars_total": 6997,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 14, 2026, eHealth, Inc. (the “Company”) received a written notice (the “Notice”) from The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, for the last 30 consecutive business days, the bid price for the Company’s common stock (the “Common Stock”) had closed below the $1.00 per share minimum bid price requirement for continued inclusion on The Nasdaq Global Select Market pursuant to Nasdaq Listing Rule 5450(a)(1) (the “Minimum Bid Price Requirement”). The Notice has no immediate effect on the listing of the Common Stock, which continues to trade on The Nasdaq Global Select Market under the symbol “EHTH”. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has an initial compliance period of 180 calendar days, or until April 12, 2027, to regain compliance with the Minimum Bid Price Requirement. To regain compliance, the closing bid price of the Company’s Common Stock must be at least $1.00 per share for a minimum of 10 consecutive business days during the 180-day compliance period ending April 12, 2027, as required under Nasdaq Listing Rule 5810(c)(3)(A), unless the Nasdaq staff exercises its discretion to extend this 10-day period pursuant to Nasdaq Listing Rule 5810(c)(3)(H)), and the Company must otherwise satisfy The Nasdaq Global Select Market’s requirements for listing. If the Company does not regain compliance by April 12, 2027, the Company may consider additional options, including, if eligible, an additional 180-calendar day compliance period if it elects (and meets the listing standards) to transfer to The Nasdaq Capital Market to take advantage of the additional compliance period offered on that market. The Company is actively monitoring the closing bid price of its Common Stock and will consider all available options to regain compliance with the Minimum Bid Price Requirement, which may include seeking stockholder approval to effect a reverse stock split. There can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the 180-day compliance period, secure a second 180-day period to regain compliance, maintain compliance with the other Nasdaq listing requirements or be successful in appealing any delisting determination. Forward Looking Statements This Current Report on Form 8-K contains statements that are forward-looking statements as defined within the Private Securities Litigation Reform Act of 1995. Forward-looking statements generally relate to future events or the Company’s future financial or operating performance. These include statements regarding the Company’s current views with respect to, among other things, future events, including the Company’s notification of the Nasdaq of the Company’s intent to cure the stock price deficiency and any potential plans for doing so; and other statements regarding the Company’s future operations, financial condition, prospects and business strategies. These forward-looking statements are inherently subject to various risks and uncertainties, including the risk that the Company may not regain compliance with the Minimum Bid Price Requirement, the risk that the Company may not meet the requirements for initial and continued listing under the Nasdaq listing rules, the risk that Nasdaq may not grant the Company relief from delisting if necessary, the risk that the Company may not ultimately meet applicable Nasdaq requirements if any such relief is necessary, among other risks and uncertainties, and actual results could differ materially from those anticipated in those forward-looking statements. The risks and uncertainties that may cause actual results to differ materially from the Company’s current expectations are more fully described in the Company’s most recent Quarterly Report on Form 10-Q or Annual Report on Form 10-K filed with the Securities and Exchange Commission and available on the Investor Relations page of the Company’s website at https://ir.ehealthinsurance.com and on the Securities and Exchange Commission’s website at www.sec.gov. The Company has based these forward-looking statements on the Company’s current expectations about future events, and these statements are not guarantees of future performance. All forward-looking statements in this Current Report are based on information available to the Company as of the date hereof, and the Company does not assume any obligation to update the forward-looking statements provided to reflect events that occur or circumstances that exist after the date on which they were made, except as required by law.",
+    "chars_total": 4695,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349326000040/ehth-20261014.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349326000040/ehth-20261014_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349326000040/ehth-20261014_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

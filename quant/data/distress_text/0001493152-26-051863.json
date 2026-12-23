@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-051863",
+ "cik": "1021917",
+ "company": "Awaysis Capital, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/form10-q.htm",
+  "chars_total": 153253,
+  "going_concern": [
+   "ere several new accounting pronouncements issued by the Financial Accounting Standards Board. Each of these pronouncements, as applicable, has been or will be adopted by the Company. Management does not believe the adoption of any of these accounting pronouncements has had or will have a material impact on the Company’s consolidated financial statements, except for the following: The Company adopted ASU 2020-06, Debt – Debt with Conversion and Other Options (Subtopic 470-20), and all related amendments on July 1, 2024, on a full retrospective method. This new standard removed guidance in ASC 470-20 that required separate accounting for beneficial conversion features and amended disclosure requirements. 3. GOING CONCERN The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and settlement of liabilities in the normal course of business. As of September 30, 2026, the Company had cash of $ 127,635 , recurring operating losses, and significant outstanding debt obligations, including certain obligations maturing in December 2026 and a demand note currently in default. These conditions initially raised substantial doubt about the Company’s ability to continue as a going concern. 16 Management evaluated these conditions in accordance with ASC 205-40, Presentation of Financial Statements—Going Concern, including projected operating cash flows and plans to improve liquidity through rental operations, selected real estate asset sales, the proposed divestiture of Chial Mountain Ltd. and its associated debt obligations, and negotiated restructuring or extension of remaining debt obligations. Based on its evaluation, management concluded that these plans are probable of being effectively implemented and probable of mitigating the conditions that initially raised substantial doubt. Accordingly, management concluded that substantial doubt about the Company’s ability to continue as a going concern has been alleviated for the twelve-month period following the issuance of these financial statements. The accompanying consolidated financial statements do not include adjustments that might be necessary if the Company were unable to continue as a going concern. 4. CASH As of September 30, 2026, our cash balance was $ 127,635 and as of June 30, 2026, our cash balance was $ 380,773 . 5. INVENTORY",
+   "gement has evaluated the impact of upcoming debt maturities on liquidity and the Company’s going concern assessment. A majority of these obligations relate to related-party notes. Although the related-party lenders have historically extended maturities, they are not obligated to do so, which are not expected to impose liquidity pressure because the lenders (controlling shareholders and affiliated entities) have historically provided ongoing financial support and have indicated their willingness to continue doing so. As part of this evaluation, management has prepared a 12-month cash flow forecast commencing November 2026. The forecast reflects projected positive net cash flows over the 12-month period. Management’s liquidity strategy includes the continued generation of rental revenues, monetization of selected real estate assets, management of operating expenditures, and negotiated repayment or restructuring arrangements with existing creditors, including the divestiture of Chial Mountain Ltd. and its related debts and payments to Laya Management Corporation. Accordingly, management concluded that these maturities do not create near-term liquidity pressure and do not give rise to substantial doubt about the Company’s ability to continue as a going concern. Management continues to evaluate and negotiate the terms of its outstanding debt obligations, including those scheduled to mature in December 2026 and the demand obligation payable to Laya Management Corporation. The Company’s cash flow forecast contemplates partial repayment of certain obligations and the management of remaining balances through negotiated arrangements with creditors. Management evaluated these conditions in accordance with ASC 205-40, Presentation of Financial Statements—Going Concern, including projected operating cash flows and plans to improve liquidity through rental operations, selected real estate asset sales, the proposed divestiture of Chial Mountain Ltd. and its associated debt obligations, and negotiated restructuring or extension of remaining debt obligations. Based on its evaluation, management concluded that these plans are probable of being effectively implemented and probable of mitigating the conditions that initially raised substantial doubt. Accordingly, management concluded that substantial doubt about the Company’s ability to continue as a going concern has been alle",
+   "illion of previously contemplated financing under the BOS facility will not be pursued. Accordingly, these undrawn funds have not been included in the Company’s projected cash inflows or its assessment of available liquidity. Management continues to evaluate and negotiate the terms of its outstanding debt obligations, including those scheduled to mature in December 2026 and the demand obligation payable to Laya Management Corporation. The Company’s cash flow forecast contemplates partial repayment of certain obligations and the management of remaining balances through negotiated arrangements with creditors. Management evaluated these conditions in accordance with ASC 205-40, Presentation of Financial Statements—Going Concern, including projected operating cash flows and plans to improve liquidity through rental operations, selected real estate asset sales, the proposed divestiture of Chial Mountain Ltd. and its associated debt obligations, and negotiated restructuring or extension of remaining debt obligations. Based on its evaluation, management concluded that these plans are probable of being effectively implemented and probable of mitigating the conditions that initially raised substantial doubt. Accordingly, management concluded that substantial doubt about the Company’s ability to continue as a going concern has been alleviated for the twelve-month period following the issuance of these financial statements. The Company’s ability to execute these plans remains subject to certain risks and uncertainties, including the timing and realization of anticipated property sale proceeds, continued operating cash flows, and the successful negotiation of outstanding debt obligations. Our most significant capital requirement is the completion of construction at the Awaysis Casamora Assets, for which we expect remaining costs of approximately $1.2M. We expect to fund this requirement through a combination of advances under the Belize Bank construction facility, of which $1,048,630 had been advanced as of September 30, 2026, against a total facility of $2,000,000, proceeds of villa and unit sales, operating cash flow and additional debt or equity financing. The Belize Bank facility is the only committed construction financing we have in place, and the balance of this requirement is therefore dependent on financing we have not yet obtained. Major development activity a"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/awca-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/awca-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/awca-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/awca-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021917/000149315226051863/awca-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

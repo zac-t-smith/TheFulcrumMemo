@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-118949",
+ "cik": "1844392",
+ "company": "Marpai, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/ea0310919-10q_marpai.htm",
+  "chars_total": 107599,
+  "going_concern": [
+   "TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS We currently project that we will need additional capital to fund our current operations and capital investment requirements until we scale to a revenue level that permits cash self-sufficiency. This projection is based on our current expectations regarding revenues, expenditures, cash burn rate and other operating assumptions. To support ongoing operations until that time, we need to raise additional capital or secure debt funding. We anticipate obtaining this capital through the sale of equity and/or the issuance of debt. Alternatively, or in addition, we may seek to sell assets that we regard as non-strategic. Any of these alternatives may not be achievable on favorable terms, or at all. Additionally, any debt or equity transactions may cause significant dilution to existing stockholders. If we are unable to raise additional capital moving forward, our ability to operate in the normal course and continue to invest in our product portfolio may be materially and adversely impacted and we may be forced to scale back operations or divest some or all of our assets. Management has determined that our liquidity condition raises substantial doubt about our ability to continue as a going concern through twelve months from the date these unaudited interim condensed consolidated financial statements are issued. This determination reflects the conditions described above and our assessment of going concern considerations in accordance with Financial Accounting Standards Board’s (“FASB”) Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern.” These unaudited interim condensed consolidated financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should we be unable to continue as a going concern. On July 16, 2026, we entered into Amendment No. 2 (the “AXA Amendment”) to a purchase agreement with AXA S.A., a French société anonyme (“AXA”). The AXA Amendment amends a Membership Interest Purchase Agreement, dated August 4, 2022, as amended on February 7, 2024 (the “AXA Agreement”), executed by and among the Company, XL America Inc., a Delaware corporation, Seaview Re Holdings Inc., a Delaware corporation and AXA, pursuant to which th",
+   ".0001 per share (the “Series A Preferred Stock”) for aggregate gross proceeds of $12.1 million. As a result of the Offering (as defined below) and pursuant to the terms of the AXA Amendment, $2.45 million became payable to AXA based on the applicable net offering proceeds and was paid in September 2026. Securities Purchase Agreements On July 29, 2026, we entered into securities purchase agreements with accredited investors relating to an offering (the “Offering”) and the sale of an aggregate of 12,100 shares of newly designated Series A Preferred Stock at a purchase price of $1.0 thousand for each share of Preferred Stock. The aggregate gross proceeds to us from the Offering were $12.1 million. Management continues to evaluate additional funding alternatives and is seeking to raise additional funds through the issuance of equity or debt securities. If we are unable to raise additional capital moving forward, our ability to operate in the normal course and continue to invest in our product portfolio may be materially and adversely impacted and we may be forced to scale back operations or divest some or all of our assets. Management has determined that our liquidity condition raises substantial doubt about our ability to continue as a going concern through twelve months from the date these condensed consolidated financial statements are issued. This determination reflects the conditions described above and our assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern.” The condensed consolidated financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should we be unable to continue as a going concern. 27 Cash Flows The following table summarizes our sources and uses of cash, cash equivalents and restricted cash for the nine months ended September 30, 2026 and 2025. As discussed in Note 4, fiduciary funds generally cannot be used for general corporate purposes and are not a source of liquidity for us. Comparison of the Nine months Ended September 30, 2026 and 2025 (in thousands) Nine months Ended September 30, 2026 2025 Net cash used in operating activities $ (11,557 ) $ (2,690 ) Ne"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/ea031091901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/ea031091901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/ea031091901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/ea031091901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/mrai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/mrai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/mrai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/mrai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026118949/mrai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

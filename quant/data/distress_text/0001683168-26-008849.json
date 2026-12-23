@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001683168-26-008849",
+ "cik": "736012",
+ "company": "INTRUSION INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intrusion_i10q-093026.htm",
+  "chars_total": 101259,
+  "going_concern": [
+   "evenue information by customer and offering to monitor business activity and reviews OW Cyber LLC’s revenues and adjusted cash flow against pre-acquisition forecasts to monitor acquisition-related earn-out milestones. These supplemental reports are not used to allocate resources to separate business components. The significant segment expense categories and amounts regularly provided to the CODM and included in the reported measures of segment profit or loss are presented in the accompanying condensed consolidated statements of operations. There are no additional significant segment expense categories requiring separate disclosure, and there are no other segment items. Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As of September 30, 2026, the Company had cash and cash equivalents of $ 0.4 million. For the nine months ended September 30, 2026, the Company incurred a consolidated net loss of $ 9.2 million and used $ 7.4 million of cash in operating activities. The Company continues to depend on debt and equity financing to fund its operations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. Management plans to fund operations through public or private debt or equity financings, including sales of common stock under the Company’s at-the-market offering program, and through efforts to increase revenues and manage operating expenditures. Relevant financing transactions completed during the reporting period and subsequent to September 30, 2026, are described in Notes 5 and 7. Management’s plans do not alleviate the substantial doubt about the Company’s ability to continue as a going concern. Additional financing may not be available when needed or on terms acceptable to the Company. If the Company cannot obtain sufficient financing or generate sufficient operating cash flows, it may be unable to fund its obligations or continue operations. The financial statements do not include adjustments to the carrying amounts or classifications of assets and liabilities that might result from the outcome of this uncertainty. 9 3. Acquisition On June 29, 2026, the Company entered into a Membership Interest Purchase Agreement (the “Agreement",
+   "loss from the initial acquisition of a controlling 60% membership interest on June 29, 2026, through August 27, 2026. At the second closing on August 28, 2026, we acquired the remaining 40% membership interest, making VigilAigent a wholly owned subsidiary. No net loss was attributable to noncontrolling interests thereafter or in the corresponding 2025 periods. Net Loss Attributable to Intrusion, Inc. Net loss for the three and nine month periods ended September 30, 2026, was $(2.9) million and $(9.1) million, respectively compared to $(2.1) million and $(6.2) million for the same periods in the prior year. The increase in net loss for the 2026 periods was primarily a result of the decrease in revenues and increase in expenses for the 2026 period as discussed above. 26 Liquidity and Capital Resources Sources of Liquidity As of September 30, 2026, we had cash and cash equivalents of $0.4 million. We incurred consolidated net losses of $3.1 million and $9.2 million for the three and nine months ended September 30, 2026, respectively. We continue to incur operating losses and negative cash flows from operations and remain dependent on equity and debt financing. These conditions raise substantial doubt about our ability to continue as a going concern within one year after the date these financial statements are issued. We plan to finance operations through public or private debt or equity financings, including continued utilization of our at-the-market offering program (“ATM program”), and through efforts to increase revenues and manage operating expenditures. However, we cannot provide assurance that additional financing will be available on acceptable terms, if at all, or that such financing will not result in dilution to stockholders. Our financing arrangements also impose restrictions and payment obligations that may limit the funds available for operations. If we do not generate positive operating cash flows or obtain sufficient additional financing, we may be unable to implement our business plan, fund our liquidity needs, or continue operations. Our financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our principal sources of cash for funding operations during the nine months ended September 30, 2026, were $5.0 million of cash proceeds from secured notes issued to Streeterville Capital, LLC (“Streeter"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intrusion_ex1011.htm",
+   "description": "MUTUAL NON-RENEWAL AND NEGOTIATION AGREEMENT"
+  },
+  {
+   "type": "EX-10.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intrusion_ex1013.htm",
+   "description": "AMENDMENT NO. 1 TO MUTUAL NON-RENEWAL AND NEGOTIATION AGREEMENT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intrusion_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intrusion_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intrusion_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intz-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intz-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intz-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intz-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/736012/000168316826008849/intz-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

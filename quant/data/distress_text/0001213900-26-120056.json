@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120056",
+ "cik": "1903392",
+ "company": "ClimateRock",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/ea0311448-10q_climate.htm",
+  "chars_total": 178896,
+  "going_concern": [
+   "e to the Company’s failure to comply with the terms of the Nasdaq Panel’s earlier decision. Pursuant to such decision, among other things, the Company was required to complete its initial Business Combination by no later than April 7, 2025. Accordingly, the Nasdaq Panel determined to delist the company’s securities from Nasdaq. The Company’s public securities were suspended from trading on Nasdaq on April 10, 2025. On July 15, 2025, the Form 25-NSE was filed to delist the Company’s securities from Nasdaq. Following the suspension of trading on Nasdaq, the Units, Public Shares, Public Warrants and Rights have been quoted on the Pink Limited tier of the OTC Markets Group Inc. under the symbols “CLRCUF,” “CLRCF,” “CLRCWF,” and “CLRCRF”, respectively. Changes to the Board On July 7, 2026, Niels Brix notified the Board of his resignation as a director of the Company, effective on that date. Going concern and management’s plan As of September 30, 2026, the Company has a cash balance of $ 4,534 and a working capital deficit of $ 8,534,272 . The Company has incurred and expects to continue to incur significant costs in pursuit of its financing and acquisition plans. These conditions raise substantial doubt about the Company’s ability to continue as a going concern one year from the issuance date of the accompanying unaudited consolidated financial statements. Prior to consummation of a Business Combination, the Company has the ability to secure additional funding from the Sponsor or other related parties. There is no assurance that the Company’s plans to consummate a Business Combination will be successful by May 2, 2027. The accompanying unaudited consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation and Principles of Consolidation The accompanying unaudited consolidated financial statements as of September 30, 2026, and for the three and nine months ended September 30, 2026 and 2025 presented in U.S. dollars in conformity with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and Article 10 of Regulation S-X. In the opinion of management, all adjustments (consisting of normal accruals) considered for a fair presentation have been included. Operating results for",
+   "will be deposited into the Trust Account in monthly installments for the benefit of each Public Share that was not redeemed in connection with the 2025 Extension. The Sponsor agreed to pay $0.04 per unredeemed share per month that the Board of Directors decides to take to complete an initial Business Combination, commencing on May 2, 2025 and continuing through November 2, 2025 (or such earlier date as determined by our Board of Directors in its sole discretion). The 2025 Extension Note bears no interest and is repayable in full upon the earlier of (a) the date of the consummation of the initial Business Combination, and (b) the date of our liquidation. As of September 30, 2026 and December 31, 2025, $17,937 had been drawn under the 2025 Extension Note. Going Concern As of September 30, 2026, we had a cash balance of $4,534 and a working capital deficit of $8,534,272. For the nine months ended September 30, 2026, net cash used in operating activities was $643,150, which was funded principally by $642,000 of proceeds from related party loans. We have incurred and expect to continue to incur significant costs in pursuit of our financing and acquisition plans. These conditions raise substantial doubt about our ability to continue as a going concern one year from the issuance date of the unaudited consolidated financial statements contained elsewhere in this Report. Prior to consummation of a Business Combination, we have the ability to secure additional funding from the Sponsor or other related parties. There is no assurance that our plans to consummate a Business Combination will be successful by May 2, 2027. The unaudited consolidated financial statements contained elsewhere in this Report do not include any adjustment that might result from the outcome of this uncertainty. Contractual Obligations Registration Rights Pursuant to the Registration Rights Agreement, the holders of the Founder Shares and the Private Placement Warrants (and their underlying securities) are entitled to registration rights. The holders of these securities are entitled to make up to three demands, excluding short form demands, that the Company register such securities. In addition, the holders have certain “piggy-back” registration rights with respect to registration statements filed subsequent to the consummation of a Business Combination. We will bear the expenses incurred in conn"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/ea031144801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/ea031144801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/ea031144801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/ea031144801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/clcr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/clcr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/clcr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/clcr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903392/000121390026120056/clcr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

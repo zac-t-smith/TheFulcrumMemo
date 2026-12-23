@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050651",
+ "cik": "835662",
+ "company": "AiXin Life International, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/form10-q.htm",
+  "chars_total": 120908,
+  "going_concern": [
+   "erations prior to December 12, 2017, the historical consolidated financial statements of AiXinZhonghong are now the historical consolidated financial statements of the Company. The assets and liabilities of AiXinZhonghong were brought forward at their book value and no goodwill was recognized. Effective February 1, 2018, the Company changed its name to AiXin Life International, Inc. (“Aixin Life”). Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The realization of assets and the satisfaction of liabilities in the normal course of business are dependent on, among other things, the Company’s ability to operate profitably, to generate cash flows from operations, and to pursue financing arrangements to support its working capital requirements. The Company incurred a net loss of $ 531,728 and net cash outflows from operating activities of $ 396,376 for the three months ended March 31, 2026, and has a working capital deficit of $ 7,910,459 as of March 31, 2026. These facts and conditions raise substantial doubt about the Company’s ability to continue as a going concern. As of March 31, 2026, the Company’s cash and cash equivalents were $ 37,677 and restricted cash were $ 3,227 . Management believes that it has developed a liquidity plan, summarized below, that, if executed successfully, should provide sufficient liquidity to meet the Company’s obligations as they become due for a reasonable period of time, and allow the development of its core business. The plan includes: ● Gaining positive cash-inflow from operating activities through continuous cost reductions and the sales of higher margin products. ● Raising cash through loans from related parties and potential equity offerings. 8 While the Company’s management believes that the measures in its liquidity plan including those described above will be adequate to satisfy its liquidity requirements for the twelve months after the date that these financial statements are issued, there is no assurance that the liquidity plan will be successfully implemented. Failure to successfully implement the liquidity plan may have a material adverse effect on the Company’s business, results of operations and financial position, and ma",
+   "we are not party to any agreements, we will explore, among other opportunities, expanding our product line through internal research and acquiring complementary products from third parties, acquiring additional pharmacies and other retail outlets and operating nursing homes and possibly clinics which provide medical care to clients. Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The realization of assets and the satisfaction of liabilities in the normal course of business are dependent on, among other things, our ability to operate profitably, to generate cash flows from operations, and to pursue financing arrangements to support its working capital requirements. We incurred a net loss of $531,728 and $721,708 for the three months ended March 31, 2026 and 2025, respectively, and used net cash in operating activities of $396,376 and $675,948 for the three months ended March 31, 2026 and 2025, respectively. We had a working capital deficit of $7,910,459 as of March 31, 2026. These facts and conditions raise substantial doubt about our ability to continue as a going concern. As of March 31, 2026, our cash and cash equivalents were $40,904. We believe that we have developed a liquidity plan, summarized below, that, if executed successfully, should provide sufficient liquidity to meet our obligations as they become due for a reasonable period of time, and allow the development of our core business. The plan includes: ● Gaining positive cash-inflow from operating activities through continuous cost reductions and the sales of higher margin products. ● Raising cash through loans from related parties and potential equity offerings. While our management believes that the measures in our liquidity plan including those described above will be adequate to satisfy our liquidity requirements for the twelve months after the date of the financial statements contained in this Report are issued, there is no assurance that the liquidity plan will be successfully implemented. Failure to successfully implement the liquidity plan may have a material adverse effect on our business, results of operations and financial position, and may adversely affect our ability to continue as a going concern. The consoli"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/aixn-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/aixn-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/aixn-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/aixn-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/835662/000149315226050651/aixn-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

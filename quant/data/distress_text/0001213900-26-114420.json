@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-114420",
+ "cik": "1876716",
+ "company": "ASPAC II Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-10-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/ea0308536-10q_aspac2.htm",
+  "chars_total": 127221,
+  "going_concern": [
+   "ncur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of a business combination, for which it will require additional financing. The Company currently has no commitments to receive such financing and there is no assurance that the Company’s plans to raise capital will be successful. In addition, the Company has until August 5, 2027 to consummate a Business Combination. If a Business Combination is not consummated within the Combination Period, the Company will trigger a winding up, dissolution and liquidation pursuant to the terms of the amended and restated memorandum and articles of association. In connection with the Company’s assessment of going concern considerations in accordance with ASC Subtopic 205-40, Presentation of Financial Statements - Going Concern, management has determined that the mandatory liquidation date of August 5, 2027 is within one year after the date the financial statements are issued, and that the mandatory liquidation date, should a business combination not occur, and potential subsequent dissolution, along with the need to receive additional financing, raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in addressing this uncertainty are through the completion of a business combination and receiving financing under the remaining capacity under the Sponsor notes and the Working Capital Loans (see Note 5), however, the Sponsor is not obligated to make any such loans. There is no assurance that the Company’s plans to consummate a business combination will be successful within the Combination Period. The unaudited condensed financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including rising trade tensions between the U.S. and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. As a result of these circumstances and the ongoing global conflicts and/or other future global conflicts, the Company’s abil",
+   "meet our obligations. As of September 30, 2026, the Company had cash of $18,051 and working capital deficit of $825,121. The Company has incurred and expects to continue to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of a business combination, for which it will require additional financing. The Company currently has no commitments to receive such financing and there is no assurance that the Company’s plans to raise capital will be successful. In addition, the Company has until August 5, 2027 to consummate a Business Combination. If a Business Combination is not consummated within the Combination Period, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Charter. In connection with the Company’s assessment of going concern considerations in accordance with ASC Subtopic 205-40, Presentation of Financial Statements - Going Concern, management has determined that the mandatory liquidation, should a business combination not occur, and potential subsequent dissolution, along with the need to receive additional financing, raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in addressing this uncertainty are through the completion of a business combination and receiving financing under the Working Capital Loans (see Note 5); however, the Sponsor is not obligated to make any such loans. There is no assurance that the Company’s plans to consummate a business combination will be successful within the Combination Period. The unaudited condensed financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other ent"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/ea030853601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/ea030853601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/asuuf-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/asuuf-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/asuuf-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/asuuf-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876716/000121390026114420/asuuf-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

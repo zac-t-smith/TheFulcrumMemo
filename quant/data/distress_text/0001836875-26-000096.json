@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001836875-26-000096",
+ "cik": "1836875",
+ "company": "Nuvve Holding Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930.htm",
+  "chars_total": 219488,
+  "going_concern": [
+   "ertain information and note disclosures normally included in annual financial statements in accordance with generally accepted accounting principles in the United States of America (“U.S. GAAP”) have been condensed or omitted pursuant to those rules and regulations, although the Company believes that the disclosures made are adequate to make the information not misleading. Therefore, it is recommended that these unaudited condensed consolidated financial statements should be read in conjunction with the audited consolidated financial statements and notes in the 2025 Form 10-K, filed with the SEC on March 31, 2026. In the opinion of management, the accompanying unaudited condensed consolidated financial statements reflect all normal recurring adjustments necessary to present fairly the financial position, results of operations, comprehensive loss, cash flows, and total equity for the interim periods, but are not necessarily indicative of the results to be anticipated for the full year 2026 or any future period. In accordance with the related Going Concern accounting standards, the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about its ability to continue as a going concern within one year after the condensed consolidated financial statements are issued. Since inception, the Company has incurred recurring losses and negative cash flows from operations and has an accumulated deficit o f $ 213.9 million and $ 196.4 million as of September 30, 2026 and December 31, 2025, respectively. The Company incurred operating losses of approximately $ 17.6 million for the nine months ended September 30, 2026, and $ 32.2 million and $ 20.5 million for the years ended December 31, 2025, and 2024, respectively. The Company's cash used in operations was $ 10.6 million for the nine months ended September 30, 2026, and $ 16.6 million and $ 15.7 million for the years ended December 31, 2025, and 2024, respectively. As of September 30, 2026, the Company had a cash balance, negative working capital, and total deficit of $ 0.04 million, $ 12.8 million and $ 13.4 million, respectively. The Company continues to expect to generate operating losses and negative cash flows and will need additional funding to support its planned operating activities through profitability and to repay its $ 2.1 million of debt due w",
+   "respectively. The Company continues to expect to generate operating losses and negative cash flows and will need additional funding to support its planned operating activities through profitability and to repay its $ 2.1 million of debt due within a year after these financial statements are issued. The transition to profitability is dependent upon the successful expanded commercialization of the Company's GIVe platform and the achievement of a level of revenues adequate to support its cost structure. Management plans to fund current operations and satisfy its other obligations through increased revenues and raising additional capital. Management's expectations with respect to the Company’s ability to fund current operations and its other obligations is based on estimates that are subject to risks and uncertainties. There is an inherent risk that the Company may not achieve such financial projections and if so, cash outflows could be higher than currently anticipated. However, as such plans are not solely within management’s control, management cannot conclude as of the date of this filing that the plans are probable of being successfully implemented and as such has concluded that substantial doubt exists about the Company’s ability to continue as a going concern for twelve months from the date of issuance of our financial statements. The condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of this uncertainty. 10 NUVVE HOLDING CORP. AND SUBSIDIARIES NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (CONTINUED) Principles of Consolidation The condensed consolidated financial statements include the accounts and operations of the Company, its wholly owned subsidiaries and its consolidated variable interest entities. All intercompany accounts and transactions have been eliminated upon consolidation. Variable Interest Entities Pursuant to the consolidation guidance, the Company first evaluates whether it holds a variable interest in an entity in which it has a financial relationship and, if so, whether or not that entity is a variable interest entity (\"VIE\"). A VIE is an entity with insufficient equity at risk for the entity to finance its activities without additional s"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/ex103-nvvexfirstamendmentt.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930x10qxexx311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930x10qxexx312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930x10qxex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930x10qxex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836875/000183687526000096/nvve-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

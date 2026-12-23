@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001199835-26-000377",
+ "cik": "1442492",
+ "company": "Laredo Oil, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-10q.htm",
+  "chars_total": 111582,
+  "going_concern": [
+   "dfork fields and the West Fork area. As of August 31, 2026, five wells have been drilled in the Lustre and Midfork fields. None have been economically successful due primarily to encountering excess water. Further, as of August 31, 2026, the majority of the leases acquired have expired or been released, and the Company does not intend to renew them. 8 NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) NOTE 1 – ORGANIZATION AND DESCRIPTION OF BUSINESS - continued The Company formed a Texas registered entity on November 19, 2025, named Laredo Mex, LLC, to manage any future operations located in Mexico. To date, no transactions have been incurred by this entity. The Company also has a 50% interest in the Cat Creek oil field, located west of the Company’s mineral rights described above. NOTE 2 – GOING CONCERN These consolidated financial statements have been prepared on a going concern basis. The Company has routinely incurred losses since inception, resulting in an accumulated deficit, and historically was dependent on one customer for its revenue. There is no assurance that in the future any financing will be available to meet the Company’s needs. This situation raises substantial doubt about the Company’s ability to continue as a going concern within one year of the issuance date of these consolidated financial statements. The Company’s management has undertaken steps as part of a plan to improve operations with the goal of sustaining operations for the next twelve months and beyond. These steps include an ongoing effort to (a) controlling overhead and expenses; (b) raising equity funds for general corporate purposes; and (c) raising funds through notes payable and convertible debt to expand and fund property acquisitions exploration and development as well as maintaining operations. The Company has worked to attract and retain key personnel with significant experience in the industry while still controlling costs by having several of its experienced personnel cover a wider range of responsibilities to manage the Company’s headcount. There can be no assurance that the Company can successfully accomplish these steps and it is uncertain that the Company will achieve a profitable level of operations and obtain additional financing. There can be no assurance that any additional financing will be available to the Company on satisfactory terms and con",
+   "ued accounting pronouncements. Critical Accounting Policies and Estimates The process of preparing consolidated financial statements requires that we make estimates and assumptions that affect the reported amounts of liabilities and stockholders’ equity/(deficit) at the date of the consolidated financial statements, and the reported amounts of revenues and expenses during the reporting period. Significant estimates in these consolidated financial statements include estimates related to the valuation of stock-based compensation and asset retirement obligation. Changes in the status of certain facts or circumstances could result in a material change to the estimates used in the preparation of the consolidated financial statements and actual results could differ from the estimates and assumptions. Going Concern These consolidated financial statements have been prepared on a going concern basis. We have routinely incurred losses since inception, resulting in an accumulated deficit. We have recently received loans from accredited investors to fund our operations. There is no assurance that such financing will be available in the future to meet our operating needs. This situation raises substantial doubt about our ability to continue as a going concern within the one-year period after the issuance date of the consolidated financial statements included in this report. Our management has undertaken steps to improve operations, with the goal of sustaining operations for the next twelve months and beyond. These steps include an ongoing effort to raise funds through the issuance of debt and equity to fund our strategic shift from conventional operations to developing UGD and maintain operations. We have attracted and retained key personnel with significant experience in the industry. At the same time, in an effort to control costs, we have required a number of our personnel to multi-task and cover a wider range of responsibilities in an effort to restrict the growth of our headcount. There can be no assurance that we can successfully accomplish these steps and it is uncertain that we will achieve a profitable level of operations and obtain additional financing. We cannot assure you that any additional financing will be available to us on satisfactory terms and conditions, if at all. The accompanying consolidated financial statements do not include any adjustments to re"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-ex31_1.htm",
+   "description": "CERTIFICATION OF THE CHIEF EXECUTIVE OFFICER PURSUANT TO SECTION 906 OF THE SARB"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-ex31_2.htm",
+   "description": "CERTIFICATION OF THE CHIEF FINANCIAL OFFICER PURSUANT TO SECTION 906 OF THE SARB"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-ex32_1.htm",
+   "description": "CERTIFICATE PURSUANT TO 18 U.S.C. SECTION 1350 SIGNED BY THE CHIEF EXECUTIVE OFF"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-ex32_2.htm",
+   "description": "CERTIFICATE PURSUANT TO 18 U.S.C. SECTION 1350 SIGNED BY THE CHIEF FINANCIAL OFF"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1442492/000119983526000377/lrdc-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

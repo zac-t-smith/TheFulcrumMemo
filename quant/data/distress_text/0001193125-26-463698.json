@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001193125-26-463698",
+ "cik": "1921865",
+ "company": "ASP Isotopes Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.htm",
+  "chars_total": 296668,
+  "going_concern": [],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex10_3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex10_4.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-10.7",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex10_7.htm",
+   "description": "EX-10.7"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-ex99_1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526463698/aspi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

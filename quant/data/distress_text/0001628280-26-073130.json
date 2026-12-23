@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001628280-26-073130",
+ "cik": "1357671",
+ "company": "Creatd, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/crtd-20260930.htm",
+  "chars_total": 351331,
+  "going_concern": [
+   "tatements. In September 2025, the FASB issued ASU 2025-06, Intangibles—Goodwill and Other—Internal-Use Software (Subtopic 350-40): Targeted Improvements to the Accounting for Internal-Use Software , which removes the project stage model and requires capitalization of software costs once management has authorized and committed to funding the project and it is probable the project will be completed. This ASU is effective for annual periods beginning after December 15, 2027, and for interim periods within those annual periods. The Company is currently evaluating the impact of ASU 2025-06 on its condensed consolidated financial statements. Management does not believe that any recently issued, but not yet effective accounting pronouncements, when adopted, will have a material effect on the accompanying condensed consolidated financial statements. Note 3 – Liquidity and Resolution of Going Concern As of September 30, 2026, the Company had cash of $ 3,027,827 and working capital of $ 2,677,871 , compared to cash of $ 221,742 and a working capital deficit of $ 6,818,212 as of December 31, 2025. The working capital deficit and recurring losses from operations as of December 31, 2025 raised substantial doubt about the Company’s ability to continue as a going concern. During the nine months ended September 30, 2026, the Company completed the sale of Fly Flyte, Inc. (see Note 10 – Acquisitions, Investments and Disposals) and received cash consideration, collections on the related promissory note and proceeds from the sale of the Series D Convertible Preferred Stock received as consideration. The Company also converted or settled substantially all of its convertible notes and the related derivative liability and reduced its accounts payable and accrued liabilities. Based on these actions and its forecasted cash flows, management has concluded that substantial doubt about the Company’s ability to continue as a going concern no longer exists for one year from the date these condensed consolidated financial statements are issued. Note 4 – Property and Equipment Property and equipment stated at cost, less accumulated depreciation, consisted of the following at: September 30, 2026 December 31, 2025 Computer Equipment $ 459,307 $ 457,893 Furniture and Fixtures 214,762 184,524 Software 221,070 13,564 895,139 655,981 Less: Accumulated Depreciation ( 653,456 ) ( 649,805 ) $ 241,6"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/exhibit_311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/exhibit_312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/exhibit_321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/exhibit_322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/crtd-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/crtd-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/crtd-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/crtd-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026073130/crtd-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

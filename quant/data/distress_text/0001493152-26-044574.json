@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001493152-26-044574",
+ "cik": "1854445",
+ "company": "Brightline Interactive, Inc./NV",
+ "form": "10-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/form10-k.htm",
+  "chars_total": 239014,
+  "going_concern": [
+   ". Going Concern The Company evaluated whether there are conditions or events that raise doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company’s evaluation entails analyzing expectations for the Company’s cash needs and comparing those needs to the current cash and cash equivalent balances. This evaluation initially does not take into consideration the potential mitigating effect of management’s plans that have not been fully implemented as of the date the financial statements are issued. The Company has incurred recurring losses since its inception, including a net loss of approximately $16.64 million for the year ended June 30, 2026. In addition, as of June 30, 2026, the Company had an accumulated deficit of $82.23 million. Furthermore, the circumstances around the goodwill impairment challenge the Company. The Company’s cash and cash equivalents as of the date of this filing may not be sufficient to fund operations and other commitments for at least the next twelve months from the date of issuance of these consolidated financial statements. Accordingly, the Company has concluded that substantial doubt exists about the Company’s ability to continue as a going concern for a period of at least 12 months from the date of issuance of these consolidated financial statements. In order to restore the going concern the Company may take actions which could include, but are not limited to equity or debt financings. There is no assurance that these actions will be taken or be successful if pursued. The financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of the uncertainties described. Liquidity and Capital Resources For the Years Ended June 30, Change 2026 2025 $ % (in millions) Net cash (used in) provided by continuing operating activities $ (3.87 ) $ 0.18 $ (4.05 ) -2,250 % Net cash used in continuing investing activities (1.53 ) (1.52 ) (0.01 ) -1 % Net cash provided by financing activities 1.93 6.80 (4.87 ) -72 % Net cash used in di",
+   "s of America. The consolidated financial statements of the Company as of and for the year ended June 30, 2025, before the adjustments described in Note 5 to retrospectively reflect the discontinued operations presentation, were audited by other auditors whose report dated September 29, 2025, except for Note 16, as to which date is September 28, 2026, expressed an unqualified opinion on those financial statements. Emphasis of Matter As discussed in Note 3 and Note 16 to the consolidated financial statements, the Company effected a 1-for-8 reverse stock split of its issued and outstanding common stock on September 28, 2026. Accordingly, all share and per-share amounts in the accompanying consolidated financial statements and notes have been retroactively adjusted for all periods presented to reflect the reverse stock split. Our opinion is not modified with respect to this matter. Consideration of the Company’s Ability to Continue as a Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has suffered recurring losses from operations that raises substantial doubt about its ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audit",
+   "e Company initiated the transformation from a portfolio of businesses into a focused technology company centered on its Brightline Interactive (“BLI Sub”) subsidiary and SpatialCore, its interoperability infrastructure platform for Physical AI. In connection therewith, the Company commenced divestiture or wind down of all subsidiaries at that time except BLI Sub. This culminated in August 2026 with the merger of all remaining subsidiaries into the parent The Glimpse Group, Inc. (“Glimpse”) and renaming Glimpse to Brightline Interactive, Inc. See Note 16. The Company is listed on the Nasdaq Capital Market Exchange (“Nasdaq”) under the ticker BTLN (as of August 19, 2026, prior ticker was GGRP). NOTE 2. GOING CONCERN At each reporting period, the Company evaluates whether there are conditions or events that raise doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company’s evaluation entails analyzing expectations for the Company’s cash needs and comparing those needs to the current cash and cash equivalent balances. The Company is required to make certain additional disclosures if it concludes substantial doubt exists and it is not alleviated by the Company’s plans or when its plans alleviate substantial doubt about the Company’s ability to continue as a going concern. The Company has incurred recurring losses since its inception, including a net loss of approximately $ 16.63 million for the year ended June 30, 2026. In addition, as of June 30, 2026, the Company had an accumulated deficit of approximately $ 82.23 million. The Company’s cash and cash equivalents as of June 30, 2026 may not be sufficient to fund operations and other commitments for at least the next twelve months from the date of issuance of these consolidated financial statements. Accordingly, the Company has concluded that substantial doubt exists about the Company’s ability to continue as a going concern for a period of at least 12 months from the date of issuance of these consolidated financial statements. In order to restore the going concern the Company may take actions which could include, but are not limited to, equity or debt financings. There is no assurance that these actions will be taken or be successful if pursued. The financial statements have been prepared on a going concern basis, which co"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ex21-1.htm",
+   "description": "EX-21.1"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ex23-1.htm",
+   "description": "EX-23.1"
+  },
+  {
+   "type": "EX-23.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ex23-2.htm",
+   "description": "EX-23.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ggrp-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ggrp-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ggrp-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ggrp-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854445/000149315226044574/ggrp-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

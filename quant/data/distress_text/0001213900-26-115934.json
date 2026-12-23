@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-115934",
+ "cik": "2083143",
+ "company": "Social Commerce Partners Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/ea0310355-10q_social.htm",
+  "chars_total": 93719,
+  "going_concern": [
+   "(the “Securities Act”). However, the Company has not asked the Sponsor to reserve for such indemnification obligations, nor has the Company independently verified whether the Sponsor has sufficient funds to satisfy its indemnity obligations and the Company believes that the Sponsor’s only assets are securities of the Company. Therefore, the Company cannot assure that the Sponsor would be able to satisfy those obligations. Liquidity, Capital Resources and Going Concern At September 30, 2026, the Company had $ 349,599 cash and working capital of $ 330,674 . In connection with the Company’s assessment of going concern in accordance with FASB ASC 205-40, “Presentation of Financial Statements - Going Concern”, the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. If the estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination are less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to the Initial Business Combination. Such potential liquidity shortfall raises substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. 6 SOCIAL COMMERCE PARTNERS CORPORATION NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) Note 2 — Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompa",
+   "ide the trust account to repay such loaned amounts but no proceeds from our trust account would be used for such repayment. Up to $1,500,000 of such Working Capital Loans may be convertible into Private Placement Units of the post Business Combination entity at a price of $10.00 per unit at the option of the lender. The private placement units issued upon conversion of any such loans would be identical to the private placement units sold in a private placement concurrently with the initial public offering. In connection with our assessment of going concern in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statement - Going Concern”, we have determined that we have incurred and expect to continue to incur significant costs in pursuit of our acquisition plans. If our estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to the Initial Business Combination. Such potential liquidity shortfall raises substantial doubt about our ability to continue as a going concern. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than to pay an aggregate of $10,000 per month for office space, utilities and secretarial and administrative support. 17 The underwriters were entitled to a cash underwriting discount of $0.20 per Unit, or $2,000,000 in the aggregate, payable to the underwriters upon the closing of the Initial Public Offering. Additionally, the underwriters are entitled to a deferred underwriting discount of $0.35 per Unit, or $3,500,000 in the aggregate, payable to the representative on behalf of the underwriters only upon the consummation of an initial Business Combination. Critical Accounting Estimates The preparation of the unaudited condensed financial statements and related disclosures in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, dis"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/ea031035501ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/ea031035501ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/ea031035501ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/ea031035501ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/scpqu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/scpqu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/scpqu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/scpqu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2083143/000121390026115934/scpqu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

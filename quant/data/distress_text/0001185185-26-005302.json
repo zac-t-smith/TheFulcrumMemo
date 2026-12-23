@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001185185-26-005302",
+ "cik": "2065948",
+ "company": "Solarius Capital Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/soca10q093026.htm",
+  "chars_total": 120375,
+  "going_concern": [
+   "ble of Contents Liquidity, Capital Resources and Going Concern As of September 30, 2026, the Company had $ 718,656 of cash and cash equivalents and working capital of $ 436,309 . The Company’s liquidity needs prior to the consummation of the Initial Public Offering were satisfied through receipt of $ 25,000 capital contribution from the Sponsor in exchange for the issuance of Founder Shares (as defined in Note 6), and up to $ 400,000 under the Promissory Note (as defined in Note 6). On July 17, 2025, the Promissory Note was repaid in full. The Company has until April 17, 2027 to consummate a Business Combination. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. Further, the Company has incurred and expects to continue to incur significant costs in pursuit of a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, Presentation of Financial Statements - Going Concern (“ASC 205-40”) management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete a Business Combination within the Combination Period (by April 17, 2027), the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. As a result, management has determined that such an additional condition also raises substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 2 - Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnot",
+   "ome earned on the amounts held in the Trust Account. We expect the interest earned on the amount in the Trust Account will be sufficient to pay our income taxes, if any. To the extent that our equity or debt is used, in whole or in part, as consideration to complete our initial Business Combination, the remaining proceeds held in the Trust Account will be used as working capital to finance the operations of the target business or businesses, make other acquisitions and pursue our growth strategies. The Company has until April 17, 2027 to consummate a Business Combination. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. Further, the Company has incurred and expects to continue to incur significant costs in pursuit of a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) ASC 205-40, Presentation of Financial Statements - Going Concern (“ASC 205-40”), management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete a Business Combination within the Combination Period (by April 17, 2027), the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. As a result, management has determined that such an additional condition also raises substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/socaex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/socaex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/socaex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/socaex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/soca-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/soca-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/soca-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/soca-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065948/000118518526005302/soca-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

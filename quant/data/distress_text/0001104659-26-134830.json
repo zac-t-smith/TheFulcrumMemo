@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001104659-26-134830",
+ "cik": "1682149",
+ "company": "Datavault AI Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926134830/tm2631320d1_8k.htm",
+  "chars_total": 6435,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 2, 2026, Datavault AI Inc., a Delaware corporation (the “Company”) received an additional staff determination letter (the “Additional Staff Determination”) from the Listing Qualifications Department (the “Staff”) of the Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that it was not in compliance with Nasdaq’s continued listing standards as set forth in Listing Rule 5250(c)(1) (the “Filing Rule”), given the Company’s inability to timely file its Quarterly Report on Form 10-Q for the period ended September 30, 2026, and that this matter serves as an additional basis for delisting the Company’s common stock from Nasdaq. As previously disclosed, on November 10, 2026, the Company received a letter from the Staff notifying the Company that the Company’s common stock was subject to delisting from Nasdaq due to a closing bid price of less than $0.10 per share for ten days or more in contravention of Nasdaq Listing Rule 5810(3)(A)(iii). Trading in the Common Stock on Nasdaq was suspended as a result, and the Company is currently trading on the over-the-counter market (“OTC Markets”), effective November 17, 2026. The Company timely requested a hearing before the Panel. The Company intends to address this additional deficiency before the Panel and to present its plan to regain compliance with Nasdaq Listing Rule 5250(c)(1).",
+    "chars_total": 1467,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01. Other Events. On December 4, 2026, the Company issued a press release (the “Press Release”) announcing receipt of the Additional Staff Determination, as required by Nasdaq Listing Rule 5810(b). A copy of the Press Release is attached hereto as Exhibit 99.1. Cautionary Statement Regarding Forward-Looking Statements This Form 8-K and Exhibit 99.1 attached hereto contain forward-looking statements. Such forward-looking statements include, but are not limited to, statements that express the Company’s intentions, beliefs, expectations, strategies, predictions or any other statements related to the Company’s future activities, or future events or conditions, including those related to the timing of the Company’s filing of the Form 10-Q, the outcome of the hearing before the Panel, Nasdaq’s determination to delist the Common Stock or the quotation of the Common Stock on the OTC, which can be identified by terminology such as “may,” “will,” “expects,” “anticipates,” “aims,” “potential,” “future,” “intends,” “plans,” “believes,” “estimates,” “continue,” “likely to” and other similar expressions intended to identify forward-looking statements, although not all forward-looking statements contain these identifying words. These statements are not historical facts and are based on current expectations, estimates and projections about the Company’s business based, in part, on assumptions made by its management. These statements are not guarantees of future performance and involve risks, uncertainties and assumptions that are difficult to predict, many of which are beyond the Company’s control, including risks related to the Company’s ability to file the Form 10-Q and regain compliance with Nasdaq’s continued listing requirements, the Panel’s determination, Nasdaq’s determination to delist the Common Stock and the quotation of the Common Stock on the OTC, and other risks that may be included in the periodic reports and other filings that the Company files from time to time with the SEC. Therefore, actual outcomes and results may differ materially from what is expressed or forecasted in the forward-looking statements. Any forward-looking statements speak only as of the date on which they are made, and the Company undertakes no obligation to update any forward-looking statement to reflect events or circumstances after the date of this Form 8-K, except as required by applicable law.",
+    "chars_total": 2417,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926134830/tm2631320d1_ex99-1.htm",
+   "description": "EXHIBIT 99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926134830/wisa-20261202.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926134830/wisa-20261202_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926134830/wisa-20261202_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926134830/tm2631320d1_ex99-1.htm",
+   "description": "EXHIBIT 99.1",
+   "text": "EX-99.1 2 tm2631320d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Datavault Announces Receipt of Additional Nasdaq Staff Determination Letter PHILADELPHIA, PA – December 4, 2026 – Datavault AI Inc. (“Datavault” or the “Company”) (OTC: DVLT), today announced that on December 2, 2026, the Company received an additional staff determination letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that it was not in compliance with Nasdaq Listing Rule 5250(c)(1) due to the Company’s inability to timely file its Quarterly Report on Form 10-Q for the period ended September 30, 2026. This matter serves as an additional basis for Nasdaq’s previous determination to delist the Company’s common stock and will be addressed at the Company’s previously scheduled hearing before a Nasdaq Hearing Panel. The delay in filing the Form 10-Q is attributable to the Company’s previously disclosed financial statement restatement process and the associated accounting and audit procedures. The Company continues to work with its independent auditors to complete this process and bring its SEC filings current. As previously disclosed, on November 10, 2026, the Company received a letter from the staff of Nasdaq notifying the Company that the Company’s common stock was subject to delisting from Nasdaq due to a closing bid price of less than $0.10 per share for ten days or more. Trading in the common stock on Nasdaq was suspended as a result. The Company began trading on the OTC Markets system, effective November 17, 2026. About Datavault AI Datavault AI Inc. (OTC: DVLT) verifies, values and tokenizes data and real-world assets for organizations and people. Its exchanges bring those assets to market. Through its media, acoustic and live-event technologies and services, the Company powers how organizations reach and engage customers across business and consumer channels. Its technologies are protected by a portfolio of issued patents, which the Company makes available through licensing. Learn more at www.dvlt.ai. Forward-Looking Statements This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements reflect management’s current expectations, as of the date of this press release, and involve certain risks and uncertainties. Forward-looking statements include, but are not limited to, statements related to the timing of the Company’s filing of its Quarterly Report on Form 10-Q, the outcome of the hearing before the Nasdaq Hearings Panel, Nasdaq’s determination to delist the Company’s common stock and the quotation of the Company’s common stock on the over-the-counter market. These statements can be identified by terminology such as “may,” “will,” “expects,” “anticipates,” “aims,” “potential,” “future,” “intends,” “plans,” “believes,” “estimates,” “continue,” “likely to” and other similar expressions, although not all forward-looking statements contain these identifying words. These statements are not historical facts and are based on current expectations, estimates and projections about the Company’s business based, in part, on assumptions made by its management. These statements are not guarantees of future performance and involve risks, uncertainties and assumptions that are difficult to predict, many of which are beyond the Company’s control. Such risks and uncertainties include, among other things, the Company’s ability to file its Quarterly Report on Form 10-Q and regain compliance with Nasdaq’s continued listing requirements, the determination of the Nasdaq Hearings Panel, Nasdaq’s determination to delist the Company’s common stock, the continued quotation of the Company’s common stock on the over-the-counter market and other risks and uncertainties that may be detailed from time to time in the Company’s periodic reports and other filings with the SEC. The Company’s actual results could differ materially from those anticipated in these forward-looking statements. Any forward-looking statements speak only as of the date on which they are made, and the Company undertakes no obligation to update any forward-looking statement to reflect events or circumstances after the date of this press release, except as required by applicable law. Investor Contact Edward Barger VP, Investor Relations ebarger@dvlt.ai Media Contact marketing@dvlt.ai",
+   "chars_total": 4425,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

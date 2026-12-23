@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-117640",
+ "cik": "2042902",
+ "company": "EQV Ventures Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/ea0311153-10q_eqvventures2.htm",
+  "chars_total": 106738,
+  "going_concern": [
+   "ompany’s founding team or any of their affiliates may, but are not obligated to, loan the Company funds as may be required (“Working Capital Loans”). If the Company completes a business combination, the Company would repay such loaned amounts at that time. Up to $ 1,500,000 of such Working Capital Loans may be converted into units of the post-business combination entity at a price of $ 10.00 per unit. The units would be identical to the Private Placement Units. As of September 30, 2026 and December 31, 2025, the Company had no borrowings under the Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Presentation of Financial Statements - Going Concern,” management believes that the Company has sufficient funds to meet its working capital needs through the mandatory liquidation date. However, because the Company is required to complete its initial business combination or obtain an extension of the Combination Period by July 3, 2027, which falls within one year from the date these unaudited condensed financial statements are issued, or otherwise cease operations and liquidate, management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. 7 EQV VENTURES ACQUISITION CORP. II NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited condensed financial statements inclu",
+   "directors or their affiliates may, but are not obligated to, loan us funds as may be required. If we complete a business combination, we would repay such loaned amounts. In the event that a business combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts but no proceeds from our Trust Account would be used for such repayment. Up to $1,500,000 of such loans may be convertible into units of the post-business combination entity at a price of $10.00 per unit, at the option of the lender. In connection with our assessment of going concern considerations in accordance with Accounting Standards Codification 205-40, “Presentation of Financial Statements - Going Concern,” management believes that the Company has sufficient funds to meet its working capital needs through the mandatory liquidation date. However, because we are required to complete our initial business combination or obtain an extension of the Combination Period by July 3, 2027, which falls within one year from the date these unaudited condensed financial statements are issued, or otherwise cease operations and liquidate, management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. We do not believe we will need to raise additional funds in order to meet the expenditures required for operating our business. However, if our estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a business combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our business combination. Moreover, we may need to obtain additional financing either to complete our business combination or because we become obligated to redeem a significant number of our Public Shares upon consummation of our business combination, in which case we may issue additional securities or incur debt in connection with such business combination. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that crea"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/ea031115301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/ea031115301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/ea031115301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/ea031115301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/evacu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/evacu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/evacu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/evacu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042902/000121390026117640/evacu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

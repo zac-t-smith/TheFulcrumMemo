@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119032",
+ "cik": "1704287",
+ "company": "Bluejay Diagnostics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/ea0311286-10q_bluejay.htm",
+  "chars_total": 106175,
+  "going_concern": [
+   "ny other interim period within this fiscal year. Going Concern The accompanying unaudited condensed consolidated financial statements for the three and nine months ended September 30, 2026 and 2025 were prepared under the assumption that the Company will continue as a going concern, which contemplates that the Company will be able to realize assets and discharge liabilities in the normal course of business. The Company had cash and cash equivalents of $ 7,379,983 and current liabilities of $ 1,927,320 as of September 30, 2026. The Company has incurred net losses and negative cash flows from operations since its inception and has an accumulated deficit of $ 47,772,364 as of September 30, 2026. The Company expects that its net cash used in operating activities will continue to be negative over at least the next several years as it attempts to produce product capable of meeting analytical validation and clinical validation and conducts clinical trial work and, if such production and trials are successful, prepares an FDA submission. These financial results and financial position, and the Company’s expected forward-looking outlook of significant negative cash flow in the future, raise substantial doubt with respect to its ability to continue as a going concern. The Company expects that it will be in position to submit a 510(k) regulatory application to the FDA for Symphony during the first half of 2027, assuming that it is able to generate sufficient clinical trial results to support such a submission. If the Company fails to obtain sufficient future financing, its clinical trials and targeted FDA submission timeline could be delayed, and it could be forced to abandon such activities entirely and cease operations, with the possible loss of such properties or assets. If the Company is unable to obtain additional financing as it continues to generate negative cash flow, its board of directors could determine to cause the Company to undertake a process of liquidation under Chapter 7 of applicable U.S. bankruptcy laws, or otherwise seek other protection under such laws. In such event, holders of shares of the Company’s common stock could recoup little, if any, value in such process. The Company currently estimates cash resources will be sufficient to fund its operations through the second quarter of 2027. These accompanying financial statements do not include any ad",
+   "te Placement net proceeds of $125,000 when compared to the April 2025 private placement net proceeds of $3.4 million. Liquidity and Going Concern Uncertainty The Company had cash and cash equivalents of $7,379,983 and current liabilities of $1,927,320 on its balance sheet as of September 30, 2026. The Company has incurred net losses since its inception, and has negative cash flows from operations and had an accumulated deficit of $47,772,364 as of September 30, 2026. The Company continues to develop its Symphony device and its first test for the measurement of IL-6. The Company remains committed to obtaining FDA clearance and hopes to obtain sufficient data to support its FDA submission, while also continuing to build its manufacturing operations with its contract manufacturing organizations. Current cash resources and expected operating expenses are considered in determining its liquidity requirements. The Company estimates cash resources will be sufficient to fund its operations through the second quarter of 2027. The Company will need additional capital to fund its planned operations for the next 12 months for commercialization and manufacturing scale-up. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date these financial statements are issued. The condensed consolidated financial statements for the three and nine months ended September 30, 2026 and 2025 were prepared under the assumption that the Company will continue as a going concern, and do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of this uncertainty. The Company expects that it will seek to raise such additional capital through public or private equity offerings. Additional funds may not be available when it needs them on terms that are acceptable to them, or at all. If adequate funds are not available, it may be required to delay its commercialization efforts or its manufacturing commitments and capacity. In addition, if it raises additional funds through collaborations, strategic alliances or distribution arrangements with third parties, it may have to relinquish valuable rights to its technologies or future revenue streams. 26 Recent Offerings April 2025 Private Placement On"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/ea031128601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/ea031128601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/ea031128601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/ea031128601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/bjdx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/bjdx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/bjdx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/bjdx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1704287/000121390026119032/bjdx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-008112",
+ "cik": "1376793",
+ "company": "Cavitation Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cavitation_i10q-093026.htm",
+  "chars_total": 83795,
+  "going_concern": [
+   "an extension to provide shareholders at least 30 business days to evaluate the final offer price. Completion of the transaction is subject to customary closing conditions, including the valid tender of at least 90% of the outstanding shares, CFIUS regulatory approval or a no-further-action determination, and the concurrent consummation of the Alchemy tender offer. The agreement also includes customary representations, warranties, covenants, and termination provisions. The proposed tender offer remains subject to regulatory review and approval and has not yet been finalized or consummated. 7 Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying unaudited condensed consolidated financial statements, during the three months ended September 30, 2026, the Company incurred a net loss of $ 208,000 , used cash in operations of $ 128,000 and as of September 30, 2026, the Company had a stockholders’ deficit of $ 739,000 . These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s June 30, 2026 financial statements, raised substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited condensed consolidated financial statements do not include any adjustments that may result from its inability to continue as a going concern. As of September 30, 2026, the Company has cash in the amount of $ 94,000 . The Company’s ability to continue as a going concern is dependent upon its ability to continue to implement its business plan. Currently, management’s plan is to increase revenues by using its Reserved Grant Back License to apply the technology to: (i) water and wastewater processing, recovery, recycling and purification (including oilfield wastewater) and (ii) manufacture, distillation, brewing, enhancements, sale and marketing of alcoholic beverages, together the Licensed Fields. The Company has a worldwide, exclusive, transferable and royalty-free license and right to design, build, use, export, improve, sell and market Nano Reactor® devices",
+   "ture on the convertible notes payable issued during the prior year accounted for as derivative liabilities and the subsequent mark-to-market of these derivative liabilities at our reporting period end. Net loss Net loss was $208,000 and $258,000 for the three months ended September 30, 2026 and 2025, respectively, a decrease in loss of $50,000. The decrease in net loss is primarily due to the decrease in operating expenses, offset by a decrease in revenue, an increase in interest and other expense, net, and the movement in the fair value of derivative liabilities, as discussed above. Liquidity and Capital Resources The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying condensed consolidated financial statements, during the three months ended September 30, 2026, the Company incurred a loss from operations of $165,000 and used cash in operations of $128,000. In addition, we had a stockholders’ deficit of $739,000 as of September 30, 2026. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s June 30, 2026, financial statements, raised substantial doubt about the Company’s ability to continue as a going concern. The accompanying condensed consolidated financial statements do not include any adjustments that may result from the inability of the Company to continue as a going concern. As of September 30, 2026, the Company has cash in the amount of $94,000. The Company’s ability to continue as a going concern is dependent upon its ability to continue to implement its business plan. Currently, management’s plan is to increase revenues by using its Reserved Grant Back License to apply the technology to: (i) water and wastewater processing, recovery, recycling and purification (including oilfield wastewater) and (ii) manufacture, distillation, brewing, enhancements, sale and marketing of alcoholic beverages, together the Licensed Fields. T he Company will have a worldwide, exclusive, transferable and royalty-free license and right to design, build, use, export, improve, sell and market Nano React"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cavitation_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cavitation_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cavitation_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cavitation_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cvat-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cvat-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cvat-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cvat-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376793/000168316826008112/cvat-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

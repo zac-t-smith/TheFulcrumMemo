@@ -1,0 +1,72 @@
+{
+ "accession_no": "0001213900-26-128651",
+ "cik": "1490349",
+ "company": "PhenixFIN Corp",
+ "form": "10-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea0310724-10k_phenixfin.htm",
+  "chars_total": 449016,
+  "going_concern": [],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.8",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex3-8.htm",
+   "description": "AMENDMENT NO. 4 TO THE BYLAWS"
+  },
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex21-1.htm",
+   "description": "LIST OF SUBSIDIARIES"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/ea031072401ex99-2.htm",
+   "description": "FLEXFIN, LLC AUDITED FINANCIAL STATEMENTS FOR THE YEAR ENDED SEPTEMBER 30, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/pfx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/pfx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/pfx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/pfx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128651/pfx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

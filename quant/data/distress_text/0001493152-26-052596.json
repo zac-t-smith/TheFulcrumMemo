@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-052596",
+ "cik": "1760903",
+ "company": "BONK, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/form10-q.htm",
+  "chars_total": 141843,
+  "going_concern": [
+   "centralized finance initiatives. Historically, the Company generated revenue through the sale of its Sure Shot dietary supplement and Yerbaé’s plant-based energy beverage products, which were distributed online and through various retail channels. During 2025, the Company implemented a digital asset strategy in addition to the Company’s beverage sales operations. The Company’s current activities are centered on developing, investing in, and participating in projects aligned with the BONK ecosystem and other blockchain-based initiatives and beverage sales. Going Concern Consideration As of September 30, 2026, and December 31, 2025, the Company had accumulated deficits of $ 193,936,719 and $ 183,492,179 , respectively, and cash flow used in operations of $ 4,844,671 and $ 25,275,375 for the nine months ended September 30, 2026, and year ended December 31, 2025. The Company has incurred and expects to continue to incur significant costs in pursuit of its expansion and development plans. At September 30, 2026 and December 31, 2025, the Company had $ 90,507 and $ 2,278,340 respectively, in cash and working capital of $ 3,944,898 and $ 64,954 , respectively. These conditions have raised substantial doubt about the Company’s ability to continue as a going concern as noted by our auditors, M&K CPAS, PLLC. Note 2 - Significant Accounting Policies Basis of Presentation The accompanying consolidated financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to the rules and regulations of US Securities and Exchange Commission (“SEC”). The consolidated financial statements include the accounts of the Company and its wholly-owned subsidiaries, Jupiter Wellness Investments, Inc, Yerbaé, and Bonk Holdings, LLC. All intercompany accounts and transactions have been eliminated. F- 6 Table of Contents Business Combinations The Company accounts for business combinations in accordance with ASC 805, Business Combinations. The purchase price of an acquired business is allocated to the assets acquired and liabilities assumed based on their estimated fair values as of the acquisition date. The excess of the purchase price over the estimated fair value of the net assets acquired is recorded as goodwill. Identifiable intangible assets are recognized separately from goodwill and are amortized over"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/bnkk-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/bnkk-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/bnkk-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/bnkk-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/bnkk-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

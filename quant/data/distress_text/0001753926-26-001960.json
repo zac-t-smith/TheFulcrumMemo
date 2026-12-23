@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001753926-26-001960",
+ "cik": "1947210",
+ "company": "High Roller Technologies, Inc.",
+ "form": "10-Q/A",
+ "filed_date": "2026-10-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/rolr-20260630.htm",
+  "chars_total": 164815,
+  "going_concern": [
+   "riod in which a grantee is required to provide service, which is generally over the vesting period of the individual share-based payment award. Compensation expense for awards with performance conditions is not recognized until it is probable that the performance target will be achieved. Compensation expense for awards is recognized over the requisite service period on a straight-line basis. Forfeitures are accounted for as they occur. Unit awards are classified as either an equity award or a liability award depending on whether the award contains certain repurchase provisions. Equity-classified awards are valued as of the grant date based upon the price of the underlying unit or share and a number of assumptions, including volatility, performance period, risk-free interest rate and expected dividends. Liability-classified awards are valued at fair value at each reporting date. 33 GOING CONCERN ASC 205-40 Presentation of Financial Statements - Going Concern , requires management to assess the reporting entity's ability to continue as a going concern. In accordance with this guidance, we have evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern within one year after the date that the Consolidated Financial Statements are issued. Determining the extent to which conditions or events raise substantial doubt about our ability to continue as a going concern requires significant judgement and estimation by us. Our significant estimates related to this analysis may include identifying business factors such as revenue growth and profitability used in the forecasted financial results. We believe that the estimated values used in our going concern analysis are based on reasonable assumptions. However, such assumptions are inherently uncertain and actual results could differ materially from those estimates. INCOME TAXES We comply with the accounting and reporting requirements of ASC 740, Income Taxes (“ASC 740”), which requires an asset and liability approach to financial accounting and reporting for income taxes. Deferred income tax assets and liabilities are computed for differences between the financial statement and tax bases of assets and liabilities that will result in future taxable or deductible amounts, based on enacted tax laws and rates applicable to the p"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/ex311_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/ex312_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/ex321_3.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/ex322_4.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/rolr-20260630_def.xml",
+   "description": "DEFINITION"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/rolr-20260630_pre.xml",
+   "description": "PRESENTATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/rolr-20260630_cal.xml",
+   "description": "CALCULATION"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/rolr-20260630_lab.xml",
+   "description": "LABEL"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947210/000175392626001960/rolr-20260630.xsd",
+   "description": "SCHEMA"
+  }
+ ],
+ "exhibits": []
+}

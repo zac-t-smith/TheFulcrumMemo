@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001213900-26-120811",
+ "cik": "1074871",
+ "company": "Modular Medical, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/ea0307658-10q_modular.htm",
+  "chars_total": 77661,
+  "going_concern": [
+   "shipments in the United States. To date, the Company has not recorded any revenue from these low-volume shipments. The Company is actively working to i) expand commercial activities for its Pivot product across certain metropolitan markets in the United States, ii) obtain regulatory clearance to market and sell its Pivot product in foreign jurisdictions, iii) improve the manufacturability and usability of its Pivot product and iv) develop new pump products. Liquidity and Going Concern The Company does not currently have revenues to generate cash flows to cover operating expenses. Since its inception, the Company has incurred operating losses and negative cash flows in each year due to costs incurred in connection with its operations. The Company expects to continue to incur operating losses for the foreseeable future and incur cash outflows from operations as it continues to invest in the development and commercialization of its products. The Company expects that its operating expenses will continue to increase, and, as a result, it will eventually need to generate significant revenue to achieve profitability. When considered with its current operating plan, these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these financial statements are issued. In addition, the Company’s independent registered public accounting firm, in its report on the consolidated financial statements as of and for the year ended March 31, 2026, expressed substantial doubt about the Company’s ability to continue as a going concern. These condensed consolidated financial statements do not include any adjustments that might result from this uncertainty. Implementation of the Company’s plans and its ability to continue as a going concern will depend upon the Company’s ability to raise additional capital, through the sale of additional equity or debt securities, to support its future operations. There can be no assurance that such additional capital, whether in the form of debt or equity financing, will be sufficient or available and, if available, that such capital will be offered on terms and conditions acceptable to the Company. The Company’s operating needs include the planned costs to operate its business, including amounts required to fund working capital and capital expenditures. The Company’s future",
+   "eptember 2024, we received FDA clearance to market and sell our MODD1 pump in the United States. In August 2025, we announced the first human use of our MODD1 pump delivering insulin to a human patient. In addition, in August 2025, we announced our next-generation patch pump, branded as Pivot. We submitted a 510(k) premarket notification to the FDA for our Pivot product on November 13, 2025, and we received FDA 510(k) clearance on April 9, 2026. In June 2026, we announced commercial availability of our Pivot product and commenced initial shipments. To date, we have not recorded any revenue from these low-volume shipments. We are actively working to i) expand commercial activities for our Pivot product across certain metropolitan markets in the United States, ii) obtain regulatory clearance to market and sell our Pivot product in foreign jurisdictions, iii) improve the manufacturability and usability of our Pivot product and iv) develop new pump products. 17 Historically, we have financed our operations principally through private placements and public offerings of our common stock and warrants and sales of convertible promissory notes. Based on our current operating plan, there is substantial doubt about our ability to continue as a going concern for a period of at least one year from the date that the financial statements included in Item 1 of this Report are issued. Our ability to continue as a going concern depends on our ability to raise additional capital, through the sale of equity or debt securities, to support our future operations. If we are unable to secure additional capital, we may be required to curtail our commercialization and research and development initiatives and take additional measures to reduce costs. We do not currently have revenues to generate cash flows to cover operating expenses. Since our inception, we have incurred operating losses and negative cash flows in each year due to operating expenses and capital expenditures incurred to conduct our operations. For the six months ended September 30, 2026 and year ended March 31, 2026, we incurred net losses of approximately $13.6 million and $28.2 million, respectively, and we had an accumulated deficit of approximately $126.6 million as of September 30, 2026. These and prior year losses have resulted in significant negative cash flows and have necessitated that we raise substantial amo",
+   "concern for a period of at least one year from the date that the financial statements included in Item 1 of this Report are issued. Our ability to continue as a going concern depends on our ability to raise additional capital, through the sale of equity or debt securities, to support our future operations. If we are unable to secure additional capital, we may be required to curtail our commercialization and research and development initiatives and take additional measures to reduce costs. We do not currently have revenues to generate cash flows to cover operating expenses. Since our inception, we have incurred operating losses and negative cash flows in each year due to operating expenses and capital expenditures incurred to conduct our operations. For the six months ended September 30, 2026 and year ended March 31, 2026, we incurred net losses of approximately $13.6 million and $28.2 million, respectively, and we had an accumulated deficit of approximately $126.6 million as of September 30, 2026. These and prior year losses have resulted in significant negative cash flows and have necessitated that we raise substantial amounts of additional capital during this period. This raises substantial doubt about our ability to continue as a going concern, which was also expressed by our independent registered public accounting firm in its report on our consolidated financial statements for fiscal 2026. Critical Accounting Policies and Estimates The discussion and analysis of our financial condition and results of operations are based upon our condensed consolidated financial statements, which have been prepared in accordance with U.S. GAAP. The preparation of these condensed consolidated financial statements requires us to make certain estimates and judgments that affect the reported amounts of assets, liabilities, and expenses. On an ongoing basis, we make these estimates based on our historical experience and on assumptions that we consider reasonable under the circumstances. Actual results may differ from these estimates and reported results could differ under different assumptions or conditions. Our significant accounting policies and estimates are disclosed in Note 1 of the Notes to Consolidated Financial Statements in our Annual Report on Form 10-K for fiscal 2026. As of September 30, 2026, there have been no material changes to our significant accounting poli"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/ea030765801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/ea030765801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/ea030765801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/modd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/modd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/modd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/modd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026120811/modd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

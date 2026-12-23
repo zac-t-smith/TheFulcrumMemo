@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-460840",
+ "cik": "2079173",
+ "company": "American Exceptionalism Acquisition Corp. A",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2079173/000119312526460840/d186699d10q.htm",
+  "chars_total": 87253,
+  "going_concern": [
+   "ERICAN EXCEPTIONALISM ACQUISITION CORP. A NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (Unaudited) Liquidity and Going Concern As of September 30, 2026, the Company had $ 97,843 in its operating bank account and a working capital deficit of $ 103,529 . The Company has until September 29, 2027 (or December 29, 2027, if extended as described above) to consummate a Business Combination. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of the Company. In addition, the Company may need to raise additional capital through loans or additional investments from its Sponsor, shareholders, officers, directors or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company funds, and there is no assurance that such financing will be available on commercially acceptable terms, if at all. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, management has determined that the liquidity condition and the mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these financial statements are issued. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate. Management plans to address this uncertainty by consummating a Business Combination; however, there can be no assurance that the Company will be able to do so within the Completion Window. NOTE 2. SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (the “SEC”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a",
+   "g capital loans may be converted into private placement shares upon consummation of the Business Combination at a price of $10.00 per share. The shares would be identical to the private placement shares. If our estimate of the costs of identifying a target business, undertaking in-depth due diligence, and negotiating a Business Combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our Business Combination. Moreover, we may need to obtain additional financing either to complete our Business Combination or because we become obligated to redeem a significant number of our Public Shares upon consummation of our Business Combination, in which case we may issue additional securities or incur debt in connection with such Business Combination. As of September 30, 2026, we had a working capital deficit of $103,529. In connection with our assessment of going concern considerations in accordance with ASC 205-40, management has determined that the liquidity condition and the mandatory liquidation, should a Business Combination not be consummated by September 29, 2027, and potential subsequent dissolution raise substantial doubt about our ability to continue as a going concern within one year after the date these financial statements are issued. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 18 Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than the following. The underwriter is entitled to a deferred underwriting fee of $10,350,000, which will become payable from the amounts held in the Trust Account solely in the event that we complete our initial Business Combination, subject to the terms of the underwriting agre"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079173/000119312526460840/d186699dex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079173/000119312526460840/d186699dex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079173/000119312526460840/d186699dex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079173/000119312526460840/d186699dex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079173/000119312526460840/aexa-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  }
+ ],
+ "exhibits": []
+}

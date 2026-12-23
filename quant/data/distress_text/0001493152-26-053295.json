@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-053295",
+ "cik": "1751707",
+ "company": "OZ VISION INC.",
+ "form": "8-K/A",
+ "filed_date": "2026-11-19",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226053295/form8-ka.htm",
+  "chars_total": 4891,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 with the Auditor, is replaced in its entirety with the following: “On November 17, 2026, the Company’s Chief Executive Officer corresponded in writing with the Auditor, with Mr. White copied, regarding the matters disclosed in this Item 4.02. In that correspondence, the Auditor stated that it agrees that the Company’s previously issued financial statements as of and for the fiscal year ended June 30, 2024 and each quarterly period from September 30, 2023 through March 31, 2026 should no longer be relied upon.” (c) Auditor Letter The Company provided the Auditor with a copy of the disclosures made in response to Item 4.02 in Amendment No. 1 before Amendment No. 1 was filed, and with a copy of this Amendment No. 2 before it was filed, and requested that the Auditor furnish the Company with a letter addressed to the SEC stating whether the Auditor agrees with the statements made by the Company in response to Item 4.02 in Amendment No. 1, as amended by this Amendment No. 2, and, if not, stating the respects in which it does not agree. The Auditor first furnished its letter on November 18, 2026. A copy of the Auditor’s letter, dated November 19, 2026, is filed as Exhibit 7.1 to this Amendment No. 2.",
+    "chars_total": 1223,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-7.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226053295/ex7-1.htm",
+   "description": "EX-7.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226053295/unxp-20261112.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226053295/unxp-20261112_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751707/000149315226053295/unxp-20261112_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

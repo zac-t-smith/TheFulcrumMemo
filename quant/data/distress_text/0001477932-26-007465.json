@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001477932-26-007465",
+ "cik": "2084272",
+ "company": "Unity Forge Inc",
+ "form": "10-K",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit_10k.htm",
+  "chars_total": 48555,
+  "going_concern": [
+   "YSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS The following discussion should be read in conjunction with our financial statements, including the notes thereto, appearing elsewhere in this annual report. The following discussion contains forward-looking statements that reflect our plans, estimates and beliefs. Our actual results could differ materially from those discussed in the forward-looking statements. Factors that could cause or contribute to such differences include, but are not limited to those discussed below and elsewhere in this Annual Report. Our audited financial statements are stated in United States Dollars and are prepared in accordance with United States Generally Accepted Accounting Principles. RESULTS OF OPERATIONS As of September 30, 2026, we had an accumulated deficit of $453 and, for the year then ended, we generated net income of $140. As of September 30, 2026, we had cash of $59,636. Our financial statements have been prepared on a going concern basis. As discussed in Note 2 to the financial statements, we are an early-stage business with revenues derived from a limited number of customer contracts and an accumulated deficit, and these factors raise substantial doubt about our ability to continue as a going concern. 5 Table of Contents Year ended September 30, 2026 compared to period from Inception (June 20, 2025) to September 30, 2025 Revenue During the year ended September 30, 2026, the Company generated revenue of $83,855, compared to $0 during the period from inception (June 20, 2025) to September 30, 2025. Operating Expenses During the year ended September 30, 2026, we incurred cost of services of $51,905 and operating expenses of $31,810, compared to $0 and $593, respectively, during the period from inception (June 20, 2025) to September 30, 2025. Operating expenses for the year ended September 30, 2026 primarily consisted of software development costs of $17,110, legal and professional fees of $13,670, depreciation and amortization of $883, bank charges of $128 and a foreign exchange loss of $19. Net Income (Loss) The Company reported net income of $140 for the year ended September 30, 2026, compared to a net loss of $593 for the period from inception (June 20, 2025) to September 30, 2025. LIQUIDITY AND CAPITAL RESOURCES As of September 30, 2026, our total assets were $62,903, compared to $9,791 as of September 30, 2025",
+   "September 30, 2026, net cash used in investing activities was $4,150, consisting of $1,150 paid for computer equipment and $3,000 paid for website development, compared to $0 during the period from inception (June 20, 2025) to September 30, 2025. Cash Flows from Financing Activities For the year ended September 30, 2026, net cash provided by financing activities was $43,862, consisting of proceeds from the issuance of 1,096,535 shares of common stock. For the period from inception (June 20, 2025) to September 30, 2025, net cash provided by financing activities was $2,384 from the issuance of common stock to our director. 6 Table of Contents PLAN OF OPERATION AND FUNDING We anticipate that our working capital needs will continue to be met through our existing cash, revenue from customer contracts and, if needed, additional financing. As our business develops, we expect our working capital needs to grow accordingly. Management has evaluated our liquidity for the twelve months following the date of issuance of our financial statements. Without additional customer contracts, our existing cash may not be sufficient to fund our planned operations for that period. These conditions raise substantial doubt about our ability to continue as a going concern (see Note 2 to the financial statements). We currently have no lines of credit, loans or other bank financing arrangements. To date, our operations have been funded primarily through revenue from customer contracts and proceeds from the sale of our common stock. Under our business plan, we expect our operating expenses and capital expenditures to increase in connection with (i) the development of our proprietary software engine and other development activities typical of an early-stage business, and (ii) marketing and business development efforts. We plan to fund these expenditures from our existing cash, operating revenue and, if needed, additional financing. Over the longer term, we expect that we will need to obtain additional capital and increase our revenues to support our operations. Any future issuance of equity or convertible securities would dilute the ownership interests of our existing shareholders and could involve rights, preferences or privileges senior to those of our common stock. There can be no assurance that additional financing will be available on terms acceptable to us, or at all. If sufficient",
+   "able of Contents REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the Board of Director and Stockholder of Unity Forge Inc. Opinion on the Financial Statement We have audited the accompanying balance sheets of Unity Forge Inc. (the “Company”) as of September 30, 2026, and 2025, the related statements of operations, changes in shareholders’ equity and cash flows, for the period ended September 30, 2026, and 2025 and the related notes (collectively referred to as the “financial statements). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of September 30, 2026, and 2025 and the results of its operations and its cash flows for the period September 30, 2026, and 2025 in conformity with U.S. generally accepted accounting principles. Going Concern The accompanying financial statements have been prepared assuming the Company will continue as a going concern. As discussed in Note 2, the Company had an accumulated deficit of $453 . The continuation of the Company as a going concern, is dependent upon improving the profitability and the continuing financial support from its stockholders. These factors raise substantial doubt about the Company ability to continue as a going concern. These financial statements do not include any adjustments that might result from the outcome of the uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such proce"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084272/000147793226007465/unit-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

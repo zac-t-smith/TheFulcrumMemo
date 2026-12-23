@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008258",
+ "cik": "2010982",
+ "company": "Palisades Venture Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/palisades_i10q-093026.htm",
+  "chars_total": 45655,
+  "going_concern": [
+   "ilutive common shares outstanding for the nine months ended September 30, 2026, and 2025. Recently Issued Accounting Pronouncements The Company has implemented all new accounting pronouncements that are in effect. These pronouncements did not have any material impact on the financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations. NOTE 3 – GOING CONCERN The accompanying unaudited financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. As shown in the accompanying unaudited financial statements, as of September 30, 2026, the Company has retained losses of $ ( 583,593 ) and negative working capital of $ ( 85,676 ) . For the nine months ended September 30, 2026, the Company had a net loss of $ ( 61,498 ) and for the nine months ended September 30, 2025 the Company had a loss of $ ( 80,028 ) . Due to these conditions, it raises substantial doubt about the Company’s ability to continue as a going concern. 10 The Company is attempting to expand operations and generate additional revenue; however, the Company’s cash position may not be sufficient to support its daily operations. While the Company believes in the viability of its strategy to generate sufficient revenue and in its ability to raise additional funds, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon its ability to further implement its business plan and generate sufficient revenue and its ability to raise additional funds. The unaudited financial statements do not include any adjustments relating to the recoverability and classification of asset carrying amounts or the amount and classification of liabilities that may result should the Company be unable to continue as a going concern. NOTE 4 – RELATED PARTY TRANSACTIONS The amount owed to Mr. Rechtman by the Company as at September 30, 2026, was $ 67,560 and as of December 31, 2025 was $ 34,881 . Funds were previously advanced by Mr. Rechtman to support the company during shortages of cash. As of September 30, 2025, the Company",
+   "months ended September 30, 2025.The reduction in operating expense of $14,819 was primarily due to lower head office overheads. Interest expense For the nine months ended September 30, 2026 and 2025, we had interest expense of $25,288 and $24,840 respectively. Net Income Net loss for the nine months ended September 30, 2026, was $(61,498) compared to a net loss of $(80,028) for the nine months ended September 30, 2025. The reduction in the loss for the period is primarily due to a reduction in head office costs during the period. LIQUIDITY AND CAPITAL RESOURCES The accompanying unaudited financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. As shown in the accompanying unaudited financial statements, the Company has an accumulated deficit of $(583,593) as of September 30, 2026. For the nine months ended September 30, 2026, the Company had a net loss of $(61,498) and $(80,028) for the nine months ended September 30, 2025. We used cash of $(37,440) in operating activities. Due to these conditions, it raises substantial doubt about the Company’s ability to continue as a going concern. Net cash used in operating activities was $(37,440) during the nine months ended September 30, 2026, compared to net cash used of $(55,148) in the nine months ended September 30, 2025. Net cash provided in financing activities was $36,679 for the nine months ended September 30, 2026, and cash provided of $57,793 for the nine months ended September 30, 2025. Over the next twelve months, we expect our principal source of liquidity will be raised from the sale of stock, a private placement offering or from an institutional lender. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that is material to investors. Critical Accounting Policies We have identified the policies outlined below as critical to our business operations and an understanding of our results of operations. The list is not intended to be a comprehensive list of all our accounting policies"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/palisades_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/palisades_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/palisades_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/none-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/none-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/none-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/none-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826008258/none-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

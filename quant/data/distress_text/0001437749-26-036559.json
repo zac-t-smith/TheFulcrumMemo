@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001437749-26-036559",
+ "cik": "925741",
+ "company": "BioCardia, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/bcda20260930_10q.htm",
+  "chars_total": 84313,
+  "going_concern": [
+   "6 are not necessarily indicative of the results to be expected for the year ended December 31, 2026 or for any other interim period or for any other future year. These condensed consolidated financial statements should be read in conjunction with the audited financial statements and related notes included in our Annual Report on Form 10-K for the year ended December 31, 2025, filed with the SEC on March 24, 2026. (b) Reclassifications Certain prior period balances have been reclassified to conform to current period presentation. 5 (c) Liquidity – Going Concern We have incurred net losses and negative cash flows from operations since our inception and had an accumulated deficit of approximately $ 174.0 million as of September 30, 2026. Management expects operating losses and negative cash flows to continue through the next several years. We expect to incur increasing costs as we advance our trials and development activities. Therefore, absent additional funding, management believes our cash and cash equivalents of approximately $ 2.2 million as of September 30, 2026 are not sufficient to fund our planned expenditures and meet our obligations beyond January 2027. These factors raise substantial doubt about our ability to continue as a going concern beyond one year from the date these financial statements are issued. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our ability to continue as a going concern and to continue further development of our therapeutic candidates beyond January 2027 will require us to raise additional capital, possibly through licensing certain product rights. We plan to raise additional capital, potentially including non-dilutive collaboration and licensing arrangements, debt or equity financing, or a combination from these sources to finance our future operations. While management believes this plan to raise additional funds will alleviate the conditions that raise substantial doubt, these plans are not entirely within their control and cannot be assessed as being probable of occurring. If adequate funds are not available, we may be required to reduce operating expenses, delay or reduce the scope of our product development programs, obtain funds through arrangements with others that may require us to relinquish rights to certain of our technologies or products that we wou",
+   "ities, the ownership interests of our existing common stockholders may be highly diluted, and the terms of these securities may include liquidation or other preferences that adversely affect the rights of our existing common stockholders. Debt financing, if available, may involve agreements that include conversion discounts or covenants limiting or restricting our ability to take specific actions, such as incurring debt, making capital expenditures or declaring dividends. If we raise additional funds through government or other third-party funding, marketing and distribution arrangements or other collaborations, or strategic alliances or licensing arrangements with third parties, we may have to relinquish valuable rights to our technologies, future revenue streams, research programs, products, or therapeutic candidates or to grant licenses on terms that may not be favorable to us. 17 We have prepared our condensed consolidated financial statements as of September 30, 2026 on the basis that we will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business. Due to the factors described above, there is substantial doubt about our ability to continue as a going concern within one year after the date these financial statements are issued. Our ability to continue as a going concern will depend, in a large part, on our ability to raise additional capital. If adequate funds are not available, we may be required to further reduce operating expenses, delay or reduce the scope of our product development programs, obtain funds through arrangements with others that may require us to relinquish rights to certain of our technologies or products that we would otherwise seek to develop or commercialize ourselves, or cease operations. While we believe in the viability of our strategy to raise additional funds, there can be no assurances that we will be able to obtain additional capital on acceptable terms and in the amounts necessary to fully fund our operating needs. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. If we are unable to continue as a going concern, we may be forced to liquidate assets. In such a scenario, the values received for assets in liquidation or dissolution could be significantly lower"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/ex_1037047.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/ex_1039138.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/ex_1039139.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/ex_1039140.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/ex_1039141.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/bcda-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/bcda-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/bcda-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/bcda-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926036559/bcda-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

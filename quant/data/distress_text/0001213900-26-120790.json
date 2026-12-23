@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-120790",
+ "cik": "2079272",
+ "company": "Lakewood-Amedex Biotherapeutics Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea0311193-10q_lakewood.htm",
+  "chars_total": 108041,
+  "going_concern": [
+   "nal antimicrobial product candidates. On April 23, 2026, the Company’s common stock commenced trading on the Nasdaq Capital Market under the ticker symbol LABT. Liquidity and Going Concern Considerations The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. Accordingly, the accompanying financial statements do not include any adjustments relating to the recoverability of assets and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. The Company incurred a net loss of approximately $ 6.2 million for the nine months ended September 30, 2026 and used approximately $ 3.7 million in net cash from operating activities during the same period. The Company has historically incurred recurring operating losses and negative operating cash flows and expects to continue to incur operating losses and consume cash as it executes its business plan. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed financial statements are issued. During the nine months ended September 30, 2026, the Company completed the issuance of 937,500 shares of Series C Convertible Preferred Stock (“Series C Financing”) for aggregate gross proceeds of approximately $ 7.5 million and net proceeds of approximately $ 6.8 million after deducting placement agent commissions and other offering costs. In addition, the Company repaid in full all short-term promissory notes issued during April 2026, together with accrued interest, using a portion of the proceeds from the financing. On April 23, 2026, the Company completed its direct listing on the Nasdaq Capital Market. In connection with the listing, all outstanding convertible promissory notes with an aggregate principal balance of approximately $ 1.5 million, together with accrued interest thereon, automatically converted into shares of the Company’s common stock in accordance with their terms. In addition, all outstanding shares of the Company’s Series A Convertible Preferred Stock (“Series A Preferred”) and Series B Convertible Pref",
+   "eds from the Series C Financing, together with the elimination of outstanding debt obligations through the automatic conversions completed in connection with the Nasdaq listing, have significantly improved the Company’s balance sheet and improved its near-term liquidity. However, based on its current operating plan, management expects that the Company’s existing cash, cash equivalents and certificates of deposit will be sufficient liquidity to fund operations through January 2027. The Company will require additional capital to fund operations beyond that period and to execute its long-term business plan. Accordingly, management intends to pursue additional capital through one or more equity financings, debt financings, strategic partnerships, licensing arrangements, government grants or other financing alternatives. There can be no assurance that such financing will be available on acceptable terms, or at all. Because the Company will require additional financing within one year after the date these condensed financial statements are issued and such financing is not considered probable under the provisions of ASC 205-40, management has concluded that its plans do not alleviate the substantial doubt about the Company’s ability to continue as a going concern. Interim Financial Information The accompanying unaudited condensed financial statements have been prepared in accordance with U.S. GAAP for interim financial information and with the instructions to Form 10-Q and Article 10 of Regulation S-X of the Securities and Exchange Commission (“SEC”). Accordingly, they do not include all of the information and footnotes required by U.S. GAAP for complete annual financial statements. The condensed balance sheet as of September 30, 2026 and the condensed statements of operations and stockholders’ equity (deficit) for the three and nine months ended September 30, 2026 and 2025, and condensed statements of cash flows for the nine months ended September 30, 2026 and 2025 are unaudited. The balance sheet as of December 31, 2025 has been derived from the audited financial statements as of that date but does not include all disclosures required by U.S. GAAP for annual financial statements. These condensed financial statements should be read in conjunction with the Company’s audited financial statements and related notes as of and for the year ended December 31, 2025 includ"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea031119301ex10-17.htm",
+   "description": "AMENDMENT TO THE 2020 EQUITY INCENTIVE PLAN, APPROVED BY SHAREHOLDERS ON SEPTEMB"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea031119301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea031119301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea031119301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/ea031119301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/labt-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/labt-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/labt-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/labt-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079272/000121390026120790/labt-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-458839",
+ "cik": "2088749",
+ "company": "Karbon Capital Partners Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2088749/000119312526458839/kbon-20260930.htm",
+  "chars_total": 101301,
+  "going_concern": [
+   "er 30, 2026 , the Company had cash of $ 321,384 and working capital of $ 41,056 . In order to fund any working capital deficiencies or finance transaction costs in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors may, but is not obligated to, loan the Company funds as may be required (the “Working Capital Loans”). If the Company completes a Business Combination, the Company would repay such loaned amounts at that time. Up to $ 1,500,000 of such Working Capital Loans may be converted at the option of the lender into private placement units upon consummation of the Business Combination at a price of $ 10.00 per unit. The units would be identical to the Private Placement Units. As of September 30, 2026 and December 31, 2025 , the Company had no borrowings under the Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements—Going Concern,” the Company evaluated whether there are conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these unaudited condensed financial statements are issued. The Company must complete its initial Business Combination within the Combination Period. As of September 30, 2026, the Company had limited cash available to fund its operating activities, and management’s forecast indicates that existing working capital may not be sufficient to fund operations through the end of the Combination Period without obtaining additional financing or reducing expenditures. Accordingly, this condition raises substantial doubt about the Company’s ability to continue as a going concern within one year after the issuance of these unaudited condensed financial statements. Management intends to complete an initial Business Combination and, if necessary, obtain additional financing to meet the Company’s working capital needs. However, there can be no assurance that these plans will be successfully implemented. Accordingly, the accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Emerging Growth Company The Compa"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088749/000119312526458839/kbon-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088749/000119312526458839/kbon-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088749/000119312526458839/kbon-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088749/000119312526458839/kbon-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2088749/000119312526458839/kbon-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

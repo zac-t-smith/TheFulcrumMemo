@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-012422",
+ "cik": "1859035",
+ "company": "Mountain Crest Acquisition Corp. V",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mountaincrest5_10q.htm",
+  "chars_total": 179669,
+  "going_concern": [
+   "ermanent extension and modification of certain provisions of the Tax Cuts and Jobs Act, including international tax provisions. The legislation has multiple effective dates, with certain provisions effective in 2025 and others implemented in later years. The Company is evaluating the provisions of OBBBA but it is not expected to have a material impact on the Company’s unaudited condensed financial statements. Going Concern In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has until May 16, 2027 to consummate the proposed Business Combination. It is uncertain that the Company will be able to consummate the proposed Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition and mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution, raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after May 16, 2027. The Company intends to complete the proposed Business Combination before the mandatory liquidation date. However, there can be no assurance that the Company will be able to consummate any Business Combination by such date. Liquidity and Capital Resources As of September 30, 2026, the Company had $ 100,127 of cash held outside its Trust Account for use as working capital (the “Working Capital”). In addition, in order to finance transaction costs in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor or certain of the Company’s officers and directors may, but are not obligated to, provide the Company working capital loans, as defined below (see Note 5). To date, there were no amounts outstanding under any working capital loans. The Company will need to raise additional capital through loans or additional investments from its Sponsor, stockholders, officers, directors, or third parties. The Company’s officers, directors and Sponsor may,",
+   "t funds available to operate our business prior to our Business Combination. Moreover, we may need to obtain additional financing either to complete our Business Combination or because we become obligated to redeem a significant number of our Public Shares upon consummation of our Business Combination, in which case we may issue additional securities or incur debt in connection with such Business Combination. Going Concern In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has until May 16, 2027 to consummate the proposed Business Combination. It is uncertain that the Company will be able to consummate the proposed Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition and mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution, raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after May 16, 2027. The Company intends to complete the proposed Business Combination before the mandatory liquidation date. However, there can be no assurance that the Company will be able to consummate any Business Combination by such date. 38 Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligat"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mountaincrest5_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mountaincrest5_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mountaincrest5_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mountaincrest5_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mcag-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mcag-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mcag-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mcag-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859035/000182912626012422/mcag-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

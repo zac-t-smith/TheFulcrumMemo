@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001437749-26-032353",
+ "cik": "1354866",
+ "company": "Byrna Technologies Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/byrn20260831_10q.htm",
+  "chars_total": 162930,
+  "going_concern": [
+   "ion. The Company has historically funded its operations primarily through the issuance of the Company's common stock, par value $ 0.001 per share (\"Common Stock\"). The Company also has a $ 5.0 million revolving line of credit, which was undrawn and available for general corporate purposes, including working capital, as of August 31, 2026 . The Company's $ 15.0 million delayed draw term loan may be used only to finance permitted acquisitions and is not available to fund operations. Both facilities are subject to financial covenants, including a maximum leverage ratio and a minimum fixed charge coverage ratio, which are tested quarterly regardless of amounts outstanding (see Note 24, Credit Facility). The Company generated a net loss of $ 12.2 million and used $ 3.5 million of cash in operations for the nine months ended August 31, 2026 . The Company's future results will depend on its ability to continue generating sufficient revenue to fund operating expenses and to effectively market its products. In accordance with ASC 205 - 40, Presentation of Financial Statements—Going Concern, management evaluated whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the condensed consolidated financial statements are issued. In performing this evaluation, management considered the Company's net loss of $12.2 million for the nine months ended August 31, 2026, which included approximately $ 10.5 million of non-cash impairment and inventory charges, substantially all of which were recorded in connection with the cessation of in-house ammunition production and the rationalization of certain launcher components, and net cash used in operating activities of $3.5 million. Management also considered the Company's liquidity and absence of outstanding borrowings, the reduction in inventory purchasing during the third quarter, the Company's inventory on hand, and projected cash flows, which reflect the seasonally stronger fourth fiscal quarter and do not assume additional tariff refunds, a recurrence of the decrease in accounts receivable, or borrowings under the Credit Agreement. Based on this evaluation, management concluded that no conditions or events exist that, when considered in the aggregate, raise substantial doubt about the Company's abil"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/ex_986402.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/ex_986403.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/ex_986404.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/byrn-20260831.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/byrn-20260831_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/byrn-20260831_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/byrn-20260831_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354866/000143774926032353/byrn-20260831_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

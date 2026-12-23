@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001477932-26-006430",
+ "cik": "2089189",
+ "company": "BTCS Labs Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs_10q.htm",
+  "chars_total": 28137,
+  "going_concern": [
+   "Current Report on Form 8-K dated July 29, 2026. Note 6 – Going Concern The accompanying unaudited condensed financial statements have been prepared on a going concern basis, which contemplates continuity of operations, realization of assets, and satisfaction of liabilities in the normal course of business. The Company has not yet generated revenues and has incurred recurring losses since inception, including a net loss of approximately $ 19,769 for the nine months ended September 30, 2026. As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 19,081 and a stockholders’ deficit of approximately $ 6,177 . The Company’s ability to continue as a going concern is dependent on its ability to raise additional capital to fund operations and ultimately achieve profitable operations. During the nine months ended September 30, 2026, the Company funded its operations primarily with the proceeds of the $ 25,000 related party note described in Note 5. Management intends to seek additional financing through equity and/or debt offerings; however, there can be no assurance that such financing will be available on acceptable terms, or at all. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 7 – Subsequent Events Management has evaluated subsequent events through the date the financial statements were available to be issued and determined that no subsequent events requiring disclosure have occurred. 8 Table of Contents ITEM 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations. The following discussion and analysis of financial condition and results of operations should be read in conjunction with our unaudited condensed financial statements and the related notes included elsewhere in this report. This discussion contains forward-looking statements that involve risks and uncertainties. Our actual results could differ materially from those anticipated in these forward-looking statements as a result of various factors, including those discussed in our Annual Report on Form 10-K for the year ended December 31, 2025 and elsewhere in this report. O",
+   "ents Based on its current cash balance and expected level of expenditures, the Company believes its existing cash resources will be sufficient to fund operations only for a limited period of time. The Company’s continuation as a going concern is dependent upon its ability to raise additional capital and successfully execute its business plan. There can be no assurance that the Company will be able to obtain such financing on acceptable terms, or at all. Plan of Operations Over the next 12 months, our plan is to continue developing and testing initial blockchain infrastructure services and solutions, explore potential partnerships with Layer 2 networks, blockchain foundations, and decentralized autonomous organizations, recruit additional executives and employees to build operational capacity, and raise additional capital to support both revenue-generating activities and public-benefit initiatives. If we are unable to raise sufficient funds, we may be forced to delay or scale back our planned operations. Going Concern As discussed in Note 6 to the unaudited condensed financial statements, our limited cash resources, lack of revenues, recurring losses and stockholders’ deficit raise substantial doubt about our ability to continue as a going concern within one year after the date the financial statements are issued. Our ability to continue operations depends on our ability to obtain additional financing and execute our business plan. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements, as defined by Item 303 of Regulation S-K, that have had or are reasonably likely to have a material current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures, or capital resources. 10 Table of Contents Contractual Obligations As of September 30, 2026, our only material contractual obligation was the $25,000 unsecured promissory note payable to our Chief Executive Officer, together with accrued interest, which matures on the earlier of December 31, 2030 or the date on which the individuals who constituted our Board on the date of the note cease to constitute a majority of the Board, as described in Note 5 to the unaudited condensed financial statements. We did not have any other material contractual obligations, commitments, or contingencies, other t"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2089189/000147793226006430/btcs-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001437749-26-037198",
+ "cik": "1719406",
+ "company": "NRX Pharmaceuticals, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/nrxp20260930_10q.htm",
+  "chars_total": 241331,
+  "going_concern": [
+   "bject to significant uncertainty, including successful completion of pending acquisitions and receipt of FDA approval for NRX- 100 and NRX- 101. The Company has secured operating capital and contractual receivables that together with rising clinical revenues, anticipated pharmaceutical sales, and potential ATM proceeds provide anticipated resources sufficient to fund operations for the foreseeable future. The Company additionally expects to continue to accrue revenue from clinical operations and utilize its existing at-the-market offering to provide cash resources to further support operations. The Company may pursue additional equity or debt financing or refinancing opportunities to fund ongoing clinical activities and for general corporate purposes. Such arrangements may take the form of loans, equity offerings, strategic agreements, licensing agreements, joint ventures, or other agreements. The sale of equity could result in additional dilution to the Company’s existing stockholders. The Company will continue to carefully monitor the impact of its continuing operations on the Company’s working capital needs and debt repayment obligations. As such, the Company has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern for a period of at least twelve months from the date of issuance of these consolidated financial statements. The accompanying consolidated financial statements have been prepared assuming the Company will continue to operate as a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business. They do not include any adjustments to reflect the possible future effects on the recoverability and classification of recorded asset amounts and classifications of liabilities that might be necessary should the company be unable to continue as a going concern. In addition, the Company's independent registered public accounting firm, in its report on the Company's consolidated financial statements for the year ended December 31, 2025, included an explanatory paragraph about the substantial doubt about the Company's ability to continue as a going concern. These condensed consolidated financial statements do not include any adjustments that might result from this uncertainty. Use of Estimates The preparation of these unaudited condensed con"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/ex_1037237.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/ex_1036960.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/ex_1036961.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/ex_1036966.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/ex_1036967.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/nrxp-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/nrxp-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/nrxp-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/nrxp-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926037198/nrxp-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

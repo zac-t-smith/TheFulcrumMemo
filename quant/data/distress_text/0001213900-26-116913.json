@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-116913",
+ "cik": "2087361",
+ "company": "M Evo Global Acquisition Corp II",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/ea0310924-10q_mevoglobal2.htm",
+  "chars_total": 100250,
+  "going_concern": [
+   "evaluated the Company’s anticipated operating expenses and cash requirements for one year following the date these unaudited condensed financial statements are issued. Based on current cash flow projections, the Company anticipates that its existing cash resources may be insufficient to meet its anticipated operating and working capital requirements during this period, primarily due to ongoing operating costs and expenses associated with identifying and pursuing a potential Business Combination. Management and the Board of Directors are actively evaluating potential financing arrangements and other alternatives to address the Company’s anticipated working capital requirements, including potential additional funding from the Sponsor or other sources. These discussions are ongoing, and no definitive financing arrangements have been established as of the date these unaudited condensed financial statements are issued. Although management expects to address the anticipated liquidity requirements before the projected cash shortfall occurs, there can be no assurance that additional funding will be available when required. Accordingly, the Company’s projected liquidity requirements raise substantial doubt about its ability to continue as a going concern within one year following the issuance of these unaudited condensed financial statements. The unaudited condensed financial statements have been prepared on a going concern basis and do not include adjustments that might result from the resolution of this uncertainty. 7 M EVO GLOBAL ACQUISITION CORP II NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”). As such, the Company is eligible to take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the independent registered public accounting firm attestation requirements of Section 404 of the Sarbanes-Oxley Act, reduced disclosure obligations regarding executive compensation in its periodic reports and proxy statements, and exemptions from the requirements of holding a nonbinding advisory vo",
+   "Concern,” management evaluated our anticipated operating expenses and cash requirements for one year following the date these unaudited condensed financial statements are issued. Based on current cash flow projections, we anticipate that our existing cash resources may be insufficient to meet our anticipated operating and working capital requirements during this period, primarily due to ongoing operating costs and expenses associated with identifying and pursuing a potential Business Combination. Management and the Board of Directors are actively evaluating potential financing arrangements and other alternatives to address the Company’s anticipated working capital requirements, including potential additional funding from the Sponsor or other sources. These discussions are ongoing, and no definitive financing arrangements have been established as of the date these unaudited condensed financial statements are issued. Although management expects to address the anticipated liquidity requirements before the projected cash shortfall occurs, there can be no assurance that additional funding will be available when required. Accordingly, the Company’s projected liquidity requirements raise substantial doubt about its ability to continue as a going concern within one year following the issuance of these unaudited condensed financial statements. The unaudited condensed financial statements have been prepared on a going concern basis and do not include adjustments that might result from the resolution of this uncertainty. 20 Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than the deferred underwriting fee payable of $12,000,000 described below and an"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/ea031092401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/ea031092401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/ea031092401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/ea031092401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/mevo-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/mevo-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/mevo-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/mevo-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087361/000121390026116913/mevo-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

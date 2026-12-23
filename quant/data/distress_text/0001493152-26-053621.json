@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001493152-26-053621",
+ "cik": "1853070",
+ "company": "SOAR AI, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/form10-q.htm",
+  "chars_total": 226966,
+  "going_concern": [
+   "current cash resources. In addition, current liabilities as of September 30, 2026 include $ 6.3 million of bridge notes payable to related parties, which were amended in November 2026 to be due on the earlier of the closing of a private placement of at least $ 50.0 million and March 31, 2027 (see Note 17), and $ 25.1 million of convertible notes. Management intends to fund the Company’s operations and planned capital expenditures through (i) customer prepayments under existing and future customer contracts, (ii) sales of common stock under the ELOC Purchase Agreement entered into on October 8, 2026 (see Note 17), under which no sales may be made until a registration statement registering the resale of the shares is declared effective, (iii) private placements of equity or debt securities, and (iv) debt and equipment financing. As of the date these consolidated financial statements were issued, none of these sources of financing had been committed, other than the existing customer prepayments and the ELOC Purchase Agreement, and future sources of capital are not solely within the Company’s control. Accordingly, management has concluded that its financing plans do not alleviate the substantial doubt described below. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued. There can be no assurance that the Company will be able to obtain financing in the amounts or on the terms required, or at all. If the Company is unable to obtain sufficient additional financing, it may be required to delay, reduce the scope of or abandon its planned AI infrastructure development, which could prevent it from meeting its obligations under its customer contracts and data center lease and could harm its business, financial condition and operating results. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. 10 Table of Contents Basis of presentation The accompanying unaudited interim consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP” or “GAAP”) on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal c",
+   "s, the timing and extent of spending on software development and other growth initiatives, our ability to manage our expense, and overall economic conditions. To the extent that our current liquidity is insufficient to fund future activities, we will need to raise additional capital. We may attempt to raise additional capital through the sale of equity securities, through debt financing arrangements, or both. Raising additional capital by issuing equity securities will dilute the ownership of existing stockholders. The occurrence of additional debt financing would result in debt service obligations, and any future instruments governing such debt could provide for operating and financing covenants that could restrict our operations. In the event that additional capital is required from outside sources, we may not be able to raise it on terms acceptable to us or at all. Except for our 2025 fiscal year, we have historically incurred negative cash flows from operating activities and significant losses from operations. As discussed in Note 2 to the consolidated financial statements, these conditions, together with the substantial capital required to develop our AI infrastructure, raise substantial doubt about our ability to continue as a going concern within one year after the date the consolidated financial statements are issued, and because the financing on which management’s plans depend has not been committed, those plans do not alleviate that substantial doubt. There are no assurances, however, that management will be able to raise capital or debt on terms acceptable to the Company. If the Company is unable to obtain sufficient additional capital or debt on terms acceptable to the Company, the Company may be required to reduce the near-term scope of its planned development and operations, which could delay implementation of the Company’s business plan and harm its business, financial condition, and operating results. Cash Flows The following table summarizes our cash flows for the nine months ended September 30, 2026, and 2025 (in thousands): Nine months ended September 30, 2026 2025 Net cash provided by (used in) operating activities $ 33,105 $ (2,442 ) Net cash used in investing activities (3,731 ) (39 ) Net cash provided by financing activities 7,148 2,831 Net increase in cash $ 36,522 $ 350 47 Table of Contents Cash Flow from Operating Activities Net cas",
+   "$0.4 million. Net cash provided by financing activities for the nine months ended September 30, 2025 was $2.8 million. Cash flow provided by financing activities consisted of net proceeds from the issuance of convertible notes of $4.1 million, partially offset by the repayment of loans of $1.1 million. Sources of Liquidity To date, we have financed our operations primarily as a result of the 2023 business combination, sales of stock, borrowings of long-term and short-term debt, loans and convertible notes. As of September 30, 2026, we had a working capital deficit of approximately $2.1 million and our primary source of liquidity was cash totaling $41.2 million. We intend to fund our operations and the planned development of our AI infrastructure through customer prepayments under existing and future customer contracts, sales of common stock under the equity line of credit purchase agreement we entered into on October 8, 2026 (see Note 17), private placements of equity securities, and debt and equipment financing. As of the date of this Quarterly Report, none of these sources of financing had been committed. As discussed in Note 2 to the consolidated financial statements, there is substantial doubt about our ability to continue as a going concern within one year after the date the consolidated financial statements are issued, and our plans do not alleviate that substantial doubt. 48 Table of Contents The Company entered into the pre-delivery payment agreement on October 5, 2022, with SAC Leasing G280 LLC to obtain loans in the aggregate amount of $40.5 million for the purchase of four (4) Gulfstream G280 aircraft to be delivered in 2024 and 2025. The maturity date was the earlier of the delivery date of the aircraft or September 14, 2025, which is thirty-five (35) months from the date of funding. The purchase agreement contracts were assigned to SAC Leasing G280 LLC as collateral on this credit facility. In the second quarter of 2025, with the delivery of the third G280, the remaining outstanding balance of the SAC Leasing G280 LLC credit facility was paid in full. On March 27, 2026, the Company entered into an ATM Sales Agreement with Curvature Securities, LLC (the “Agent”), pursuant to which the Agent will act as the Company’s sole sales agent or principal with respect to the offer and sale from time-to-time of shares of the Company’s Class A Common Stock,"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/ex3-3.htm",
+   "description": "EX-3.3"
+  },
+  {
+   "type": "EX-10.7",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/ex10-7.htm",
+   "description": "EX-10.7"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/soar-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/soar-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/soar-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/soar-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053621/soar-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

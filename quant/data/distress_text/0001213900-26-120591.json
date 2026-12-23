@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120591",
+ "cik": "1648960",
+ "company": "Myseum.AI, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/ea0311881-10q_myseumai.htm",
+  "chars_total": 143135,
+  "going_concern": [
+   "emplates the realization of assets and satisfaction of liabilities in the normal course of business. The Company’s ability to continue as a going concern is dependent on its ability to raise additional capital to fund its research and development (“R&D”) activities and meet its obligations on a timely basis. As of September 30, 2026, the Company had cash and cash equivalents of $ 697,923 , short-term investments of $ 2,065,204 and working capital of $ 2,099,401 . Short-term investments include U.S. Treasury bills regardless of their original maturity date. During the nine months ended September 30, 2026, the Company incurred a net loss of $ 7,866,141 and net cash used in operations amounted to $ 3,909,698 and had nominal revenues. There can be no assurance that sufficient funding will be available to allow the Company to successfully continue its R&D activities and meet its obligations. If the Company is unable to obtain the necessary funds, significant reductions in spending and the delay or cancellation of planned activities may be necessary. These actions would have a material adverse effect on the Company’s business, results of operations, and prospects. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date these consolidated financial statements are issued. These unaudited consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of this uncertainty. Management’s plans to address these conditions include raising additional capital through sales of common stock under the Company’s at-the-market Sales Agreement (under which approximately $ 2,754,500 of capacity remained available as of September 30, 2026, subject to the limitations of General Instruction I.B.6 of Form S-3), other equity or debt financings, the monetization of the Company’s investment in Change Series E Preferred Stock, and reductions in discretionary spending. Because these plans are not within the Company’s control and have not been fully implemented, management has concluded that they do not alleviate substantial doubt about the Company’s ability to continue as a going concern. Noncontrolling interests The Company follows ASC Topic 810, “Consolidat",
+   "to classify all U.S. Treasury bills as short-term investments regardless of their original maturity. During the nine months ended September 30, 2026, we incurred a net loss of $7,866,141 and used net cash in operations of $3,909,698. Additionally, we had nominal revenues in 2026. The accompanying unaudited consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The Company’s ability to continue as a going concern is dependent on its ability to raise additional capital to fund its research and development (“R&D”) activities and meet its obligations on a timely basis. There can be no assurance that sufficient funding will be available to allow the Company to successfully continue its R&D activities and meet its obligations. If the Company is unable to obtain the necessary funds, significant reductions in spending and the delay or cancellation of planned activities may be necessary. These actions would have a material adverse effect on the Company’s business, results of operations, and prospects. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date these consolidated financial statements are issued. These consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of this uncertainty. As of September 30, 2026, approximately $2,754,500 of capacity remained available under our at-the-market Sales Agreement. However, sales under our Form S-3 shelf registration statement are subject to the limitations of General Instruction I.B.6 of Form S-3 for so long as our public float remains below $75 million, and our ability to sell shares depends on market conditions and the price of our common stock. Without additional financing, we do not believe our existing cash and short-term investments will be sufficient to fund our operations for at least the next twelve months from the date these financial statements are issued. Our primary uses of cash have been for compensation and related expenses, fees paid to third parties for professional services, marketing and advertising"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/ea031188101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/ea031188101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/ea031188101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/ea031188101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/dats-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/dats-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/dats-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/dats-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1648960/000121390026120591/dats-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

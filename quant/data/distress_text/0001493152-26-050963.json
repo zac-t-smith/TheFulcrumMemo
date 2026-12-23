@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-050963",
+ "cik": "1692415",
+ "company": "Co-Diagnostics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/form10-q.htm",
+  "chars_total": 96042,
+  "going_concern": [
+   "ts should be read in conjunction with the Company’s audited financial statements and related notes for the year ended December 31, 2025, included in the Company’s Annual Report on Form 10-K filed with the SEC on March 31, 2026. A summary of the Company’s significant accounting policies is set forth in Note 2 to the consolidated financial statements in its Annual Report on Form 10-K for the year ended December 31, 2025. Use of Estimates The preparation of financial statements in conformity with generally accepted accounting principles requires management to make estimates and assumptions that affect the amounts reported in the financial statements and the accompanying notes. Such estimates include receivables and other long-lived assets, legal contingencies, income taxes, share based arrangements, and others. These estimates and assumptions are based on management’s best estimates and judgments. Actual amounts and results could differ from those estimates. Liquidity and Going Concern In accordance with Accounting Standards Codification (“ASC”) 205-40, Going Concern, (“ASC 205-40”) the Company evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date on which this Quarterly Report on Form 10-Q is filed. Based on the Company’s cash and cash equivalents as of September 30, 2026, the Company’s current and forecasted level of operations, and its forecasted cash flows, the Company’s ability to continue as a going concern is dependent upon its ability to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due, and to generate profitable operations in the future. Management plans to provide for the Company’s capital requirements through equity and/or debt financing, seeking additional grant funding, and through operational efficiencies. Our ability to obtain additional financing in equity capital markets is subject to several factors, including market and economic conditions, our performance and investor sentiment with respect to us and our industry. Accordingly, there can be no assurance that the Company will be able to raise a sufficient amount of additional capital to fund operations with terms acceptable to the Company, or at all. Because cer",
+   "n within one year after the date on which this Quarterly Report on Form 10-Q is filed. Based on the Company’s cash and cash equivalents as of September 30, 2026, the Company’s current and forecasted level of operations, and its forecasted cash flows, the Company’s ability to continue as a going concern is dependent upon its ability to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due, and to generate profitable operations in the future. Management plans to provide for the Company’s capital requirements through equity and/or debt financing, seeking additional grant funding, and through operational efficiencies. Our ability to obtain additional financing in equity capital markets is subject to several factors, including market and economic conditions, our performance and investor sentiment with respect to us and our industry. Accordingly, there can be no assurance that the Company will be able to raise a sufficient amount of additional capital to fund operations with terms acceptable to the Company, or at all. Because certain elements of management’s plans to mitigate the conditions that raised substantial doubt about the Company’s ability to continue as a going concern are outside of the Company’s control, including the ability to raise capital through equity or other financings, those elements cannot be considered probable according to ASC 205-40, and therefore cannot be considered in the evaluation of mitigating factors. As a result, management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern for 12 months from the date these condensed consolidated financial statements are issued. 7 The condensed consolidated financial statements as of September 30, 2026 have been prepared under the assumption that the Company will continue as a going concern for the next 12 months after these financial statements are issued, and that contemplates the realization of assets and satisfaction of liabilities and commitments in the normal course of business. The Company’s ability to continue as a going concern is dependent upon its uncertain ability to obtain additional capital, reduce expenditures, and execute on its business plans. These consolidated financial statements do not include any adjustments that might result from the outcome",
+   "ted from those sales to fund the purchase of inventories and the development of our Co-Dx PCR Platform, and to pay our operating expenses. Our available capital resources may be consumed more rapidly than currently expected and we may need or want to raise additional financing for strategic opportunities. It is anticipated that the Company will continue to generate operating losses and use cash in operations in the near term and, therefore, will need to obtain additional capital. We expect additional investment capital to come from additional issuances of our common stock or other equity-based securities with existing and new investors, which will likely be highly dilutive to existing investors . Although we are seeking to obtain additional equity and/or debt financing, such funding is not assured and may not be available to us on favorable or acceptable terms and may involve significant restrictive covenants. Any additional equity financing, if available to us at all, will most likely be dilutive to our current stockholders. If we are not able to obtain additional debt or equity financing on a timely basis, the impact on us will be material and adverse. These uncertainties create substantial doubt about our ability to continue as a going concern. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of these uncertainties . Subsequent to September 30, 2026, the Company entered into a senior secured convertible debt financing arrangement with J.J. Astor & Co., pursuant to which the Company received approximately $2.0 million in initial net cash proceeds before other transaction expenses. The financing provides for up to an additional $1.0 million in funding, subject to the satisfaction of specified conditions. The financing imposes certain restrictions on the Company’s liquidity, including minimum cash requirements, installment payment obligations and the application of proceeds from sales under the Company’s at-the-market equity offering program toward repayment of the indebtedness. As a result, the proceeds available to the Company from future sales under its at-the-market program may be substantially reduced. Although this financing provided additional near-term liquidity, the Company will require additional capital to fund its ongoing operations, and there can be no assurance that additional fin"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/codx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/codx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/codx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/codx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692415/000149315226050963/codx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

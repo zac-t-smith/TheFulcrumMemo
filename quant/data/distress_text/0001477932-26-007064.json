@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001477932-26-007064",
+ "cik": "1877461",
+ "company": "1606 CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw_10q.htm",
+  "chars_total": 91512,
+  "going_concern": [
+   "d Class A preferred stock of Singlepoint received one share of unregistered and restricted common stock or Class A preferred stock of the Company for each such share owned of Singlepoint. Business The Company is an AI company specializing in building and merchandizing AI Chatbots for the CBD industry and AI Chatbots for public companies. During the fourth quarter of 2025 and continuing into 2026, the Company's strategic focus has shifted toward the acquisition and development of power infrastructure and energy assets to support data center and AI-related operations. Going Concern The accompanying financial statements have been prepared assuming the Company will continue as a going concern which contemplates the realization of assets and settlement of liabilities and commitments in the normal course of business. As of September 30, 2026, the Company has yet to achieve significant profitable operations and is dependent on its ability to raise capital from stockholders or other sources to sustain operations and to ultimately achieve viable operations. The financial statements do not include any adjustments that might result from the outcome of these uncertainties. These factors raise substantial doubt about the Company’s ability to continue as a going concern for the period of twelve months from the issuance date of this report. The financial statements do not include any adjustments to the recovery and classification of recorded asset amounts and classification of liabilities that might result from the outcome of these uncertainties. The Company’s ability to continue in existence is dependent on its ability to develop its business and to achieve profitable operations. Since the Company does not anticipate achieving profitable operations and/or adequate cash flows in the near term, management will continue to pursue additional equity financing through private placements of the Company’s common stock. NOTE 2 - BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements and related notes have been prepared pursuant to the rules and regulations of the Securities and Exchange Commission (the “SEC”). Accordingly, certain information and footnote disclosures normally included in financial statements prepared in accordance with generally accepted accounting principles have been om",
+   "0, 2026 and 2025, there were no cost of goods sold. Gross Loss . As a result of the foregoing, we had a gross loss of $0 for the nine months ended September 30, 2026 and 2025. Operating Expenses. For the nine months ended September 30, 2026 and 2025, total operating expenses were $443,159 and $402,762, respectively. The increase was primarily due to an increase in professional fees. Net Loss . For the nine months ended September 30, 2026 and 2025, net loss was $3,161,787 and $802,966, respectively. The increase in net loss was primarily due to higher interest expense, including amortization of debt discount, an acquisition extension fee, and an unfavorable change in the fair value of derivative liabilities. 17 Table of Contents Liquidity and Capital Resources As of September 30, 2026, we had no cash, a working capital deficit of $5,853,166, and we have yet to achieve profitable operations. We have historically funded our operations through financing activities, principally advances from our former CEO under a related-party convertible note, the issuance of third-party convertible notes, and sales of our common stock, and we do not generate cash from operations. These factors raise substantial doubt about our ability to continue as a going concern. Our ability to continue in existence is dependent on our ability to obtain additional financing and ultimately to achieve profitable operations, and there can be no assurance that financing will be available on acceptable terms, or at all. To continue operations for the next 12 months, exclusive of the proposed Lufkin acquisition, we estimate a cash need of approximately $1,000,000. In addition, convertible notes with an aggregate principal balance of approximately $2.39 million, including the related-party note of $2,147,034, mature on or before December 31, 2026, and the Singlepoint note of $63,456 is in default. To complete the Lufkin acquisition, the Company must pay $7,000,000 in cash at closing and has not obtained financing for that amount. The scheduled closing date of October 31, 2026 has passed, and the Company is currently negotiating a further extension with the Seller. As of October 19, 2026, extension fee installments of $74,000 remained unpaid. The $488,000 of extension fees paid through September 30, 2026 are non-refundable, are not credited against the purchase price and will be forfeited if the ac"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1877461/000147793226007064/cbdw-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

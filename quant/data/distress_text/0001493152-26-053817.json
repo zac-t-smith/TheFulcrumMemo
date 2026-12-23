@@ -1,0 +1,96 @@
+{
+ "accession_no": "0001493152-26-053817",
+ "cik": "2036307",
+ "company": "OFA Group",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/form10-q.htm",
+  "chars_total": 258959,
+  "going_concern": [
+   "held under escrow, is not available for general corporate purposes. The Company has significant near-term payment obligations, including HK$ 43,147,932 (approximately $ 5,497,047 ) payable under the Intellectual Property Assignment and Co-Ownership Agreement on or before December 31, 2026, against which the $ 880,000 escrow deposit is to be credited (Notes 6 and 8). In addition, the $ 270,000 received from L&H Inc. (“L&H”) under the PIPE Purchase Agreement (as defined below) on October 20, 2026 will become refundable only if the 300 Preferred Shares purchased by L&H have not been issued by January 31, 2027 , subject to extension by the Company in certain circumstances (Note 17). In addition, the holders of the Preferred Shares have waived Triggering Events relating to the registration of the Class A Ordinary Shares underlying the Preferred Shares only through the earlier of the effectiveness of a resale registration statement and the 90th day after its filing, provided that the registration statement is filed by December 5, 2026. The Company does not currently have sufficient cash to meet these obligations and will need to raise additional capital to do so. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited condensed consolidated financial statements are issued. Management’s plans to address these conditions include: (i) Additional Closings under the PIPE Purchase Agreement, which are at the Company’s option and subject to conditions that may not be satisfied or waived; (ii) sales of Class A Ordinary Shares to Atsion under the Equity Facility, which are subject to limitations, including that the Company may not deliver a purchase notice when its Class A Ordinary Shares trade below $1.00 per share, that Atsion may not beneficially own more than 4.9% of the outstanding Class A Ordinary Shares, volume and price limitations, that the requirement to register additional shares for resale (Note 11), and 80% of the net proceeds of which the Company has agreed to use to purchase cryptocurrency assets under its cryptocurrency treasury strategy; (iii) loans from the Company’s Chief Executive Officer, who advanced $100,000 on each of September 29, 2026 and October 1, 2026 under unsecured promissory notes payable on demand (Notes 8 and 17); and (iv) the management of opera",
+   "its cryptocurrency treasury strategy; (iii) loans from the Company’s Chief Executive Officer, who advanced $100,000 on each of September 29, 2026 and October 1, 2026 under unsecured promissory notes payable on demand (Notes 8 and 17); and (iv) the management of operating expenditures and discretionary spending. In addition, the Company must regain compliance with the Nasdaq minimum bid price requirement by December 7, 2026 (Note 11). In addition, the Company’s market value of listed securities was below the $ 5 million minimum under a Nasdaq rule approved by the SEC on July 22, 2026, which has been stayed pending Commission review; if the rule becomes effective, the Company could be subject to immediate suspension and delisting (Note 11). A delisting would constitute a Triggering Event under the Certificate of Designations, entitling holders of the Preferred Shares to require the Company to redeem their shares for cash at a premium, and could prevent the Company from selling shares under the Equity Facility. Because these plans depend on financing that is not committed and on conditions outside of the Company’s control, management has concluded that its plans do not alleviate the substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these unaudited condensed consolidated financial statements are issued. The unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern and do not include any adjustments relating to the recoverability and classification of asset carrying amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended (the “Securities Act”), as modified by the Jumpstart our Business Startups Act of 2012, (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the auditor attestation requirements of Section 404 of the Sarbanes-Oxley Act, reduced disclosure obligations regarding executive compensation in its",
+   "awn term loan. The Company is also under a deadline to regain compliance with the Nasdaq minimum bid price requirement by December 7, 2026. A failure to regain compliance with such requirements could result in a delisting of the Class A Ordinary Shares, which would constitute a Triggering Event under the Certificate of Designations and entitle holders of the Class A Preferred Shares to require the Company to redeem their shares for cash at a premium. Under such scenario, the Company may not have sufficient cash to satisfy its obligations towards holders of the Class A Preferred Shares which could prevent the Company from raising capital under the Equity Facility. In addition, the holders of the Preferred Shares have waived Triggering Events relating to the registration of the Class A Ordinary Shares underlying the Preferred Shares only through the earlier of the effectiveness of a resale registration statement and the 90th day after its filing, provided that the registration statement is filed by December 5, 2026. Because these plans depend on financing that is not committed and on conditions outside of the Company’s control, management has concluded that they do not alleviate the substantial doubt about the Company’s ability to continue as a going concern (see Note 2). The following table sets forth a summary of the cash flows for the six months ended September 30, 2026 and 2025: For the six months ended September 30, 2026 2025 Net cash (used in) provided by operating activities $ (3,020,483 ) $ 1,074,593 Net cash used in investing activities $ (192,085 ) $ (16,041,299 ) Net cash provided by financing activities $ 2,415,438 $ 15,345,000 Net (decrease) increase in cash and restricted cash $ (797,130 ) $ 378,294 Effect of currency translation on cash and cash equivalents $ 9,677 $ 95,542 Cash and restricted cash at the beginning of the period $ 2,713,466 $ 31,950 Cash and restricted cash at the end of the period $ 1,926,013 $ 505,786 16 As of September 30, 2026, the Company had total cash and restricted cash of $1,926,013, compared with $2,713,466 as of March 31, 2026. Of this amount, $256,013 represented unrestricted cash available for general corporate and working-capital purposes, and $1,670,000 represented restricted cash held in a non-interest-bearing escrow account maintained at East West Bank by Finuvia LLC, an affiliate of Precursor, a shareholder of"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex4-1.htm",
+   "description": "EX-4.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex10-2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex10-3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex10-4.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex10-5.htm",
+   "description": "EX-10.5"
+  },
+  {
+   "type": "EX-10.6",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex10-6.htm",
+   "description": "EX-10.6"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ofal-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ofal-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ofal-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ofal-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226053817/ofal-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

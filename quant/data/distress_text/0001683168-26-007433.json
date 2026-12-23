@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001683168-26-007433",
+ "cik": "1796949",
+ "company": "GenFlat Holdings, Inc.",
+ "form": "10-K",
+ "filed_date": "2026-09-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_i10k-063026.htm",
+  "chars_total": 324264,
+  "going_concern": [
+   "two years of audited financial statements in annual reports. ITEM 1A. RISK FACTORS. An investment in our securities involves a high degree of risk and represents a highly speculative investment. In addition to the other information contained in this Report on Form 10-K, you should carefully consider the following risks before investing in our securities. If any of the following risks occur, our business, operating results and financial condition could be materially adversely affected. As a result, the price of our common stock could decline, and you may lose all or part of your investment in our securities. The risks discussed below also include forward-looking statements, and our actual results may differ substantially from those discussed in these forward-looking statements. See “Forward-Looking Statements” in this Report on Form 10-K. The risks described below are not the only ones that we face. Additional risks not presently known to us or that we currently deem immaterial may also significantly impair our business operations and could result in a complete loss of your investment. RISKS RELATED TO OUR COMPANY AND OUR BUSINESS Our registered public accounting firm has expressed substantial doubt about the Company’s ability to continue as a going concern in their audit report. GenFlat does not have a history of profitable operations. As a result, the Company’s registered public accounting firm in their audit report has expressed substantial doubt about the Company’s ability to continue as a going concern. Continued operations are dependent on the Company’s ability to generate profitable operations. Furthermore, our Company has incurred an accumulated deficit of $11,093,510 from inception to June 30, 2026. The financial statements do not include any adjustments that might result from the uncertainty about the Company’s ability to continue its business. If we are unable to obtain additional financing from outside sources and eventually produce sufficient revenue, we may be forced to sell our assets, or curtail or discontinue our operations. As described in Note 1 of our audited financial statements contained in this Annual Report on Form 10-K, our auditors have issued a going concern opinion on our June 30, 2026 financial statements, expressing substantial doubt that we can continue as an ongoing business for the next twelve months after issuance of their re",
+   "e Company’s ability to generate profitable operations. Furthermore, our Company has incurred an accumulated deficit of $11,093,510 from inception to June 30, 2026. The financial statements do not include any adjustments that might result from the uncertainty about the Company’s ability to continue its business. If we are unable to obtain additional financing from outside sources and eventually produce sufficient revenue, we may be forced to sell our assets, or curtail or discontinue our operations. As described in Note 1 of our audited financial statements contained in this Annual Report on Form 10-K, our auditors have issued a going concern opinion on our June 30, 2026 financial statements, expressing substantial doubt that we can continue as an ongoing business for the next twelve months after issuance of their report based on our history of negative cash flows from operations and reporting of a net loss, and the expectation that we will continue to report negative cash flows from operations and a net loss. At June 30, 2026, the Company had not yet achieved consistent profitable operations and expects to incur further losses in the development of its business, all of which raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon its ability to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management has initiated a formal sales and marketing plan including direct email campaigns, industry events, and business to business digital advertising to generate sales. The Company also intends to raise funds through equity offerings to meet the capital requirements to manufacturer its products. However, there is no assurance of additional funding being available through these plans or other sources. 11 We have incurred substantial operating losses since our inception and will continue to incur substantial operating losses for the foreseeable future. Since its inception, GenFlat has been engaged primarily in the research and development of the GenFlat Container. As a result of these activities, we incurred significant losses and generated negative cash flow since our inception. We incurred a net loss of $3,315,190 for the year end",
+   "market acceptance of our products and competing products, and the rate at which we hire employees to support operations. We expect that we will incur approximately $330,000 of expenditures per month over the next 12 months. As of June 30, 2026, we had cash of $2,463,716, and working capital of $3,079,254. We believe that our existing cash will not be sufficient to fund our present operations during the next 12 months and beyond. The Company’s audited annual consolidated financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which assumes that the Company will be able to meet its obligations and continue its operations for its next fiscal year. Realization values may be substantially different from carrying values as shown and these financial statements do not give effect to adjustments that would be necessary to the carrying values and classification of assets and liabilities should the Company be unable to continue as a going concern. At June 30, 2026 the Company had not yet achieved consistent profitable operations and expects to incur further losses in the development of its business, all of which raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon its ability to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management has initiated a formal sales and marketing plan including direct email campaigns, industry events, and business to business digital advertising to generate sales. The Company also intends to raise funds through a future equity offering or offerings to meet the capital requirements to manufacture its products. However, there is no assurance of additional funding being available through these plans or other sources. 38 During the year ended June 30, 2026, the Company sold a total of 2,377,000 shares of common stock in exchange for net cash proceeds of $6,426,690. During the year ended June 30, 2026, the Company issued 43,667 shares sold for $262,000 during the year June 30, 2025 and was recorded as subscription payable on the consolidated balance sheet as of June 30, 2025. The Company also issued 16,666 shares for settlement o"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.7",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_ex1007.htm",
+   "description": "AMENDMENT NO. 1 DATED AUGUST 1, 2026 EMPLOYMENT AGREEMENT"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_ex2301.htm",
+   "description": "CONSENT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/genflat_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/gflt-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/gflt-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/gflt-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/gflt-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1796949/000168316826007433/gflt-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

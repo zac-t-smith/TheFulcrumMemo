@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001493152-26-051705",
+ "cik": "1011060",
+ "company": "Nordicus Partners Corp",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226051705/formnt10-q.htm",
+  "chars_total": 4876,
+  "nt_narrative": {
+   "text": "The Registrant was unable, without unreasonable effort and expense, to prepare its accounting records and schedules in sufficient time to enable its independent registered public accounting firm to complete its review of the Registrant’s financial statements to be contained in our Quarterly Report on Form 10-Q for the fiscal quarter ended September30, 2026. It is anticipated that the Form 10-Q, along with the unaudited financial statements, will be filed within the 5-day extension period.",
+   "chars_total": 493,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

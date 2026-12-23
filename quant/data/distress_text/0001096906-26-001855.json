@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001096906-26-001855",
+ "cik": "1352952",
+ "company": "CFN Enterprises Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cnfn-20260930_10q.htm",
+  "chars_total": 98178,
+  "going_concern": [
+   "pleted the acquisition of Prestige Worldwide Wine Company, LLC, a California limited liability company (“Prestige”). See Note 3 – Asset Acquisitions. In October 2025, J Street participated in the formation of a joint venture, Interstice Cellars LLC. See Note 9 – Non-Controlling Interests. Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis which implies the Company will continue to meet its obligations for the next 12 months as of the date these financial statements are issued. The Company had a working capital deficit of $ 25,292,214 and an accumulated deficit of $ 89,488,934 as of September 30, 2026. The Company also had a net loss of $ 3,358,270 for the nine months ended September 30, 2026 and used cash in operating activities from continuing operations of $ 602,934 during that period. Management’s plan to continue as a going concern includes raising capital in the form of debt or equity, growing the J Street and Prestige wine and beverage businesses, managing and reducing operating and overhead costs, and continuing to pursue strategic transactions and opportunities. These matters, among others, raise substantial doubt about the ability of the Company to continue as a going concern. These condensed consolidated financial statements do not include any adjustments to the amounts and classification of assets and liabilities that may be necessary should the Company be unable to continue as a going concern. The Company is also pursuing discounted settlement of discontinued obligations. 6 Basis of Presentation and Consolidation The accompanying condensed consolidated financial statements include the results of operations of the Company and its subsidiaries: CNP Operating, LLC, a Delaware limited liability company; Ranco LLC, a Delaware limited liability company (classified as a discontinued operation – see Note 12); J Street Capital Partners, LLC, a Florida limited liability company; Prestige Worldwide Wine Company, LLC, a California limited liability company (from November 3, 2025); and Interstice Cellars LLC, a Delaware limited liability company (from October 2025). All intercompany accounts and transactions between the Company and its subsidiaries have been eliminated in consolidation. The non-controlling interests in Interstice Cellars LLC are reported as a separate component of s",
+   "ttributable to higher selling, general and administrative expenses and interest expense, and to a net loss from discontinued operations compared to net income from discontinued operations in the prior-year period. Liquidity, Capital Resources and Going Concern As of September 30, 2026, we had cash of $4,036, a working capital deficit of $25,292,214, and an accumulated deficit of $89,488,934. For the nine months ended September 30, 2026, we incurred a net loss of $3,721,473 and used $602,934 of cash in operating activities from continuing operations. Our resources are limited. As we implement our growth strategy, poor strategic design or execution could impact negatively our operations and our cash flows. We expect that our expenses will continue to increase as we continue to integrate and commercialize the wine and beverage operations and continue the wind-down of Ranco. We have a history of losses and negative cash flows from operations. Our operations have been financed primarily through proceeds from the issuance of equity, borrowing money through the issuance of promissory notes and use of a credit facility. We may continue to incur losses in the future. These conditions raise substantial doubt about our ability to continue as a going concern within one year after the date that the unaudited condensed consolidated financial statements are issued. Management’s plans to address these conditions include the continued integration and commercialization of the J Street, Prestige and Interstice Cellars businesses, the pursuit of additional debt or equity financing, and the wind-down of Ranco’s discontinued operations. There can be no assurance that management’s plans will be successful. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. 27 Cash Flows The following is a summary of our cash flows for the nine months ended September 30, 2026 and 2025: Nine Months Ended September 30, 2026 2025 Net cash used in operating activities $ (488,336) $ (40,361) Net cash used in investing activities $ - $ (151,570) Net cash provided by (used in) financing activities $ 294,421 $ (79,579) Cash Used in Operating Activities Net cash used in operating activities from continuing operations was $602,934 during the nine months ended September 30, 2026, and cash transferred from discontinue"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cfn_ex31z1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cfn_ex32z1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cnfn-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cnfn-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cnfn-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABELS LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cnfn-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1352952/000109690626001855/cnfn-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

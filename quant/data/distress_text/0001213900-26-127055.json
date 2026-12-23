@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-127055",
+ "cik": "1505497",
+ "company": "BioRestorative Therapies, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-07",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/ea0314664-8k_biorestor.htm",
+  "chars_total": 4181,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 30, 2026, BioRestorative Therapies, Inc. (the “ Company ”) received a letter (the “ Notice ”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“ Nasdaq ”) indicating that, because the Company has not filed its Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2026 (the “ Q3 Form 10-Q ”), the Company is not in compliance with Nasdaq Listing Rule 5250(c)(1), which requires listed companies to timely file all required periodic financial reports with the Securities and Exchange Commission. As previously disclosed, on August 21, 2026, the Company received a similar notice with respect to its Quarterly Report on Form 10-Q for the quarterly period ended June 30, 2026 (the “ Q2 Form 10-Q ”). Nasdaq subsequently granted the Company an exception until February 16, 2027 to file the Q2 Form 10-Q. As indicated in the Notice, the Company has until January 15, 2027 to submit an update to its plan to regain compliance, and any additional exception Nasdaq may grant will be limited to February 16, 2027. The Notice has no immediate effect on the listing of the Company’s common stock, which continues to trade on The Nasdaq Capital Market under the symbol “BRTX.” The Company is working to complete and file the Q2 Form 10-Q and the Q3 Form 10-Q and intends to submit the update to its plan within the required period. There can be no assurance that Nasdaq will accept the Company’s updated plan or that the Company will regain compliance with Nasdaq Listing Rule 5250(c)(1) by February 16, 2027.",
+    "chars_total": 1667,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/brtx-20261130.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/brtx-20261130_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/brtx-20261130_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

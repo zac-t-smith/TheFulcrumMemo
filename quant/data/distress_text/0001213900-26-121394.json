@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-121394",
+ "cik": "1591913",
+ "company": "Innovative Payment Solutions, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/ea0311909-10q_innovative.htm",
+  "chars_total": 186309,
+  "going_concern": [
+   "dequate capital to fund operating losses until it establishes a revenue stream and, ultimately, becomes profitable. Management’s plans to continue as a going concern include raising additional capital through sales of equity securities and borrowing. However, management cannot provide any assurances that the Company will be successful in accomplishing any of its plans. If the Company is not able to obtain the necessary additional financing on a timely basis, the Company will be required to delay and reduce the scope of the Company’s development and operations. Continuing as a going concern is dependent upon its ability to successfully secure other sources of financing and attain profitable operations. The accompanying unaudited condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Company has determined that management’s current plans will likely not resolve the working capital deficit or the accumulated deficit in the short term. The current plan will not generate sufficient cash to cover operating expenses, requiring the Company to seek alternative forms of funding, there is substantial doubt about the Company’s ability to continue as a going concern. 11 INNOVATIVE PAYMENT SOLUTIONS, INC. Notes to the Unaudited Condensed consolidated Financial Statements 4 NOTES RECEIVABLE We have declared the Notes Receivable with Business Warrior to be in default and negotiations regarding the repayment of these notes is ongoing. The Company has been unsuccessful in securing repayment of these notes and accordingly has provided against the collectability of these notes as of September 30, 2026. Notes Receivable consists of the following: Description Interest Rate Maturity date Principal Accrued interest September 30, 2026 Amount, net December 31, 2025 Amount, net Business Warrior Corporation 0.0 % December 31, 2025 $ 226,190 $ - $ 226,190 $ 226,190 8.0 % November 1, 2024 30,000 3,682 33,682 33,682 8.0 % January 1, 2025 35,000 3,905 38,905 38,905 8.0 % February 1, 2025 50,000 5,271 55,271 55,271 8.0 % February 1, 2025 15,000 1,568 16,568 16,568 8.0 % April 27, 2025 50,000 4,373 54,373 54,373 Total Notes receivable 406,190 18,799 424,989 424,989 Less: impairment provision ( 406,190 ) ( 18,799 ) ( 424,989 ) ( 424,989 ) $ - $ - $ - $ - Discount amortized to income as dee",
+   "siness model and to meet our obligations discussed above. Additional debt financing, if available, may involve covenants restricting our operations or our ability to incur additional debt. Any additional debt financing or additional equity that we raise may contain terms that are not favorable to us or our stockholders and require significant debt service payments, which diverts resources from other activities. Moreover, there is a risk that financing may be unavailable to support our operations on favorable terms, or at all. There is also a significant risk that none of our plans to raise financing will be implemented in a manner necessary to sustain us for an extended period of time. If adequate funds are not available to us when needed, we may be required to continue with reduced or discontinued operations or to obtain funds through arrangements that may require us to relinquish rights to technologies or potential markets, any of which could have a material adverse effect on our Company. In addition, our inability to secure additional funding when needed could cause our business to fail or become bankrupt or force us to wind down or discontinue operations, accordingly, there is substantial doubt relating to our ability to continue as a going concern. We do not have any off-balance sheet financing arrangements as of the date of this Report. Capital Expenditures Our capital expenditure is dependent on our cash resources, currently we are not forecasting any capital expenditure for the 2026 fiscal year. Item 3. Quantitative and Qualitative Disclosures About Market Risks We are a smaller reporting company as defined by Rule 12b-2 of the Exchange Act and are not required to provide the information otherwise required under this Item. 46 Item 4. Controls and Procedures (a) Evaluation of Disclosure Controls and Procedures Pursuant to Rule 13a-15(b) under the Exchange Act, our management carried out an evaluation, with the participation of our Chief Executive Officer (“CEO”) who also fulfils the role of our President and Chief Financial Officer (“CFO”), of the effectiveness of our disclosure controls and procedures (as defined under Rule 13a-15(e) under the Exchange Act) as of the end of the period covered by this Report. Based upon that evaluation, our CEO concluded that our disclosure controls and procedures as of September 30, 2026 are not effective due to a la"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/ea031190901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/ea031190901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/cik0001591913-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/cik0001591913-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/cik0001591913-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/cik0001591913-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1591913/000121390026121394/cik0001591913-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050501",
+ "cik": "748592",
+ "company": "Ernexa Therapeutics Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/form10-q.htm",
+  "chars_total": 104702,
+  "going_concern": [
+   "r and sell up to $ 50.0 million of its common stock from time to time in one or more offerings (the “Universal Shelf”), which became effective on March 30, 2026. The Universal Shelf includes a prospectus supplement providing for sales of up to $ 9.2 million of common stock pursuant to an At-the-Market (“ATM”) program. The Company is subject to General Instruction I.B.6 of Form S-3 (the “baby shelf” rules), which limits the aggregate market value of securities the Company may sell under the Universal Shelf to no more than one-third of its public float in any 12-month period while its public float remains below $ 75.0 million. As of the filing of the Universal Shelf, one-third of the Company’s public float was approximately $ 9.2 million, representing the maximum amount to be sold under the ATM. As of September 30, 2026, the Company has sold securities worth approximately $ 3.7 million under the ATM, net of commissions. In connection with preparing the financial statements as of and for the three and nine months ended September 30, 2026, the Company evaluated whether there are conditions and events, considered in the aggregate, that are known and reasonably knowable that would raise substantial doubt about its ability to continue as a going concern within one year after the date that the financial statements are issued. As of September 30, 2026, the Company had approximately $ 5.6 million in cash, which is less than that needed to effect its current operating plan and forecasted cash requirements for the next twelve months. However, management expects that its ability to access capital under its ATM facility will cover a significant portion of the shortfall in its cash resources over the twelve months from the issuance date of these financial statements. Management is also actively pursuing additional financing opportunities to raise capital. Subsequent to the balance sheet date of September 30, 2026, the Company sold an additional 43,700 shares for net proceeds of $ 0.1 million in cash under the ATM. If the Company’s cash is not sufficient to meet future cash requirements, the Company may be required to reduce planned capital expenses, reduce operational cash uses or raise capital on terms that are not as favorable to the Company as they otherwise might be. 3. Fair Value of Financial Instruments Fair value is defined as the price that would be received to sel",
+   ", which includes the $2.0 million non-cash goodwill impairment charge. For the nine months ended September 30, 2026, we used $9.6 million of cash in operating activities. 23 On February 10, 2026, we received approximately $9.5 million in net proceeds from the Public Offering. On March 13, 2026, we filed the Universal Shelf, which included a prospectus for a $9.2 million ATM. The Universal Shelf is subject to the baby shelf rules, and as of the filing of the Universal Shelf, one-third of our public float was approximately $9.2 million, representing the maximum amount to be sold under the ATM. As of September 30, 2026, we received approximately $3.7 million in net proceeds from the sale of common stock under the ATM. To date, we have sold approximately 520,000 shares of common stock for net proceeds of approximately $3.9 million under the ATM, and we have approximately $5.3 million of shares remaining to sell under this facility. In connection with preparing the financial statement as of and for the three and nine months ended September 30, 2026, we evaluated whether there are conditions and events, considered in the aggregate, that are known and reasonably knowable that would raise substantial doubt about our ability to continue as a going concern within one year after the date that the financial statements are issued. As of September 30, 2026, we had approximately $5.6 million in cash, which is less than that needed to effect our current operating plan and forecasted cash requirements for the next twelve months. However, we expect that our ability to access additional capital under our ATM facility will cover a significant portion of the shortfall in our cash resources over the twelve months from the issuance date of these financial statements. Management is also actively pursuing other additional financing opportunities to raise capital. Subsequent to the balance sheet date of September 30, 2026, the Company sold an additional 43,700 shares for net proceeds of $0.1 million in cash under the ATM. If our cash is not sufficient to meet future cash requirements, we may be required to reduce planned capital expenses, reduce operational cash uses or raise capital on terms that are not as favorable to us as they otherwise might be. Any actions we may undertake to reduce planned capital purchases or reduce expenses may be insufficient to cover shortfalls in availab"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/erna-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/erna-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/erna-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/erna-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/748592/000149315226050501/erna-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

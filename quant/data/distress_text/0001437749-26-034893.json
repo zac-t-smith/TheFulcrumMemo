@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001437749-26-034893",
+ "cik": "1654948",
+ "company": "Hartman vREIT XXI, Inc.",
+ "form": "10-K/A",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926034893/harv20261231_10ka.htm",
+  "chars_total": 13387,
+  "going_concern": [
+   "and the related consolidated statements of operations, stockholders’ equity, and cash flows for each of the years in the two-year period ended December 31, 2024, and the related notes (collectively referred to as the consolidated financial statements). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its consolidated operations and its cash flows for each of the years in the two-year period ended December 31, 2024, in conformity with accounting principles generally accepted in the United States of America. The consolidated financial statements of Hartman vREIT XXI, Inc., as of December 31, 2022, were audited by other auditors whose report dated August 22, 2025, expressed an unqualified opinion on those consolidated financial statements. Going Concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern. As discussed in Note 2 to the consolidated financial statements, there is uncertainty about the ability of the Company to meet certain loan covenant requirements, which raises substantial doubt about its ability to continue as a going concern. Management's evaluation of the events and conditions and management’s plans in regarding these matters are also described in Note 2. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have,",
+   "nt estimates made by management, as well as evaluating the overall presentation of the consolidated financial statements. We believe that our audits provide a reasonable basis for our opinion. Critical Audit Matters The critical audit matters communicated below are matters arising from the current period audit of the consolidated financial statements that were communicated or required to be communicated to the audit committee and that: (1) relate to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the financial statements, taken as a whole, and we are not, by communicating the critical audit matters below, providing separate opinions on the critical audit matters or on the accounts or disclosures to which they relate. Going Concern: As discussed in Note 2, there has been uncertainty about the Company’s ability to meet certain loan covenants, the Company has incurred recurring losses from operation, and generated negative cash flows from operating activities and had an accumulated deficit that raises substantial doubt about the Company’s ability to continue as a going concern. Auditing management’s evaluation of going concern can be a significant judgement given the fact that the Company uses management estimates on future revenues and expenses, which are difficult to substantiate. We evaluated the appropriateness of the going concern, we examined and evaluated the financial information along with management’s plans to mitigate the going concern and management’s disclosure on going concern. /s/ M&K CPAS, PLLC We have served as the Company’s auditor since 2025. The Woodlands, Texas November 2, 2026 CORRECTED SIGNATURE SECTION OF ORIGINAL FORM 10-K Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized, on November 2, 2026. HARTMAN vREIT XXI, INC. By: /s/ Allen R. Hartman Allen R. Hartman, Chairman of the Board, Chief Executive Officer and President (Principal Executive Officer, Principal Financial Officer, and Principal Accounting Officer) Pursuant to the requirements of the Securities Exchange Act of 1934, this report has been"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926034893/ex_1038428.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926034893/fil-20241231.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926034893/fil-20241231_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926034893/fil-20241231_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1654948/000143774926034893/fil-20241231_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

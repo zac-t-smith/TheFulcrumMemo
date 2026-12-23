@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-051369",
+ "cik": "1311673",
+ "company": "Yale Transaction Finders, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/form10-q.htm",
+  "chars_total": 34139,
+  "going_concern": [
+   "ty in practice associated with certain aspects of the recognition and measurement related to accounting for income taxes and has analyzed filing positions in all of the federal and state jurisdictions where it is required to file income tax returns, as well as open tax years in these jurisdictions. The Company has identified its federal income tax return and its state franchise tax return in Delaware as “major” tax jurisdictions, as defined. The Company believes that its income tax filing positions and deductions will be sustained on audit and does not anticipate any adjustments that will result in a material adverse effect on the Company’s financial condition, results of operations, or cash flow. Therefore, no reserves for uncertain income tax positions have been recorded pursuant to ASC-740. GOING CONCERN The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company generated a net loss of $ 23,521 for the nine-month period ended September 30, 2026 and had a negative working capital of $ 190,846 and an accumulated deficit of $ 1,421,109 as of September 30, 2026, respectively. These conditions, among others, raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s continuation as a going concern is dependent on working capital advances being provided by the Company’s officers and significant stockholders described in Note 3 for its ability to meet its obligations, to obtain additional financing as may be required and ultimately to attain profitability. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. There is no assurance that the working capital advances will continue in the future nor that Company will be successful in raising additional funds through other sources. The Company’s plan to alleviate the going concern issue is to continue to seek out a merger partner which has the financial resources to address the going concern question. (2) SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES NEW ACCOUNTING PRONOUNCEMENTS From time-to-time new accounting pronouncements are issued by the Financial Accounting Standards Board or other standard setting bodies that may have an impact on the Company’s accounting and reporting. The Company believes that such recently issued accounting pronouncements and o",
+   "ange Act, which also probably would result in suspension of trading or quotation in our stock and could result in fines and penalties to us under the Exchange Act; ● curtailing or eliminating our ability to locate and perform suitable investigations of potential acquisitions; or ● inability to complete a desirable acquisition due to lack of funds to pay legal and accounting fees and acquisition-related expenses. We hope to require potential candidate companies to deposit funds with us that we can use to defray professional fees and travel, lodging and other due diligence expenses incurred by our management related to finding and investigating a candidate company and negotiating and consummating a business combination. There is no assurance that any potential candidate will agree to make such a deposit. 10 G oing Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. We generated a net loss of $ 23,521 for the nine-month period ended September 30, 2026 and had a negative working capital of $190,846 and an accumulated deficit of $ 1,421,109 as of September 30, 2026, respectively. These factors, among others, raise substantial doubt regarding the Company’s ability to continue as a going concern. The continuation of the Company as a going concern is dependent upon the continued financial support from its shareholders or the ability of the Company to obtain necessary equity financing to continue operations. The financial statements do not include any adjustments that might result from the uncertainty about our ability to continue our business. Given the Company’s limited resources and limited access to capital, there is little the Company can do to address this issue until it identifies and completes a transaction with a third party. There is no guarantee that such a transaction can be completed, and if one is completed, that it will be on terms which are beneficial to shareholders or alleviate the substantial doubt about the Company’s ability to continue as a going concern. The Company’s plan to alleviate the going concern issue is to continue to seek out a merger partner which has the financial resources to address the going concern issue. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on o"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ytfd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ytfd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ytfd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ytfd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1311673/000149315226051369/ytfd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

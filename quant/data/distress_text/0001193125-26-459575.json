@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-459575",
+ "cik": "2077709",
+ "company": "Rank One Computing Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+  "chars_total": 168268,
+  "going_concern": [
+   "is concentrated among a limited number of U.S. Government and government-adjacent customers, and the timing of customer billings, collections, and contract awards is influenced by federal budgeting and appropriation cycles. Two customers represented 52% of our accounts receivable as of September 30, 2026. As a result, our quarterly cash flow from operations may vary significantly from period to period, and a delay in collection from a significant customer could have a disproportionate effect on our liquidity in any given quarter. We monitor working capital, days sales outstanding, and our concentrated receivable balances on a regular basis. Our revolving line of credit provides for borrowings of up to $2.5 million. The facility is payable on demand and may be cancelled by either party at any time upon written notice. Accordingly, we do not consider availability under the facility to be a committed source of liquidity. Based on management’s evaluation as of September 30, 2026, including consideration of our cash, expected cash flows from operations and our forecasted operating plan, management concluded that there are no conditions or events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern within one year after the date that these condensed consolidated financial statements are issued. In reaching this conclusion, management did not rely on availability under our revolving line of credit. Our future capital requirements will depend on many factors, including our rate of revenue growth, the timing and extent of our product development and sales and marketing activities, the pace of customer acquisition, and general market conditions. We may seek additional equity or debt financing in the future to fund our growth strategy, though there can be no assurance that such financing will be available on acceptable terms, or at all. 40 Material Cash Requirements Our material cash requirements as of September 30, 2026 consist primarily of the following: Operating lease obligations: We lease office space under non-cancelable operating leases for our offices in Denver, Colorado, Morgantown, West Virginia, and Grand Rapids, Michigan. As of September 30, 2026, the total undiscounted future minimum lease payments under these leases were approximately $1.1 million, of which $0.4 million is payable within the next twel"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

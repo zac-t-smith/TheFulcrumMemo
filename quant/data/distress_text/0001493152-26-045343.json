@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-045343",
+ "cik": "1973056",
+ "company": "Bowen Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-10-01",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/form10-q.htm",
+  "chars_total": 82904,
+  "going_concern": [
+   "orward Purchase Shares will be retained by Purchaser. Prior to the Maturity Date, the Purchaser may sell Commitment Shares at any price in Purchaser’s sole discretion. The Purchaser has agreed that until the Maturity Date, the Prepaid Forward Purchase Shares may not be sold for a price less than the Reference Price. The “Reference Price” will initially equal the Redemption Price and may, at the Company’s option, be reduced (but never increased) at any time to the lowest daily volume weighted average price of the Company Ordinary Shares for the preceding 10 trading days. Going Concern Consideration As of March 31, 2026, the Company had cash and cash equivalent of $ 6,996 and a working capital deficit of $ 2,458,756 . The Company has incurred and expects to continue to incur significant professional costs to remain as a publicly traded company and to incur transaction costs in pursuit of a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management believes that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete a Business Combination within the Combination Period and such period is not extended, there will be a liquidation and subsequent dissolution. In response to these conditions, management intends to continue to pursue the consummation of the Business Combination with Qianzhi. The Company has obtained shareholder approvals to extend the date by which it must consummate a Business Combination to as late as December 31, 2026. Prior to the consummation of a Business Combination, the Company intends to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, the Company is seeking alternative ways to complete the Business Combination, including applying to have the Company’s securities quoted on the OTC market in order to maintain the Company’s public trading status. Management cannot conclude that it is probable that these plans will be effectively implemented within one year after the date that the consolidated financial statements are issued, or that, if implemented, the plans would mitigate the conditions tha",
+   "ial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete a Business Combination within the Combination Period and such period is not extended, there will be a liquidation and subsequent dissolution. In response to these conditions, management intends to continue to pursue the consummation of the Business Combination with Qianzhi. The Company has obtained shareholder approvals to extend the date by which it must consummate a Business Combination to as late as December 31, 2026. Prior to the consummation of a Business Combination, the Company intends to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, the Company is seeking alternative ways to complete the Business Combination, including applying to have the Company’s securities quoted on the OTC market in order to maintain the Company’s public trading status. Management cannot conclude that it is probable that these plans will be effectively implemented within one year after the date that the consolidated financial statements are issued, or that, if implemented, the plans would mitigate the conditions that raise substantial doubt about the Company’s ability to continue as a going concern; accordingly, management has concluded that the plans do not alleviate such substantial doubt. The consolidated financial statements do not include any adjustments that might result from the outcome of the uncertainty. 9 NOTE 2 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation and Principles of Consolidation The accompanying unaudited consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“US GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the unaudited financial statements reflect all adjus",
+   "certain of our officers and directors may, but are not obligated to, loan us funds on a non-interest bearing basis as may be required. If we complete our initial business combination, we would repay such loaned amounts. In the event that our initial business combination does not close, we may use a portion of the working capital held outside the trust account to repay such loaned amounts but no proceeds from our trust account would be used for such repayment. Other than as described above, the terms of such loans by our officers and directors, if any, have not been determined and no written agreements exist with respect to such loans. 18 As of March 31, 2026, we had cash and cash equivalent of $6,996 and a working capital deficit of $2,458,756. We have incurred and expect to continue to incur significant professional costs to remain as a public traded company and to incur transaction costs in pursuit of a Business Combination. In connection with our assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” we believe that these conditions raise substantial doubt about our ability to continue as a going concern. In addition, if we are unable to complete a Business Combination within the Combination Period and such period is not extended, there will be a liquidation and subsequent dissolution. As a result, we have determined that such additional condition also raises substantial doubt about our ability to continue as a going concern. In response to these conditions, we intend to continue to pursue the consummation of the Business Combination with Qianzhi. We have obtained shareholder approvals to extend the date by which we must consummate a Business Combination to as late as December 31, 2026. Prior to the consummation of a Business Combination, we intend to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, we are seeking alternative ways to complete the Business Combination, including applying to have our securities quoted on the OTC market in order to maintain our public trading status. We cannot conclude that it is probable that these plans will be effectively implemented within one year after the date that the consolidated financial statements are issued, or tha"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/bown-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/bown-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/bown-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/bown-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045343/bown-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

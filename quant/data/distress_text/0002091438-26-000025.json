@@ -1,0 +1,65 @@
+{
+ "accession_no": "0002091438-26-000025",
+ "cik": "2091438",
+ "company": "Nex Neo Tech Inc.",
+ "form": "10-K",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/nexneo_10k31aug2026.htm",
+  "chars_total": 81640,
+  "going_concern": [
+   "REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the Board of Directors and Stockholders of NEX NEO TECH INC. Opinion on the Financial Statements We have audited the accompanying balance sheets of Nex Neo Tech Inc. (the “Company”) as of August 31, 2026 and 2025, and the related statements of operations, changes in stockholders’ equity, and cash flows for each of the years in the two-year period ended August 31, 2026, and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements, present fairly, in all material respects, the financial position of the Company as of August 31, 2026 and 2025, and the results of its operations and its cash flows for each of the years in the two-year period ended August 31, 2026, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company has an accumulated deficit of $74,576, incurred a net loss of $71,862 for the year ended August 31, 2026. These matters raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As par",
+   "ently publicly available at https://try.nexneoinc.com. The service provides programmatic optical character recognition (“OCR”) and text extraction from digital images and scanned documents. It supports multiple languages, common image formats (JPEG, PNG, GIF, TIFF), machine-readable text output (e.g., JSON), batch processing, confidence scoring, and optional pre-processing parameters. The Blog Section of our website has been publicly available on our website since February 27, 2026. Development of the Ad Copy Generator API was completed on August 31, 2026. Subsequent to fiscal year end, on September 1, 2026, the Ad Copy Generator API became publicly available on our website. The Company has elected August 31st as its fiscal year-end. 2. GOING CONCERN Our financial statements have been prepared on a going concern basis, which assumes that we will be able to realize our assets and discharge our liabilities and commitments in the normal course of business for the foreseeable future. We have an accumulated deficit of $ 74,576 as of August 31, 2026, had a net loss of $ 71,862 , and used net cash of $ 76,282 in operating activities for the year ended August 31, 2026. These factors raise substantial doubt about our ability to continue as a going concern. Our ability to continue as a going concern is dependent upon generating profitable operations in the future and/or to obtain the necessary financing to meet our obligations and repay our liabilities arising from normal business operations when they come due. Our management intends to finance operating costs over the next twelve months with loans from related parties and public issuance of common stock. While we believe that we will be successful in obtaining the necessary financing and generating revenue to fund our operations, meet regulatory requirements, and achieve commercial goals, there are no assurances that such additional funding will be achieved and that we will succeed in our future operations. 3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The Company uses the accrual basis of accounting and accounting principles. The financial statements of the Company have been prepared in accordance with generally accepted accounting principles in the United States of America (“GAAP”) and are presented in US dollars. The Financial Statements and related disclosures have been prepared pursuant to"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-14.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/exhibit14_1.htm",
+   "description": "CODE OF ETHICS"
+  },
+  {
+   "type": "EX-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/exhibit19.htm",
+   "description": "INSIDER TRADING POLICY"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/ex31.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/ex32.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/none-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/none-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/none-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/none-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2091438/000209143826000025/none-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-126310",
+ "cik": "1831359",
+ "company": "Jaws Mustang Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-20260930x10q.htm",
+  "chars_total": 122860,
+  "going_concern": [
+   "due upon the earlier of the closing of a Business Combination or wind up. The Company borrowed the full $ 435,771 on February 24, 2026 and no further borrowings are available under the February 2026 Note as of September 30, 2026. If the Business Combination is not consummated, the Company will need to raise additional capital through loans or additional investments from its Sponsor, shareholders, officers, directors, or third parties. The Company’s officers, directors and the Sponsor may, but are not obligated to, loan the Company funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. These conditions raise substantial doubt about the Company’s ability to continue as a going concern through one year from the date of these unaudited condensed financial statements if a Business Combination is not consummated. These unaudited condensed financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Going Concern,” the Company has up to December 4, 2026 to consummate a Business Combination. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition and mandatory liquidation raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be re",
+   "r withdrawal and does not incur interest. The February 2026 Note is due upon the earlier of the closing of a Business Combination or wind up. As of September 30, 2026 and December 31, 2025, there were amounts of $435,771 and $0 outstanding under the February 2026 Note, respectively. Going Concern If the Business Combination is not consummated, we will need to raise additional capital through loans or additional investments from our sponsor, shareholders, officers, directors, or third parties. Our officers, directors and sponsor may, but are not obligated to, loan us funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet our working capital needs. Accordingly, we may not be able to obtain additional financing. If we are unable to raise additional capital, we may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing will be available to us on commercially acceptable terms, if at all. These conditions raise substantial doubt about our ability to continue as a going concern through one year from the date of these unaudited condensed financial statements if a Business Combination is not consummated. These unaudited condensed financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should we be unable to continue as a going concern. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40 “Going Concern,” the Company has up to December 4, 2026 to consummate a Business Combination. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition and mandatory liquidation raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831359/000110465926126310/jwsm-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-425389",
+ "cik": "1616262",
+ "company": "Rocky Mountain Chocolate Factory, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-19",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526425389/rmcf-20260831.htm",
+  "chars_total": 109190,
+  "going_concern": [
+   "ount of cash, accounts receivable, accounts payable and accrued liabilities approximate fair value due to their short-term maturities. The carrying value of the notes payable approximates fair value based on current borrowing rates available to the Company. The following table summarizes the number of stores operating under the Rocky Mountain Chocolate Factory brand at August 31, 2026: Stores Open at February 28, 2026 Opened Closed Transferred Stores Open at August 31, 2026 Rocky Mountain Chocolate Factory Company-owned stores 3 - - 2 5 Franchise stores - Domestic stores and kiosks 136 2 ( 2 ) ( 2 ) 134 International license stores 3 - - - 3 Cold Stone Creamery - co-branded 101 - ( 5 ) - 96 U-Swirl - co-branded 10 - - - 10 Total 253 248 8 Table of Contents Rocky Mountain Chocolate Factory, Inc. and Subsidiaries Notes to Condensed Consolidated Financial Statements (Unaudited) Liquidity and Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. In accordance with ASC 205-40, Going Concern, the Company’s management has evaluated whether there are conditions and events, considered in the aggregate, which raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the accompanying financial statements are issued. During the six months ended August 31, 2026, the Company incurred a net loss of $ 2.4 million and used cash in operating activities of $ 0.5 million . The Company was not in compliance with the loan covenants as of August 31, 2026 for both of its debt agreements (see Note 8). The Company has not received a waiver from its lenders as of the date of the quarterly report, but it is in compliance with all other aspects of its debt agreements. The debt has been classified as a current liability at August 31, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these consolidated financial statements are issued. The accompanying condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Company’s ability to continue as a going concern is dependent on its ability to continue to implement its business plan. The Company continues to explore supplementa",
+   "ization of $0.7 million and stock compensation expense of $0.1 million, partially offset by recovery of accounts and notes receivable of $0.1 million. During the six months ended August 31, 2026, cash flows used in investing activities were $0.3 million, primarily due to the purchases of property and equipment of $0.2 million, and the acquisition of the retail stores in Nashville, TN and Chino Hills, CA for $0.1 million. In comparison, cash flows used in investing activities were $0.4 million during the six months ended August 31, 2025, primarily due to the purchases of property and equipment of $0.2 million, and the acquisition of the retail store in Camarillo, CA for $0.2 million. Cash flows used in financing activities during the six months ended August 31, 2026 were $31 thousand compared to $1.8 million in cash flows provided by financing activities during the six months ended August 31, 2025. The Company received $1.8 million in proceeds from notes payable during the six months ended August 31, 2025. Despite improvements in the operating activities, the Company continues to rely on outside sources of financing to sustain its operations. As a result, the conditions above raise substantial doubt regarding our ability to continue as a going concern for a period of at least one year from the date of issuance of these financial statements. In addition, our independent registered public accounting firm, in their report on the Company’s February 28, 2026 audited financial statements, raised substantial doubt about the Company’s ability to continue as a going concern. The Company's ability to continue as a going concern is dependent on its ability to continue to implement its business plan. The Company continues to explore supplemental liquidity resources and alternative sources of debt financing to reduce interest rates. The Company intends to reduce overhead costs, improve manufacturing efficiencies, and increase profit and gross margins by better aligning its costs with the delivery and sale of products to its franchise system, current and new specialty market customers, and e-commerce customers. The Company intends to benefit from its historically busy season of holiday product sales. The Company has recently developed and enhanced third-party delivery channels for current and new franchise locations, including websites for each location which is expected t"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526425389/rmcf-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526425389/rmcf-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526425389/rmcf-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526425389/rmcf-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000119312526425389/rmcf-20260831.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

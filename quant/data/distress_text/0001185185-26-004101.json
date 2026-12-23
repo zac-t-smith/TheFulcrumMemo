@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001185185-26-004101",
+ "cik": "1903784",
+ "company": "Vogenx, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-09-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenx10q063026.htm",
+  "chars_total": 414088,
+  "going_concern": [
+   "n as of June 30, 2026. Since inception, the Company has financed its operations primarily through the issuance of equity securities and convertible notes. As of June 30, 2026, the Company had cash and cash equivalents of $ 193 thousand. During August 2026, the Company completed its initial public offering (the “IPO”). Including proceeds from the exercise of the underwriter’s over-allotment option, the Company received aggregate net proceeds of approximately $ 84.9 million from the IPO after deducting underwriting discounts and commissions and offering expenses payable by the Company. 5 Table of Contents Management considered the successful completion of the IPO and the exercise of the overallotment option in its evaluation of the Company’s ability to continue as a going concern. Based on the Company’s current operating plan and available cash resources, including the net proceeds received from the IPO and related overallotment option exercise, management believes the Company’s cash and cash equivalents will be sufficient to fund operations and meet its obligations for at least 12 months from the date these financial statements are issued. Accordingly, management has concluded that substantial doubt regarding the Company’s ability to continue as a going concern does not exist. The accompanying financial statements have been prepared on a going concern basis. Reverse stock split On July 21, 2026 the Company’s board of directors approved a one-for-three reverse stock split, which was effected on July 28, 2026, of the Company’s issued and outstanding shares of common stock. Accordingly, all issued and outstanding share and per share amounts of common stock and stock option awards for all periods presented in the accompanying financial statements and notes thereto have been adjusted retroactively, where applicable, to reflect this reverse stock split. The par value of the common stock and preferred stock and the number of authorized shares were not changed as a result of the reverse stock split. Initial public offering In August 2026, the Company completed the IPO, pursuant to which the Company issued and sold 7,187,500 shares of its common stock at a public offering price of $ 13.00 per share, including 937,500 additional shares of its common stock pursuant to the exercise in full by the underwriter of its option to purchase shares of common stock from the Compa"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenxex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenxex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenxex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogenxex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogx-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogx-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogx-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogx-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526004101/vogx-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001539497-26-002979",
+ "cik": "844985",
+ "company": "POSITRON CORP",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/n5417_x9-10q.htm",
+  "chars_total": 150746,
+  "going_concern": [
+   "ns was $ 2,419,813 Additionally, at September 30, 2026, the Company had: ● Accumulated deficit of $ 148,108,230; ● Stockholders’ deficit of $ 550,223 ; ● Working capital deficiency of $ 1,200,539 ; ● Notes payable - related parties of $ 2,775,000 in principal due within twelve (12) months, including $ 875,000 due December 31, 2026 ; and ● Convertible advance payable of $ 563,000 due on demand The Company has cash on hand of $ 1,925,653 at September 30, 2026. The Company does not expect to generate sufficient revenues and positive cash flows from operations sufficiently to meet its current obligations. However, the Company may seek to raise debt or equity-based capital at favorable terms, though such terms are not certain. On September 30, 2026, the Company issued notes payable to a significant stockholder and to an entity affiliated with a member of the Board of Directors in the aggregate principal amount of $ 1,900,000 , maturing September 30, 2027 . The Company also has a $ 2,000,000 line of credit with a significant stockholder, under which no advances had been drawn at September 30, 2026, subject to a maximum of $ 500,000 per calendar quarter (see Note 5). These factors create substantial doubt about the Company’s ability to continue as a going concern within the twelve-month period subsequent to the date that these financial statements are issued. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Management’s strategic plans include the following: ● Execute business operations more fully during the current year; ● Expand its reach within nuclear cardiology with the launch of our PET-CT system which provides greater features and functions now available to nuclear cardiologists and their diagnostic capabilities; ● Enter the vast oncology market with its new PET-CT system with a faster, smaller, more economical solution for practices, hospitals, and patients; F- 8 POSITRON CORPORATION NOTES TO FINANCIAL STATEMENTS SEPTEMBER 30, 2026 AND 2025 (UNAUDITED) ● Explore and execute prospective strategic and partnership opportunities; and ● Pursue to “Up-List” to a more prominent publicly reporting exchange. Note 2 - Summary of Significant Accounting Policies Business Segments and Expense Disclosure The Company follows Financial Accounting Standards Board (FASB) ASC 280, Segment",
+   "e is no guarantee that management will be able to continue to raise capital if needed in the future, and if able to raise these funds, obtaining this capital may not be on favorable terms. The Company has cash on hand of $1,925,653 at September 30, 2026. The Company does not expect to generate sufficient revenues and positive cash flow from operations sufficiently to meet its current obligations, including a working capital deficiency of $1,200,539. At September 30, 2026, the Company had $2,000,000 available under its line of credit - related party, under which no advances had been drawn, subject to a maximum of $500,000 per calendar quarter and fourteen (14) days written notice per advance. However, the Company may seek to raise debt or equity-based capital at favorable terms, though such terms are not certain. Balance at Period Change September 30, 2026 December 31, 2025 $ Change % Change Cash and cash equivalents $ 1,925,653 $ 2,520,466 $ (594,813 ) (23.6 %) Total current assets 2,879,008 3,339,186 (460,178 ) (13.8 %) Total current liabilities 4,079,547 2,402,141 1,677,406 69.8 % Working capital (deficiency) $ (1,200,539 ) $ 937,045 $ (2,137,584 ) (228.1 %) These factors create substantial doubt about the Company’s ability to continue as a going concern within the twelve-month period subsequent to the date that these financial statements are issued. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Accordingly, the financial statements have been prepared on the basis that assumes the Company will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. Management’s strategic plans include the following: ● Execute business operations more fully during the current year. ● Expand its reach within nuclear cardiology with the launch of our PET-CT system which provides greater features and functions now available to nuclear cardiologists and their diagnostic capabilities. ● Enter the vast oncology market with its new PET-CT system with a faster, smaller, more economical solution for practices, hospitals, and patients. ● Explore and execute prospective strategic and partnership opportunities; and ● Pursue to “Up-List” to a more prominent publicly reporting exchange. At Septe"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/n5417_x9-ex311.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER, PURSUANT TO RULE 13A-14A AND 15-D-"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/n5417_x9-ex321.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER, PURSUANT TO 18 U.S.C SECTION 1350,"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/posc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/posc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/posc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/posc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/844985/000153949726002979/posc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

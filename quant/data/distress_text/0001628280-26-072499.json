@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001628280-26-072499",
+ "cik": "2036042",
+ "company": "Sionna Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-20260930.htm",
+  "chars_total": 390551,
+  "going_concern": [
+   "rsonnel, the ability to attract and retain qualified employees, reliance on third-party organizations, compliance with government regulations, and the need to obtain additional financing. Product candidates currently under development will require significant additional research and development efforts, including extensive clinical testing and regulatory approval, prior to commercialization. These efforts will require significant amounts of additional capital, adequate personnel infrastructure, and extensive compliance reporting capabilities. Even if the Company’s development efforts are successful, it is uncertain when, if ever, the Company will realize significant revenue from product sales. Liquidity and Going Concern The Company has incurred annual net operating losses and has generated negative operating cash flows in every year since inception. As of September 30, 2026, the Company had an accumulated deficit of $ 345.4 million. The Company expects its operating losses to continue into the foreseeable future as it continues to pursue its research and development efforts. The Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these condensed consolidated financial statements are issued. The Company believes that its existing cash, cash equivalents and marketable securities of $ 249.8 million as of September 30, 2026, will be sufficient to allow the Company to fund operations beyond twelve months from the date that the financial statements are issued. In March 2026, the Company entered into a sales agreement with Leerink Partners LLC (“Leerink”), under which the Company, from time to time, may issue and sell shares of the Company’s common stock through an \"at the market\" equity offering program under which Leerink is acting as sales agent, for aggregate gross sale proceeds of up to $ 250.0 million. As of September 30, 2026, the Company has not sold any shares of common stock under the sales agreement. 2. Summary of Significant Accounting Policies The Company’s significant accounting policies are disclosed in Note 2, “Summary of Significant Accounting Policies,” in the audited consolidated annual financial statements in the Annual Report on Form 10-K for the year ended December 31, 2025, which"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-3q26xex311certifica.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-3q26xex312certifica.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-3q26xex321certifica.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2036042/000162828026072499/sionna-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

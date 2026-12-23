@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001477932-26-007247",
+ "cik": "1912540",
+ "company": "Sound Cave Technology Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti_10q.htm",
+  "chars_total": 33164,
+  "going_concern": [
+   "onths ended September 30, 2026 and 2025 During the nine months ended September 30, 2026, we incurred $37,947 of operating expenditure comprised of general and administrative expenses of $7,297 and professional fees of $30,650. During the nine months ended September 30, 2025, we incurred $53,800 of operating expenditure comprised of general and administrative expenses of $22,850 and professional fees of $30,950. Cash Flows During the nine months ended September 30, 2026, we used $34,597 cash for operating activities. For the nine months ended September 30 2025, we used $47,208. During the nine months ended September 30, 2026, net cash provided by financing activities is $34,498. Company received $34,498 from the President and Director towards Company operating expenses. During the nine months ended September 30 2025, net cash provided by financing activities of $47,308. Company received $47,108 from the President and Director towards Company operating expenses and $200 for proceeds from common stock. Trends There is no assurance that we will be able to generate cash flow from our operations. The outcome of these matters cannot be predicted with any certainty at this time and raises substantial doubt that we will be able to continue as a going concern. 12 Table of Contents Off-Balance Sheet Arrangements We have no significant off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in our financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that are material to our stockholders. Inflation The effect of inflation on our revenues and operating results has not been significant. Critical Accounting Policies Our financial statements are presented in United States dollars and are prepared using the accrual method of accounting, which conforms to US GAAP. We have elected to use the extended transition period for complying with new or revised accounting standards under Section 102(b)(1) of the JOBS Act. This election allows us to delay the adoption of new or revised accounting standards that have different effective dates for public and private companies until those standards apply to private companies. As a result of this election, our financial statements may not be comparable to companies that comply with public Company e",
+   "nts are of a normal recurring nature. The results of operations for interim periods are not necessarily indicative of the results that may be expected for any other interim period or for a full year. Certain information, accounting policies and footnote disclosures normally included in financial statements prepared in conformity with accounting principles generally accepted in the United States of America have been omitted pursuant to such rules and regulations, although we believe that the disclosures are adequate to make the information presented not misleading. Going Concern The Company’s financial statements have been prepared on a going concern basis, which implies that the Company will continue to realize its assets and discharge its liabilities in the normal course of business. The Company has generated no revenues to date, has a working capital deficit of $164,384 and has an accumulated deficit of $186,863. The continuation of the Company as a going concern is dependent upon the continued financial support from its shareholders, the ability to raise equity or debt financing, and the attainment of profitable operations from the Company’s future business. These factors raise substantial doubt regarding the Company’s ability to continue as a going concern. These financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Use of Estimates and Assumptions The preparation of financial statements in conformity with accounting principles generally accepted in the United States of America requires management to make certain estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenues and expenses during the reporting periods presented. We are required to make judgments and estimates about the effect of matters that are inherently uncertain. Although we believe our judgments and estimates are appropriate, actual future results may be different; if different assumptions or conditions were to prevail, the results could be materially different from our reported results. Recent Accounting Pronouncements We review new accounting standards a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1912540/000147793226007247/scti-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

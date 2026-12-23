@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001437749-26-035344",
+ "cik": "1017655",
+ "company": "PAID INC",
+ "form": "8-K",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/payd20261105_8k.htm",
+  "chars_total": 6712,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01. Entry Into a Material Definitive Agreement On October 13, 2022, the Company entered in a Securities Purchase Agreement with respect to a secured $1,875,000 convertible note made by Embolx, Inc. The note was purchased at a 20% ($375,000) original issue discount and is subject to a 9-month maturity, after which, if unpaid would then carry a 20% interest rate. The Company has the option to convert the note into shares of common stock of Embolx. The note is secured by substantially all assets of Embolx. Under the SPA, the Company has a right to purchase additional notes and receive warrants on the same terms for a total potential investment amount of $2,000,000 with an additional over-allotment option of $500,000 as defined in the securities purchase agreement. As of July 19, 2023, the note was in default and carried an additional 20% penalty and 20% interest resulting in $578,425 of other income which was recognized in the Company’s consolidated financial statements for the year ended December 31, 2023. In March 2024, the Company amended and replaced the note and terminated certain warrants related to it. The terms on the amended note include an additional investment by the Company of $500,000 with a 25% original issue discount and was due on June 19, 2024. The Company was granted a $50,000 increase to the debt owed by Embolx which was applied toward related expenses. The note receivable was in default effective June 19, 2024. On July 29, 2024, the Board of Directors approved an extension with Embolx which was effective as of January 31, 2025. The Company entered into a Forbearance and Loan Modification Agreement with Embolx which extended the note of $5,967,100 until September 30, 2025 and carried a 25% interest rate. On September 30, 2025 the Company amended the Forbearance Agreement to expire on August 31, 2026. By letter agreement dated August 31, 2026, the Company further extended the Forbearance Agreement through October, 31, 2026. Effective October 31, 2026, the Company has extended the Forbearance Agreement through January 31, 2027.",
+    "chars_total": 2084,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.6",
+   "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/ex_1039554.htm",
+   "description": "EXHIBIT 10.6"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/payd-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/payd-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/payd-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/payd-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-10.6",
+   "url": "https://www.sec.gov/Archives/edgar/data/1017655/000143774926035344/ex_1039554.htm",
+   "description": "EXHIBIT 10.6",
+   "text": "EX-10.6 2 ex_1039554.htm EXHIBIT 10.6 ex_1039554.htm Exhibit 10.6 October 31, 2026 Reference is made to that certain Forbearance and Loan Modification Agreement (the “Agreement”), dated as of January 31, 2025, between the undersigned – Paid, Inc. (“Paid”) and Embolx, Inc. (“Embolx”). Pursuant to the Agreement, Paid agreed to forbear certain rights as described therein until the earlier of a Forbearance Termination Event set forth in Section 5 of the Agreement or September 30, 2025, which date was previously extended to August 30, 2026 pursuant to that certain letter agreement dated January 31, 2025 between Paid and Embolx (the “First Side Letter”), and further extended to October 31, 2026 pursuant to that certain letter agreement dated August 28, 2026 between Paid and Embolx (the “Second Side Letter,” and together with the First Side Letter, the “Prior Side Letters,” and such forbearance termination date, as extended thereby, the “Forbearance Date”). Paid hereby agrees to further extend the Forbearance Date under the Agreement, as previously extended by the Prior Side Letters, to January 31, 2027. Until the Forbearance Date, as extended hereby, Embolx shall notify Paid in writing within five (5) business days after Embolx receives a bona fide written offer from a third party to acquire Embolx, whether by merger, stock purchase, or sale of all or substantially all of its assets; provided that Embolx shall not be required to disclose any information in violation of any confidentiality obligation owed to such third party, and any information so provided shall be held in confidence by Paid. Except as expressly modified by this letter agreement, the Agreement, the Prior Side Letters, and the Loan Documents remain in full force and effect, and Paid reserves and does not waive any of its rights thereunder. PAID, INC. By : /s/ W. Austin Lewis, IV Austin Lewis Its: Chief Executive Officer ACKNOWLEDGED AND AGREED: EMBOLX, INC. By: /s/ Michael Allen Michael Allen Its: Chief Executive Officer",
+   "chars_total": 2015,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,80 @@
+{
+ "accession_no": "0001213900-26-122251",
+ "cik": "1358190",
+ "company": "IT TECH PACKAGING, INC.",
+ "form": "10-K",
+ "filed_date": "2026-11-19",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea0312401-10k_ittech.htm",
+  "chars_total": 471232,
+  "going_concern": [
+   "ckaging, Inc. Opinion on the Financial Statements We have audited the accompanying consolidated balance sheets of IT Tech Packaging, Inc. and its subsidiaries (the “Company”) as of December 31, 2025, the related consolidated statements of operations and comprehensive loss, changes in shareholders’ equity and cash flows for the year ended December 31, 2025 and the related notes (collectively referred to as the “consolidated financial statements”). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2025, and the results of its operations and its cash flows for the year ended December 31, 2025, in conformity with accounting principles generally accepted in the United States of America (“U.S. GAAP”). Material Uncertainty Related to Going Concern The consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the consolidated financial statements, during the year ended December 31, 2025, the Company incurred a net loss of $24,292,921 and used cash in operating activities of $5,350,692. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans regarding these matters are also described in Note 2. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its",
+   "IE, and no creditor (or beneficial interest holders) of the VIE have recourse to the assets of Company unless the Company separately agrees to be subject to such claims. There are no terms in any agreements or arrangements, implicit or explicit, which require the Company or its subsidiaries to provide financial support to the VIE. However, if the VIE does require financial support, the Company or its subsidiaries may, at its option and subject to statutory limits and restrictions, provide financial support to the VIE. (2) Basis of Presentation and Significant Accounting Policies Basis of Consolidation The consolidated financial statements of the Company are prepared in accordance with accounting principles generally accepted in the United States of America (“US GAAP”), and include the assets, liabilities, revenues, expenses and cash flows of all subsidiaries and variable interest entity. All significant inter-company balances, transactions and cash flows are eliminated on consolidation. Going Concern For the financial year ended December 31, 2025, the Company incurred a net loss of $ 24,292,921 and net cash outflows from operating activities of $ 5,350,692 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The management of the Group is of the view that the use of the going concern basis in preparation of the consolidated financial statements is appropriate, after taking into consideration the following factors which will alleviate the substantial doubt about the Group’s ability to continue as a going concern. ● The Company plans to optimize its raw material structure and stabilize manufacturing capacity utilization, which will help to reduce procurement costs. Additionally, the Company is actively exploring new products and adjusting pricing strategies in a timely manner to secure a larger market share. ● The director of the Company has undertaken to provide continuing financial support to enable the Company to meet its liabilities as and when they fall due. Management of the Company is satisfied that the financial support will be available when required for at least next twelve months from the date these financial statements are issued. ● The director of the Company has secured a $ 150 million credit facility from the financial institution will be made available, if required, to fund the Company’s operati"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.37",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex10-37.htm",
+   "description": "SALES CONTRACT DATED NOVEMBER 23, 2025, BY AND BETWEEN HEBEI BAODING DONGFANG PA"
+  },
+  {
+   "type": "EX-10.38",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex10-38.htm",
+   "description": "TRIPARTITE ADVANCE PAYMENT AND GOODS PURCHASE AGREEMENT DATED DECEMBER 22, 2025,"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex23-1.htm",
+   "description": "CONSENT OF GGF CPA LIMITED"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/ea031240101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/itp-20251231.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/itp-20251231_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/itp-20251231_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/itp-20251231_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026122251/itp-20251231_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001952670-26-000024",
+ "cik": "1952670",
+ "company": "TV Channels Network Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn-20260930_10q.htm",
+  "chars_total": 32697,
+  "going_concern": [
+   "53,859 Legal, audit and accounting fees 6,325 17,230 25,675 30,030 Listing fees 4,000 - 4,000 - Other segment expenses 1,842 4,560 10,278 12,276 Segment net loss $ ( 28,947 ) $ ( 43,399 ) $ ( 90,293 ) $ ( 96,165 ) 2.12 Net Loss per Share Basic net loss per share is computed by dividing net loss by the weighted-average number of common shares outstanding during the period. Shares issued during the period are weighted from their issuance dates; shares issued in the first and second quarters of 2026 and in 2025 are weighted from the middle of the quarter of issuance. Weighted-average shares for 2026 are based on the transfer agent’s records (Note 5). The Company had no potentially dilutive securities as of September 30, 2026 and 2025; diluted net loss per share therefore equals basic net loss per share. 3. Going Concern The Company has not generated revenue. It incurred a net loss of $ 90,293 for the nine months ended September 30, 2026 and, as of that date, had an accumulated deficit of $ 436,238 , a stockholders’ deficit of $ 435,138 and a working capital deficit of $ 428,594 . The Company depends on advances from its Chief Executive Officer to fund operations. These matters raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. F-7 The Company’s ability to continue as a going concern depends on raising capital through the sale of equity or debt, implementing its business plan and generating revenue. There is no assurance that financing will be available on acceptable terms, or at all. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. 4. Related Party Transactions Advances from the Chief Executive Officer . The Chief Executive Officer, who is also the Company’s Chairman and majority stockholder, pays operating expenses and lease payments on the Company’s behalf. The advances are unsecured, non-interest-bearing and due on demand. During the nine months ended September 30, 2026, the Chief Executive Officer withdrew $14,293 from the Company’s bank accounts ($7,000 on July 31, 2026, $1,000 on August 14, 2026 and $6,293 in August and September 2026), which the Company applied as repayments of these advances, and deposited $ 1,000 with the Company as an additional advance. During the nine months ended Septe"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn_ex311.htm",
+   "description": "302 CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn_ex321.htm",
+   "description": "906 CERTIFICATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn-20260930_cal.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn-20260930_def.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn-20260930_lab.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn-20260930_pre.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952670/000195267026000024/tvcn-20260930.xsd",
+   "description": ""
+  }
+ ],
+ "exhibits": []
+}

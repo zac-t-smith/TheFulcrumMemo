@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-008858",
+ "cik": "866439",
+ "company": "DarkPulse, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/darkpulse_i10q-093026.htm",
+  "chars_total": 152736,
+  "going_concern": [
+   "d this new guidance on January 1, 2023 and the adoption did not have a material impact on the Company’s consolidated financial statements and related disclosures. Management does not believe that any other recently issued, but not yet effective, accounting standards could have a material effect on the accompanying financial statements. As new accounting pronouncements are issued, the Company will adopt those that are applicable. NOTE 3 – LIQUIDITY AND GOING CONCERN The Company generated net losses of $ 1,855,004 and $ 1,504,701 during the nine months ended September 30, 2026 and 2025, respectively, and net cash provided (used) in operating activities of $ ( 860,851 ) and $ 102,870 , respectively. As of September 30, 2026, the Company’s current liabilities exceeded its current assets by $ 20,308,932 and had an accumulated deficit of $ 76,066,881 . As of September 30, 2026, the Company had $ 66,263 of cash. The Company will require additional funding during the next twelve months to finance the growth of its current operations and achieve its strategic objectives. These factors, as well as the uncertain conditions that the Company faces relative to capital raising activities, create substantial doubt as to the Company’s ability to continue as a going concern. The Company is seeking to raise additional capital principally through private placement offerings and is targeting strategic partners in an effort to finalize the development of its products and begin generating revenues. The ability of the Company to continue as a going concern is dependent upon the success of future capital offerings or alternative financing arrangements or expansion of its operations. The accompanying consolidated financial statements do not include any adjustments that might be necessary should the Company be unable to continue as a going concern. Management is actively pursuing additional sources of financing sufficient to generate enough cash flow to fund its operations for twelve months from the issuance date of these consolidated financial statements. However, management cannot make any assurances that such financing will be secured. NOTE 4 – REVENUE The following table is a summary of the Company’s timing of revenue recognition for the nine months ended September 30, 2026 and 2025: Schedule of timing of revenue recognition 2026 2025 Services and products transferred at a point i",
+   "generated net losses of $1,855,004 and $1,504,701 for the nine-months ended September 30, 2026 and 2025, respectively, and net cash provided (used) in operating activities of $(860,851) and $102,870, respectively. As of September 30, 2026, the Company’s current liabilities exceeded its current assets by $20,308,932 and has an accumulated deficit of $76,066,881. As of September 30, 2026, the Company had $66,263 of cash. The liquidation of Optilan (UK) Limited (“Optilan UK”) is ongoing. The Company has approximately $19.4 million of intercompany receivables from Optilan Holdco3 Group Ltd. (“OH3”), a consolidated subsidiary. These receivables are eliminated in consolidation. Optilan Group Ltd. (“OGL”), a consolidated subsidiary of OH3, owes approximately $12.6 million to Optilan UK. This obligation remains a liability in the Company’s consolidated financial statements. The outcome of the liquidation, including any recovery by the Company and the resolution of OGL’s obligation to Optilan UK, remains uncertain. We will require additional funding to finance the growth of our operations and achieve our strategic objectives. These factors, as relative to capital raising activities, create substantial doubt as to our ability to continue as a going concern. We are seeking to raise additional capital and are targeting strategic partners in an effort to accelerate the sales and marketing of our products and begin generating revenues. Our ability to continue as a going concern is dependent upon the success of future capital offerings or alternative financing arrangements, expansion of our operations and generating sales. The accompanying financial statements do not include any adjustments that might be necessary should we be unable to continue as a going concern. Management is actively pursuing additional sources of financing sufficient to generate enough cash flow to fund its operations; however, management cannot make any assurances that such financing will be secured. Foreign Currency Risk In general, the Company is a net receiver of currencies other than the U.S. dollar. Accordingly, changes in exchange rates, and in particular a strengthening of the U.S. dollar, will negatively affect the Company’s net sales and gross margins as expressed in U.S. dollars. There is a risk that the Company will have to adjust local currency product pricing due to competitive pressures"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/darkpulse_ex1001.htm",
+   "description": "EXCLUSIVE PATENT LICENSE AGREEMENT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/darkpulse_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/darkpulse_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/darkpulse_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/dpls-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/dpls-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/dpls-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/dpls-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826008858/dpls-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

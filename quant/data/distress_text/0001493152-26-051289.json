@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051289",
+ "cik": "1934245",
+ "company": "Newton Golf Company, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/form10-q.htm",
+  "chars_total": 155155,
+  "going_concern": [
+   "er 31, 2025 has been derived from the Company’s audited financial statements at such date. The condensed financial statements and related notes have been prepared pursuant to the rules and regulations of the Securities and Exchange Commission (“SEC”). Accordingly, certain information and footnote disclosures normally included in financial statements prepared in accordance with generally accepted accounting principles have been omitted pursuant to such rules and regulations. These condensed financial statements should be read in conjunction with the financial statements and other information included in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025, as filed with the SEC. F- 5 Going Concern and Liquidity The accompanying condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying condensed financial statements, during the nine months ended September 30, 2026, the Company incurred a net loss of $ 6,176,000 and used cash in operations of $ 4,730,000 . These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date of the condensed financial statements being issued. These condensed financial statements do not include adjustments relating to the recoverability and classification of reported asset amounts or the amount and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s financial statements for the year ended December 31, 2025, included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. These condensed financial statements do not include any adjustments that might result from this uncertainty. As of September 30, 2026, the Company had cash and cash equivalents on hand in the amount of $ 513,000 . Subsequent to September 30, 2026, the Company received net proceeds of approximately $ 1.4 million from sales under its ATM program and approximately $ 1.2 million from private placement financings. The Company also received gross proceeds of $ 500,000 from an issuan",
+   "e 5815(c)(1)(A) through April 4, 2027 to complete its compliance plan or, in the alternative, find the Company in compliance under Rule 5815(c)(1)(E). The hearing is scheduled for November 12, 2026, and the Panel has not yet issued a decision. The Panel may grant a limited exception or find a company in compliance under Rule 5815(c)(1). Although management believes the financing and other actions described above improve the Company’s ability to remain listed on Nasdaq and continue as a going concern, there can be no assurance that the Company will be able to maintain the listing of its common stock on Nasdaq, and additional capital will be required to support ongoing operations, as discussed below under “Going Concern.” Going Concern The accompanying condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying condensed financial statements, for the nine months ended September 30, 2026, the Company incurred a net loss of $6.2 million and used $4.7 million of cash in operating activities. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed financial statements are issued. In addition, the Company’s independent registered public accounting firm included an explanatory paragraph in its report on the Company’s financial statements for the year ended December 31, 2025, expressing substantial doubt about the Company’s ability to continue as a going concern. During the nine months ended September 30, 2026, the Company entered into a $5.0 million senior secured revolving line of credit and borrowed $1.0 million. The Company received net proceeds of approximately $836,000 after fees. The facility matures on July 1, 2028 and bears interest at Daily Simple SOFR plus 13%. During the same period, holders exchanged approximately $2.3 million of outstanding convertible notes, including accrued interest, for Series A Preferred Stock. The exchange reduced outstanding indebtedness and increased stockholders’ equity but did not provide cash proceeds. 11 Subsequent to September 30, 2026, the Company received net proceeds of approximately $1.4 million from sales under its ATM program and approximately $1.2 million"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/nwtg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/nwtg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/nwtg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/nwtg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226051289/nwtg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

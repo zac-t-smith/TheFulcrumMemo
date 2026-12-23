@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-007050",
+ "cik": "2043508",
+ "company": "Lake Superior Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake_10q.htm",
+  "chars_total": 118820,
+  "going_concern": [
+   "r, OGIL ceased to be a subsidiary of the Company and, accordingly, Merger Sub, as a wholly owned subsidiary of OGIL, also ceased to be a subsidiary of the Company. Going Concern Consideration As of September 30, 2026, the Company had $ 19,659 in cash and a working capital deficit of $ 324,056 . The Company currently has until April 8, 2027 (unless the Company extends such period by amending its Amended and Restated Memorandum and Articles of Association) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, management has determined that the mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution, along with the need to receive additional financing, raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statement. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. Management’s plans in addressing this uncertainty are through the completion of a business combination and receiving financing under the Working Capital Loans (see Note 5), however, the Sponsor is not obligated to make any such loans. There is no assurance that the Company’s plans to consummate a business combination will be successful within the Combination Period. The unaudited condensed consolidated financial statements do not include any adjustments that might result from outcome of these uncertainties. 10 Table of Contents Risks and Uncert",
+   "costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of its financing and acquisition plans. The Company currently has no commitments to receive such financing and there is no assurance that the Company’s plans to raise capital will be successful. In addition, the Company has until April 8, 2027 (unless the Company extends such period by amending its Amended and Restated Memorandum and Articles of Association) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the Combination Period, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the amended and restated memorandum and articles of association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, management has determined that the mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution, along with the need to receive additional financing, raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. Management’s plans in addressing this uncertainty are through the completion of a business combination and receiving financing under the Working Capital Loans (see Note 5), however, the Sponsor is not obligated to make any such loans. There is no assurance that the Company’s plans to consummate a business combination will be successful within the Combination Period. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. 21 Table of Contents Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered i"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043508/000147793226007050/lake-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

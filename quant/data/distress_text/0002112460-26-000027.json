@@ -1,0 +1,55 @@
+{
+ "accession_no": "0002112460-26-000027",
+ "cik": "2112460",
+ "company": "Bravalo Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/bravalo_report10q09302026.htm",
+  "chars_total": 44616,
+  "going_concern": [
+   "nerating, adapting, modifying, and optimizing text content, including headlines and other written content for digital communication and marketing purposes. The Company completed the initial development of HeadLab on April 24, 2026, and began generating revenue from subscription-based API access in July 2026. The Company has selected December 31 as its fiscal year end. NOTE 2 — Going Concern As of September 30, 2026, the Company had $ 13,109 in cash and a working capital deficit of $ 61,805 . As of December 31, 2025, the Company had $ 235 in cash and a working capital deficit of $ 27,419 . The Company has incurred and expects to continue to incur significant costs in pursuit of its financing and acquisition plans. Management plans to address this need for capital through the Proposed Public Offering. However, the Company cannot assure that its plans to raise capital will be successful. Therefore, in connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management determined that these factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Such substantial doubt has not been alleviated by management’s plans. The financial statements do not include any adjustments that might result from its inability to consummate the Proposed Public Offering or its inability to continue as a going concern. NOTE 3 — Significant Accounting Policies Basis of Presentation The accompanying financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America (“U.S. GAAP”) and pursuant to the rules and regulations of the United States Securities and Exchange Commission (the “SEC”) applicable to interim financial statements. These financial statements should be read in conjunction with the audited financial statements of the Company for the period from October 27, 2025 (Inception) through December 31, 2025, and the related notes. The statements of operations for the nine months ended September 30, 2026, are not necessarily indicative of the results to be expected for the year ending December 31, 2026, or for any other future annual",
+   "activities was $50,886 for the nine months ended September 30, 2026. This was primarily attributable to a net loss of $16,921, adjusted for non-cash amortization expense of $9,560, an increase in project in progress of $16,100, and a decrease in accounts payable of $27,425. There was no net cash provided by (used in) operating activities for the nine months ended September 30, 2025. Net cash used in investing activities Net cash used in investing activities was $36,075 for the nine months ended September 30, 2026, which primarily consisted of capitalization of software and website development costs. There was no net cash provided by (used in) investing activities for the nine months ended September 30, 2025. Net cash provided by financing activities Net cash provided by financing activities was $99,835 for the nine months ended September 30, 2026, which primarily consisted of net proceeds from issuance of common stock of $9,050, and net proceeds from related party loans of $90,785. There was no net cash provided by (used in) financing activities for the nine months ended September 30, 2025. As of December 31, 2025, our independent auditor issued a going concern opinion, indicating substantial doubt about our ability to continue as a going concern for the next twelve months without additional capital. The Company generated revenue of $41,200 during the nine months ended September 30, 2026. However, there can be no assurance that this revenue level will be sustained or that revenue will increase. The Company continues to require capital to fund its operations, product development, marketing, and other business activities. Currently, our primary source of liquidity consists of funds provided by our CEO through a related-party loan. Also we are conducting a registered offering pursuant to our effective registration statement on Form S-1; however, the amount and timing of any additional proceeds from the offering remain uncertain. Accordingly, we must raise additional capital to implement our strategy and continue operations. OFF-BALANCE SHEET ARRANGEMENTS We have no off-balance sheet arrangements including arrangements that would affect our liquidity, capital resources, market risk support and credit risk support or other benefits. 20 CRITICAL ACCOUNTING POLICIES Our significant accounting policies are described in more detail in Note 3 “Significant Accounting P"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/ex31_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/ex32_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/none-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/none-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/none-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/none-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112460/000211246026000027/none-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

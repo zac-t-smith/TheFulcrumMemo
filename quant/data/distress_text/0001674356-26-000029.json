@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001674356-26-000029",
+ "cik": "1674356",
+ "company": "Terra Property Trust, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt-20260930.htm",
+  "chars_total": 218544,
+  "going_concern": [
+   "lation S-X. Certain prior period amounts have been reclassified to conform to the current period presentation. Liquidity The Company has debt obligations of approximately $ 57.9 million coming due ( Note 8 ) in the next twelve months following the issuance of the consolidated financial statements. As of September 30, 2026, the Company had cash and cash equivalents of $ 1.4 million and did not have sufficient liquidity to satisfy these obligations. The Company intends to repay maturing debt obligations through asset realizations such as loan repayments (including mandatory redemptions required under the Second Indenture (as defined herein) upon certain asset sales and other events described in Note 8 ), the sale of real estate property, refinancings, debt or equity capital raises and other available capital sources or financing facilities. The net proceeds from any such asset realizations that are used for mandatory redemptions under the Second Indenture will not be available to fund the Company’s operations or other cash requirements. There can be no assurance that the Company will be able to obtain the additional liquidity needed to repay the maturing debt obligations. Therefore, substantial doubt about the Company’s ability to continue as a going concern exists. The consolidated financial statements have been prepared in accordance with U.S. GAAP assuming the Company will continue as a going concern. The consolidated financial statements do not reflect any adjustments that might result from the outcome of this uncertainty. Consolidation The Company consolidates entities in which it has a controlling financial interest based on either the variable interest entity (“VIE”) or voting interest model. The Company is required to first apply the VIE model to determine whether it holds a variable interest in an entity, and if so, whether the entity is a VIE. If the Company determines it does not hold a variable interest in a VIE, it then applies the voting interest model. Under the voting interest model, the Company consolidates an entity when it holds a majority voting interest in an entity. The Company accounts for investments in which it has significant influence but not a controlling financial interest using the equity method of accounting (see Note 4 ). VIE Model An entity is considered to be a VIE if any of the following conditions exist: (a) the total equity",
+   "n the number of outstanding shares of Terra BDC Common Stock as of October 1, 2022. As of September 30, 2026, Terra Fund 7 and Terra Offshore REIT held approximately 8.7% and 10.1%, respectively, of our issued and outstanding Class B Common Stock. We have debt obligations of approximately $57.9 million coming due in the next twelve months following the issuance of the consolidated financial statements. As of September 30, 2026, we had cash and cash equivalents of $1.4 million. We intend to repay maturing debt obligations through asset realizations such as loan repayments (including mandatory redemptions required under the Second Indenture (as defined herein) upon certain asset sales and other events described in Note 8), the sale of real estate property, refinancings, debt or equity capital raises and other available capital sources or financing facilities. The net proceeds from any such asset realizations that are used for mandatory redemptions under the Second Indenture will not be available to fund our operations or other cash requirements. There can be no assurance that we will be able to obtain the additional liquidity needed to repay the maturing debt obligations. Therefore, substantial doubt about our ability to continue as a going concern exists. If we are unable to continue as a going concern, we may have to liquidate our assets and may receive less than the value at which those assets are carried on our financial statements, and it is likely that our investors will lose all or a part of their investment. In addition, if there remains substantial doubt about our ability to continue as a going concern, investors or other financing sources may be unwilling to provide additional funding to us on commercially reasonable terms, or at all. As previously disclosed, we continue to explore alternative liquidity transactions on an opportunistic basis to maximize stockholder value. Examples of the alternative liquidity transactions that, depending on market conditions, may be available to us include a listing of our shares of common stock on a national securities exchange, adoption of a share repurchase plan, a liquidation of our assets, a sale of our company or a strategic business combination, in each case, which may include the further in-kind distribution of our shares of common stock indirectly owned by certain of our affiliate funds to the ultimate inves"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt93026ex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt93026ex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt93026ex32.htm",
+   "description": "EX-32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674356/000167435626000029/tpt-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

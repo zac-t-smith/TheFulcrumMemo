@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001213900-26-105243",
+ "cik": "1852973",
+ "company": "Borealis Foods Inc.",
+ "form": "10-K/A",
+ "filed_date": "2026-09-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea0307132-10ka2_borealis.htm",
+  "chars_total": 95175,
+  "going_concern": [
+   "dated Statements of Cash Flows for the Years Ended December 31, 2025 and 2024 F-8 Notes to Consolidated Financial Statements F-9 F- 1 REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM (PCAOB ID: 213) To the Board of Directors and Stockholders of Borealis Foods Inc. and Subsidiaries Opinion on the Financial Statements We have audited the accompanying balance sheet of Borealis Foods Inc. and Subsidiaries (the Company) as of December 31, 2025, and the related consolidated statements of operations, stockholders’ deficit, and cash flows for the year then ended, and the related notes (collectively referred to as the “consolidated financial statements”). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2025, and the results of its operations and its cash flows for the year then ended, in conformity with accounting principles generally accepted in the United States of America. The financial statements of the Company as of and for the year ended December 31, 2024, were audited by other auditors whose report dated April 15, 2025, expressed an unqualified opinion on those statements. Substantial Doubt about the Company’s Ability to Continue as a Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the substantial amount of debt coming due within the next 12 months and negative cash flow position along with other conditions as set forth in Note 1, raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 1. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and re",
+   "or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments. We determined that there are no critical audit matters. /s/ Carr, Riggs & Ingram, L.L.C. We have served as the Company’s auditor since 2026. Palm Beach Gardens, FL June 1, 2026 F- 2 REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM (PCAOB ID: 52) To the Board of Directors and Stockholders of Borealis Foods Inc. and Subsidiaries Opinion on the Financial Statements We have audited the accompanying balance sheets of Borealis Foods Inc. and Subsidiaries (the Company) as of December 31, 2024 and 2023, and the related consolidated statements of operations, stockholders’ deficit, and cash flows for the years then ended, and the related notes (collectively referred to as the “consolidated financial statements”). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its operations and its cash flows for the years then ended, in conformity with accounting principles generally accepted in the United States of America. Substantial Doubt about the Company’s Ability to Continue as a Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the substantial amount of debt coming due within the next 12 months and negative cash flow position along with other conditions as set forth in Note 1, raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 1. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of",
+   "e consolidated balance sheets and results of operations of Legacy Borealis became the historical financial statements of Borealis, and Oxus’ assets, liabilities, and results of operations were consolidated with Legacy Borealis’ beginning on February 7, 2024. The net assets of Oxus were recognized at carrying value, with no goodwill or other intangible assets recorded. Transaction costs incurred and unpaid by Oxus were converted into debt (Note 4) and shown as a reduction in additional paid-in capital. F- 9 Borealis Foods Inc. and Subsidiaries Notes to Consolidated Financial Statements Going Concern The consolidated financial statements have been prepared assuming that the Company will continue as a going concern. During the year ended December 31, 2025, the Company incurred a net loss of $ 18,978,618 and experienced recurring losses from operations, including negative cash flows from operations. At December 31, 2025, cash and cash equivalents were approximately $ 64,000 and the Company had negative working capital of approximately $ 61,762,000 , reflecting current liabilities of approximately $ 69,817,000 against current assets of approximately $ 8,055,000 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. In assessing its ability to continue as a going concern, management has considered all available information about the future, which is at least, but is not limited to, twelve months from the date these financial statements are issued. Management has developed plans intended to mitigate the conditions that raise substantial doubt. These plans include: (i) continued reduction of selling, general, and administrative expenses, which declined by approximately $ 8,047,000 , or 35.6 %, to approximately $ 14,547,000 in 2025, with further reductions anticipated as sales and marketing costs normalize; (ii) growth in production volumes to improve overhead absorption and gross margin; (iii) conversion of a portion of related party debt to equity to reduce the annual interest burden; and (iv) pursuit of additional debt or equity financing to provide working capital. Subsequent to December 31, 2025, the Company completed the refinancing of its senior credit facility through a new Credit Agreement with Oxus Capital PTE Ltd. (“Oxus Capital”), a related"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea030713201ex23-1.htm",
+   "description": "CONSENT OF CARR, RIGGS & INGRAM, L.L.C., INDEPENDENT REGISTERED PUBLIC ACCOUNTIN"
+  },
+  {
+   "type": "EX-23.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea030713201ex23-2.htm",
+   "description": "CONSENT OF BERKOWITZ POLLACK BRANT, ADVISORS + CPAS, INDEPENDENT REGISTERED PUBL"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea030713201ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea030713201ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea030713201ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/ea030713201ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/brls-20251231.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/brls-20251231_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/brls-20251231_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/brls-20251231_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1852973/000121390026105243/brls-20251231_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

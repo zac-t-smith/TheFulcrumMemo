@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001580642-26-007749",
+ "cik": "1720286",
+ "company": "INTERNET SCIENCES INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/internetsciences_10q.htm",
+  "chars_total": 62336,
+  "going_concern": [
+   "ounted at a rate commensurate with the risk associated with the recovery of the assets. We did not recognize any impairment losses for any periods presented. Related Parties The Company follows ASC 850, “Related Party Disclosures,” for the identification of related parties and disclosure of related party transactions (see Note 3). Recent Accounting Pronouncements The Company has reviewed and implemented all new accounting pronouncements that are in effect and that may impact its financial statements and does not believe that there are any other new pronouncements that have been issued that might have a material impact on its financial position or results of operations. 15 NOTE 2 – GOING CONCERN CONSIDERATIONS The accompanying consolidated financial statements are prepared assuming the Company will continue as a going concern. As of September 30, 2026, the Company had an accumulated deficit of $ 1,068,713 and a working capital deficiency of $ 78,277 . For the nine months ended September 30, 2026, the Company had a net loss of $ 11,903 and cash provided by operating activities of $ 746,340 . This was due to Stock Based Compensation and an increase in liabilities. These matters raise substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the issue date of these financial statements. The ability of the Company to continue as a going concern is dependent upon initiating sales and obtaining additional capital and financing. The Company plans on securing loans from traditional and non-traditional lenders, private market raises, convertible debts and last through its planned Initial Public Offering (IPO) or DESPAC event. The Company’s IPO registration statement was rendered effective on 12/22/21 by the SEC. There is currently no public market for our common stock. While the Company believes in the viability of its strategy to initiate sales volume and in its ability to raise additional funds, there can be no assurances to that effect. The consolidated financial statements do not include adjustments to reflect the possible effects on the recoverability and classification of assets or the amounts and classification of liabilities that may result from the outcome of this uncertainty. NOTE 3 – RELATED PARTY TRANSACTIONS During the nine months ended September 30, 2026 and 2025, the Company received advances from it"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/internetsciences_ex31-1.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/internetsciences_ex31-2.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/internetsciences_ex32-1.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/internetsciences_ex32-2.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/cik0001720286-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/cik0001720286-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/cik0001720286-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/cik0001720286-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1720286/000158064226007749/cik0001720286-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

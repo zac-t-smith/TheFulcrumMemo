@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-006588",
+ "cik": "1103833",
+ "company": "Crown Equity Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe_10q.htm",
+  "chars_total": 53177,
+  "going_concern": [
+   "ts or liabilities in markets that are not active. Level 3 applies to assets or liabilities for which there are unobservable inputs to the valuation methodology that are significant to the measurement of the fair value of the assets or liabilities. Our cash and brokerage accounts are measured at fair value on a recurring basis and estimated as follows. September 30, 2026 Total Level 1 Level 2 Level 3 Cash $ 1,137 $ 1,137 $ - $ - Total $ 1,137 $ 1,137 $ - $ - December 31, 2025 Cash $ 2,272 $ 2,272 $ - $ - Total $ 2,272 $ 2,272 $ - $ - 12 Table of Contents The Company's financial instruments consist of cash and cash equivalents, accounts payable and debt. The carrying amount of these financial instruments approximates fair value due either to length of maturity or interest rates that approximate prevailing market rates unless otherwise disclosed in these financial statements. NOTE 2 – GOING CONCERN As shown in the accompanying financial statements, Crown Equity has an accumulated deficit of $ 18,865,268 since its inception and had a working capital deficit of $ 407,778 negative cash flows from operations and limited business operations as of September 30, 2026. These conditions raise substantial doubt as to Crown Equity's ability to continue as a going concern. The financial statements do not include any adjustments that might be necessary if Crown Equity is unable to continue as a going concern. Crown Equity continues to review its expense structure reviewing costs and their reduction to move towards profitability. Management plans to continue raising funds through debt and equity financing to grow the business to profitability. This financing may be insufficient to fund expenditures or other cash requirements. There can be no assurance that additional financing will be available to the Company on acceptable terms or at all. These financial statements do not give effect to adjustments to assets would be necessary for the Company be unable to continue as going concern. NOTE 3 – PROPERTY AND EQUIPMENT The Company’s policy is to capitalize all property purchases over $ 1,000 and depreciate the assets over their useful lives of 3 to 7 years. Property consists of the following on September 30, 2026 and December 31, 2025: Sept 30, 2026 Dec 31, 2025 Computers – 3 year estimated useful life $ 108,622 $ 108,622 Less – Accumulated Depreciation ( 108,622 ) ( 108,622 ) Pr",
+   "by the increase in professional fees. Other expenses for the three months ended September 30, 2026 were negative $(7,891) and negative $(7,198) for the three months ended September 30, 2025. Other expense was $20,735 for the nine months ended September 30, 2026 and $2,894 for the nine months ended September 30, 2025. The increase was mainly due to an increase in interest expense. 18 Table of Contents Interest expenses for the nine months ended September 30, 2026 and 2025 were $21,509 and $14,550, respectively. LIQUIDITY AND CAPITAL RESOURCES As of September 30, 2026, Crown Equity had current assets of $9,717 and current liabilities of $417,495 resulting in a working capital deficit of $407,778. Net cash used by operating activities for the nine months ended September 30, 2026 was negative $60,988 compared to net cash used of negative $47,666 for the same period in 2025. For the nine months ended September 30, 2026, we borrowed $62,731 from related parties. Our existing capital may not be sufficient to meet Crown Equity’s cash needs, including the costs of compliance with the continuing reporting requirements of the Securities Exchange Act of 1934, as amended. This condition raises substantial doubt as to Crown Equity’s ability to continue as a going concern. The financial statements do not include any adjustments that might be necessary if Crown Equity is unable to continue as a going concern. ITEM 3: QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK As a “smaller reporting company” as defined by Item 12b-2 of the securities exchange act of 1934 (the “exchange act”) and are not required to provide information required under this Item. ITEM 4: CONTROLS AND PROCEDURES (a) Evaluation of Disclosure Controls and Procedures Based on their evaluation of our disclosure controls and procedures(as defined in Rule 13a-15e under the Securities Exchange Act of 1934 the “Exchange Act”), our principal executive officer and principal financial officer have concluded that as of the end of the period covered by this quarterly report on Form 10-Q such disclosure controls and procedures were not effective to ensure that information required to be disclosed by us in reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in Securities and Exchange Commission rules and forms because of the id"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103833/000147793226006588/crwe-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

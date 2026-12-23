@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001185185-26-005416",
+ "cik": "2148436",
+ "company": "Southport Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/southacq210q093026.htm",
+  "chars_total": 119481,
+  "going_concern": [
+   "able to satisfy those obligations. Liquidity and Capital Resources The Company’s liquidity needs through October 2, 2026 were satisfied through (i) a payment of $ 25,000 from the Sponsor in exchange for the issuance of the Founder Shares and (ii) a loan pursuant to the IPO Promissory Note (as defined in Note 5). As of September 30, 2026, the Company had no cash and a working capital deficit of $ 623,685 . Following the Initial Public Offering and the Private Placement, the Company’s liquidity needs through September 30, 2026 have been satisfied through the proceeds from the consummation of the Initial Public Offering and Private Placement held outside of the Trust Account. The Company expects to incur significant costs in pursuit of its financing and acquisition plans. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements – Going Concern,” as of September 30, 2026, the Company did not have sufficient liquidity to meet its working capital needs until a minimum of one year from the date of issuance of the accompanying unaudited condensed financial statements. These conditions raised substantial doubt about the Company’s ability to continue as a going concern; however, the Company completed its Initial Public Offering on October 2, 2026, which provides sufficient liquidity to meet its working capital needs until a minimum of one year from the date of issuance of the accompanying unaudited condensed financial statements. The Company cannot assure its shareholders that its plans to raise capital or consummate an initial Business Combination will be successful. NOTE 2 — SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements are presented in U.S. dollars and have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/southacq2ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/southacq2ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/southacq2ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/port-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/port-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/port-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/port-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2148436/000118518526005416/port-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

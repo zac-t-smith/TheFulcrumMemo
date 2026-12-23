@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001437749-26-036481",
+ "cik": "2121708",
+ "company": "Imricor Medical Systems, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/imri20260930_10q.htm",
+  "chars_total": 156306,
+  "going_concern": [
+   "isclosures. In December 2025, the FASB issued ASU 2025 - 11, Interim Reporting (Topic 270 ): Narrow-Scope Improvements, which clarifies interim disclosure requirements and the applicability of Topic 270, resulting in a consolidated list of all interim disclosures required by U.S. GAAP. The amendments include a disclosure principle that requires entities to disclose events since the end of the last annual reporting period that have a material impact on the entity. The standard is effective for interim periods within fiscal years beginning after December 15, 2027, for public business entities, and after December 15, 2028, for all other entities, with early adoption permitted. The Company is currently assessing the potential impact of adopting this new guidance on our unaudited condensed consolidated financial statements and related disclosures. Note 2 – Liquidity The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities and commitments in the normal course of business. At each reporting period, the Company evaluates whether conditions or events raise substantial doubt about its ability to continue as a going concern for one year after the date that the financial statements are available to be issued. In performing this evaluation, management considers the Company’s current financial condition, results of operations, cash flows, contractual obligations, and its ability to obtain additional financing if needed. For the nine months ended September 30, 2026 , the Company incurred a net loss of $ 28,048,400 and cash used in operating activities was $ 21,365,275 . As of September 30, 2026 , the Company had working capital of $ 33,663,507 . Current liabilities include the current portion of the Company’s convertible notes (related party), which are recorded at fair value in accordance with ASC 825, Financial Instruments (\"ASC 825\" ). As of September 30, 2026 , the convertible notes (related party) had a carrying amount of $ 29,107,200 , compared with outstanding contractual principal and accrued interest totaling $ 7,074,675 . The Company has sufficient cash and cash equivalents to repay the contractual principal and accrued interest on the convertible notes (related party) at their scheduled maturity dates if the holder does not elec"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/ex_1013294.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/ex_1013295.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/ex_1013296.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/ex_1013297.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/imri-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/imri-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/imri-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/imri-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2121708/000143774926036481/imri-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

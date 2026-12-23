@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052326",
+ "cik": "1892704",
+ "company": "First Breach, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/form10-q.htm",
+  "chars_total": 161061,
+  "going_concern": [
+   "any’s Current Report on Form S-1 for the year ended December 31, 2025. Financial information as of December 31, 2025 has been derived from the audited financial statements and notes thereto as of this date. Liquidity and Going Concern The Company has incurred losses since inception, devoting substantially all of its efforts toward its manufacturing buildout and related operational activities, and has an accumulated deficit of $ 89,089,325 as of September 30, 2026. The Company generated a net loss of $ 25,322,971 and $ 53,846,201 during the three and nine months ended September 30, 2026, respectively. Net cash used in its operating activities during the nine months ended September 30, 2026 was $ 12,306,877 . The Company expects to continue to generate operating losses and negative cash flow from operations for the foreseeable future. The Company plans to continue to actively pursue financing alternatives, but there can be no assurance that it will obtain the necessary funding in the future when needed. 5 The Company’s management concluded that its recurring losses from operations and the fact that it has not generated significant revenue or positive cash flows from operations raise substantial doubt about its ability to continue as a going concern for the next 12 months after the date that these interim unaudited condensed financial statements are issued. Revenue Recognition and Cost of Revenue The Company generates revenue from the production and sale of ammunition, which includes shipping income. The Company recognizes revenue according to ASC 606, Revenue from Contracts with Customers , (“ASC 606”). When the customer obtains control over the promised goods or services, the Company records revenue in the amount of consideration that it can expect to receive in exchange for those goods and services. The Company applies the following five-step model to determine revenue recognition: ● Identification of a contract with a customer ● Identification of the performance obligations in the contract ● Determination of the transaction price ● Allocation of the transaction price to the separate performance obligations ● Recognition of revenue when performance obligations are satisfied The Company only applies the five-step model when it is probable that it will collect the consideration it is entitled to in exchange for the goods or services it transfers to the custome",
+   "h of our business and will not be paid out as dividends to our shareholders. Any future determination related to our dividend policy will be made at the discretion of our Board of Directors and will depend upon, among other factors, our results of operations, financial condition, capital requirements, contractual restrictions, business prospects and other factors our Board of Directors may deem relevant. Management is exploring new product channel sales in distributors and continuing e-commerce sales of products for consumers. The Company has increased its focus on sales and developing a sales pipeline for potential customers. This customer base expansion will enable us to provide financial stability for the foreseeable future, expand our current processes, and position us for long-term shareholder value creation. Additionally, the Company continues to evaluate strategic initiatives (e.g., acquisitions) and additional capital raises through debt or equity may be necessary to achieve these objectives. 30 The Company’s management concluded that its recurring losses from operations and the fact that it has not generated significant revenue or positive cash flows from operations raise substantial doubt about its ability to continue as a going concern for the next 12 months from the date of filing. The Company expects to continue to generate operating losses and negative cash flow from operations for the foreseeable future. Our ability to continue to operate as a going concern in the long term is dependent upon our ability to manage and grow our current products and to ultimately achieve profitable operations. Management may consider various options to raise capital to fund potential acquisitions through equity or debt offerings. There can be no assurances, however, that management will be able to obtain sufficient additional funds, if needed, or that such funds, if available, will be obtained on terms satisfactory to us. The financial statements do not include any adjustments relating to the recoverability and classification of recorded assets and liabilities that might be necessary should we be unable to continue as a going concern. Additionally, it is reasonably possible that estimates made in the financial statements have been, or will be, materially and adversely impacted in the near term as a result of these conditions, including the recoverability of long-"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/fbdt-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/fbdt-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/fbdt-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/fbdt-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226052326/fbdt-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

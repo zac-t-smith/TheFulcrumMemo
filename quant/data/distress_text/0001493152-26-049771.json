@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-049771",
+ "cik": "1748232",
+ "company": "GPODS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/form10-q.htm",
+  "chars_total": 164311,
+  "going_concern": [
+   "empt to secure funding from the sale of additional common stock (or preferred stock if necessary), from shareholder, related party and non-related party loans, or from strategic joint ventures or partners. Furthermore, in order to implement the foregoing plan of operations, we anticipate that we will need to secure additional financing of between $400,000 and $500,000 during the next twelve months. If we are unsuccessful in securing the additional financing, we may not be able to proceed with execution of our business plan. Based on the exact nature of our business and expected level of competition, we anticipate continuing to incur operating losses into the foreseeable future. Because we currently do not have a fully developed and ready for market environmentally-friendly, cost-efficient optimized grow system, and our resources are severely limited, we cannot predict if and when we will generate sufficient revenues or whether we will become a viable and sustainable business operations. Accordingly, due to our lack of assets, significant operations and for the foreseeable future the ability to generate revenues, our auditors have stated in their opinion that there currently exists substantial doubt about our ability to continue as a going concern. General Overview There is no way of accurately predicting when product development will progress to the point of generating any revenue. The timing of business development is a function of having sufficient working capital. There is no way of knowing when or if we will be able to raise the necessary funds. If we do, fully developed product offerings could be ready within three to six months following when the necessary funds have been secured. If we do not raise sufficient financing, revenue producing activities of any kind will most likely not commence until at least 18 months, if ever. We are building a business that provides indoor self-contained organic growing modules. We are developing an interactive website that provides customization using our extensive interchangeable modules. Our optimized growing system will enable the consumer to create a variety of custom growing systems that meet the grower’s specific needs. Our intended optimized growing system focused website, ecommerce system and manufacturing facilities outline a three-step method for providing users with what we believe to be a comprehensive appr",
+   "lose all or part of your investment. THE SECURITIES ISSUED BY THE COMPANY INVOLVE A HIGH DEGREE OF RISK AND, THEREFORE, SHOULD BE CONSIDERED EXTREMELY SPECULATIVE. THEY SHOULD NOT BE PURCHASED BY PERSONS WHO CANNOT AFFORD THE POSSIBILITY OF THE LOSS OF THE ENTIRE INVESTMENT. PROSPECTIVE INVESTORS SHOULD READ ALL OF THE COMPANY’S FILINGS, INCLUDING ALL EXHIBITS, AND CAREFULLY CONSIDER, AMONG OTHER FACTORS THE FOLLOWING RISK FACTORS. You should be aware that there are substantial risks to an investment in our common stock. Carefully consider these risk factors, along with all of the other information included in this report, before you decide to invest in shares of our common stock. If any of the following risk factors were to occur, our business, financial condition, results of operations or future prospects could be materially adversely affected. If that happens, the market price for our common stock, if any, could decline, and prospective investors would likely lose all or even part of their investment. Risks Related to the Business 1 . GPODS, INC. has limited financial resources. Our independent registered auditors’ report includes an explanatory paragraph stating that there is substantial doubt about our ability to continue as a going concern . GPODS, INC. is an early-stage company and limited financial resources currently available to it. We had tangible assets of $154,255 and $134,859 as of September 30, 2026 and March 31, 2026, respectively. We had a negative working capital balance of $1,257,161 and $977,849 as of September 30, 2026 and March 31, 2026, respectively. We had a stockholders’ deficit of $1,110,153 and $869,249 at September 30, 2026 and March 31, 2026, respectively. Our independent registered auditor included an explanatory paragraph in their opinion on our financial statements as of and for the period ended March 31, 2026 that states that Company losses from operations raise substantial doubt about its ability to continue as a going concern. We will require additional financing beyond the amount received from our completed public offering. Financing sought may be in the form of equity or debt from sources yet to be identified. With the completion of the public offering, we will seek additional financing to further pursue and execute on our business operations and expansion. No assurances can be given that we will generate revenue (or any"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/gpod-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/gpod-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/gpod-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/gpod-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1748232/000149315226049771/gpod-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

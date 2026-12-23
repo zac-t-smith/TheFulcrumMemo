@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-119554",
+ "cik": "879911",
+ "company": "APPLIED ENERGETICS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/ea0311508-10q_applied.htm",
+  "chars_total": 103566,
+  "going_concern": [
+   "the interim periods presented. Interim results are not necessarily indicative of the results that may be expected for any future periods. The December 31, 2025, balance sheet information was derived from the audited financial statements as of that date. The interim unaudited condensed consolidated financial statements should be read in conjunction with the company’s audited consolidated financial statements contained in our Annual Report on Form 10-K. Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. For the nine months ended September 30, 2026, the company incurred a net loss of $ 12,387,924 , had negative cash flows from operations of $ 8,082,956 and may incur additional future losses due to limited contract activity. At September 30, 2026, the company had total current assets of $ 2,605,976 and total current liabilities of $ 5,015,309 resulting in negative working capital of $ 2,409,333 . At September 30, 2026, the company had cash and cash equivalents of $ 1,528,548 . Such conditions raise substantial doubts about the company’s ability to continue as a going concern for one year from the date the financial statements are issued. The company’s existence depends upon management’s ability to develop profitable operations. Management is devoting substantially all of its efforts to developing its business and raising capital and there can be no assurance that management’s efforts will result in profitable operations or enable it to overcome future liquidity concerns. The accompanying consolidated financial statements do not include any adjustments relating to the recoverability of assets, the amount or classification of liabilities or otherwise that might be necessary should the company be unable to continue as a going concern. Trade conditions, such as unusually high and fluctuating tariffs, exacerbated supply chain shutdowns and delays, contribute to this uncertainty. Additionally, Russia’s military action in Ukraine, war in the Middle East, and related economic sanctions around the globe, could impact the company’s ability to source necessary supplies and equipment which could materially and adversely affect its ability to continue as a going concern. In addition, the",
+   "ations for the nine months ended September 30, 2026 resulted in a net loss of $12,387,924, an increase of $1,525,352 compared to a net loss of $10,862,572 for the nine months ended September 30, 2025, primarily due an increase in research and development expenses and general and administrative expenses partially offset by a decrease in selling and marketing expenses. Liquidity and Capital Resources The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. For the nine months ended September 30, 2026, the company incurred a net loss of approximately $12,388,000, had negative cash flows from operations of approximately $8,083,000 and may incur additional future losses due to the possible reduction in government contract activity and the expenses discussed under Results of Operations. In their report accompanying our financial statements for the year ended December 31, 2025, our independent auditors stated that our financial statements were prepared assuming that we would continue as a going concern and that they have substantial doubt as to our ability to do so for one year from the date the financial statements are issued based on our recurring losses from operations and need to raise additional capital. The financial statements do not include any adjustments relating to the recoverability of assets and the amount or classification of liabilities that might be necessary should the company be unable to continue as a going concern. At September 30, 2026, the company had total current assets of approximately $2,606,000 and total current liabilities of approximately $5,015,000 resulting in negative working capital of approximately $2,409,000. At September 30, 2026, we had approximately $1,604,000 of cash, cash equivalents, and restricted cash, a decrease of approximately $4,832,000 from approximately $6,436,000 at December 31, 2025. 28 During the first nine months of 2026, the net cash outflow from operating activities was approximately $8,083,000 net of non-cash stock-based compensation expense of approximately $3,765,000, depreciation and amortization of approximately $258,000, amortization of ROU assets of approximately $214,000 and amortization of prepaid assets of approximately $174,000. In a"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/ea031150801ex10-1.htm",
+   "description": "SETTLEMENT AGREEMENT AND WAIVER OF CLAIMS"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/ea031150801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/ea031150801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/ea031150801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/ea031150801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/aerg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/aerg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/aerg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/aerg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/879911/000121390026119554/aerg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

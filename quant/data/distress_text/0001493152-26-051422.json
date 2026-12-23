@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-051422",
+ "cik": "1716947",
+ "company": "Ensysce Biosciences, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/form10-q.htm",
+  "chars_total": 138917,
+  "going_concern": [
+   "dated financial statements have been prepared in accordance with U.S. Generally Accepted Accounting Principles (“GAAP”) and pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (“SEC”). The consolidated financial statements include the accounts of Ensysce Biosciences, Inc. and its subsidiaries. All intercompany balances and transactions have been eliminated in the consolidation. Going Concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates, among other things, the realization of assets and satisfaction of liabilities in the normal course of business. The Company has not generated any product revenue. There is no assurance that profitable operations will ever be achieved, and, if achieved, would be sustained on a continuing basis. Product development activities, clinical and pre-clinical testing, and commercialization of the Company’s product candidates are necessary to develop the Company’s products and will require significant additional financing. There can be no assurance the Company will be able to obtain such funds. These matters, among others, raise substantial doubt about the Company’s ability to continue as a going concern. 5 While the Company believes in the viability of its strategy to ultimately realize revenues and in its ability to raise additional funds, management cannot be certain that additional funding will be available on acceptable terms, or at all. The Company’s ability to continue as a going concern is dependent upon its ability to obtain adequate financing and achieve profitable operations. As a result, these plans do not alleviate substantial doubt about the Company’s ability to continue as a going concern for a period of 12 months following the date these consolidated financial statements were issued. The consolidated financial statements do not include any adjustments that might be necessary should the Company be unable to continue as a going concern. NOTE 3 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Use of Estimates and Assumptions Preparation of the consolidated financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the amounts reported in the consolidated financial statements and disclosed in the accompanying notes. Actual results may differ from",
+   "us and our stockholders may suffer significant dilution in any such transaction. We may be unable to raise additional funds or enter into such other agreements or arrangements when needed on favorable terms, or at all. If we fail to raise capital or enter into such agreements as and when needed, we may have to significantly delay, scale back or discontinue the development and commercialization of one or more of our product candidates or delay our pursuit of potential in-licenses or acquisitions. Because of the numerous risks and uncertainties associated with product development, we are unable to predict the timing or amount of increased expenses or when or if we will be able to achieve or maintain profitability. Even if we can generate product sales, we may not become profitable. If we fail to become profitable or are unable to sustain profitability on a continuing basis, we may be unable to continue our operations at planned levels and be forced to reduce or terminate our operations. We have generated limited revenues and have incurred significant operating losses since our inception and expect to continue to incur operating losses for the foreseeable future. These factors raise substantial doubt about our ability to continue as a going concern. Our future viability is dependent on our ability to raise additional capital to finance our operations. We based this estimate on assumptions that may prove to be wrong, and we could exhaust our available capital resources sooner than we expect. See “— Liquidity and Capital Resources .” Our future viability beyond the twelve months is dependent on our ability to raise additional capital to finance our operations. We expect to incur substantial expenses in the foreseeable future for the development and potential commercialization of our product candidates and ongoing internal research and development programs. At this time, we cannot reasonably estimate the nature, timing or aggregate amount of costs for our development, potential commercialization, and internal research and development programs. However, in order to complete our current and future preclinical studies and clinical trials, and to complete the process of obtaining regulatory approval for our product candidates, as well as to build the sales, marketing and distribution infrastructure that we believe will be necessary to commercialize our product candid",
+   "ill depend on many factors, including the timing and results of our ongoing research and development efforts and related general and administrative support. We anticipate that we will fund our operations through public or private equity or debt financings or other sources, such as potential collaboration agreements. We cannot make assurances that anticipated additional financing will be available to us on favorable terms, if at all. The remaining funding under the MPAR federal research grant totaled $2.7 million at September 30, 2026, and is expected to be utilized by May 31, 2027. Pursuant to the terms and conditions, we are required to submit progress reports to NIDA on an annual basis and a final research performance progress report within 120 days of the performance period end date. Going Concern We have generated limited revenues and have incurred significant operating losses since our inception. We expect to continue to incur significant expenses and operating losses for the foreseeable future. Without capital raised through financing transactions, existing cash resources are sufficient to allow us to fund current planned operations into the second half of 2027, which raises substantial doubt about our ability to continue as a going concern. Cash Flows for the nine months ended September 30, 2026 and 2025 The following table summarizes our cash flows for each of the periods presented: Nine Months Ended September 30, 2026 2025 Net cash used in operating activities $ (6,859,977 ) $ (6,280,459 ) Net cash flows provided by (used in) investing activities 11,392,335 (123,643 ) Net cash provided by financing activities 21,065,072 4,575,243 Effect of exchange rate changes on cash and cash equivalents (236,991 ) - Net increase (decrease) in cash and cash equivalents $ 25,360,439 $ (1,828,859 ) 29 Operating Activities During the nine months ended September 30, 2026 and 2025, we used cash in operating activities of $6.9 million and $6.3 million, respectively. The increase primarily resulted from the timing of vendor invoicing and payments, particularly related to the Phase 3 clinical trial for PF614. Investing Activities During the nine months ended September 30, 2026, we had net cash inflows related to investing activities of $11.4 million, primarily related to $16.8 million of cash acquired from Cy, offset by $5.4 million of acquisition related costs. During th"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ensc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ensc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ensc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ensc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051422/ensc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-127047",
+ "cik": "2050501",
+ "company": "Blue Water Acquisition Corp. III",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-20260930x10q.htm",
+  "chars_total": 152940,
+  "going_concern": [
+   "see Note 6), the Initial Public Offering and the sale of the Private Placement Units. The Company drew on an unsecured promissory note issued to the Prior Sponsor (the “Promissory Note”) to pay certain offering costs, which was paid in full in connection with the consummation of the Initial Public Offering (see Note 6). Additionally, the Company drew on a convertible unsecured promissory note issued to the New Sponsor (the “Working Capital Note”) for working capital needs (see Note 6). The Company has incurred and expects to continue to incur significant costs in pursuit of its financing and acquisition plans. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the issuance date of the financial statements. Although the New Sponsor may extend Working Capital Loans (defined in Note 6) as needed, the Company cannot ensure that its plans to raise additional funds or to consummate an initial Business Combination will be successful. Additionally, the Completion Window is within one year from the issuance date of the financial statements. 7 Table of Contents ​ These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern one year from the date these unaudited condensed financial statements are issued. These unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. ​ Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, the accompanying unaudited condensed financial statements do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the acc",
+   "nded September 30, 2026, net cash used in operating activities was $595,568. Net income of $6,156,096 was increased by a $198,061 increase in operating assets and liabilities, offset by $6,949,725 of interest income on the Trust Account. 25 Table of Contents ​ For the nine months ended September 30, 2025, net cash used in operating activities was $367,921. Net income of $2,660,637 was increased by $101,708 formation, general and administrative costs paid by the Prior Sponsor under the promissory note – related party and a $142,193 increase in operating assets and liabilities, offset by $3,272,459 of interest income on the Trust Account. The Company has incurred and expects to continue to incur significant costs in pursuit of its financing and acquisition plans. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the issuance date of the financial statements. Although the New Sponsor may extend the Working Capital Loans (defined in Note 6) as needed, the Company cannot ensure that its plans to consummate an initial Business Combination will be successful. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern one year from the date these unaudited condensed financial statements are issued. These unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Our liquidity needs have been satisfied to date through the purchase of Founder Shares from our Prior Sponsor for $25,000, $300,000 in loans from our Prior Sponsor (which was repaid in full in connection with the Initial Public Offering), proceeds generated from our Initial Public Offering and simultaneous private placement that generated gross proceeds of $259,830,000, and $750,000 in loans from our New Sponsor under the Amended Working Capital Note. $253,000,000 of the net proceeds are held in the Trust Account and are not available for the working capital needs of the Company. Following the closing of the Initial Public Offering, on June 11, 2025, an amount of $253,000,000 ($10.00 per unit) from the net proceeds of the sale of the Public Units and the Private Placement Units, was placed in the Trust Account, with Continental Stock Transfer & Trust Company acting as trustee. The funds are ini"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2050501/000110465926127047/bluw-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

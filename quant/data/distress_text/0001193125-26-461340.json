@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-461340",
+ "cik": "2118032",
+ "company": "Research Alliance Corp III",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526461340/d905506d10q.htm",
+  "chars_total": 107203,
+  "going_concern": [
+   "pany would repay the Working Capital Loans out of the proceeds of the Trust Account released to the Company. Otherwise, the Working Capital Loans would be repaid only out of funds held outside the Trust Account. Up to $ 3,000,000 of such loans may be convertible into shares of the post-Business Combination entity at a price of $ 10.00 per share at the option of the lender. Such shares would be identical to the Private Placement Shares. If a Business Combination does not close, the Company may use a portion of proceeds held outside the Trust Account to repay the Working Capital Loans but no proceeds held in the Trust Account would be used to repay the Working Capital Loans. There have been no Working Capital Loans as of September 30, 2026. 7 Table of Contents In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) ASC 205-40, “Presentation of Financial Statements — Going Concern,” the Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. This condition raises substantial doubt about the Company’s ability to continue as a going concern. There is no assurance that the Company’s plans to raise capital will be successful. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 2 — Basis of Presentation and Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited financial statements are presented in conformity with accounting principles generally accepted in the United States of America (the “US GAAP”) and pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (the “SEC”). In the opinion of management, all adjustments consisting of normal recurring adjustments considered necessary for a fair presentation of the financial statements, have been included. Interim results for the three months ended September 30, 2026 and period February 19, 2026 (Inception) through September 30, 2026 are not necessarily indicative of results to be expected for the year. The accompanying unaudited condensed financial statements should be read in conjunction with the Company’s final prospectus in connection with its Initial Public Offering"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526461340/d905506dex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526461340/d905506dex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526461340/d905506dex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526461340/d905506dex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526461340/racc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  }
+ ],
+ "exhibits": []
+}

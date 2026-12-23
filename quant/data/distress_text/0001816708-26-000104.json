@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001816708-26-000104",
+ "cik": "1816708",
+ "company": "Owlet, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/owlt-20260930.htm",
+  "chars_total": 161852,
+  "going_concern": [
+   "including introductory pricing for new subscribers. Introductory discounts are treated as price concessions that reduce the transaction price at the point of sale rather than as separate performance obligations. Refunds, which are administered by the digital platforms, are recorded as a reduction to revenue in the period processed and have historically been immaterial. Cost of Revenue Hardware cost of revenue consists of product costs, including contract manufacturing, shipping and handling, depreciation and amortization relating to tooling and manufacturing equipment and software, warranty replacement, fulfillment costs, warehousing, hosting and platform costs, and reserves for excess and obsolete inventory. Subscription cost of revenue primarily consists of distribution fees paid to digital application platforms and the amortization of capitalized internal-use software costs associated with the Owlet360 service. Risks and Uncertainties In accordance with ASU No. 2014-15, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40), the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited condensed consolidated financial statements included in this quarterly report on Form 10-Q are issued. The Company has historically experienced recurring operating losses, with the exception of the third quarter of 2025 and 2026, and has generated negative cash flows from operations. The Company had an accumulated deficit of $ 309,647 as of September 30, 2026, and during the nine months ended September 30, 2026 and 2025, the Company had negative cash flows from operations of $ 2,961 and $ 10,340 , respectively. As of September 30, 2026, the Company had $ 31,629 of cash on hand. 10 As the Company continues to address these financial conditions, management has undertaken the following actions: • As described in Note 4, Debt and Other Financing Arrangements , on June 26, 2026, the Company entered into a new debt financing arrangement with Wells Fargo Bank, National Association (“Wells Fargo”) for an asset-based revolving credit facility (the “Revolving Facility”) in a maximum principal amount of up to $ 25,000 . The Revolving Commitment may be increased by agr"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/ex-311owletinc302certifica.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/ex-312owletinc302certifica.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/ex-321owletinc906certifica.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/owlt-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/owlt-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/owlt-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/owlt-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816708/000181670826000104/owlt-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

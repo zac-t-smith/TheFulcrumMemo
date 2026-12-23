@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001683168-26-009450",
+ "cik": "1355848",
+ "company": "Kartoon Studios, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/kartoon_8k.htm",
+  "chars_total": 4350,
+  "items": {
+   "1.03": {
+    "text": "Item 1.03 Bankruptcy or Receivership. The disclosure set forth above in Item 8.01 of this Current Report is incorporated by reference herein, to the extent applicable.",
+    "chars_total": 167,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events. On December 7, 2026, WOW Unlimited Media Inc. (“WOW”), a Canadian subsidiary of Kartoon Studios, Inc. (the “Company”), initiated a restructuring process as part of the Company’s broader efforts to streamline operations, address certain legacy contractual obligations, and improve long-term operating efficiency. The restructuring initiative is intended to provide WOW with greater financial and operational flexibility, including the opportunity to rationalize existing commitments, reduce ongoing overhead, and better align its cost structure with its current and anticipated business activities. To facilitate these objectives, WOW filed with the Official Receiver at the Office of the Superintendent of Bankruptcy a Notice of Intention to Make a Proposal under the Bankruptcy and Insolvency Act (Canada) (the “Notice of Intention”). The process provides a structured framework through which WOW may address certain obligations in Canada, while continuing its business operations. Pursuant to the Notice of Intention, PricewaterhouseCoopers Inc. (“PwC”) was appointed as the proposal trustee in WOW’s proposal proceedings and in that capacity, PwC will assist WOW in the restructuring process. Applications for relief sought under the proposal proceedings will be before the Supreme Court of British Columbia. Importantly, Kartoon Studios, Inc. is not a party to these proceedings. The proceedings are limited to WOW and are intended to support a more efficient operating structure. The Company believes that addressing these legacy obligations in Canada and improving operating efficiencies represent an important step toward establishing a more streamlined and sustainable cost structure for WOW. The ultimate outcome of the restructuring process remains subject to applicable legal procedures and approvals.",
+    "chars_total": 1836,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/toon-20261207.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/toon-20261207_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/toon-20261207_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/toon-20261207_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

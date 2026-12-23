@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001104659-26-112356",
+ "cik": "1649989",
+ "company": "Outlook Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1649989/000110465926112356/tm2626478d1_8k.htm",
+  "chars_total": 4710,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing . On September 25, 2026, Outlook Therapeutics, Inc., a Delaware corporation (the “Company”), received a letter from the Listing Qualifications Staff (the “Nasdaq Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that for the last 30 consecutive business days, the bid price of the Company’s common stock had closed below $1.00 per share, the minimum closing bid price required by the continued listing requirements of Nasdaq Listing Rule 5550(a)(2). The notification received has no immediate effect on the listing of the Company’s common stock on the Nasdaq Capital Market. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has 180 calendar days, or until March 24, 2027 (the “Compliance Date”), to regain compliance with the minimum bid price requirement. To regain compliance, the closing bid price of the Company’s common stock must be at least $1.00 per share for a minimum of ten consecutive business days before the Compliance Date. If the Company’s common stock does not achieve compliance by the Compliance Date, the Company may be eligible for an additional 180-day period to regain compliance if it meets the continued listing requirement for market value of publicly held shares and all other initial listing standards, with the exception of the bid price requirement, and provides written notice to Nasdaq of its intention to cure the deficiency during the second compliance period, by effecting a reverse stock split, if necessary. However, if it appears to the Nasdaq Staff that the Company will not be able to cure the deficiency, or if the Company is otherwise not eligible for the additional compliance period, and the Company does not regain compliance by the Compliance Date, the Nasdaq Capital Market will provide written notification to the Company that its common stock is subject to delisting. At that time, the Company may appeal the delisting determination to a hearings panel pursuant to the procedures set forth in the applicable Nasdaq listing rules. However, there can be no assurance that, if the Company does appeal the delisting determination by Nasdaq to the panel, such appeal would be successful. The Company intends to actively monitor the closing bid price of its common stock between now and the Compliance Date and will evaluate available options to resolve the deficiency and regain compliance with the minimum bid price rule.",
+    "chars_total": 2516,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649989/000110465926112356/otlk-20260925.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649989/000110465926112356/otlk-20260925_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1649989/000110465926112356/otlk-20260925_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

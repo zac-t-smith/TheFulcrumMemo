@@ -1,0 +1,79 @@
+{
+ "accession_no": "0001213900-26-120630",
+ "cik": "1996192",
+ "company": "Quanome Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea0311028-10q_quanome.htm",
+  "chars_total": 180052,
+  "going_concern": [
+   "ll continue as a going concern, which contemplates the realization of assets and the discharge of liabilities in the normal course of business for the foreseeable future. As of September 30, 2026, the Company had an accumulated deficit of approximately $ 15.5 million. For the three months ended September 30, 2026, the Company incurred a net loss from continuing operations of approximately $ 0.7 million, and the net cash used in operating activities from continuing operations was $ 2,841 . Losses have principally occurred as a result of the substantial resources required for general and administrative expenses associated with our operations. The continuation of the Company as a going concern is dependent upon the continued financial support from its external financing. The Company currently plans to fund its operations and support its ongoing acquisition projects mainly through cash flow from loans, issuance of notes and additional equity financing from outside investors, if necessary, to ensure sufficient working capital. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain the operations. These factors, among others, raise the substantial doubt regarding the Company’s ability to continue as a going concern. These unaudited condensed consolidated financial statements do not include any adjustments to reflect the possible future effect on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from the outcome of these uncertainties. Management believes that the actions presently being taken to obtain additional funding and implement its strategic plan provide the opportunity for the Company to continue as a going concern. F- 7 QUANOME TECHNOLOGIES, INC. (FORMERLY KNOWN AS LAKESIDE HOLDING LIMITED) NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (cont.) Discontinued Operations On May 15, 2026, the Company entered into a Share Purchase Agreement with an unrelated third party for the disposition of ABL Chicago (the “Transaction”) and the transaction was legally finalized on May 16, 2026. Effective February 12, 2026, the buyer assumed substantive decision-making authority and operational control over the transferred business and obtained the rights to substantially all economic benefi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex10-2.htm",
+   "description": "REVOLVING LOAN AGREEMENT, DATED SEPTEMBER 28, 2026, BY AND BETWEEN QUANOME TECHN"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex10-3.htm",
+   "description": "PURCHASE AND SALE AGREEMENT AND RELATED PURCHASE ORDER, DATED SEPTEMBER 29, 2026"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex10-4.htm",
+   "description": "TOKEN FACTORY MASTER SERVICES AGREEMENT, A SUPPLEMENTAL AGREEMENT NO. 1 AND A SE"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/ea031102801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/qnme-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/qnme-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/qnme-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/qnme-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026120630/qnme-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

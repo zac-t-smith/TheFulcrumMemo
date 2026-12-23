@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001185185-26-005198",
+ "cik": "2084563",
+ "company": "Leapfrog Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfacu10q093026.htm",
+  "chars_total": 100251,
+  "going_concern": [
+   "orking capital surplus of $ 913,380 . The Company has incurred and expects to continue to incur significant costs as a publicly traded company, to evaluate business opportunities, and to close on a Business Combination. Such costs will be incurred prior to generating any operating revenues. Management plans to complete a Business Combination within the Completion Window, which currently expires on December 8, 2027, unless extended. However, the Company has limited funds available outside the Trust Account to meet its operating and transaction costs. If actual costs, including unanticipated or unbudgeted expenses, exceed management’s estimates, the Company may not have sufficient liquidity to meet its obligations as they become due before completing a Business Combination. The Sponsor or its affiliates and certain officers and directors may provide Working Capital Loans, but they are not obligated to do so, and additional financing may not be available when needed. In its evaluation under Financial Accounting Standards Board (“FASB”) ASC 205-40, “Presentation of Financial Statements - Going Concern,” management has concluded that these conditions, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed financial statements are issued. Management’s plans to complete a Business Combination or obtain additional financing do not alleviate this substantial doubt. The accompanying unaudited condensed financial statements have been prepared on a going concern basis and do not include adjustments that might be necessary if the Company is unable to continue as a going concern. Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presen",
+   "working capital surplus of $913,380. The Company has incurred and expects to continue to incur significant costs as a publicly traded company, to evaluate business opportunities, and to close on a Business Combination. Such costs will be incurred prior to generating any operating revenues. Management plans to complete a Business Combination within the Completion Window, which currently expires on December 8, 2027, unless extended. However, the Company has limited funds available outside the Trust Account to meet its operating and transaction costs. If actual costs, including unanticipated or unbudgeted expenses, exceed management’s estimates, the Company may not have sufficient liquidity to meet its obligations as they become due before completing a Business Combination. The Sponsor or its affiliates and certain officers and directors may provide Working Capital Loans, but they are not obligated to do so, and additional financing may not be available when needed. In its evaluation under Financial Accounting Standards Board (“FASB”) ASC 205-40, “Presentation of Financial Statements — Going Concern,” management has concluded that these conditions, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed financial statements are issued. Management’s plans to complete a Business Combination or obtain additional financing do not alleviate this substantial doubt. The accompanying unaudited condensed financial statements have been prepared on a going concern basis and do not include adjustments that might be necessary if the Company is unable to continue as a going concern. We may need to raise additional funds to meet the expenditures required for operating our business. If our estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination is less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our Business Combination. Moreover, we may need to obtain additional financing either to complete our Business Combination or because we become obligated to redeem a significant number of our Public Shares upon consummation of our Business Combination, in which case we may issue additional securities or incur debt in connection with such B"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfacuex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfacuex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfacuex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfacuex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2084563/000118518526005198/lfac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

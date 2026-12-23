@@ -1,0 +1,80 @@
+{
+ "accession_no": "0001493152-26-052411",
+ "cik": "1512922",
+ "company": "PetVivo Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/form10-q.htm",
+  "chars_total": 152943,
+  "going_concern": [
+   "be reasonably estimated. Management does not believe that the ultimate resolution of this matter will have a material adverse effect on the Company’s consolidated financial position, results of operations, or cash flows. 22 NOTE 13 – GOING CONCERN The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company incurred a net loss of $ 3,560,419 for the six months ended September 30, 2026, had net cash used in operating activities of $ 1,912,820 for the same period, and has an accumulated deficit of $ 105,122,925 on September 30, 2026. The Company had a working capital deficit of $ 1,559,817 ; a stockholders’ deficit of ($ 159,093 ); cash on hand at September 30, 2026 of $ 16,287 and $ 1,275,000 of non-convertible notes, in addition to $ 360,000 of new notes issued in October and November 2026, all maturing within twelve months. Also, the Company initiated a $ 2,000,000 private equity offering in late October, to raise new capital for the company. As of the date of this Form 10-Q filing, no subscription agreements have been signed, and no proceeds have been received by the Company. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these consolidated financial statements are issued. Management’s plans to address these conditions include continuing efforts to improve operating results, reduce operating costs, increase revenues, and obtain additional capital through debt and/or equity financing arrangements. The Company has historically relied on external financing to fund its operations and expects to continue to seek additional financing as needed. There can be no assurance that the Company will be successful in achieving profitable operations, securing additional financing on acceptable terms, or successfully implementing its business plan. Accordingly, management has concluded that substantial doubt about the Company’s ability to continue as a going concern is not alleviated. The accompanying consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded assets or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 14 – STOCKHOLDERS’ EQUITY Equity Incentiv",
+   "quidity, capital expenditures or capital resources that are material to investors. GOING CONCERN The financial statements have been prepared assuming that we will continue as a going concern, which contemplates that we will realize our assets and satisfy our liabilities and commitments in the ordinary course of business. Our working capital deficit at September 30, 2026, was $1,559,817. The Company incurred a net loss of $3,560,419 for the six months ended September 30, 2026, had net cash used in operating activities of $1,912,820 for the same period, and has an accumulated deficit of $105,122,925 on September 30, 2026. The Company had a working capital deficit of $1,559,817; a stockholders’ deficit of ($159,093); cash on hand at September 30, 2026 of $16,287 and $1,275,000 of non-convertible notes, in addition to $360,000 of new notes issued in October and November 2026, all maturing within twelve months. Also, the Company initiated a $2,000,000 private equity offering in late October, to raise new capital for the company. As of the date of this Form 10-Q filing, no subscription agreements have been signed, and no proceeds have been received by the Company. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these consolidated financial statements are issued. Management’s plans to address these conditions include continuing efforts to improve operating results, reduce operating costs, increase revenues, and obtain additional capital through debt and/or equity financing arrangements. The Company has historically relied on external financing to fund its operations and expects to continue to seek additional financing as needed. There can be no assurance that the Company will be successful in achieving profitable operations, securing additional financing on acceptable terms, or successfully implementing its business plan. Accordingly, management has concluded that substantial doubt about the Company’s ability to continue as a going concern is not alleviated. CRITICAL ACCOUNTING POLICIES We prepare our consolidated financial statements in accordance with generally accepted accounting standards in the United States of America. Our significant accounting policies are described in Note 1 to our condensed consolidated financial statements attached hereto. We believe our significant accoun"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex10-2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex10-3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex10-4.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/petv-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/petv-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/petv-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/petv-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1512922/000149315226052411/petv-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

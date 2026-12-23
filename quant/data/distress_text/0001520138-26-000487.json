@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001520138-26-000487",
+ "cik": "1840102",
+ "company": "SPECIFICITY, INC.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000487/spty09302026nt10q.htm",
+  "chars_total": 3485,
+  "nt_narrative": {
+   "text": "The Registrant is unable to complete its audit and preparation of its Form 10-Q for the period ended September 30, 2026 in a timely matter because of unanticipated delays.",
+   "chars_total": 171,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

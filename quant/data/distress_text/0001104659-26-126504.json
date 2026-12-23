@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001104659-26-126504",
+ "cik": "1408443",
+ "company": "Milestone Pharmaceuticals Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-20260930x10q.htm",
+  "chars_total": 174184,
+  "going_concern": [
+   "s Agreement. ​ Upon delivery of a placement notice and subject to the terms and conditions of the Sales Agreement, the Sales Agent may sell the shares by methods deemed to be an \"at-the-market\" offering as defined in Rule 415(a)(4) promulgated under the Securities Act. Subject to the terms and conditions of the Sales Agreement, the Sales Agent will use commercially reasonable efforts consistent with its normal trading and sales practices to sell the shares from time to time, based upon our instructions. The Sales Agreement contains customary representations, warranties and agreements, indemnification rights and obligations of the parties. We will pay the Sales Agent a commission for its services as Sales Agent of 3.0% of the aggregate gross proceeds from each sale of the common shares sold through the Sales Agent pursuant to the Sales Agreement. ​ Based on our current operating plan, we expect our existing cash and cash equivalents and short-term investments to be sufficient to fund our operations for at least the next 12 months from the date of issuance of this Form 10-Q for the quarter ended September 30, 2026. We believe there are currently no events or conditions that may cast substantial doubt on our ability to continue as a going concern for at least the next 12 months from the date of this filing. ​ Royalty Purchase Agreement ​ On March 27, 2023, we entered into a purchase and sale agreement, or the “Royalty Purchase Agreement,” with RTW Royalty I DAC, an affiliate of RTW, pursuant to which RTW agreed to purchase, following FDA approval of etripamil for the treatment of PSVT (subject to certain conditions), at a purchase price of $75.0 million, the right to receive tiered quarterly royalty payments, or the “royalty interest,” on net product sales of CARDAMYST (etripamil) in the United States. ​ On January 12, 2026, the Company closed the sale of the royalty interest under the Royalty Purchase Agreement and received cash of $75.0 million from RTW in exchange for future royalty payments (see Note 11, “Royalty Financing Obligation” in the accompanying notes to our interim condensed consolidated financial statements). ​ Funding Requirements We anticipate that we will use our cash and cash equivalents primarily to fund commercialization and research and development expenditures. We expect our expenses to increase as we continue the development of etripamil"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-ex10d1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1408443/000110465926126504/mist-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001079973-26-001489",
+ "cik": "96664",
+ "company": "American Fusion, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/amfn_10q-093026.htm",
+  "chars_total": 104419,
+  "going_concern": [
+   "vely restated December 31, 2025 stockholders’ deficit in the Company’s previously issued consolidated balance sheets: March 31, 2026 June 30, 2026 December 31, 2025 As Previously Reported December 31, 2025 As Revised December 31, 2025 As Previously Reported December 31, 2025 As Revised Stockholders’ deficit: Preferred stock, par $0.001; 20,000,001 authorized at December 31, 2025 — — — — Series A preferred stock, par $0.001; 1 designated; 1 issued at December 31, 2025 — — — — Common stock, par $0.001; 3.0B authorized; 2,954,801,029 issued and outstanding at December 31, 2025 2,939,061 2,954,801 2,939,061 2,954,801 Common stock issuable; 240,000,000 shares issuable at December 31, 2025 — 240,000 — 240,000 Additional paid-in capital 16,216,112 4,805,199 16,216,112 4,805,199 Accumulated deficit ( 20,356,048 ) ( 8,000,000 ) ( 20,356,048 ) ( 8,000,000 ) Total stockholders’ deficit $ ( 1,200,875 ) $ — $ ( 1,200,875 ) $ — Going Concern The accompanying consolidated financial statements have been prepared on a going-concern basis. As of September 30, 2026, the Company had an accumulated deficit of approximately $ 10.8 million and had incurred recurring operating losses. These factors raise substantial doubt about its ability to continue as a going concern. The financial statements do not include adjustments that might result from this uncertainty. Management believes that planned capital-raising activities will provide the resources needed to fund ongoing operations. There can be no assurance that these plans will succeed. NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Use of Estimates The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements. Actual results could differ from those estimates. Cash and Cash Equivalents The Company considers all highly liquid investments with an original maturity of three months or less when purchased to be cash equivalents. 7 AMERICAN FUSION, INC. AND SUBSIDIARY NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Unaudited) Accounts Receivable Accounts receivable are stated at amounts due from customers, net of an allowance for doubtful accounts. The Company generally does not require collateral. In determining",
+   "actor designed to provide clean, scalable baseload electricity. We operate under a Power-as-a-Service business model, intending to own and operate Texatron™ units and sell electricity under long-term contracts. The Company completed its reverse recapitalization with Kepler Fusion Technologies Inc. on February 27, 2026. As a result of the transaction, Kepler Fusion became our wholly owned subsidiary, and we have fully integrated its assets, technology, and operations. While the Company generated limited revenue during the nine months ended September 30, 2026, we remain in the early stages of commercialization. Our activities during the nine months ended September 30, 2026 continued to focus on research and development, prototype testing (including advancement of the Version 9 prototype in Midland, Texas), intellectual property expansion, and preparation for commercial deployment. Going Concern The Company’s consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As of September 30, 2026, the Company has an accumulated deficit of approximately $10.8 million and has incurred recurring losses from operations. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The accompanying consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Management believes that the planned capital-raising activities will provide the resources necessary to fund ongoing operations; however, no assurance can be given that these plans will be successful. Recent Developments On July 17, 2026, the Company received Certificate of Registration No. R54726 from the Texas Department of State Health Services (“DSHS”), authorizing the Company to receive, possess, acquire, transfer and use registered industrial radiation machines for research and development activities at its authorized testing location in Lubbock, Texas, subject to the terms and conditions of the registration and applicable Texas radiation control regulations. The registration designates Dr. John E. Brandenburg as the Company’s Radiation Safety Officer, remains effective through February 28, 2034, and covers twelve registered Texatron™ Fusion Engine™ research model classes ranging from 500 kW through 1 GW. The Company believes receipt of the registration represents"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/ex31x1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/ex31x2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/ex32x1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/ex32x2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/amfn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/amfn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/amfn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/amfn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001489/amfn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

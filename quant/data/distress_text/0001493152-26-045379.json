@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-045379",
+ "cik": "1598981",
+ "company": "SKYX Platforms Corp.",
+ "form": "8-K",
+ "filed_date": "2026-10-01",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1598981/000149315226045379/form8-k.htm",
+  "chars_total": 4394,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On September 26, 2026, Efrat L. Greenstein Brayer, an independent member of the Board of Directors (the “Board”) of SKYX Platforms Corp. (the “Company”), passed away. Ms. Greenstein Brayer was a member of the audit committee and the compensation committee and the chair of the nominating and corporate governance committee of the Board. Ms. Greenstein Brayer was a highly respected member of the Board, and the Board and management are deeply saddened by her passing. On September 28, 2026, the Company notified The Nasdaq Stock Market LLC (“Nasdaq”) that, due to Ms. Greenstein Brayer’s passing, the Company was no longer in compliance with Nasdaq Listing Rule 5605(b)(1), requiring that a majority of the Company’s Board consist of independent directors, and Nasdaq Listing Rule 5605(c)(2)(A), requiring that the Company’s audit committee consist of at least three members. On September 30, 2026, the Company received a letter from Nasdaq notifying the Company of the available cure period. Pursuant to Nasdaq Listing Rule 5605(b)(1)(A) and 5605(c)(4)(B), the Company is entitled to a cure period to regain compliance with Nasdaq Listing Rules 5605(b)(1) and 5605(c)(2)(A), which cure period will expire upon the earlier of the Company’s next annual meeting of stockholders or September 26, 2027; provided, however, that if the next annual meeting of stockholders is held before March 25, 2027, then the Company must evidence compliance no later than March 25, 2027. The Company intends to take sufficient actions to regain compliance with the foregoing Nasdaq governance requirements on or before the expiration of the applicable cure periods provided in the Nasdaq Listing Rules. However, there can be no assurance that Company will be able to regain compliance with the applicable Nasdaq Listing Rules set forth above within the required cure period. The foregoing has no immediate effect on the Company’s Nasdaq listing, subject to compliance with the listing rules.",
+    "chars_total": 2083,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1598981/000149315226045379/skyx-20260928.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1598981/000149315226045379/skyx-20260928_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1598981/000149315226045379/skyx-20260928_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

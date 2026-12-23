@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051892",
+ "cik": "2032545",
+ "company": "CALLAN JMB INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/form10-q.htm",
+  "chars_total": 124697,
+  "going_concern": [
+   "o a $ 1,000,000 non-revolving line of credit with First United Bank and Trust Co to fund working capital, and the full amount was drawn during the quarter (see Note 4). The line is secured by substantially all of CTS’s assets and by assets pledged by, and guarantees from, related parties, and it restricts CTS from incurring additional debt or making distributions without the lender’s consent. As of September 30, 2026 the line is fully drawn and there is no further borrowing availability. The Line of Credit matures on October 29, 2026 . As of the date these financial statements were issued, the Company has not made repayment and extended the terms by 90 days to Jan 27, 2027 (see Note 10). 7 CALLAN JMB INC. NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Unaudited) NOTE 1 – NATURE OF OPERATIONS (CONTINUED) Management considered the above circumstances and current maturity of line of credit, together with the Company’s cash on hand at September 30, 2026 stated above and its projected operating cash flows, in evaluating the Company’s ability to meet its obligations as they become due within one year after the date these financial statements are issued. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed consolidated financial statements are issued. As a result of the conditions identified and the uncertainty regarding the achievability of management’s plans, substantial doubt about the Company’s ability to continue as a going concern has not been alleviated. Since inception, the Company has funded its operations through operating cash flows, the ELOC Facility, and capital contributions or other funding from the Company’s CEO and largest shareholder. Management will continue to evaluate additional sources of capital, including equity and debt financing and support from the Company’s Chief Executive Officer and largest shareholder. In October 2026, the Company completed an additional $ 4.0 million sale under the ELOC, resulting in net proceeds of $ 3.66 million after transaction fees (see Note 10). However, the availability and terms of future financing are subject to market conditions, investor demand, and the Company’s operating performance, and there can be no assurance that additional capital will be available when needed or on acceptable terms. NOTE 2 – SU",
+   "al Market, and our operating performance. There can be no assurance that additional capital will be available when needed or on acceptable terms. In addition, on July 29, 2026, the Company entered into a $1.0 million non-revolving line of credit with First United Bank and Trust Co. to fund working capital. CTS drew the full amount during the third quarter, and no further borrowing availability remains. The Line of Credit is secured by substantially all of CTS’s assets and by collateral pledged by, and unlimited guarantees from related parties. It restricts CTS from incurring additional debt or making distributions without the lender’s consent. As of September 30, 2026, CTS was in compliance with all covenants. The Line of Credit originally matured on October 29, 2026. The lender agreed to extend the maturity by 90 days to January 27, 2027, with all other terms unchanged. In evaluating our ability to meet our obligations as they become due within one year after the date the condensed consolidated financial statements are issued, management considered these conditions, the maturity of the Line of Credit, our cash on hand and our projected operating cash flows. These conditions raise substantial doubt about our ability to continue as a going concern within one year after the date the condensed consolidated financial statements included in this Quarterly Report are issued. Management’s plans have not alleviated that substantial doubt. 32 On April 7, 2026, the Company received notice from The Nasdaq Stock Market LLC (“Nasdaq”) that it was not in compliance with Nasdaq Listing Rule 5550(b)(1), which requires a minimum of $2.5 million in stockholders’ equity for continued listing on The Nasdaq Capital Market. The Company submitted a compliance plan to Nasdaq and is working to regain compliance; however, there can be no assurance that the Company will regain compliance within any period granted by Nasdaq. On June 29, 2026, the Company received an additional notice from Nasdaq indicating that it was not in compliance with Nasdaq Listing Rule 5550(a)(2), which requires a minimum closing bid price of $1.00 per share. The Company has until December 28, 2026 to regain compliance with the minimum bid price requirement. The notices have no immediate effect on the listing of the Company’s common stock, which continues to trade on The Nasdaq Capital Market under the symbol “"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/cjmb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/cjmb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/cjmb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/cjmb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226051892/cjmb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

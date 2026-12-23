@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001477932-26-005753",
+ "cik": "1696411",
+ "company": "Crona Corp.",
+ "form": "10-K",
+ "filed_date": "2026-09-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona_10k.htm",
+  "chars_total": 45294,
+  "going_concern": [
+   "Statements We have audited the accompanying balance sheets of Crona Corp as of December 31, 2025 and 2024, and the related statements of operations, changes in stockholders' deficit, and cash flows for each of the two years in the period ended December 31, 2025 and 2024, and the related notes (collectively referred to as the \"financial statements\"). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 2025 and 2024, and the results of its operations and its cash flows for each of the two years in the period ended December 31, 2025, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming the Company will continue as a going concern as disclosed in Note 2 to the financial statement, the Company has an accumulated deficit of $(417,380) and a negative working capital of $(67,941) The Company is dependent on obtaining additional working capital funding from the existing shareholders or external fund providers to meet the Company’s obligations as they become due. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. These financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial statements based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (\"PCAOB\") and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits we are required to obtain an understanding of internal contro",
+   "uary 3, 2023, the Company filed Articles of Continuance with the Secretary of State in the State of Wyoming pursuant to which the Company re-domiciled from the State of Nevada to the State of Wyoming. Effective December 29, 2022, the Company’s new address is 422 Richards Street, Unit 170 Vancouver, BC V6B 2Z4. The core business of the Company is the provision of funeral and memorial services, including cremation, burial arrangements, and the sale of related memorial products such as caskets and urns. The Company’s services also include the transportation of the deceased, memorial planning, and assistance with legal documentation and ceremonial arrangements. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with generally accepted accounting principles (“GAAP”), which contemplate the continuation of the Company as a going concern. The Company generated no revenue through December 31, 2025. The Company currently has an accumulated deficit of $ 417,380 as of December 31, 2025, and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses. The Company intends to position itself so that it will be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements have been prepared in accordance with GAAP. The Company’s year-end is December 31. Use of Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amount of revenues and expenses during the reporting period. Actual results could differ from those estimates. Cash and Cash Equivalents The Company considers all highly liquid",
+   "ear ended December 31, 2025 and 2024 was $109,558 and $77,395, respectively. The increase in net loss for 2025 reflects the Company’s operating and interest expenses. During 2025, $151,710 of related-party debt forgiveness was accounted for as an in-substance capital contribution and recorded in additional paid-in capital rather than as income. Liquidity and Capital Resources As of December 31, 2025 we had no cash, total liabilities were $227,246 and a working capital deficit of $227,246. Management believes the Company will continue to incur losses and negative cash flows from operating activities for the foreseeable future and will need additional equity or debt financing to sustain its operations until it can achieve profitability and positive cash flows, if ever. The Company’s continuation as a going concern is dependent upon its ability to ultimately attain profitable operations, generate sufficient cash flow to meet its obligations, and obtain additional financing as may be required. The outcome of this uncertainty cannot be assured. Our independent registered public accounting firm, in their reports on our financial statements for the year ended December 31, 2025, expressed substantial doubt about our ability to continue as a going concern. These circumstances could complicate our ability to raise additional capital. Our financial statements do not include any adjustments to the carrying amounts of our assets and liabilities that might result from the outcome of this uncertainty. The accompanying consolidating financial statements do not include any adjustments that might result from the outcome of this uncertainty. There can be no assurance that management will be successful in implementing its business plan or that the successful implementation of such business plan will actually improve the Company's operating results. CASH FLOWS FROM OPERATING ACTIVITIES We have not generated positive cash flows from operating activities. For the year ended December 31, 2025, net cash used in operating activities was $67,941. The reconciliation began with a net loss of $109,558 and included non-cash depreciation and amortization of $29,197, interest expense adjustments, and changes in operating liabilities. The $151,710 related-party debt forgiveness was recorded directly in additional paid-in capital and did not affect cash flows. CASH FLOWS FROM INVESTING ACTIVI"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona-20251231.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona-20251231_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona-20251231_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona-20251231_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226005753/crona-20251231_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-009148",
+ "cik": "1465311",
+ "company": "Zicix Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_i10q-093026.htm",
+  "chars_total": 129054,
+  "going_concern": [
+   "rations and capital expenditure primarily through financial support from its stockholders. The continuation of the Company as a going concern is dependent upon improving profitability, securing continued financial support from its stockholders or raising additional capital through external fund-raising, such as, private placements. Management believes the existing stockholders will provide additional cash to meet with the Company’s obligations as they become due. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain the operations. Management is actively negotiating with holders of convertible debts and note totaling approximately $ 956,000 (principal and unpaid interest) to restructure or extend repayment terms. These negotiations include discussions on potential debt-to-equity conversions, revised maturity schedules, and partial settlements to alleviate immediate liquidity pressure. While some binding agreements have been finalized as of the issue date of these consolidated financial statements, management believes that constructive progress has been made and that creditors are receptive to restructuring proposals. These raise substantial doubt about the Company’s ability to continue as a going concern. These condensed consolidated financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets and liabilities that may result in the Company not being able to continue as a going concern. 4. AMOUNT DUE FROM A RELATED PARTY As of September 30, 2026 and March 31, 2026, the amount represented temporary advances to a related party, Mr. Lo Yiu Kwok, the director of the Company’s subsidiary, which was unsecured, interest-free and repayable on demand. The balance was $ 334,395 and $ 411,430 as of September 30, 2026 and March 31, 2026, respectively. The balance is expected to be settled by December 31, 2026 or earlier. 5. LEASES The Company entered into commercial operating leases with a third party for the use of office in Hong Kong. This lease has original term of 3 years. This operating lease is included in “Right-of-use Assets” on the condensed consolidated balance sheets and represent the Company’s right to use the underlying assets during the lease term. The Company’s obligation to make lease payments are included in “Operating Lea",
+   "nly due to no trading business during the period. Operating Expenses General and Administrative Expenses (“G&A”): General and administrative expenses of $828,489 and $445,778 for the six months ended September 30, 2026, and 2025, respectively. These expenses primarily include payroll, office operating costs, as well as professional fees. Income Tax Expense There was no income tax expense for the six months ended September 30, 2026, and 2025. Liquidity and Capital Resources Working Capital As of September 30, 2026, and March 31, 2026, we had working capital deficit of $2,585,176 and $2,726,143, respectively. Going Concern The Company has funded its operations and capital expenditure primarily through its stockholders. The continuation of the Company as a going concern is dependent upon improving profitability and the continued financial support from its stockholders or external fund-raising through private placements. Management believes the existing stockholders will provide additional cash to meet with the Company’s obligations as they become due. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain the operations. These raise substantial doubt about the Company’s ability to continue as a going concern. These condensed consolidated financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets and liabilities that may result in the Company not being able to continue as a going concern. Cash Flows The following summarizes the key component of our cash flows for the six months ended September 30, 2026 and 2025: Six Months Ended September 30, 2026 2025 Net cash used in operating activities $ (44,126 ) $ (164,927 ) Net cash used in investing activities $ – $ (4,971 ) Net cash provided by financing activities $ 44,126 $ 128,664 Net Cash Used in Operating Activities For the six months ended September 30, 2026, net cash used in operating activities was $44,126, which primarily consisted of a net loss of $1,019,998, a decrease in accrued liabilities and other payables of $186,275, a decrease in operating lease liabilities of $99,496, and an increase in accounts receivable of $39,765, partially offset by a decrease in prepayments and other current assets of $89,187 and an increase in accounts payable of $34,411, and adjusted for non-ca"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicix_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465311/000168316826009148/zicx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

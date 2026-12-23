@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001096906-26-001718",
+ "cik": "1404804",
+ "company": "Omnitek Engineering Corp",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001718/omtk_nt10q.htm",
+  "chars_total": 3875,
+  "nt_narrative": {
+   "text": "State below in reasonable detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, 10-D, N-SAR, N-CSR or the transition report or portion thereof, could not be filed within the prescribed period. The Company’s auditors are in the process of reviewing the financial information of the Company. Due to unforeseeable circumstances financial information to be contained in the Company’s Form 10-Q for the quarter ended September 20, 2026, cannot be completed on a timely basis, without incurring undue hardship and expense due to unforeseeable circumstance. The Company undertakes the responsibility to file such report no later than five (5) days after its original date.",
+   "chars_total": 664,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

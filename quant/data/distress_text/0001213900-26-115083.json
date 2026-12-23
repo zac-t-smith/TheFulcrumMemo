@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-115083",
+ "cik": "1728328",
+ "company": "InMed Pharmaceuticals Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/ea0309559-10q_inmed.htm",
+  "chars_total": 112396,
+  "going_concern": [
+   "tatements 1. CORPORATE INFORMATION AND CONTINUING OPERATIONS Business InMed Pharmaceuticals Inc. (“InMed” or the “Company”) was incorporated in the Province of British Columbia on May 19, 1981 , under the Business Corporations Act of British Columbia. InMed is a pharmaceutical drug development company with a pipeline of proprietary small molecule drug candidates targeting the treatment of diseases with high unmet medical needs as well as developing proprietary manufacturing approaches to produce and sell bulk rare cannabinoids as ingredients for various market sectors. The Company’s shares are listed on the Nasdaq Capital Market (“Nasdaq”) under the trading symbol “INM”. InMed no longer has office space, and its principal mailing address is c/o Norton Rose Fulbright Canada LLP, Suite 1800 – 510 West Georgia Street, Vancouver, B.C., Canada, V6B 0M3. Going Concern In accordance with the Financial Accounting Standards Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40), the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. Through September 30, 2026, the Company has funded its operations primarily with proceeds from the sale of Common Shares. The Company has incurred recurring losses and negative cash flows from operations since its inception, including net losses of approximately $ 2.3 million and $ 1.7 million for the three months ended September 30, 2026 and 2025, respectively. In addition, the Company had an accumulated deficit of approximately $ 132.6 million as of September 30, 2026. The Company expects to continue to generate operating losses for the foreseeable future. As of the issuance date of these condensed consolidated financial statements, the Company expects its cash, cash equivalents and short-term investments of $ 1.1 million as of September 30, 2026, will be sufficient to fund its operating expenses and capital expenditure requirements into the fourth quarter of calendar 2026, depending on the level and timing of the Company’s operating expenses. The future viability of the Company is dependent on its ability to",
+   "after the date that the condensed consolidated financial statements are issued. Through September 30, 2026, the Company has funded its operations primarily with proceeds from the sale of Common Shares. The Company has incurred recurring losses and negative cash flows from operations since its inception, including net losses of approximately $ 2.3 million and $ 1.7 million for the three months ended September 30, 2026 and 2025, respectively. In addition, the Company had an accumulated deficit of approximately $ 132.6 million as of September 30, 2026. The Company expects to continue to generate operating losses for the foreseeable future. As of the issuance date of these condensed consolidated financial statements, the Company expects its cash, cash equivalents and short-term investments of $ 1.1 million as of September 30, 2026, will be sufficient to fund its operating expenses and capital expenditure requirements into the fourth quarter of calendar 2026, depending on the level and timing of the Company’s operating expenses. The future viability of the Company is dependent on its ability to raise additional capital to finance its operations. The Company has concluded that there is substantial doubt about its ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. On May 19, 2026, the Company entered into the Merger Agreement. The completion of the Merger is subject to the satisfaction or waiver of certain conditions, a number of which are outside of the Company's control, and there can be no assurance that the Merger will be completed. If the Merger is not completed, the Company expects to continue to seek additional funding through potential strategic and/or transformative corporate opportunities and transactions, which may include collaborating or partnering with other companies, an acquisition or sale of the company, asset sales or acquisitions, licensing of intellectual property, among others, while continuing to seek additional funding through equity or debt financings and/or from other capital sources. The Company may not be successful in identifying or consummating any such transaction or obtaining the financing that it needs to fund its operations on acceptable terms, or at all, and the terms of any transaction and/or financing the Company is able to consummate may adverse",
+   "certain conditions, a number of which are outside of the Company's control, and there can be no assurance that the Merger will be completed. If the Merger is not completed, the Company expects to continue to seek additional funding through potential strategic and/or transformative corporate opportunities and transactions, which may include collaborating or partnering with other companies, an acquisition or sale of the company, asset sales or acquisitions, licensing of intellectual property, among others, while continuing to seek additional funding through equity or debt financings and/or from other capital sources. The Company may not be successful in identifying or consummating any such transaction or obtaining the financing that it needs to fund its operations on acceptable terms, or at all, and the terms of any transaction and/or financing the Company is able to consummate may adversely affect the holdings or the rights of its existing shareholders and/or the value and trading price of its shares. In connection with the Company’s assessment of going concern considerations in accordance with Subtopic 205-40, management has determined that the Company’s liquidity condition raises substantial doubt about the Company’s ability to continue as a going concern, which is considered to be for a period of one year from the issuance of these financial statements. These condensed consolidated financial statements do not include any adjustments relating to recoverability and classification of recorded asset amounts or the amounts of classification of liabilities that might result from the outcome of this uncertainty. Such adjustments could be material. 7 2. SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation These condensed consolidated financial statements have been prepared in accordance with generally accepted accounting principles as applied in the United States (“US GAAP”) and pursuant to the rules and regulations of the United States Securities and Exchange Commission (“SEC”) for financial information. These unaudited condensed consolidated financial statements reflect all adjustments, consisting solely of normal recurring adjustments, which, in the opinion of management, are necessary for a fair presentation of results for the interim periods presented. The results of operations for the three months ended September 30, 2026 and 2025 are not necessarily indica"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/ea030955901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/ea030955901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/ea030955901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/ea030955901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/inm-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/inm-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/inm-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/inm-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000121390026115083/inm-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

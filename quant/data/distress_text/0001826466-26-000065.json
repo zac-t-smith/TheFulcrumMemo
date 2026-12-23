@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001826466-26-000065",
+ "cik": "1145604",
+ "company": "NIKA PHARMACEUTICALS, INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/form-10q.htm",
+  "chars_total": 55184,
+  "going_concern": [
+   "andards Codification. Basic net income (loss) per common share is computed by dividing net income (loss) by the weighted average number of shares of common stock outstanding during the period. Diluted net income (loss) per common share is computed by dividing net income (loss) by the weighted average number of shares of common stock including all potentially outstanding shares of common stock during the period, unless the effect is anti-dilutive. There are no potentially dilutive shares as of September 30, 2026 or 2025. 9 Recent Accounting Pronouncements The Company has implemented all new applicable accounting pronouncements that are in effect and applicable. These pronouncements did not have any material impact on the financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations. NOTE 3 - GOING CONCERN As reflected in the unaudited consolidated financial statements, the Company has an accumulated deficit of $ 9,050,086 as of September 30, 2026 and has generated no income to date . These factors raise substantial doubt about its ability to continue as a going concern. The consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company may raise additional capital through the sale of its equity securities, through offerings of debt securities, or through borrowings from financial institutions . These consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 4 – RELATED PARTY TRANSACTIONS During the nine months ended September 30, 2026, Nika Europe, Ltd., advanced the Company $ 28,400 to pay for general operating expenses. Nika Europe LTD is incorporated in Bulgaria with UIC: 206925008, the ownership of the company is divided by CEO Dimitar Slavchev Savov, Nika Pharmaceuticals, Inc. and Nika Pharmaceuticals Ltd. Dimitar Savov and Nika Pharmaceuticals, Inc. are holding below 1% of the shares of the company. Dimitar Savov is the general manager of Nika Europe. As of September 30, 2026, the total amount due to",
+   "he Company's financial position as of September 30, 2026. Management has evaluated the effect of these timing differences and concluded that they are not material to the previously issued financial statements for the three months ended March 31, 2026 and June 30, 2026. Liquidity and Capital Resources Operating Activities Net cash used in operating activities was $31,927 for the nine months ended September 30, 2026, compared to $40,796 for the nine months ended September 30, 2025. Investing Activities We neither generated nor used cash in investing activities during the nine months ended September 30, 2026 and 2025. Financing Activities During the nine months ended September 30, 2026, we received $30,390 in loan proceeds from related parties, compared to $45,000 in the prior period. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the liquidation of liabilities in the normal course of business. The Company currently has no revenue and relies on related party non-interest bearing loans to pay for its operating expenses. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. The accompanying financial statements do not include any adjustments that might result from the outcome of this uncertainty. 15 Off Balance Sheet Arrangements We have not entered into any off-balance sheet arrangements. Critical Accounting Policies, Judgments and Estimates Our discussion and analysis of our financial condition and results of operations is based upon our consolidated financial statements, which have been prepared in accordance with U.S. Generally Accepted Accounting Principles (“GAAP”). The preparation of these consolidated financial statements requires us to make estimates, judgments and assumptions that affect the reported amounts of assets, liabilities, revenues and expenses, and the related disclosure of contingent assets and liabilities. We base our estimates on historical experience and on various other assumptions that we believe are reasonable under the circumstances, the results of which form the basis for making judgments about the carrying values of assets and liabilities that are not readily apparent from other sources. Actual results may differ from these estimates. ITEM 3. QU"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/exhibit31-1.htm",
+   "description": "EXHIBIT-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/exhibit32-1.htm",
+   "description": "EXHIBIT-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/nika-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/nika-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/nika-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/nika-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1145604/000182646626000065/nika-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

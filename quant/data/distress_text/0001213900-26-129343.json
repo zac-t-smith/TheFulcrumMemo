@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-129343",
+ "cik": "1713863",
+ "company": "Rafael Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea0314744-10q_rafael.htm",
+  "chars_total": 139341,
+  "going_concern": [
+   "months ended October 31, 2026 and 2025, had consolidated net losses of approximately $ 9.9 million and $ 9.8 million, respectively, and net cash used in operating activities of approximately $ 8.7 million and $ 6.8 million, respectively. The Company expects to incur significant expenses in connection with its ongoing activities to support FDA’s review of our NDA for Trappsol® Cyclo™, submitted on October 28, 2026, and, if approved, to commercialize Trappsol® Cyclo™. The Company’s existing cash resources are not expected to provide sufficient funds to carry out the Company’s operations through the next twelve months from the issuance of these consolidated financial statements. The ability of the Company to continue as a going concern is dependent upon its ability to successfully raise additional equity or debt financing to fund ongoing operations. While the Company is actively pursuing additional financing, there can be no assurance that such funding will be available on acceptable terms, or at all. If the Company is unable to obtain sufficient capital, it may be required to delay, reduce, or discontinue its clinical development programs or other operations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the consolidated financial statements are issued. The accompanying consolidated financial statements do not include any adjustments to reflect the future effects on the recoverability and classification of assets or the amounts and classification of liabilities if the Company is unable to continue as a going concern, and do not include any adjustments that might result from the outcome of this uncertainty. Concentration of Credit Risk and Significant Customers The Company routinely assesses the financial strength of its customers. As a result, the Company believes that its accounts receivable credit risk exposure is limited. As of October 31, 2026, one third-party customer represented 23 % of the Company’s accounts receivable balance. As of July 31, 2026, two third-party customers and one related-party tenant represented 14 %, 12 % and 28 % of the Company’s accounts receivable balance, respectively. For the three months ended October 31, 2026, one third-party customer and one third-party tenant represented 49 % and 31 %, of the Company’s total revenue, respectively. For",
+   "provided by: (in thousands) Operating activities $ (8,695 ) $ (6,806 ) $ (1,889 ) 28 % Investing activities (325 ) (430 ) 105 (24 )% Financing activities (14 ) (30 ) 16 (53 )% Effect of exchange rates on cash and cash equivalents (17 ) 36 (53 ) (147 )% (Decrease) increase in cash and cash equivalents $ (9,051 ) $ (7,230 ) $ (1,821 ) 25 % Capital Resources As of October 31, 2026, the Company had a working capital surplus of approximately $5.3 million, an accumulated deficit of approximately $272.0 million, and cash and cash equivalents of approximately $13.0 million. Throughout its history as an independent company, the Company has incurred recurring losses from operations and, for the three months ended October 31, 2026 and 2025, had consolidated net losses of approximately $9.9 million and $9.8 million, respectively, and net cash used in operating activities of approximately $8.7 million and $6.8 million, respectively. We expect to incur significant expenses in connection with our ongoing activities to support FDA’s review of our NDA for Trappsol® Cyclo™, submitted on October 28, 2026, and, if approved, to commercialize Trappsol® Cyclo™. As a result, management has concluded that substantial doubt exists regarding our ability to continue as a going concern for at least 12 months from the date of issuance of the accompanying consolidated financial statements. Our ability to continue operations depends on our ability to raise additional capital through equity financings, debt financings, strategic collaborations, or other sources. While we are actively pursuing additional financing, there can be no assurance that such funding will be available on acceptable terms, or at all. If we are unable to obtain sufficient capital, we may be required to delay, reduce, or discontinue our clinical development programs or other operations, which could materially adversely affect our business. Operating Activities For the three months ended October 31, 2026, cash used in operating activities was $8.7 million due to our net loss of $9.9 million adjusted for non-cash items totaling $0.3 million. Changes in operating assets and liabilities primarily included an increase in accounts payable and accrued expenses of $0.9 million and collections of accounts receivable of $0.3 million, partially offset by increases in prepaid clinical trial costs of $0.2 million. 39 For the three m"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea031474401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea031474401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea031474401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/ea031474401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/rfl-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/rfl-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/rfl-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/rfl-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129343/rfl-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

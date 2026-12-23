@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001213900-26-119867",
+ "cik": "1711012",
+ "company": "Valor Energy Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/ea0311209-10q_valor.htm",
+  "chars_total": 198288,
+  "going_concern": [
+   "Company recognized provision for credit losses against the balance due from Jinkailong of $ 182,856 and $ 182,856 , respectively. 6 2. LIQUIDITY AND CAPITAL RESOURCES In assessing the Company’s liquidity, the Company monitors and analyzes its cash on-hand and its operating and capital expenditure commitments. The Company’s liquidity needs are to meet its working capital requirements, operating expenses and capital expenditure obligations. Debt financing from financial institutions and equity financings have been utilized to finance the working capital requirements of the Company. The Company’s business is capital intensive, and certain factors show negative trends in its liquidity position, including (1) the net loss of approximately $ 40.8 million for the six months ended September 30, 2026; (2) accumulated deficit of approximately $ 91.2 million as of September 30, 2026; and (3) $ 1.3 million of net cash outflows in operating activities from continuing operations the six months ended September 30, 2026. Recent financing arrangements, however, have materially strengthened the Company’s cash position. Management evaluated and concluded that the factors aforementioned did not raise substantial doubt as to the Company’s ability to continue as a going concern. Management believes that the Company’s cash balance of approximately $ 12.5 million as of September 30, 2026, together with the gross proceeds of $ 5.0 million from the private placement of common stock in November 2026 (refer to note 18), will be sufficient to meet the Company’s liquidity needs for the twelve months following issuance of these unaudited condensed consolidated financial statements, after taking into account the $ 3.6 million purchase price for the Glorious Star LLC acquisition if such transaction closes (refer to note 18). If the Company experienced an adverse operating environment or incurred unanticipated capital expenditure requirements, or if the Company’s determined to accelerate its growth, then additional financing may be required. 3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (a) Basis of presentation The unaudited condensed consolidated financial statements, including the unaudited condensed consolidated balance sheet as of September 30, 2026, the unaudited condensed consolidated statements of operations and comprehensive loss for the three and six months ended September 30, 2026",
+   "ember 30, 2025. Net loss from discontinued operations As a result of the foregoing, the net loss from discontinued operations for the three and six months ended September 30, 2025 was $118,314 and $82,059, respectively. Liquidity and Capital Resources In assessing liquidity, we monitor and analyze our cash on-hand and our operating and capital expenditure commitments. Our liquidity needs are to meet its working capital requirements, operating expenses and capital expenditure obligations. Debt financing from financial institutions and equity financings have been utilized to finance our working capital requirements. Our business is capital intensive, and certain factors show negative trends in its liquidity position, including (1) the net loss of approximately $40.8 million for the six months ended September 30; (2) accumulated deficit of approximately $91.2 million as of September 30; and (3) $1.3 million of net cash outflows in operating activities from continuing operations the six months ended September 30, 2026. Recent financing arrangements, however, have materially strengthened our cash position. Management evaluated and concluded that the factors aforementioned did not raise substantial doubt as to our ability to continue as a going concern. We believe that our cash balance of approximately $12.5 million as of September 30, 2026, together with the gross proceeds of $5.0 million from the private placement of common stock in November 2026, will be sufficient to meet our liquidity needs for the twelve months following issuance of these unaudited condensed consolidated financial statements, after taking into account the $3.6 million purchase price for the Glorious Star LLC acquisition if such transaction closes. If we experienced an adverse operating environment or incurred unanticipated capital expenditure requirements, or if we determined to accelerate our growth, then additional financing may be required. The following table summarizes our cash flows: For the Six Months Ended September 30, 2026 2025 (unaudited) (unaudited) Net Cash Used in Operating Activities from Continuing Operations $ (1,268,332 ) $ (159,665 ) Net Cash Used in Operating Activities from Discontinued Operations — (232,882 ) Net Cash Used in Operating Activities (1,268,332 ) (392,547 ) Net Cash Used in Investing Activities from Continuing Operations (40,187 ) (223,786 ) Net Cash Used i"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/ea031120901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/ea031120901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/ea031120901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/aihs-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/aihs-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/aihs-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/aihs-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711012/000121390026119867/aihs-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

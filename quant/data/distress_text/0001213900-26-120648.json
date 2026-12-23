@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-120648",
+ "cik": "2081468",
+ "company": "Meshflow Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/ea0309264-10q_meshflow.htm",
+  "chars_total": 130307,
+  "going_concern": [
+   "y, but are not obligated to, loan the Company funds as may be required (“Working Capital Loans”). If the Company completes a Business Combination, the Company would repay such loaned amounts at that time. Up to $ 1,500,000 of such Working Capital Loans may be converted into Private Placement Warrants of the post-Business Combination entity at a price of $ 1.50 per Private Placement Warrant. Such Warrants would be identical to the Private Placement Warrants. As of September 30, 2026, the Company had no borrowings under the Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” the Company does not currently have adequate liquidity to sustain operations, which consist solely of pursuing a Business Combination. While the Company expects to have sufficient access to additional sources of capital, if necessary, there is no current commitment on the part of any financing source to provide additional capital, and no assurances can be provided that such additional capital will ultimately be available. This condition raises substantial doubt about the Company’s ability to continue as a going concern for a period within one year after the date that the unaudited condensed consolidated financial statements are issued. There is no assurance that the Company’s plans to raise additional capital (to the extent ultimately necessary) or to consummate a Business Combination will be successful or successful within the Completion Window. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. As is customary for a special purpose acquisition company, if the Company is not able to consummate a Business Combination during the Completion Window, it will cease all operations and redeem the Public Shares. Management plans to continue its efforts to consummate a Business Combination during the Completion Window. Emerging Growth Company As an “emerging growth company”, as defined in Section 2(a) of the Securities Act and as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), the Company may take advantage of certain exemptions from various reporting requirements that are applicable to other public companie",
+   "usiness Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts but no proceeds from our Trust Account would be used for such repayment. Up to $1,500,000 of such Working Capital Loans may be converted into Private Placement Warrants of the post-Business Combination entity, at a price of $1.50 per Private Placement Warrant at the option of the lender, upon consummation of the initial Business Combination. The warrants would be identical to the Private Placement Warrants. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” the Company does not currently have adequate liquidity to sustain operations, which consist solely of pursuing a Business Combination. While the Company expects to have sufficient access to additional sources of capital, if necessary, there is no current commitment on the part of any financing source to provide additional capital, and no assurances can be provided that such additional capital will ultimately be available. This condition raises substantial doubt about the Company’s ability to continue as a going concern for a period within one year after the date that the unaudited condensed consolidated financial statements are issued. There is no assurance that the Company’s plans to raise additional capital (to the extent ultimately necessary) or to consummate a Business Combination will be successful or successful within the Completion Window. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. As is customary for a special purpose acquisition company, if the Company is not able to consummate a Business Combination during the Completion Window, it will cease all operations and redeem the Public Shares. Management plans to continue its efforts to consummate a Business Combination during the Completion Window. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable int"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/ea030926401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/ea030926401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/meshu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/meshu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/meshu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/meshu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026120648/meshu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

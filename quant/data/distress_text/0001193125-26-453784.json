@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-453784",
+ "cik": "1986817",
+ "company": "Gores Holdings X, Inc. / CI",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453784/ck0001986817-20260930.htm",
+  "chars_total": 119271,
+  "going_concern": [
+   "ed by the Inflation Reduction Act of 2022 if any is imposed on the Company and which shall not be subject to the $ 600,000 12-month limitation (or $ 150,000 limitation) described above) (\"Regulatory Withdrawal\"). In order to finance ongoing operating costs, the Sponsor or an affiliate of the Sponsor will provide the Company with additional working capital via a Sponsor Loan. In the event of such distribution, it is possible that the per-share value of the residual assets remaining available for distribution (including Trust Account assets) will be less than the initial public offering price per unit in the Public Offering. In addition, if the Company fails to complete its Business Combination by May 5, 2027, there will be no redemption rights or liquidating distributions with respect to the warrants, which will expire worthless. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after May 5, 2027. Management has determined that the amount of time remaining to finalize a Business Combination that would result in a mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution raises substantial doubt about its ability to continue as a going concern. Correction of an Error The Company identified errors in the calculation of net income (loss) per ordinary share for the three and nine months ended September 30, 2025, as previously reported in the Company's Quarterly Report on Form 10-Q for that period. For the three months ended September 30, 2025, the calculation used year-to-date accretion of Class A ordinary shares subject to possible redemption of $ 31,069,071 rather than accretion for the three-month period of $ 3,597,152 . As a result, basic and diluted net loss per share for each class of ordinary shares was previously reported as $( 0.65 ) and has been restated to $( 0.04 ). For the nine months ended September 30, 2025, the diluted weighted average number of Class B ordinary shares outstanding was previously reported as 8,970,000 and has been restated to 8,438,571 . As a result, diluted net loss per Class B ordinary share was previously reported as $( 1.08 ) and has been restated to $( 1.10 ). Basic net loss per share of $( 1.10 ) for the nine months ended September 30, 2025 was not affected. In accordance with SEC Staff Accounting Bulletin No. 99, “Mater",
+   "d by the Inflation Reduction Act of 2022 if any is imposed on the 25 Company and which shall not be subject to the $600,000 12-month limitation (or $150,000 limitation) described above) (\"Regulatory Withdrawal\"). In order to finance ongoing operating costs, the Sponsor or an affiliate of the Sponsor will provide the Company with additional working capital via a Sponsor Loan. In the event of such distribution, it is possible that the per-share value of the residual assets remaining available for distribution (including Trust Account assets) will be less than the initial public offering price per unit in the Public Offering. In addition, if the Company fails to complete its Business Combination by May 5, 2027, there will be no redemption rights or liquidating distributions with respect to the warrants, which will expire worthless. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after May 5, 2027. Management has determined that the amount of time remaining to finalize a Business Combination that would result in a mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution raises substantial doubt about its ability to continue as a going concern. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than an agreement to pay an aggregate of $20,000 per month for office space, utilities, and secretarial and administrative support. As of September 30, 2026, no amounts had accrued under this agreement. The underwriter is entitled to a deferred underwriting discount of $10,764,000 (3.0% of the gross proceeds of the Initial Public Offering held in the"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453784/ck0001986817-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453784/ck0001986817-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453784/ck0001986817-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453784/ck0001986817-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1986817/000119312526453784/ck0001986817-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

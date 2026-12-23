@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-130883",
+ "cik": "1543623",
+ "company": "US NUCLEAR CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ea0315600-10q_usnuclear.htm",
+  "chars_total": 102208,
+  "going_concern": [
+   "cial statements prepared in accordance with generally accepted accounting principles have been condensed or omitted pursuant to such rules and regulations, although the Company believes that the disclosure is adequate to make the information presented not misleading. These statements reflect all adjustment, consisting of normal recurring adjustments, which, in the opinion of management, are necessary for fair presentation of the information contained therein. It is suggested that these interim financial statements be read in conjunction with the financial statements of the Company for the year ended December 31, 2025, and notes thereto included in the Company’s annual report on Form 10-K filed on June 25, 2026. The Company follows the same accounting policies in the preparation of interim reports. Results of operations for the interim period are not indicative of annual results. Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company recorded a net loss of $ 869,433 for the six months ended June 30, 2026, and had an accumulated deficit of 22,168,173 as of June 30, 2026, which raises substantial doubt about its ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon its ability to generate profitable operations in the future and/or obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management has plans to seek additional capital through loans and notes payable as well as private placement offerings of debt and equity securities. These plans, if successful, will mitigate the factors which raise substantial doubt about the Company’s ability to continue as a going concern. These consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts and classification of liabilities that might result from this uncertainty. 5 US NUCLEAR CORP. AND SUBSIDIARIES NOTES TO CONSOLIDATED FINANCIAL STATEMENTS FOR THE SIX MONTHS ENDED JUNE 30, 2026 and 2025 Note 2 – Summary of Significant Accounting Policies Principles of Consolidation The accompanying consolidated financial statements include the accounts of the Company and its wholly-owned subsidiarie"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ea031560001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ea031560001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ea031560001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ea031560001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ucle-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ucle-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ucle-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ucle-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1543623/000121390026130883/ucle-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

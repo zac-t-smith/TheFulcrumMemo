@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001096906-26-001457",
+ "cik": "1755101",
+ "company": "APPlife Digital Solutions Inc",
+ "form": "NT 10-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001457/alds_nt10k.htm",
+  "chars_total": 5392,
+  "nt_narrative": {
+   "text": "APPlife Digital Solutions, Inc. (the \"Company\") could not file its Annual Report on Form 10-K for the fiscal year ended June 30, 2026 (the \"Form 10-K\") by the prescribed due date without unreasonable effort or expense. The Company needs additional time to complete the preparation of its consolidated financial statements and related disclosures, and its independent registered public accounting firm needs additional time to complete its audit. The additional time is needed principally because the fiscal year included the Company's first full year of consolidated operations following the reverse acquisition of Sugar Auto Parts, Inc., the issuance and conversion of multiple convertible promissory notes with embedded derivative features, the related derivative liability valuations, and a 1-for-250 reverse stock split. The Company expects to file the Form 10-K on or before the fifteenth calendar day following the prescribed due date.",
+   "chars_total": 941,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

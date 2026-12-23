@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001477932-26-007323",
+ "cik": "1590715",
+ "company": "American Resources Corp",
+ "form": "10-K/A",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_10ka.htm",
+  "chars_total": 363518,
+  "going_concern": [
+   "gain on deconsolidation of RLMT and AIC, partly offset by approximately $0.8 million higher combined RLMT and AIC net loss from discontinued operations during the year ended December 31, 2025 compared to the year ended December 31, 2024. 13 Table of Contents Liquidity and Capital Resources. Historically, our primary sources of liquidity have been cash flows from debt and equity financing activities to fund operations. For the years ended December 31, 2025 and 2024, we reported net losses from continuing operations of $14.6 million and $10.9 million, respectively. For the year ended December 31, 2025, the Company had negative cash flows from continuing operations of $5.9 million. As of December 31, 2025, the Company had a cash and cash equivalents balance of $31.7 million, unrestricted short-term investments totaling $40.5 million, positive working capital balance of $73.5 million, and an accumulated deficit balance of $247.8 million. As discussed in the Company's Annual Report on Form 10-K for the year ended December 31, 2024, conditions existed at the time of issuance of those financial statements — including recurring operating losses and limited available liquidity that raised substantial doubt about the Company's ability to continue as a going concern within one year from the issuance date of those financial statements. Our liquidity position improved significantly during 2025 primarily as a result of equity financings completed in October 2025, which generated approximately $68.3 million of aggregate net proceeds. Electrified Materials remains in the development stage and the Company did not generate revenue from continuing operations during 2025. Accordingly, our operations currently consume cash, and we expect to continue using cash to fund corporate activities and the development of Electrified Materials until those operations generate sufficient positive cash flows. On May 22, 2026, EMC, the Company’s wholly owned subsidiary, completed the initial closing of a private placement of its Series A Convertible Participating Preferred Stock. EMC issued 378,200 shares at $25.00 per share for aggregate gross proceeds of approximately $9.5 million. The Company purchased 80,000 shares for approximately $2.0 million and the net proceeds received was approximately $6.9 million after deducting offering costs. In November 2026, the company received $3.6 million",
+   "s, the consolidated financial position of the Company as of December 31, 2024, and the results of its consolidated operations and its cash flows for the year then ended, in conformity with accounting principles generally accepted in the United States of America. We were not engaged to audit, review, or apply any procedures to the adjustments to reflect the discontinued operations presentation described in Note 3 and, accordingly, we do not express an opinion or any other form of assurance about whether such adjustments are appropriate and have been properly applied. Those adjustments were audited by UHY LLP. Restatement of the Consolidated Financial Statements As discussed in Note 15 to the consolidated financial statements, the accompanying 2024 consolidated financial statements have been restated to correct misstatements. Going Concern Uncertainty The accompanying 2024 consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the consolidated financial statements, at the time those financial statements were issued the Company had recurring operating losses and limited available liquidity that raised substantial doubt about its ability to continue as a going concern within one year after that issuance date. Management’s plans in regard to these matters at that time are also described in Note 2. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor",
+   "losses (see Note 7). Accordingly, the accompanying consolidated financial statements also include the accounts of AOV. AOV is currently dormant with no activity during the periods presented. The consolidated financial statements also included American Infrastructure Corporation and its wholly owned subsidiaries through December 25, 2025, the date the Company concluded it was no longer the primary beneficiary and deconsolidated AIC – see Note 3. The consolidated financial statements also included ReElement Technologies Corporation and its wholly owned subsidiaries through December 26, 2025, the date the Company concluded it was no longer the primary beneficiary and deconsolidated RLMT – see Note 3. The disposal of AIC and RLMT represented a strategic shift and, accordingly, the disposal was presented as discontinued operations – see Note 3. Liquidity and Going Concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern. For the year ended December 31, 2024, conditions existed at the time of issuance of those financial statements — including recurring operating losses and limited available liquidity that raised substantial doubt about the Company's ability to continue as a going concern within one year from the issuance date of those financial statements. Historically, the Company’s primary sources of liquidity have been cash flows from debt and equity financing activities to fund operations. For the years ended December 31, 2025 and 2024, the Company reported net losses from continuing operations of $ 14.6 million and $ 10.9 million, respectively. For the year ended December 31, 2025, the Company reported negative cash flows from continuing operations of $ 5.9 million. As of December 31, 2025, the Company had $ 31.7 million in cash and cash equivalents and $ 40.5 million in unrestricted short-term investments. As of December 31, 2025, the Company had working capital of $ 73.5 million and an accumulated deficit of $ 247.8 million. On October 13, 2025 and October 15, 2025, the Company closed a private placement equity offering for its common shares, which resulted in the Company receiving net proceeds of approximately $ 68.3 million. As of December 31, 2025, the Company had approximately $ 72.2 million of cash and liquid investments. On May 22, 2026, Electrified Materials Corporation (“EMC"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_ex211.htm",
+   "description": "SUBSIDIARIES OF THE REGISTRANT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-97.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec_ex971.htm",
+   "description": "COMPENSATION CLAWBACK POLICY"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec-20251231.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec-20251231_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec-20251231_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec-20251231_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007323/arec-20251231_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

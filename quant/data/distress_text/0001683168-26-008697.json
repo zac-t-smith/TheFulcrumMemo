@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008697",
+ "cik": "1652935",
+ "company": "ACTUATE THERAPEUTICS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actuate_i10q-093026.htm",
+  "chars_total": 114513,
+  "going_concern": [
+   "not obtain this necessary capital when needed on acceptable terms, or at all. In addition, the Company is not currently in compliance with the Nasdaq Global Market’s minimum market value of listed securities (“MVLS”) requirement of $50 million and $1.00 minimum bid price requirement. If our common stock is delisted from the Nasdaq Global Market, and our common stock is not accepted for listing on the Nasdaq Capital Market, or we are unable to meet the $1.00 minimum bid price requirement or fail to maintain compliance with other listing requirements, the market price and liquidity of our common stock and our ability to raise additional capital would be adversely impacted. If events or circumstances occur such that the Company does not obtain additional funding, it may be necessary to significantly reduce our scope of operations to reduce the current rate of spending through actions such as the need to delay, limit, reduce, grant rights to develop or terminate its product development or even cease operations, which could have a material adverse effect on the Company’s business, results of operations or financial condition. Based on the above matters, we have concluded that there is substantial doubt regarding the Company’s ability to continue as a going concern. 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES The Company’s significant accounting policies are disclosed in the audited financial statements and the notes thereto for the year ended December 31, 2025 included in the Company’s Annual Report on Form 10-K filed with the SEC on March 26, 2026. Since the date of such audited consolidated financial statements, there have been no changes to the Company’s significant accounting policies. Principles of Consolidation The consolidated financial statements include the accounts of Actuate Therapeutics, Inc. and its wholly owned subsidiary, Actuate Therapeutics Limited. All material intercompany accounts and transactions have been eliminated in the consolidated financial statements. 9 Use of Estimates The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates, assumptions, and judgments that affect the reported amounts of assets, liabilities, expenses, and related disclosures in the accompanying notes, including stock-based compensation expense, accrued expenses (including accrued expenses related to research and dev",
+   "preferences that adversely affect the rights of our common stockholders. Debt financing and preferred equity financing, if available, may involve agreements that include covenants limiting or restricting our ability to take specific actions, such as incurring additional debt, making acquisitions, engaging in acquisition, merger or collaboration transactions, selling or licensing our assets, making capital expenditures, redeeming our stock, making certain investments or declaring dividends. If we raise additional funds through collaborations or license agreements with third parties, we may have to relinquish valuable rights to our technologies, future revenue streams, research programs or product candidates, or grant licenses on terms that may not be favorable to us. If we are unable to raise additional funds through equity, debt, or other financings when needed, we may be required to delay, limit, reduce, or terminate our product development or future commercialization efforts or grant rights to develop and market product candidates that we would otherwise prefer to develop and market ourselves, or even cease operations. Based on the above matters, we have concluded that there is substantial doubt regarding the Company’s ability to continue as a going concern. Material Cash Requirements for Known Contractual and Other Obligations Research and Development Costs We are continuing to invest in our elraglusib clinical studies and have entered into contractual obligations with each clinical study site. Each contract shall continue until the completion of the clinical study at that site. Our clinical study costs are dependent on, among other things, the size, number and duration of each clinical study. Other Capital Requirements and Additional Royalty Obligations We enter into agreements in the normal course of business with various vendors, which are generally cancellable upon notice. Payments due upon cancellation typically consist only of payments for services provided or expenses incurred, including non-cancellable obligations of service providers, up to the date of cancellation. 29 Cash Flow Summary The following table provides a summary of our cash flows for the nine months ended September 30, 2026 and 2025: Nine Months Ended September 30, 2026 2025 Net cash used in operating activities $ (12,373,256 ) $ (15,470,210 ) Net cash provided by financing activiti"
+  ],
+  "shell_company": ""
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actuate_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actuate_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actuate_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652935/000168316826008697/actu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

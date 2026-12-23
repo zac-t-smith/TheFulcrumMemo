@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051900",
+ "cik": "2026767",
+ "company": "Calisa Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/form10-q.htm",
+  "chars_total": 75556,
+  "going_concern": [
+   "e “Trust Account”). The funds may be held as cash or invested in qualifying U.S. government securities or qualifying money market funds until the earlier of the completion of a Business Combination or distribution of the Trust Account to shareholders. Amounts may be released to pay taxes and certain permitted working capital and dissolution expenses. Going Concern Consideration As of September 30, 2026, the Company had $ 195,720 of cash and cash equivalents outside the Trust Account and working capital of $ 77,723 , compared with $ 459,048 of cash and cash equivalents and working capital of $ 503,036 as of December 31, 2025. The Company has incurred, and expects to continue to incur, significant public-company and transaction expenses in pursuit of the proposed Business Combination. 6 In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board Accounting Standards Codification (“ASC”) 205-40, Presentation of Financial Statements—Going Concern, management has determined that the Company’s available liquidity, expected public-company and transaction expenses and mandatory liquidation date of April 23, 2027 raise substantial doubt about the Company’s ability to continue as a going concern; the plans described below do not alleviate that substantial doubt. Management’s evaluation considered the Company’s mandatory liquidation and subsequent dissolution if a Business Combination is not completed within the Combination Period. The April 23, 2027 mandatory liquidation date is within one year after the expected issuance date of these financial statements. Management’s plans include pursuing the proposed Business Combination and the related conditional subscription arrangements described in Note 8. Those subscriptions are contingent on closing and do not provide funds for pre-closing operating expenses. There is no assurance that the Company will complete a Business Combination within the Combination Period. The accompanying unaudited consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited consolidated financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“GAAP",
+   "8 and current liabilities of $173,145, resulting in positive working capital of $77,723. This compares with $459,048 of unrestricted cash and working capital of $503,036 as of December 31, 2025. We used $259,355 in operating activities during the nine months ended September 30, 2026, compared with approximately $123,606 used in operating activities in the comparable prior-year period. Accounts payable increased to $98,145 as of September 30, 2026, from $0 as of December 31, 2025. During the 2026 nine-month period, certain transaction-related expenses totaling approximately $554,499 were paid on our behalf by Goodvision and recorded as noncash capital contributions in the accompanying financial statements. The Company has incurred, and expects to continue to incur, significant public-company and transaction expenses in pursuit of the proposed Business Combination. If our estimates of the costs of identifying, evaluating, negotiating and completing a Business Combination are less than the actual costs, we may have insufficient funds available and may need to obtain additional financing. Our available liquidity, expected expenses and mandatory liquidation date of April 23, 2027 raise substantial doubt about our ability to continue as a going concern, and the disclosed plans do not alleviate that doubt. Related Party Transactions At September 30, 2026, the Sponsors held 2,000,000 Founder Shares and EBC held 175,000 EBC Founder Shares. The Sponsors paid certain formation, operating and deferred offering costs on the Company’s behalf, and no amounts were due to the Sponsors as of September 30, 2026 or December 31, 2025. The Company previously engaged Ascendant, an affiliate of Calisa Holding LP, to provide accounting and SEC reporting support; the agreement was terminated in November 2025, no fees were incurred during the three and nine months ended September 30, 2026 and 2025, and accrued expenses — related party related to Ascendant were $0 and $6,198 as of September 30, 2026 and December 31, 2025, respectively. Calisa Holding LP may charge up to $10,000 per month for office space, utilities and personnel until completion of a Business Combination; the Company incurred $30,000 and $90,000 during the three and nine months ended September 30, 2026, respectively, and no related amounts were payable as of September 30, 2026 or December 31, 2025. On July 31, 2026, Ca"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/alis-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/alis-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/alis-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/alis-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/alis-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

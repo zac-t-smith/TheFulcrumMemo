@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-054281",
+ "cik": "1892704",
+ "company": "First Breach, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226054281/form8-k.htm",
+  "chars_total": 4914,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 19, 2026, First Breach Inc. (the “Company”) received a letter from the Listing Qualifications Staff (the “Staff”) of the Nasdaq Stock Market LLC (“Nasdaq”) indicating that the bid price of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), had closed below $1.00 per share for 30 consecutive business days and, as a result, the Company is not in compliance with Nasdaq Listing Rule 5550(a)(2), which sets forth the minimum bid price requirement for continued listing on the Nasdaq Capital Market (the “Minimum Bid Requirement”). Nasdaq’s notice has no immediate effect on the listing of the Company’s Common Stock on Nasdaq. Pursuant to Nasdaq Listing Rule 5810(c)(3)(A), the Company was afforded a 180-calendar day grace period, through May 18, 2027, to regain compliance with the bid price requirement. Compliance can be achieved by evidencing a closing bid price of at least $1.00 per share for a minimum of ten consecutive business days during the 180-calendar day grace period. If the Company does not regain compliance with the bid price requirement by May 18, 2027, the Company may be eligible for an additional 180-calendar day compliance period so long as it satisfies the criteria for initial listing on the Nasdaq Capital Market and the continued listing requirement for market value of publicly held shares and the Company provides written notice to Nasdaq of its intention to cure the deficiency during the second compliance period by effecting a reverse stock split, if necessary. In the event the Company is not eligible for the second grace period, the Nasdaq staff will provide written notice that the Common Stock is subject to delisting; however, the Company may request a hearing before the Nasdaq Hearings Panel (the “Panel”), which request, if timely made, would stay any further suspension or delisting action by the Staff pending the conclusion of the hearing process and expiration of any extension that may be granted by the Panel. There can be no assurance that the Company would be successful in its efforts to maintain the Nasdaq listing. If the Common Stock ceases to be listed for trading on the Nasdaq Capital Market, the Company would expect that the Common Stock would be traded on one of the three tiered marketplaces of the OTC Markets Group. The Company intends to closely monitor the closing bid price of the Common Stock and consider all available options to remedy the bid price deficiency to regain compliance with the Minimum Bid Requirement.",
+    "chars_total": 2634,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226054281/fbdt-20261119.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226054281/fbdt-20261119_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226054281/fbdt-20261119_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

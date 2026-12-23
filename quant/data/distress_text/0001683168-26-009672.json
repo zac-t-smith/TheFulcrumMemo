@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001683168-26-009672",
+ "cik": "2020987",
+ "company": "YHN Acquisition I Ltd",
+ "form": "8-K",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/yhn_8k.htm",
+  "chars_total": 8172,
+  "items": {
+   "1.02": {
+    "text": "Item 1.02 Termination of a Material Definitive Agreement. As previously disclosed, the Company is party to the Amended and Restated Business Combination Agreement, dated June 3, 2025, as amended on November 7, 2025 and December 15, 2025 (the \"Business Combination Agreement\"), with YHNA MS I Limited, YHNA MS II Limited and Mingde Technology Limited (\"Mingde\"). The Business Combination Agreement with Mingde provides that either party may terminate it if the Acquisition Merger was not consummated by June 18, 2026. The Acquisition Merger was not consummated by that date, and the date was not extended. As a result of the redemption described below, the Company will not consummate the transactions contemplated by the Business Combination Agreement.",
+    "chars_total": 752,
+    "truncated": false
+   },
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed in the Current Report on Form 8-K filed by YHN Acquisition I Limited (the \"Company\") on October 26, 2026 with the Securities and Exchange Commission (the \"SEC\"), the staff of The Nasdaq Stock Market LLC (\"Nasdaq\") issued a determination on October 21, 2026 to delist the Company’s units, ordinary shares and rights (the \"Securities\") from The Nasdaq Global Market. The Company’s board of directors (the \"Board\") determined not to appeal, and trading in the Securities on Nasdaq was suspended at the opening of business on October 30, 2026. On December 11, 2026, Nasdaq filed a Form 25 with the SEC to remove the Securities from listing and registration under Section 12(b) of the Securities Exchange Act of 1934, as amended (the \"Exchange Act\"). The delisting is expected to become effective on December 21, 2026, ten days after the Form 25 was filed. The deregistration of the Securities under Section 12(b) is expected to become effective 90 days after the Form 25 was filed, or such shorter period as the SEC may determine. Following the suspension of trading on Nasdaq, the Company’s units and ordinary shares have been quoted on the Pink Limited Market and the Company’s rights have been quoted on the Expert Market, both operated by the OTC Markets Group Inc., under the symbols “YHNUF,” “YHNAF,” and “YHNRF,” respectively. These quotations are made by broker-dealers. The Company did not apply for or arrange them, and there can be no assurance that they will continue.",
+    "chars_total": 1612,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01. Other Events. Determination not to extend; redemption of public shares Under the Company’s Fifth Amended and Restated Memorandum and Articles of Association (the \"Charter\"), the Company has until December 19, 2026 to consummate an initial business combination. The Board may extend that date by up to two further three-month periods, to no later than June 19, 2027, by depositing $100,000 into the trust account established in connection with the Company’s initial public offering (the \"Trust Account\") for each extension. On December 18, 2026, the Board determined that the Company will not make any further extension deposit and will not consummate an initial business combination by December 19, 2026. Accordingly, in accordance with the Charter, the Company will redeem all of the outstanding ordinary shares issued in its initial public offering (the \"Public Shares\") and will cease all operations except for the purposes of making the redemption and winding up its affairs. Based on the amount on deposit in the Trust Account as of November 30, 2026, the per-share redemption price would be approximately $11.29. The final per-share redemption price will equal the aggregate amount on deposit in the Trust Account at the time of the redemption, including interest earned and not previously released to the Company to pay its taxes, divided by the 712,861 Public Shares outstanding, and is expected to differ from this estimate. On December 18, 2026, the Company instructed Continental Stock Transfer & Trust Company, as trustee of the Trust Account, to liquidate the Trust Account. The Company expects the redemption amount to be paid no later than January 5, 2027. 2 Holders whose Public Shares are held in street name need take no action to receive the redemption amount. Holders of units will receive the redemption amount for the Public Shares included in their units. Holders of record of certificated Public Shares should deliver their certificates to Continental Stock Transfer & Trust Company to receive payment. There will be no redemption rights or liquidating distributions with respect to the Company’s rights, which will expire worthless. The Company’s sponsor, officers and directors have waived their rights to distributions from the Trust Account with respect to their founder shares and private placement shares. Following the redemption, the Company intends to liquidate and dissolve, subject to the approval of its remaining shareholders and the Board and to its obligations under British Virgin Islands law to provide for claims of creditors. The Company intends to file a Form 15 to terminate the registration of its securities under the Securities Exchange Act of 1934, as amended. Cautionary Statement Regarding Forward-Looking Statements This report contains forward-looking statements, including statements about the effectiveness of the delisting and deregistration, the amount and timing of the redemption, the filing of the Form 15, and the Company’s liquidation and dissolution. These statements are based on current expectations and are subject to risks and uncertainties that could cause actual results to differ materially, including the final balance of the Trust Account, the timing of the trustee’s distribution, and actions of Nasdaq or the SEC. The Company undertakes no obligation to update these statements except as required by law. 3",
+    "chars_total": 3391,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/yhna-20261218.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/yhna-20261218_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/yhna-20261218_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2020987/000168316826009672/yhna-20261218_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

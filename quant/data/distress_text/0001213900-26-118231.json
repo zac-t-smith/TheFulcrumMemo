@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-118231",
+ "cik": "2041047",
+ "company": "COLLECTIVE ACQUISITION CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ea0311200-10q_collective.htm",
+  "chars_total": 121917,
+  "going_concern": [
+   "GANIZATION AND BUSINESS OPERATIONS (cont.) Liquidity, Capital Resources and Going Concern (cont.) In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Going Concern,” as of September 30, 2026, the Company may need to raise additional capital through loans or additional investments from its New Sponsor, shareholders, officers, directors, or third parties. The Company’s officers, directors and New Sponsor may, but are not obligated to, loan funds to the Company, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but would not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. The Company’s liquidity condition raises substantial doubt about the Company’s ability to continue as a going concern for a period of time, which is considered to be the earlier of, the liquidation date of August 8, 2027 or within one year after the date that the accompanying unaudited condensed financial statements are issued. NOTE 2 — SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with U.S. GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited condensed financial statements include all adjustments, consisting of a n",
+   "iness Combination) at a conversion price of $1.00 per warrant. As of September 30, 2026, we had borrowed $250,000 under the promissory note. In connection with our Management’s assessment of going concern considerations in accordance with ASC 205-40, “Going Concern,” as of September 30, 2026, we may need to raise additional capital through loans or additional investments from our New Sponsor, shareholders, officers, directors, or third parties. Our officers, directors and New Sponsor may, but are not obligated to, loan us funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet our working capital needs. Accordingly, we may not be able to obtain additional financing. If we are unable to raise additional capital, we may be required to take additional measures to conserve liquidity, which could include, but would not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing along the lines detailed above will be available to us on commercially acceptable terms, if at all. Our liquidity condition raises substantial doubt about our ability to continue as a going concern for a period of time, which is considered to be the earlier of, the liquidation date of August 8, 2027 or within one year after the date that the accompanying unaudited condensed financial statements are issued. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations Administrative Services Agreement We entered into an agreement with the Original Sponsor and subsequently the New Sponsor for an aggregate of $15,000 per month for utilities and secretarial and administrative support. We began incurring these fees on May 6, 2025"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ea031120001ex3-1.htm",
+   "description": "SECOND AMENDED AND RESTATED MEMORANDUM AND ARTICLES OF ASSOCIATION OF COLLECTIVE"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ea031120001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ea031120001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ea031120001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ea031120001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ipod-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ipod-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ipod-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ipod-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026118231/ipod-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

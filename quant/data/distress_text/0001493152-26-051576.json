@@ -1,0 +1,75 @@
+{
+ "accession_no": "0001493152-26-051576",
+ "cik": "1042187",
+ "company": "YUNHONG GREEN CTI LTD.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/form10-q.htm",
+  "chars_total": 67286,
+  "going_concern": [
+   "cash resources and cash expected to be generated from operations are not expected to be sufficient to fund the Company’s anticipated operating requirements over the next twelve months without additional financing. The ability of the Company to continue as a going concern is dependent on the Company having adequate capital to fund its operating plan and performance. Management’s plans to continue as a going concern include raising additional capital, including through a potential registered offering of equity securities, as well as borrowings, continuing to focus on attaining profitable operations, and exploring alternative funding sources on an as needed basis. However, management cannot provide any assurances that the Company will be successful in accomplishing any of its plans. The supply chain challenges, inflationary pressures and tariffs have impacted on the Company’s business operations to some extent and is expected to continue to do so and these impacts may include reduced access to capital. The ability of the Company to continue as a going concern may be dependent upon its ability to successfully secure other sources of financing and attain profitable operations. There is substantial doubt about the ability of the Company to continue as a going concern for one year from the issuance of the accompanying consolidated financial statements. The accompanying consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Senior Facilities described in Note 3 mature on April 30, 2027, within one year after the date these financial statements are issued, and the Company’s ability to continue as a going concern also depends on renewing, extending or refinancing the Senior Facilities on or before that date. The Company’s primary sources of liquidity have traditionally been comprised of cash and cash equivalents as well as availability under a Credit Agreement. The Credit Agreement with Line Financial, as most recently amended in September 2025, includes a revolving credit facility for up to $ 7 million and a term loan of $ 0.7 million, all supported by the majority of our assets. This Agreement was extended during September 2025, to mature April 30, 2027, under substantially similar terms. 6 Table of Contents Note 3 - Debt Senior Facilities On September 30, 2021 (the “Closi",
+   "on term loan debt. Liquidity and Capital Resources . At September 30, 2026, the Company had cash balances of $111,000 compared to cash balances of $387,000 for the same period of 2025. 14 Table of Contents The ability of the Company to continue as a going concern is dependent on the Company executing its business plan and, if unable to do so, in obtaining adequate capital on acceptable terms to fund any operating losses. Management’s plans to continue as a going concern include raising additional capital, including through a potential registered offering of equity securities, as well as borrowings, continuing to focus on attaining profitable operations, and exploring alternative funding sources on an as needed basis. However, management cannot provide any assurances that the Company will be successful in accomplishing any of its plans. The supply chain constraints, inflationary pressures and tariffs are expected to impact to some extent our operations and reduced access to capital. The ability of the Company to continue as a going concern is dependent upon its ability to successfully generate or otherwise secure other sources of financing and attain profitable operations. There is substantial doubt about the ability of the Company to continue as a going concern for one year from the issuance of the accompanying consolidated financial statements. The accompanying consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Although the Company remained in compliance with all financial covenants under the Credit Agreement as of September 30, 2026, management concluded that substantial doubt exists because anticipated operating cash flows and liquidity remain dependent upon obtaining additional financing or achieving sustained profitability. The Company’s primary sources of liquidity have traditionally been comprised of cash and cash equivalents as well as availability under the Credit Agreement. The Senior Facilities mature on April 30, 2027. There can be no assurance that the Company will be able to renew, extend or refinance the Senior Facilities, or obtain additional financing, on acceptable terms or at all. Seasonality In the foil balloon product line, sales have historically been seasonal with approximately 40% occurring in the period from December through March of the su"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/ex10-1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/ex10-2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/ex10-3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/ex32.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/yhgj-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/yhgj-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/yhgj-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/yhgj-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051576/yhgj-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

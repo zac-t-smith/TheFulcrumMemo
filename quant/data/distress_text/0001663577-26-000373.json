@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001663577-26-000373",
+ "cik": "1605331",
+ "company": "AI Era Corp.",
+ "form": "NT 10-K",
+ "filed_date": "2026-11-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1605331/000166357726000373/aera_nt10k.htm",
+  "chars_total": 3594,
+  "nt_narrative": {
+   "text": "State below in reasonable detail the reasons why Form 10-K, 20-F, 11-K, 10-Q, N-SAR, or the transition report or portion thereof could not be file within the prescribed period. The Company was unable to timely prepare and finalize the necessary financial information required to prepare a complete filing. Thus, the Company would be unable to file the annual report in a timely manner without unreasonable effort or expense. The Company expects to file within the extension period.",
+   "chars_total": 481,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

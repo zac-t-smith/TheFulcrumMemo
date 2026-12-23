@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001140361-26-046114",
+ "cik": "2043766",
+ "company": "Globa Terra Acquisition Corp",
+ "form": "8-K",
+ "filed_date": "2026-11-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126046114/ef20086845_8k.htm",
+  "chars_total": 4034,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 23, 2026, Globa Terra Acquisition Corp. (the “Company”) received a written notice (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) stating that the Company no longer complies with Nasdaq Listing Rule 5450(b)(2)(B) (the “Publicly Held Shares Rule”), which requires companies listed on The Nasdaq Global Market to maintain a minimum of 1,100,000 publicly held shares for continued listing. As previously disclosed in the Company’s Current Report on Form 8-K filed on October 22, 2026, the Company received a notice relating to Nasdaq IM-5101-2(b), and the Company requested a hearing before the Nasdaq Hearings Panel (the “Panel”). Pursuant to the Notice, the Panel will consider this additional deficiency in rendering its determination regarding the Company’s continued listing on The Nasdaq Global Market. The Notice has no immediate effect on the listing or trading of the Company’s securities, which will continue to trade on The Nasdaq Global Market under the symbols “GTERA,” “GTERU,” “GTERW” and “GTERR” pending the Panel’s decision. There can be no assurance that the Panel will grant the Company’s request for continued listing or that the Company will be able to regain compliance with the Publicly Held Shares Rule or any other applicable Nasdaq listing requirement.",
+    "chars_total": 1451,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126046114/gteru-20261123.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126046114/gteru-20261123_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126046114/gteru-20261123_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2043766/000114036126046114/gteru-20261123_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

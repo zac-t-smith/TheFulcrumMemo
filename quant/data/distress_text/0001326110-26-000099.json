@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001326110-26-000099",
+ "cik": "1326110",
+ "company": "ImmunityBio, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.htm",
+  "chars_total": 616976,
+  "going_concern": [
+   "product candidates. The condensed consolidated financial statements have been prepared assuming the company will continue as a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. We expect to take some time to generate sufficient revenue from our approved product to offset expenses. We may also seek to sell additional equity through one or more follow-on offerings, or in separate financings, or obtain incremental subordinated debt in compliance with our existing revenue interest liability. However, we may not be able to secure such external financing in a timely manner or on favorable terms. Without significant sales of our approved product or additional funds, we may choose to delay or reduce our operating or investment expenditures. Further, because of the risk and uncertainties associated with the global commercialization of our approved product and our other product candidates, we may need additional funds to meet our needs sooner than planned. As a result of continuing anticipated operating cash outflows as we commercialize our approved product and accelerate our development efforts, we believe that substantial doubt exists regarding our ability to continue as a going concern without additional funding or financial support. However, we believe our existing cash and cash equivalents, and investments in marketable securities; sales of our approved product; capital to be raised through equity offerings; and our potential ability to borrow from affiliated entities will be sufficient to fund our operations through at least the next 12 months following the issuance date of the condensed consolidated financial statements, including our Founder, Executive Chairman and Global Chief Scientific and Medical Officer’s intent and ability to support our operations with additional funds, including loans from affiliated entities, as required, which we believe alleviates such doubt. Recent Accounting Pronouncements Application of New or Revised Accounting Standards – Adopted In November 2024, the FASB issued ASU 2024-04, Debt – Debt with Conversion and Other Options (Subtopic 470-20): Induced Conversions of Convertible Debt Instruments , which clarifies the requirements for determining whether certain settlements of convertible debt instruments should be accounted for as an induced conversion.",
+   "ory approval of our approved product in incremental markets and indications and potentially seek regulatory approval for our other product candidates; • seek to discover and develop additional product candidates; • establish a commercialization infrastructure and scale up our manufacturing and distribution capabilities to commercialize any of our other product candidates for which we may obtain regulatory approval; • seek to comply with regulatory standards and laws; • maintain, leverage and expand our intellectual property portfolio; • hire clinical, manufacturing, scientific and other personnel to support our product candidates’ development and future commercialization efforts; • add operational, financial and management information systems and personnel; and • incur additional legal, accounting and other expenses in operating as a public company. 61 Table of Contents ImmunityBio, Inc. and Subsidiaries Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) As a result of continuing anticipated operating cash outflows as we commercialize our approved product in the U.S. and globally and accelerate our development efforts, we believe that substantial doubt exists regarding our ability to continue as a going concern without additional funding or financial support. However, we believe our existing cash and cash equivalents, and investments in marketable securities; sales of our approved product; capital to be raised through equity offerings, including but not limited to, the offering, issuance and sale by us of our common stock under our Form S-3ASR shelf registration statement; and our potential ability to borrow from affiliated entities will be sufficient to fund our operations through at least the next 12 months following the issuance date of the condensed consolidated financial statements based primarily upon our Founder, Executive Chairman and Global Chief Scientific and Medical Officer’s intent and ability to support our operations with additional funds, including loans from affiliated entities, as required, which we believe alleviates such doubt. In addition to funds from the future sales of our approved product, which we expect to take time to establish, we may also seek to sell additional equity, through one or more follow-on public offerings, or in separate financings, or obtain a credit facility, issue othe"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-2026930x10qexhibit311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-2026930x10qexhibit312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-2026930x10qexhibit321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-2026930x10qexhibit322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326110/000132611026000099/ibrx-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

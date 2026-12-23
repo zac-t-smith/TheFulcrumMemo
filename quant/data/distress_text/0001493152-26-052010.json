@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052010",
+ "cik": "1713210",
+ "company": "Agape ATP Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/form10-q.htm",
+  "chars_total": 181947,
+  "going_concern": [
+   "tive of the operating results for the full fiscal year or any future periods. The unaudited condensed consolidated financial statements include the financial statements of the Company, its subsidiaries and its variable interest entity (“VIE”) over which the Company exercises control and, where applicable, entities for which the Company has a controlling financial interest or is the primary beneficiary. All transactions and balances among the Company, its subsidiaries and its VIE have been eliminated upon consolidation. Going Concern As disclosed in the Company’s unaudited condensed consolidated financial statements, the Company incurred a net loss of $ 275,153 and net cash used in operating activities of $ 474,682 for the nine months ended September 30, 2026. As of September 30, 2026, the Company had accumulated a deficit of $ 12,056,136 . The Company had current assets of $ 25,131,513 which comprised $ 24,868,438 deposit paid to Bi Cheng Investment Management Limited to identify and manage investment opportunities on behalf of the Company. As of reporting date, the investment has yet to be identified and the financial return of the investment is uncertain. These conditions raised substantial doubt about the Company’s ability to continue as a going concern for the next twelve months. The Company’s liquidity is based on its ability to generate cash from operating activities and obtain financing from investors to fund its general operations and capital expansion needs. The Company’s ability to continue as a going concern is dependent on management’s ability to increase its revenue while controlling operating cost and expense to generate positive operating cash flow and obtain financing from outside sources and invest in new opportunities to generate financial return to the Company. The Company believes these actions will improve the Company’s financial position, However, there can be no assurance that these plans and arrangements can be successfully executed and the outcome of these plans are uncertain. Principles of consolidation Subsidiaries are those entities in which the Company, directly or indirectly, controls more than one half of the voting power; or has the power to govern the financial and operating policies, to appoint or remove the majority of the members of the board of directors, or to cast a majority of votes at the meeting of directors. A VIE i",
+   "r income, net of $14,764, interest income of $3,416, unrealized holding gain on marketable securities of $3,165 and foreign currency exchange gain of $6,990. Income Tax Expense The Company recorded provision for income taxes of $206 and $0 for the nine months ended September 30, 2026 and 2025, respectively. The provision for income taxes were in respect of the Company’s operations in Malaysia. Net Loss Net loss decreased by $1,656,382 from net loss of $1,931,535 for the nine months ended September 30, 2025 to net loss of $275,153 for the nine months ended September 30, 2026, mainly due to reasons as discussed above. Liquidity and Capital Resources As of September 30, 2026, the Company had working capital of $21,822,336 consisting of cash and cash in bank of $47,538 as compared to working capital of $22,236,994 consisted of cash and cash in bank of $89,651 as of December 31, 2025. The Company had a net loss of $275,153 for the nine months ended September 30, 2026 and accumulated deficits of $12,056,136 as compared to net loss of $2,307,607 for the year ended December 31, 2025 and accumulated deficits of $11,797,836 as of December 31, 2025. The Company’s liquidity remains subject to substantial doubt regarding its ability to continue as a going concern. Although the Company had current assets of $25,131,513 as of September 30, 2026, substantially all of these assets consisted of $24,868,438 deposit paid to Bi Cheng Investment Management Limited to identify and manage investment opportunities, for which no investment had been identified as of the reporting date. Management intends to improve liquidity by increasing revenue, controlling operating costs and expenses, obtaining additional financing, and pursuing new investment opportunities. However, there can be no assurance that these plans will be successfully implemented or that they will generate sufficient cash flows to support the Company’s operations. The following summarizes the key components of our cash flows for the nine months ended September 30, 2026 and 2025: For the nine months ended September 30, 2026 2025 Net cash used in operating activities from continuing operations $ (434,045 ) $ (2,193,537 ) Net cash used in operating activities from discontinued operations (40,637 ) (11,537 ) Net cash provided by (used in) investing activities from continuing operations 144 (23,000,000 ) Net cash used in in"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/atpc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/atpc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/atpc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/atpc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226052010/atpc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

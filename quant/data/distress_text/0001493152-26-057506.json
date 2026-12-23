@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-057506",
+ "cik": "82473",
+ "company": "INNSUITES HOSPITALITY TRUST",
+ "form": "10-Q",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/form10-q.htm",
+  "chars_total": 169161,
+  "going_concern": [
+   "or the two calendar years 2020, and 2021, respectively. As of January 31, 2026, IHT has received approximately $ 1.5 million, and is working to receive additional funds during the Fiscal Year ended January 31, 2027. 19. GOING CONCERN The Trust has incurred net losses in two of the last three fiscal years and continues to be subject to economic uncertainty, including inflationary, travel, and tariff-related pressures. These conditions were considered by management in evaluating the Trust’s ability to meet its obligations as they become due within one year after the date these financial statements are issued. Management has evaluated its plans to address the Trust’s liquidity requirements, including continued cash flows from hotel operations and management fees, cost-reduction measures, available borrowing capacity under existing credit facilities, and the ability to obtain liquidity from its hotel assets through refinancing or disposition, if necessary. Based on management’s evaluation of the Trust’s expected cash flows, existing liquidity and obligations due during the assessment period, management concluded that the conditions and events, considered in the aggregate, do not raise substantial doubt about the Trust’s ability to continue as a going concern. 20. BEST WESTERN REWARDS CREDITS During the nine months ended October 31, 2026, the Trust recorded approximately $ 38,000 in Best Western Rewards credits, consisting of approximately $ 4,000 related to Albuquerque Suite Hospitality LLC and approximately $ 34,000 related to Tucson Hospitality Properties LLLP. These were non-cash expenses, primarily related to frequent guest free night vouchers. 21 21. SUBSEQUENT EVENTS The Trust has evaluated subsequent events through the date of the filing of its Form 10-Q with the Securities and Exchange Commission. The debt conversion was undertaken as part of the Trust’s efforts to strengthen its balance sheet and increase shareholders’ equity, including in support of the Trust’s plan to regain compliance with the continued listing standards of the NYSE American. Other than those events disclosed indicating the recovery of economic and business activity, and continuing progress by UniGen with new management aligned with IHT, in seeking the next round of financing and developing its innovative clean energy product, the Trust is not aware of any other significant events th"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/iht-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/iht-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/iht-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/iht-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/82473/000149315226057506/iht-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001096906-26-001767",
+ "cik": "1360442",
+ "company": "Dogecoin Cash, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1360442/000109690626001767/dogp_nt10q.htm",
+  "chars_total": 4534,
+  "nt_narrative": {
+   "text": "State below in reasonable detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, 10-D, N-SAR, N-CSR, or the transition report or portion thereof could not be filed within the prescribed period. The Company requires additional time to finalize its financial statements and related disclosures for the Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, in coordination with its independent registered public accounting firm. Despite its diligent efforts, the Company was unable to complete and file the report by the prescribed due date without unreasonable effort or expense. The Company expects to file the report no later than the fifth calendar day following the prescribed due date, as provided by Rule 12b-25.",
+   "chars_total": 732,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008106",
+ "cik": "2029014",
+ "company": "Mercalot Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mercalot_i10q-093026.htm",
+  "chars_total": 43898,
+  "going_concern": [
+   "aws of the State of Wyoming. We provide an informational online commerce and classifieds platform, also known as online marketplace. We have purchased a mobile application known as “SafeDeal Connect”, which is already working and in use. We also have a website that serves as a representation of our application and provides users with information about its functions. Our executive and business office is located at C/ de l'Illa Formentera, 54, Quatre Carreres, 46026 Valencia, Spain, and our telephone number is +13072630861. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States (“GAAP”), which contemplate continuation of the Company as a going concern. The Company had accumulated deficit of $ 79,219 as of September 30, 2026, and had a net loss of $ 8,851 for the three months ended September 30, 2026. The Company had an accumulated deficit of $ 68,488 as of September 30, 2025, and a net loss of $ 30,192 for the three months ended September 30, 2025. The Company had a working capital deficit of $ 77,399 as of September 30, 2026 and $ 70,900 as of June 30, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional capital to fund its operating expenses. Management intends to raise additional funds by way of a private or public offering. While the Company believes in the viability of its strategy to commence operations and generate sufficient revenue and in its ability to raise additional funds, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate sufficient revenue and its ability to raise additional funds by way of a public or private offering. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and the rules and regulations of the Securities and Exchange Commission applicable to interim financial statements. The condensed balance sheet as of June 30, 2026 has been derived from the audite",
+   "overability and realization of assets and classification of liabilities that might be necessary should we be unable to continue in operation. We expect we will require additional capital to meet our long-term operating requirements. We expect to raise additional capital through, among other things, the sale of equity or debt securities. 14 For the three months ended September 30, 2026 we generated $8,260 of revenue. We have incurred $17,111 of operating expenses for the three months ended September 30, 2026. For the three months ended September 30, 2025 we generated $5,560 of revenue. We have incurred $35,752 of operating expenses for the three months ended September 30, 2025. Increase in revenue amount in 2026 compared to 2025 period is due to attracting new clients and receiving additional revenue from selling a banner advertising. Decrease in operating expenses amount for the three months ended September 30, 2026 compared to the three months ended September 30, 2025 is due to decrease in professional fees. We have not attained profitable operations and are dependent upon obtaining financing to pursue our business plan and our business operations. So, for these reasons, there is substantial doubt that we will be able to continue as a going concern. LIQUIDITY AND CAPITAL RESOURCES Our cash balance is $25,502 as of September 30, 2026. We believe our cash balance is not sufficient to fund our operations for any period of time. We have been utilizing and may utilize funds from Isabel Marin Vargas and Blas Mayor Reyes, our directors, who verbally agreed and entered into a Loan Agreement on April 26, 2024, that they may be willing to provide funds required to maintain the reporting status and to implement our business plan in a form of a non-secured loan until minimum required proceeds are obtained by the Company. Management believes that if the Company cannot maintain its reporting status with the SEC and implements even a part of the Company’s business plan, they will have to cease all efforts directed towards the company. As such, your investment previously made may be lost in its entirety. We have entered into the Mobile Application and Website Purchase Agreement with LABRIS LIMITED, Office 4, 219 Kensington High Street, Kensington, London County, W8 6BD England (the “Developer”) for the amount of $47,000. Currently, we have a working mobile application for"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mercalot_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mercalot_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mercalot_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mrcl-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mrcl-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mrcl-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mrcl-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2029014/000168316826008106/mrcl-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

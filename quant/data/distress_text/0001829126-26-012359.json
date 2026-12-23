@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-012359",
+ "cik": "2053927",
+ "company": "Wintergreen Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wintergreenacq_10q.htm",
+  "chars_total": 114762,
+  "going_concern": [
+   "Company filed Amendment No. 8 to the Form S-4. On November 10, 2026, the Company filed Amendment No. 9 to the Form S-4. Going Concern Consideration As of September 30, 2026, the Company had $ 1,017,135 of cash in its operating bank account, working capital of $ 508,281 and net income of $ 1,208,595 for the nine months ended September 30, 2026. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40 “Going Concern,” and through the consummation of the IPO on May 30, 2025, the Company has sufficient funds for the working capital needs of the Company until a minimum of one year from the date of issuance of these financial statements. However, the Company has until May 30, 2027 to consummate the Initial Business Combination. If a business combination is not consummated by this date (unless extended in accordance with the Company’s governing documents), there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the need to satisfy this mandatory liquidation, should a business combination not occur, and the potential subsequent dissolution, raises substantial doubt about the Company’s ability to continue as a going concern. The Company intends to complete the Initial Business Combination before the mandatory liquidation date. However, there can be no assurance that the Company will be able to consummate any business combination by May 30, 2027. No adjustments have been made to the carrying amounts and classification of assets or liabilities should the Company be required to liquidate after such date. 8 Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) and pursuant to the rules and regulations of the SEC. Certain information or footnote disclosures normally included in the financial statements prepared in accordance with U.S. GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all of the information and disclosures necessary for a complete presentation of financial position, results of operations or cash flows. In the opin",
+   "es laws, we would only consummate such financing simultaneously with the consummation of our initial business combination. Following our initial business combination, if cash on hand is insufficient, we may need to obtain additional financing in order to meet our obligations. As of September 30, 2026, we had cash of $1,017,135 in operating bank accounts, working capital of $508,281 and a net income of $1,208,595 for the nine months ended September 30, 2026. In connection with our assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Going Concern,” we have determined, considering the funds available from our IPO consummated on May 30, 2025, that we have sufficient funds for our working capital needs until a minimum of one year from the date of issuance of these financial statements. However, we have until May 30, 2027 to consummate an initial business combination. If a business combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. Management has determined that the need to satisfy this mandatory liquidation requirement, should a business combination not occur, raises substantial doubt about our ability to continue as a going concern. We intend to complete an initial business combination before the mandatory liquidation date. Nevertheless, there can be no assurance that we will be able to consummate a business combination by May 30, 2027. No adjustments have been made to the carrying amounts and classification of assets or liabilities should the Company be required to liquidate after such date. 25 Off-Balance Sheet Arrangements As of September 30, 2026, we have no obligations, assets or liabilities that would be considered off-balance sheet arrangements. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations As of September 30, 2026, we do not have any long-term debt, capital lease obligations, operating lease o"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wintergreenacq_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wintergreenacq_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wintergreenacq_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wintergreenacq_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wtguu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wtguu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wtguu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wtguu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053927/000182912626012359/wtguu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

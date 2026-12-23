@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-447162",
+ "cik": "1800315",
+ "company": "Damora Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.htm",
+  "chars_total": 351668,
+  "going_concern": [
+   "evenue, if any, received from commercial sales of product candidates for which we receive regulatory approval; • the success of our current or future collaborations, including our collaboration with Paragon pursuant to the Paragon Option Agreement and the Paragon License Agreement and any future license agreements we enter into with Paragon; • our ability to establish and maintain additional collaborations on favorable terms, if at all; • the extent to which we acquire or in-license products, intellectual property and technologies; 36 • the costs of operational, financial and management information systems and associated personnel; and • the costs of operating as a public company. As a result, we will require substantial additional funding to continue our operations. As of September 30, 2026, we had $528.5 million of cash, cash equivalents and marketable securities. We expect that our existing cash, cash equivalents and marketable securities will be sufficient to fund our operations into the second half of 2029. We will still need to raise additional capital to continue to fund our operations in the future. If we are unable to raise additional capital when needed, that could raise substantial doubt about our ability to continue as a going concern. We may be required to seek additional funds sooner than planned through public or private equity offerings, debt financings, collaborations and licensing arrangements or other sources, and adequate additional financing may not be available to us on acceptable terms, or at all. Such financing may dilute our shareholders or the failure to obtain such financing may restrict our operating activities. Any additional fundraising efforts may divert our management from their day-to-day activities, which may adversely affect our business. To the extent that we raise additional capital through the sale of equity or convertible debt securities, the ownership interest of our shareholders will be diluted, and the terms may include liquidation or other preferences and anti-dilution protections that adversely affect the rights of our shareholders. Debt financing may result in the imposition of debt covenants, increased fixed payment obligations or other restrictions that may affect our business. If we raise additional funds through upfront payments or milestone payments pursuant to current or future collaborations with third part"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-ex10_11.htm",
+   "description": "EX-10.11"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1800315/000119312526447162/dmra-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

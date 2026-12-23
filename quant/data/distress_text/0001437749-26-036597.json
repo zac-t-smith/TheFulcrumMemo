@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001437749-26-036597",
+ "cik": "1141240",
+ "company": "LIQUIDMETAL TECHNOLOGIES INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/lqmt20260930c_10q.htm",
+  "chars_total": 85386,
+  "going_concern": [
+   "s and outlook We have a relatively limited history of selling bulk amorphous alloy products and components on a mass-production scale. Furthermore, the ability of future contract manufacturers to produce our products in desired quantities and at commercially reasonable prices is uncertain and is dependent on a variety of factors that are outside of our control, including the nature and design of the component, the customer’s specifications, and required delivery timelines. These factors have previously required that we engage in equity sales under various stock purchase agreements to support its operations and strategic initiatives. However, as of September 30, 2026, we had $9,021 in cash, as well as $9,386 in investments in debt securities. We view this total of $18,407 as readily available sources of liquidity in the event needed to advance our existing strategy, and/or pursue an alternative strategy. As such, we anticipate that our current capital resources, when considering expected losses from operations, will be sufficient to fund our operations for at least twelve months from the date of issuance of these financial statements. Accordingly, we have concluded that there is no substantial doubt about the Company’s ability to continue as a going concern. 24 Table of Contents Item 3 – Quantitative and Qualitative Disclosures about Market Risk None. Item 4 – Controls and Procedures Evaluation of Disclosure Controls and Procedures . Under the supervision and with the participation of our management, including our Chief Executive Officer (our Principal Executive Officer and Principal Financial Officer), we carried out an evaluation of the effectiveness of the design and operation of our disclosure controls and procedures (as defined in Rule 13a-15(e) under the Securities Exchange Act of 1934, as amended (the “Exchange Act”)) as of September 30, 2026. Based on their evaluation, our Chief Executive Officer has concluded that our disclosure controls and procedures were effective as of September 30, 2026. Changes in Internal Control over Financial Reporting. There were no changes in our internal control over financial reporting (as that term is defined in Rules 13a-15(f) or 15d-15(f) under the Exchange Act) during the quarter ended September 30, 2026 that have materially affected, or are reasonably likely to materially affect, our internal control over financial"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/ex_1040658.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/ex_1040659.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/lqmt-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/lqmt-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/lqmt-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/lqmt-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141240/000143774926036597/lqmt-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

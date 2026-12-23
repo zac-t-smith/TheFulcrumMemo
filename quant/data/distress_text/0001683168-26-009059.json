@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-009059",
+ "cik": "1290658",
+ "company": "IIOT-OXYS, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/iiot_i10q-093026.htm",
+  "chars_total": 165605,
+  "going_concern": [
+   "l settlement of all balances due (Note 3, Note 6 and Note 7). Basis of Presentation The accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“ GAAP ”) and include the accounts of the Company. The financial statements and accompanying notes are the representations of the Company’s management, who is responsible for their integrity and objectivity. In the opinion of the Company’s management, the financial statements reflect all adjustments, which are normal and recurring in nature, necessary for fair financial statement presentation. Going Concern The accompanying condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As shown in the accompanying financial statements, the Company has suffered continuing operating losses, has a working capital deficit of $ 3,061,957 , net loss attributed to common stockholders for the nine months ended September 30, 2026 of $ 1,044,713 , cash used in operating activities of $ 188,074 , and has an accumulated deficit of $ 13,694,225 as of September 30, 2026. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. If the Company is unable to obtain adequate capital, it could be forced to cease operations. The accompanying condensed financial statements do not include any adjustments to reflect the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Management believes that the Company will be able to achieve a satisfactory level of liquidity to meet the Company’s obligations for the next twelve months by generating cash through additional borrowings and/or sale of equity securities, as needed. However, there can be no assurance that the Company will be able to generate sufficient liquidity to maintain its operations. The financial statements do not include any adjustments that might result from the outcome of these uncertainties. NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES The following summary of the significant accounting policies of the Company is presented to assist in the understanding of the Company’s financial",
+   "eived of $182,240 from equity financing of convertible preferred stock, net of cash payment of $6.760 in fees paid in connection with the capital raise. Net cash provided by financing activities for the nine months ended September 30, 2025, was $135,820, due to cash received from sale of Series D Convertible Preferred Stock of $141,000, proceeds from cash overdraft of $5,640, and cash payments of offering costs of $10,820. As a result of the above activities, the Company recorded a decrease in cash of $12,594 for the nine months ended September 30, 2026, and a decrease in cash of $23,315 for the nine months ended September 30, 2025, respectively. The accompanying condensed unaudited consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As shown in the accompanying financial statements, the Company has suffered continuing operating losses, has a working capital deficit of $3,061,957, net loss attributed to common stockholders for the nine months ended September 30, 2026 of $1,044,713, cash used in operating activities of $188,074, and has an accumulated deficit of $13,694,225 as of September 30, 2026. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. If the Company is unable to obtain adequate capital, it could be forced to cease operations. The accompanying condensed financial statements do not include any adjustments to reflect the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future material effect on our consolidated financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity capital expenditures or capital resources. Item 3. Quantitative and Qualitative Disclosures About Market Risk As a smaller reporting company, the Company has elected not to provide the disclosure required by this item. Item 4. Controls and Procedures Disclosure Controls and Procedures The Company has established disclosure controls and procedures that are designed to ensure that information re"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/iiot_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/iiot_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/iiot_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/itox-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/itox-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/itox-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/itox-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1290658/000168316826009059/itox-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

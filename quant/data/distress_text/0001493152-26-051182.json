@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-051182",
+ "cik": "1436229",
+ "company": "BTCS Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/form10-q.htm",
+  "chars_total": 239822,
+  "going_concern": [
+   "n the condensed unaudited financial statements, the Company has historically incurred net losses and has an accumulated deficit of approximately $ 222,836,000 at September 30, 2026, and net cash used in operating activities of approximately $ 2,558,000 for the nine months ended September 30, 2026. The Company is actively implementing its business plan, generating revenue, and executing a deliberate financing strategy that includes DeFi protocol borrowing, ATM equity offerings, and convertible note issuances to scale its blockchain infrastructure and DeFi operations. Based on the Company’s cash position and liquid digital assets, consisting primarily of Ethereum held directly and not subject to long-term lockups, as of November 11, 2026, management has determined that these resources are sufficient to support its daily operations and meet its obligations for at least twelve months from the issuance date of these financial statements. Management’s assessment considers expected operating cash flows, scheduled debt service, collateral requirements associated with DeFi borrowings, and potential variability in digital asset prices. Accordingly, management has determined that there is no substantial doubt about the Company’s ability to continue as a going concern. 43 Note 15 – Related Party Transactions Related parties include the Company’s executive officers, directors, and entities in which such persons have a beneficial interest. In May and July 2025, the Company’s Chairman and Chief Executive Officer and a trust for which he is a beneficiary participated as investors in the Company’s 5% Original Issue Discount Senior Secured Convertible Notes for an aggregate investment of $ 343,000 . The participation by the Chairman and Chief Executive Officer and the related trust was approved by an independent committee of the Board. As of September 30, 2026, these related parties continue to hold a portion of the outstanding convertible notes, and the Company continues to incur interest expense and has repayment obligations associated with these instruments in accordance with their terms. See Note 10 – Debt for additional information regarding the terms of the convertible notes and related warrants. Except as described above, the Company did not have any other material related party transactions during the nine months ended September 30, 2026. Note 16 – Subsequent Events T"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/btcs-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/btcs-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/btcs-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/btcs-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/btcs-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

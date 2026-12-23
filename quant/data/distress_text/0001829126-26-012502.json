@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001829126-26-012502",
+ "cik": "1557376",
+ "company": "Zeo ScientifiX, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeoscientifix_10q.htm",
+  "chars_total": 99780,
+  "going_concern": [
+   "s. The Company also expects to remain dependent on additional working capital through debt or equity financing to support its operations, product development and clinical studies. Its ability to obtain such financing may be affected by prevailing market conditions, the liquidity and market value of its common stock, available authorized shares and its limited assets available to secure borrowings. There can be no assurance that sufficient financing will be available on acceptable terms, or that the Company’s operating and commercialization strategies will achieve the anticipated results. The Company’s ability to continue its operations is dependent upon successfully implementing its business and financing strategies, generating sufficient revenues to meet its operating obligations, and maintaining the ability to manufacture and commercialize its products in accordance with applicable regulatory requirements. If these objectives are not achieved, the Company may be required to reduce or defer expenditures, modify its operating plans, seek additional financing or pursue other strategic alternatives. 9 Based on the foregoing conditions and uncertainties, management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern for the twelve months following the issuance of these unaudited consolidated financial statements. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s June 30, 2026 financial statements, has expressed substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to raise additional funds and implement its strategies. The accompanying unaudited consolidated financial statements do not include any adjustments to the carrying amounts or classification of assets and liabilities that might be necessary if the Company is unable to continue as a going concern. NOTE 4 – INVENTORIES Schedule of inventories September 30, 2026 June 30, 2026 Raw materials and supplies $ 166,000 $ 208,000 Finished goods 768,000 588,000 Total inventories $ 934,000 $ 796,000 NOTE 5 – PROPERTY AND EQUIPMENT Schedule of property and equipment September 30, 2026 June 30, 2026 Finance lease equipment $ 156,000 $ 156,000 Manufacturing equipment 856,000 856,000 1,012,0",
+   "ams. The Company also expects to remain dependent on additional working capital through debt or equity financing to support its operations, product development and clinical studies. Its ability to obtain such financing may be affected by prevailing market conditions, the liquidity and market value of its common stock, available authorized shares and its limited assets available to secure borrowings. There can be no assurance that sufficient financing will be available on acceptable terms, or that the Company’s operating and commercialization strategies will achieve the anticipated results. The Company’s ability to continue its operations is dependent upon successfully implementing its business and financing strategies, generating sufficient revenues to meet its operating obligations, and maintaining the ability to manufacture and commercialize its products in accordance with applicable regulatory requirements. If these objectives are not achieved, the Company may be required to reduce or defer expenditures, modify its operating plans, seek additional financing or pursue other strategic alternatives. Based on the foregoing conditions and uncertainties, management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern for the twelve months following the issuance of these unaudited consolidated financial statements. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s June 30, 2026 financial statements, has expressed substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited consolidated financial statements do not include any adjustments to the carrying amounts or classification of assets and liabilities that might be necessary if the Company is unable to continue as a going concern. Off-Balance Sheet Arrangements Our liquidity is not dependent on the use of off-balance sheet financing arrangements (as that term is defined in Item 303(a) (4) (ii) of Regulation S-K) and as of September 30, 2026 and through the date of this report, we had no such arrangements. Recently Issued Financial Accounting Standards See Note 2 to our unaudited condensed consolidated financial statements included in this report for a discussion of recent accounting pronouncements. Critical Accounting Policies Our unaudited condensed consolida"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeoscientifix_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeoscientifix_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeox-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeox-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeox-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeox-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1557376/000182912626012502/zeox-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

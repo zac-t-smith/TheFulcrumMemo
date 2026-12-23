@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-051232",
+ "cik": "1889106",
+ "company": "ALPHATIME ACQUISITION CORP",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/form10-q.htm",
+  "chars_total": 69507,
+  "going_concern": [
+   "fective 90 days after the Form 25 was filed. As of the date of this report, the Company’s securities are not listed on any national securities exchange. Liquidity and Going Concern As of March 31, 2026, the Company had $ 1,233 in cash held outside of the Trust Account and a working capital deficit of $ 4,491,174 . In order to finance transaction costs in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors, may, but are not obligated to, loan funds to the Company as may be required. As of March 31, 2026, there was $ 1,262,500 outstanding under promissory notes issued to the Sponsor and $ 766,690 outstanding under amounts borrowed from HCYC. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that the Company’s working capital deficit and the mandatory liquidation and subsequent dissolution that would be required should the Company be unable to complete a Business Combination within the applicable period raise substantial doubt about the Company’s ability to continue as a going concern. In response to these conditions, management has adopted plans intended to address the substantial doubt about the Company’s ability to continue as a going concern. Management intends to continue to pursue the consummation of the Business Combination with HCYC. Prior to the consummation of a Business Combination, the Company intends to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, the Company is seeking alternative ways to complete the Business Combination, including applying to have the Company’s securities quoted on the OTC market, in order to maintain the Company’s public trading status and facilitate the completion of the Business Combination. Notwithstanding these plans, management cannot conclude that it is probable that its plans will be effectively implemented within one year after the date that the unaudited condensed financial statements are available to be issued, or that, if implemented, the plans will mitigate the conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern. According",
+   "ing concern. In response to these conditions, management has adopted plans intended to address the substantial doubt about the Company’s ability to continue as a going concern. Management intends to continue to pursue the consummation of the Business Combination with HCYC. Prior to the consummation of a Business Combination, the Company intends to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, the Company is seeking alternative ways to complete the Business Combination, including applying to have the Company’s securities quoted on the OTC market, in order to maintain the Company’s public trading status and facilitate the completion of the Business Combination. Notwithstanding these plans, management cannot conclude that it is probable that its plans will be effectively implemented within one year after the date that the unaudited condensed financial statements are available to be issued, or that, if implemented, the plans will mitigate the conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern. Accordingly, management has concluded that its plans do not alleviate the substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 2 — Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X. Accordingly, they do not include all of the information and footnotes required by U.S. GAAP for complete financial statements. In the opinion of management, the unaudited condensed financial statements reflect all adjustments, consisting of normal recurring adjustments, considered necessary for a fair statement of the financial position, results of operations and cash flows for the interim periods presented. Operating results for the three months ended March 31, 2026 are not necessarily indicative of the results that may be expected for the year ending December 31, 2026 or any future period. These unaudited condensed financia",
+   "orking capital deficit of $4,491,174, and we have relied on advances from our Sponsor, our officers and directors and HCYC to fund operating expenses. None of these parties is obligated to provide further funding. Completion of the Business Combination is also dependent on the PIPE Financing, which is conditioned on the closing. In order to fund working capital deficiencies or finance transaction costs in connection with an intended initial Business Combination, our Sponsor or an affiliate of our Sponsor or certain of our officers and directors may, but are not obligated to, loan us funds as may be required. As of March 31, 2026, there was $1,262,500 outstanding under promissory notes payable to a related party and $766,690 outstanding under amounts borrowed from HCYC. Going Concern In connection with our assessment of going concern considerations in accordance with Accounting Standards Update 2014-15, “Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that the mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution, together with the Company’s working capital deficit, raise substantial doubt about the Company’s ability to continue as a going concern. In response to these conditions, management has adopted plans intended to address the substantial doubt about the Company’s ability to continue as a going concern. Management intends to continue to pursue the consummation of the Business Combination with HCYC. Prior to the consummation of a Business Combination, the Company intends to cover any working capital shortfalls through extension loans and other financing arrangements. In addition, the Company is seeking alternative ways to complete the Business Combination, including applying to have the Company’s securities quoted on the OTC market, in order to maintain the Company’s public trading status and facilitate the completion of the Business Combination. Notwithstanding these plans, management cannot conclude that it is probable that its plans will be effectively implemented within one year after the date that the unaudited condensed financial statements are available to be issued, or that, if implemented, the plans will mitigate the conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern. According"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/atmc-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/atmc-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/atmc-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/atmc-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226051232/atmc-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

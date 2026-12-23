@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-053763",
+ "cik": "1892747",
+ "company": "Valuence Merger Corp. I",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/form10-q.htm",
+  "chars_total": 142543,
+  "going_concern": [
+   "et businesses, paying for travel expenditures, selecting the target business to merge with or acquire, and structuring, negotiating and consummating the Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” the Company has until up to March 3, 2027, if the Company, without shareholder approval, elects to further extend such deadline and causes to be deposited the Current Extension Contributions in connection with each monthly extension of the Combination Period, to consummate a Business Combination. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by the end of the Combination Period, there will be a mandatory liquidation of the Trust Account and potential subsequent dissolution of the Company. Management has determined that the liquidity condition and mandatory liquidation of the Trust Account, should a Business Combination not occur, and potential subsequent dissolution raises substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the end of the Combination Period (up to March 3, 2027, if the Company, without shareholder approval, elects to further extend the Combination Period monthly to such deadline). 10 VALUENCE MERGER CORP. I NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in unaudited condensed financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial",
+   "st earned on cash held in the Trust Account of $554,482, offset by operating costs of $314,549. 24 Liquidity and Capital Resources; Going Concern Consideration As of September 30, 2026, we had cash of $1,880 and a working capital deficit of $4,991,589. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has until up to March 3, 2027 to consummate a Business Combination or liquidate, provided that we cause to be deposited the Current Extension Contributions in connection with each monthly extension of the Combination Period. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation of the Trust Account and potential subsequent dissolution of the Company. Management has determined that the liquidity condition and mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution raises substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the end of the Combination Period (up to March 3, 2027, if we, without shareholder approval, elect to further extend the Combination Period monthly to such deadline). Based on the foregoing, management believes that the Company will not have sufficient working capital and borrowing capacity from the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors to meet its needs through the earlier of the consummation of a Business Combination or one year from this Quarterly Report. However, the Working Capital Loans and the 2026 Convertible Promissory Notes may provide additional flexibility to continue our identification and pursuit of potential Business Combination targets. Over this time period, the Company will be using available funds, including those from the Working Capital Loans, for the purpose of paying existing accounts payable, identifying and evaluating prospective initial Business Combination candidates, performing due diligence on pros"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/vmcaf-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/vmcaf-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/vmcaf-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/vmcaf-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892747/000149315226053763/vmcaf-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

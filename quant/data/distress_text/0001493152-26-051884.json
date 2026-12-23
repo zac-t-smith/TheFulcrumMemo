@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051884",
+ "cik": "1969475",
+ "company": "Bayview Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/form10-q.htm",
+  "chars_total": 92538,
+  "going_concern": [
+   "l Industry Regulatory Authority to initiate a public quotation for the Company’s ordinary shares. There may be a very limited market in which the Company’s securities are traded, and the trading price of the Company’s securities may be adversely affected. The Company can provide no assurance that its securities will trade on this market, whether broker-dealers will continue to provide public quotes of its securities on this market, or whether the trading volume of its securities will be sufficient to provide for an efficient trading market for existing and potential holders of its securities. 9 Going Concern Consideration As of September 30, 2026, the Company had cash of $ 50,976 and a working capital deficit of $ 5,044,855 . The Company has incurred and expects to continue to incur significant professional costs to remain as a public traded company and to incur transaction costs in pursuit of a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management believes that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete a Business Combination within the Combination Period and such period is not extended, there will be a liquidation and subsequent dissolution. As a result, management has determined that such additional condition also raises substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of the uncertainty. NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“US GAAP”) and pursuant to the rules and regulations of the SEC. These unaudited financial statements should be read in conjunction with the audited financial statements included in the Annual Report on Form 10-K for the year ended December 31, 2025 filed by the Company with the SEC on March 13, 2026. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended",
+   "ceive exclusivity from a target business, the amount that would be used as a down payment or to fund a “no-shop” provision would be determined based on the terms of the specific business combination and the amount of our available funds at the time. Our forfeiture of such funds (whether as a result of our breach or otherwise) could result in our not having sufficient funds to continue searching for, or conducting due diligence with respect to, prospective target businesses. We have incurred and expect to continue to incur significant professional costs to remain as a publicly traded company and to incur transaction costs in pursuit of a Business Combination. In order to fund working capital deficiencies or finance transaction costs in connection with an intended initial business combination, our founders or an affiliate of our founders may, but are not obligated to, loan us funds as may be required, as described above. In connection with our assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management believes that these conditions raise substantial doubt about our ability to continue as a going concern. In addition, if we are unable to complete a Business Combination within the Combination Period and such period is not extended, there will be a liquidation and subsequent dissolution. As a result, management has determined that such additional condition also raises substantial doubt about our ability to continue as a going concern. The financial statements included elsewhere in this report do not include any adjustments that might result from the outcome of the uncertainty. 20 Quantitative and Qualitative Disclosures about Market Risk The net proceeds of the IPO and the sale of the Private Placement Units held in the trust account will be invested in U.S. government treasury bills with a maturity of 185 days or less or in money market funds meeting certain conditions under Rule 2a-7 under the Investment Company Act which invest only in direct U.S. government treasury obligations. Due to the short-term nature of these investments, we believe there will be no associated material exposure to interest rate risk. Related Party Transactions Please refer to Financial Statements Note 5 – Related Parties. Off-Balance Sheet"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/baya-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/baya-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/baya-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/baya-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226051884/baya-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

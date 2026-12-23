@@ -1,0 +1,65 @@
+{
+ "accession_no": "0002109817-26-000016",
+ "cik": "2109817",
+ "company": "MobbQuest Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq-20260831_10q.htm",
+  "chars_total": 26681,
+  "going_concern": [
+   "The Company most significant estimates and assumptions are related to impairment assessments and loss contingencies. The company bases its estimates on historical experience and on various other assumptions that are believed to be reasonable under the circumstances. Accordingly, actual results could differ from those estimates. Liquidity and Going Concern The financial statements have been prepared on a going concern basis which assumes the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future. The Company has shareholders’ equity of $ 4,117 for the period ended August 31, 2026 and an accumulated deficit of $ 92,079 as of August 31, 2026. The Company has not yet generated revenue from operations and has funded its activities to date primarily through the issuance of common stock and additional paid-in capital. The Company has incurred recurring losses from operations. For the nine months ended August 31, 2026, the Company incurred a net loss of $ 80,695 and used $ 81,490 of cash in operating activities. As of August 31, 2026, the Company had cash and cash equivalents of $ 3,621 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. Management has evaluated these conditions and plans to raise additional capital through the issuance of equity or debt securities and to continue efforts to generate revenue in the future. Although management believes its plans, if achieved, may mitigate the conditions raising substantial doubt, there can be no assurance that management will be successful in raising additional capital on terms acceptable to the Company, or at all. As a result, management has concluded that substantial doubt about the Company’s ability to continue as a going concern for one year from the date these financial statements are issued has not been alleviated. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Cash and Cash Equivalents The Company consider liquid instruments purchased with an original maturity of three months or less to be cash equivalents. The Company continually monitor its positions with, and the credit quality of, the financial institutions with which it invests. As of the balance",
+   "ed benefits from acquisitions to be made by us, or projections involving anticipated revenues, earnings or other aspects of our operating results. The words “may,” “will,” “expect,” “believe,” “anticipate,” “project,” “plan,” “intend,” “estimate,” and “continue,” and their opposites and similar expressions, are intended to identify forward-looking statements. We caution you that these statements are not guarantees of future performance or events and are subject to a number of uncertainties, risks and other influences, many of which are beyond our control, which may influence the accuracy of the statements and the projections upon which the statements are based. Factors that may affect our results include, but are not limited to, the risks and uncertainties discussed in Amendment No. 2 to our Registration Statement on Form S-1 as filed with the Securities and Exchange Commission (“SEC”) on July 30, 2026. Going Concern The future of our company depends on its ability to secure financing and generate revenue from our planned platforms. Management has plans to seek additional capital through a private placement and public offering of our common stock, if necessary. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Plan of Operation We plan to apply to be listed on the OTCID tier of OTC Markets and to raise additional capital through private or public offerings of equity or debt securities. Results of Operations for the period from July 16, 2025 (date of inception) through November 30, 2025 compared to the three months and nine months ended August 31, 2026 Revenues Revenues from continuing operations for the period July 16, 2025 (date of inception) through November 30, 2025 and for the three and nine months ended August 31, 2026 were $0. Expenses The total operating expenses for the period from July 16, 2025 (date of inception) through November 30, 2025, were $11,385, made up of research and development expenses and general and administrative expenses. Research and Development expenses were $3,100, and general and administrative fees were $8,285. For the three and nine months ended August 31, 2026, total operating expenses were $15,068 and $80,259, respectively. Research and Development expenses were $635 and $6,910 for the three and nine month periods ended August 31, 2026, respectively. General and administrative"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq_ex311.htm",
+   "description": "302 CERTIFICATION CEO"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq_ex312.htm",
+   "description": "302 CERTIFICATION CFO"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq_ex321.htm",
+   "description": "906 CERTIFICATION CEO"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq_ex322.htm",
+   "description": "906 CERTIFICATION CFO"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq-20260831_cal.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq-20260831_def.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq-20260831_lab.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq-20260831_pre.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000016/mobq-20260831.xsd",
+   "description": ""
+  }
+ ],
+ "exhibits": []
+}

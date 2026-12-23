@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051781",
+ "cik": "1858685",
+ "company": "Biofrontera Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/form10-q.htm",
+  "chars_total": 144155,
+  "going_concern": [
+   "plan described in the next paragraph. The Company’s obligations over this period include the payment of accounts payable and accrued expenses, including legal fees related to the ITC Matter and the remaining remediation costs (see Note 17. Commitments and Contingencies ). In connection with the ITC Matter, the Company recognized charges of $ 0.6 million and $ 1.1 million during the three and nine months ended September 30, 2026, respectively. Of the nine-month charges, $ 0.4 million represents remediation costs paid or payable in cash. Of these remediation costs, $ 0.2 million remained accrued as of September 30, 2026 and is expected to be paid by March 31, 2027. In addition, the Notes (as defined below), with outstanding principal and accrued PIK interest of $ 4.8 million as of September 30, 2026, mature on November 22, 2027 , shortly after the end of this period (see Note 12. Debt) . The Company also is not currently in compliance with the Nasdaq stockholders’ equity continued listing requirement, which, if not remedied, could result in the delisting of its common stock and adversely affect its ability to raise additional capital. Management believes that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The Company plans to address the conditions that raise substantial doubt regarding its ability to continue as a going concern by, among other things, continuing to expand the commercialization of Ameluz ® in the United States (including the planned launch for the treatment of sBCC) while controlling expenses; obtaining and drawing on a working capital line of credit; pursuing the realization of an additional $ 1.0 million in milestone payments from the sale of the Xepi intangible asset expected in December 2026, which is contingent on the purchaser achieving specified production and commercialization milestones; and, if necessary, securing additional capital through equity or debt financings to support commercial expansion and R&D programs. Certain elements of these plans, including obtaining a line of credit, receipt of the Xepi milestone payment and securing additional financing, are not within the Company’s control, and accordingly, management has concluded that its plans do not alleviate the substantial doubt about the Company’s abil",
+   "y’s plan described in the next paragraph. The Company’s obligations over this period include the payment of accounts payable and accrued expenses, including legal fees related to the ITC Matter and the remaining remediation costs (see Note 17. Commitments and Contingencies ). In connection with the ITC Matter, the Company recognized charges of $0.6 million and $1.1 million during the three and nine months ended September 30, 2026, respectively. Of the nine-month charges, $0.4 million represents remediation costs paid or payable in cash. Of these remediation costs, $0.2 million remained accrued as of September 30, 2026 and is expected to be paid by March 31, 2027. In addition, the Company’s Convertible Notes, with outstanding principal and accrued PIK interest of $4.8 million as of September 30, 2026, mature on November 22, 2027, shortly after the end of this period (see Note 12. Debt ). The Company also is not currently in compliance with the Nasdaq stockholders’ equity continued listing requirement, which, if not remedied, could result in the delisting of its common stock and adversely affect its ability to raise additional capital. Management believes that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The Company plans to address the conditions that raise substantial doubt regarding its ability to continue as a going concern by, among other things, continuing to expand the commercialization of Ameluz ® in the United States (including the planned launch for the treatment of sBCC) while controlling expenses; obtaining and drawing on a working capital line of credit; pursuing the realization of an additional $1.0 million in milestone payments from the sale of the Xepi intangible asset expected in December 2026, which is contingent on the purchaser achieving specified production and commercialization milestones; and, if necessary, securing additional capital through equity or debt financings to support commercial expansion and R&D programs. Certain elements of these plans, including obtaining a line of credit, receipt of the Xepi milestone payment and securing additional financing, are not within the Company’s control, and accordingly, management has concluded that its plans do not alleviate the substantial doubt about the Company’s abili"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/bfri-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/bfri-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/bfri-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/bfri-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226051781/bfri-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

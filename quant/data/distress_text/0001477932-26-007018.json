@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-007018",
+ "cik": "1481504",
+ "company": "XERIANT, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri_10q.htm",
+  "chars_total": 113136,
+  "going_concern": [
+   "e period presented. The unaudited condensed consolidated financial statements, which include the accounts of the Company and its subsidiaries, and related disclosures have been prepared pursuant to the rules and regulations of the SEC. The financial statements have been prepared using the accrual basis of accounting in accordance with U.S. GAAP and presented in US dollars. The Company’s fiscal year end is June 30. The interim results for the three months ended September 30, 2026, are not necessarily indicative of the results to be expected for the year ending June 30, 2027, or for any future periods. Going Concern These unaudited condensed consolidated financial statements have been prepared on a going concern basis, which assumes the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future. The Company has incurred net losses since inception and has an accumulated deficit of $ 28,445,870 as of September 30, 2026. During the three months ended September 30, 2026, the Company had a net loss of $ 499,542 and at September 30, 2026, the Company had a working capital deficit of $ 5,038,605 . These factors raise substantial doubt about the Company’s ability to continue as a going concern. Based on its historical rate of expenditure, the Company expects to expend its available cash in approximately two months from November 16, 2026. Management’s plans include raising capital through the issuance of common stock and debt to fund operations and, eventually, the generation of revenue through its business, although no assurance can be given that these things will happen. The Company is in immediate need of further working capital and is seeking options, with respect to financing, in the form of debt, equity or a combination thereof. Failure to raise adequate capital and generate adequate revenues could result in the Company having to curtail or cease operations. The Company’s ability to raise additional capital through the future issuances of the common stock is unknown. Additionally, even if the Company does raise sufficient capital to support its operating expenses and generate adequate revenues, there can be no assurances that the revenue will be sufficient to enable it to develop to a level where it will generate profits and cash flows from operations. These matters raise substantial doubt",
+   "lement with Auctus. Net income (loss) Total net loss was $499,542 for the three months ended September 30, 2026, compared to net income of $2,226,072 for the three months ended September 30, 2025, an increase of $2,725,614. The reason for the net income in the prior period was the Company recorded a gain on extinguishment of debt in the amount of $2,743,546 related to the settlement with Auctus. 7 Table of Contents Liquidity and Capital Resources The Company’s unaudited condensed consolidated financial statements are prepared using the generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and liquidation of liabilities in the normal course of business. On September 30, 2026, and June 30, 2026, the Company had $39,255 and $87,594 in cash, respectively, and $5,038,605 and $4,897,313 in negative working capital, respectively. For the three months ended September 30, 2026, the Company had a net loss of $499,542 and for the three months ended September 30, 2025, the Company had net income of $2,226,072. Continued losses may adversely affect the liquidity of the Company in the future. Therefore, the factors noted above raise substantial doubt about our ability to continue as a going concern. The recoverability of a major portion of the recorded asset amounts shown in the accompanying unaudited condensed consolidated balance sheets is dependent upon continued operations of the Company, which in turn is dependent upon the Company’s ability to raise additional capital, obtain financing and to succeed in its future operations. The unaudited condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. To implement its business plan, the Company must raise sufficient funds in the form of equity, debt, or a combination thereof. Until the Company develops profitable operations, it is dependent upon management continually raising funds. During the three months ended September 30, 2026, the Company’s operating activities used $243,339 of cash compared to $177,714 of net cash used in operating activities during the three months ended September 30, 2025. This difference related to the change in net"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226007018/xeri-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

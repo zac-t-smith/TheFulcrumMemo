@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120012",
+ "cik": "2057043",
+ "company": "WEN Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/ea0311930-10q_wenacq.htm",
+  "chars_total": 122050,
+  "going_concern": [
+   "d in Note 5), from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. If the Company is unable to complete the Business Combination because it does not have sufficient funds available, the Company will be forced to cease operations and liquidate the Trust Account. Management plans to address this uncertainty through a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” Management has determined the Company’s liquidity condition and mandatory liquidation on May 19, 2027, raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. 7 Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of finan",
+   "d Sponsor may, but are not obligated to, loan Working Capital Loans, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet our working capital needs. Accordingly, we may not be able to obtain additional financing. If we are unable to raise additional capital, we may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing will be available to us on commercially acceptable terms, if at all. If we are unable to complete the Business Combination because we do not have sufficient funds available, we will be forced to cease operations and liquidate the Trust Account. Management plans to address this uncertainty through a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” Management has determined the Company’s liquidity condition and mandatory liquidation on May 19, 2027, raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after the Combination Period. We intend to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that we will be able to consummate any Business Combination by the end of the Combination Period. 21 Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: Administrative Services Agreement Pursuant to the Administrative Services Agreement, we currently utilize office space at 180 Grand Avenue, Suite 1530, Oakland, California 94612 from Launchpad Capital Management Company LLC, an affiliate of our Sponsor. We pay such affiliate $12,500 per month for certain office space, utilities and secretarial and administrative support provided to members of our Management Team; upon completion of our initial Business Combination or our liquidation, we will cease paying these monthly fees. For the three and nine months ended September 30, 20"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/ea031193001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/ea031193001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/ea031193001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/ea031193001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/wenn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/wenn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/wenn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/wenn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026120012/wenn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

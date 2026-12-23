@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-053526",
+ "cik": "1858685",
+ "company": "Biofrontera Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226053526/form8-k.htm",
+  "chars_total": 4864,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 16, 2026, Biofrontera Inc., a Delaware corporation (the “Company”), received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that the listing of its common stock was not in compliance with Nasdaq Listing Rule 5550(a)(2) for continued listing on The Nasdaq Capital Market, as the closing bid price of the Company’s common stock was less than $1.00 per share for the previous 30 consecutive business days. The notice has no present impact on the listing or trading of the Company’s securities on The Nasdaq Capital Market. Under Nasdaq Listing Rule 5810(c)(3)(A), the Company has a period of 180 calendar days, or until May 17, 2027, to regain compliance with the rule referred to in this paragraph. To regain compliance, during this 180-day compliance period, the closing bid price of the Company’s common stock must be at least $1.00 per share for a minimum of 10 consecutive business days. In the event that the Company does not regain compliance with the Nasdaq Listing Rules prior to the expiration of the 180-day compliance period, the Company may be eligible for additional time to regain compliance pursuant to Nasdaq Listing Rule 5810(c)(3)(A) by meeting the continued listing requirement for market value of publicly held shares and all other applicable standards for initial listing on The Nasdaq Capital Market, with the exception of the minimum bid price requirement, and providing written notice to Nasdaq of its intention to cure the deficiency during the second compliance period, by effecting a reverse stock split, if necessary. Should the Nasdaq staff conclude that the Company will not be able to cure the deficiency, or if the Company does not meet other listing standards, Nasdaq could provide notice that the Company’s securities will be subject to delisting. At such time, the Company may appeal the delisting determination to a Hearings Panel. The Company intends to actively monitor the closing bid price of its common stock and, as appropriate, will consider available options to resolve the deficiency and regain compliance with the Nasdaq Listing Rules. There can be no assurance that the Company will be able to regain compliance with Rule 5550(a)(2) or maintain compliance with the other listing requirements of the Nasdaq Capital Market.",
+    "chars_total": 2459,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226053526/bfri-20261116.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226053526/bfri-20261116_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226053526/bfri-20261116_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226053526/bfri-20261116_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

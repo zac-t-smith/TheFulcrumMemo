@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-046932",
+ "cik": "1647822",
+ "company": "Jingbo Technology, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/form10-q.htm",
+  "chars_total": 113453,
+  "going_concern": [
+   "in the United Statements of America. However, in the opinion of the management of the Company, all adjustments necessary for a fair presentation of the financial position and operating results have been included in these unaudited condensed interim financial statements. These unaudited condensed interim financial statements should be read in conjunction with the financial statements and notes thereto included in the Company’s Annual Report on Form 10-K for the fiscal year ended February 28, 2026, as filed with the SEC on July 20, 2026 . Operating results for the six months ended August 31, 2026 are not necessarily indicative of the results that may be expected for any subsequent quarter or for the year ending February 28, 2026. Going Concern The Company incurred net loss of $ 1,129,974 during the six months ended August 31, 2026. As of August 31, 2026, the Company had total deficit of $ 43,108,749 and had working capital deficit of $ 10,357,588 . The Company incurred net loss of $ 6,706,122 for the year ended February 28, 2026. As of February 28, 2026, the Company had total deficit of $ 41,996,913 and had working capital deficit of $ 9,754,932 . Management has determined there is substantial doubt about its ability to continue as a going concern. Management will implement strategies and plans to grow the Company’s business and generate substantial revenue, and take further measures to control operating costs. Management is trying to alleviate the going concern risk through the following sources: ● Equity financing to support its working capital; ● Other available sources of financing (including debt) from banks and other financial institutions; and ● Financial support and credit guarantee commitments from the Company’s related parties. Based on the above considerations, manager is of the opinion that the Company will probably not have sufficient funds to meet its working capital requirements if the Company is unable to obtain additional financing. There is no assurance that the Company will be successful in implementing the foregoing plans or that additional financing will be available to the Company on commercially reasonably terms, or at all. The consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and liquidation of liabilities in the normal course business. The consolidated financial",
+   "receivables of $116,324.. Cash Flows from Investing Activities Net cash used in investing activities was $119,799 for the six months ended August 31, 2026, mainly comprising a purchase of property, plant and equipment of $113,341. Net cash used in investing activities was $36,958 for the six months ended August 31, 2025, mainly comprising a purchase of property, plant and equipment of $37,374. Cash Flows from Financing Activities For the six months ended August 31, 2026, net cash provided by financing activities was $677,476 consisting mainly of proceed from loan from third parties of $637,538 and proceeds from interest-free loan from related parties of $39,938. For the six months ended August 31, 2025, net cash provided by financing activities was $174,459 which came from proceeds from interest-free loan from related parties. Going Concern Consideration In assessing the Company’s liquidity, the Company monitors and analyzes its cash on-hand and its operating and capital expenditure commitments. The Company’s liquidity needs are to meet its working capital requirements, operating expenses and capital expenditure obligations. The Company’s management has considered whether there is substantial doubt about its ability to continue as a going concern due to (1) the net loss of $1,129,974 during the six months ended August 31, 2026; (2) accumulated deficit of $43,108,749 as of August 31, 2026; and (3) the working capital deficit of $10,357,588 as of August 31, 2026. Management has determined there is substantial doubt about its ability to continue as a going concern. Management will implement strategies and plans to grow the Company’s business and generate substantial revenue, and take further measures to control operating costs. Management is trying to alleviate the going concern risk through the following sources: ● Equity financing to support its working capital; ● Other available sources of financing (including debt) from banks and other financial institutions; and ● Financial support and credit guarantee commitments from the Company’s related parties. Based on the above considerations, manager is of the opinion that the Company will probably not have sufficient funds to meet its working capital requirements if the Company is unable to obtain additional financing. There is no assurance that the Company will be successful in implementing the foregoing plans or"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/svmb-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/svmb-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/svmb-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/svmb-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1647822/000149315226046932/svmb-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

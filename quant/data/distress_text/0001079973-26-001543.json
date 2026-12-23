@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001079973-26-001543",
+ "cik": "1121795",
+ "company": "GHST World Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ghst_10q.htm",
+  "chars_total": 44350,
+  "going_concern": [
+   "isclosures normally included in the notes to the annual financial statements have been condensed or omitted from these interim financial statements. Accordingly, these interim unaudited financial statements should be read in conjunction with the financial statements and notes thereto for the year ended June 30, 2026. NOTE 2- SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND BASIS OF PRESENTATION Liquidity and Going Concern The financial statements have been prepared on a going concern basis which assumes the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future. The Company had net losses of $ 19,398 and $ 34,218 for the three months ended September 30, 2026 and 2025. The Company has an accumulated deficit of $ 14,170,113 and $ 14,150,715 for the three months ended September 30, 2026 and year ended June 30, 2026, respectively and a stockholders’ deficit of $ 596,438 and $ 577,040 as of September 30, 2026 and year ended June 30, 2026. The Company used $ 5,075 and $ 34,390 in cash flow from operating activities for the three months ended September 30, 2026 and 2025. Management believes these conditions raise substantial doubt about the Company’s ability to continue as a going concern for the next twelve months from the date these financial statements were issued. The ability to continue as a going concern is dependent upon profitable future operations, positive cash flows, and additional financing. These financial statements do not include any adjustments related to the recovery and classification of recorded asset amounts and classifications of liabilities that might be necessary should the Company be unable to continue as a going concern. Management intends to raise money in the future through investors as needed to support its working capital needs. Currently the Company intends to raise capital from its existing shareholders while also searching for a potential strategic transaction or business combination. Management cannot provide any assurances that the Company will be successful in completing these undertakings and accomplishing any of its plans. Principles of Consolidation The consolidated financial statements include the accounts of the following wholly owned subsidiaries: · GHST Art World, Inc · GHST Sport Inc. · IoTT world Inc. · Insside World Inc. All intercompany balances",
+   "riods. During the three months ended September 30, 2026 and 2025, operating expenses were $19,393 and $38,523, respectively, which consisted of general and administrative expenses, including professional fees for legal and financial services, and patent development costs. Liquidity and Capital Resources Net Cash used in Operating Activities : For the three months ended September 30, 2026, the Company used net cash of $(5,075) in operating activities as compared to $(34,390) for the three months ended September 30, 2025. Key factors included accounts payable and accrued expenses of $14,323 for the 2026 period compared to $(7,141) for the 2025 period and deferred revenue of $0 for the 2026 period compared to $6,969 for the 2025 period. Cash Flows provided by Financing Activities : Cash flows provided by financing activities for the three months ended September 30, 2026 were $4,980 compared to $33,720 for the three months ended September 30, 2025, in each case reflecting advances from related parties. Liquidity We have $766 in available cash as of September 30, 2026. As reflected in Note 2 in the footnotes to the financial statements contained in this Report, management has expressed substantial doubt about our ability to continue as a going concern for the next 12 months from the date the financial statements were issued, unless we can raise the required capital or generate material revenue to fund our operations . We do not have sufficient capital to support our operations for the next 12 months and will dependent upon on the proceeds from a financing, which may consist of sales of our common stock, the issuance of debt securities and/or issuance of securities convertible into shares of our common stock, any of which could have a dilutive effect on our existing shareholders. We intend to continue to raise capital from existing investors if and to the extent possible. We estimate that we will need to raise at least $200,000 in order to meet our working capital needs for the next 12 months. We plan to phase in our expenses and grow our business as working capital is available. This estimate does not include working capital which will be required in the event we are able to identify and complete a business combination or strategic transaction, the required capital for which will be dependent on the operations and capital needs of any business or assets resulting"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ex31x1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ex31x2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ex32x1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ex32x2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ghst-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ghst-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ghst-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ghst-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1121795/000107997326001543/ghst-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

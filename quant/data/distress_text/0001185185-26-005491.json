@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001185185-26-005491",
+ "cik": "1864531",
+ "company": "VSEE HEALTH, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vsee10q093026.htm",
+  "chars_total": 310082,
+  "going_concern": [
+   "and other sensitive data (See Note 3 – Discontinued Operations). For financial reporting purposes, historical financial data prior to June 24, 2024, reflects the operations of VSee Lab, Inc. The acquisition of iDoc Virtual Telehealth Solutions, Inc. was treated as a business combination under Accounting Standards Codification 805, Business Combinations, with the excess purchase consideration recorded as goodwill. On May 31, 2026, the Company divested VSee Lab by selling 100 % of its ownership interest to Milton Chen, the Company’s former co-Chief Executive Officer. Following the divestiture, VSee Lab became an independent standalone business and is no longer a subsidiary of VSee Health. Accordingly, VSee Lab has been classified and presented as discontinued operations in the consolidated financial statements retrospectively for all periods presented, where applicable (See Note 3 – Discontinued Operations). Mr. Chen also resigned as the Company’s co-Chief Executive Officer and Chairman of the Board of Directors in connection therewith. Going Concern Management has determined that principal conditions including the Company’s liquidity condition and historical operating losses raise substantial doubt about the Company’s ability to continue as a going concern for a period of time of at least one year after the date that the accompanying consolidated financial statements are issued. The Company has incurred multiple years of losses resulting in an accumulated deficit of $ 87,018,413 as of September 30, 2026, and further losses are anticipated in the development of its business. Further, the Company had operating cash outflows from continuing operations of $ 2,996,674 for the nine months ended September 30, 2026. For the three months ended and nine months ended September 30, 2026, the Company had a loss from continuing operations of $ 2,848,701 and $ 7,192,929 respectively. The Company’s operations have been funded principally through the issuance of debt and equity. These factors raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the issuance of these financial statements. Management has undertaken a series of measures to address these concerns, which include: ● Revenue Enhancement Strategies: The Company won new contracts with larger hospitals and entered new markets, demonstrating the Company’s abil"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vseeex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vseeex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vseeex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vsee-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vsee-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vsee-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vsee-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1864531/000118518526005491/vsee-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

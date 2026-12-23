@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001683168-26-008206",
+ "cik": "1989788",
+ "company": "Guru App Factory Corp",
+ "form": "NT 10-K",
+ "filed_date": "2026-10-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1989788/000168316826008206/guru_nt10k.htm",
+  "chars_total": 3803,
+  "nt_narrative": {
+   "text": "(Attach extra Sheets if Needed) The Company is unable to file its Annual Report on Form 10-K for the fiscal year ended July 31, 2026 within the prescribed time period because the Company requires additional time to prepare and review its financial statements to ensure adequate disclosure of the financial information required to be included in the Form 10-K.",
+   "chars_total": 359,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

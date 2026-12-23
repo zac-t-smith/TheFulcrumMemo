@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001096906-26-001853",
+ "cik": "889353",
+ "company": "Sentinel Holdings Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl_10q.htm",
+  "chars_total": 136060,
+  "going_concern": [
+   "September 30, 2026 and utilized net cash in operating activities of $ 508,331 and $ 463,331 during the same periods, respectively. The Company has an accumulated stockholders’ deficit of $ 4,091,173 and a working capital deficit of $ 4,781,774 as of September 30, 2026. The Company has incurred significant losses since inception, has not yet attained consistently profitable operations, and remains dependent upon obtaining financing to support operations and pursue its business plans. Such business plans include expansion within existing markets and penetration into new markets, acquisition of other businesses to enhance or complement the current business model while accelerating growth, collaboration with other businesses to pursue strategic opportunities when appropriate, and securing debt and/or equity financing to support such initiatives. 8 Table of Contents There can be no assurances that financing will be available on terms which are acceptable to the Company, or available at all. If the Company is unable to raise additional funding to meet its working capital needs and pursue such business plans, it may be forced to delay, reduce, or cease its operations. Such factors create substantial doubt about the Company’s ability to continue as a going concern during the twelve-month period immediately subsequent to the issuance of these financial statements. These consolidated condensed financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Accordingly, these financial statements have been prepared on a basis that assumes the Company will continue as a going concern which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. NOTE 3 – ACQUISITIONS AND DISPOSITIONS The Acquisition Of The Opsec Business Effective October 15, 2025, the Company, through its Centinela subsidiary, acquired the operating assets of Opsec Specialized Protection, Inc. (“Opsec”) consisting of Opsec’s contractual relationships with its clients, rights to all licenses and/or permits required to operate the business, and other miscellaneous assets associated with the business. The Company performed an assessment under ASC 805 to determine whether the contracts acquired should be accounted for as a business combination or an asset acquisition. Manag"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001853/sntl-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

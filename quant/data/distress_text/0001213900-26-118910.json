@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-118910",
+ "cik": "1513525",
+ "company": "Azora Therapeutics, Inc. (DE)",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/ea0311026-10q_azora.htm",
+  "chars_total": 169427,
+  "going_concern": [
+   "losses based on the current development plans for AT177 in both the U.S. and international markets and other operating requirements. As of September 30, 2026, the Company had a cash and cash equivalents balance of $ 22.0 million consisting of cash and investments in highly liquid U.S. money market funds. Based on its current business plan, the Company will need additional financing to support its continuing operations, which is not sufficient to fund operations for the next twelve months following the filing of these unaudited condensed consolidated financial statements and pursue its current strategy. Until such time as the Company can generate significant revenue from product sales, if ever, it expects to finance its operations through a combination of equity offerings, debt financings, collaborations, strategic alliances and licensing arrangements. The Company may be unable to raise additional funds or enter into such other agreements when needed on favorable terms or at all. The inability to raise capital as and when needed would have a negative impact on the Company’s financial condition and its ability to pursue its business strategy. The Company has concluded that there is substantial doubt about its ability to continue as a going concern within one year after the date that the financial statements are issued. The accompanying unaudited condensed consolidated financial statements have been prepared on the basis that the Company will continue to operate as a going concern within the twelve months after the date that these unaudited condensed consolidated financial statements are issued, which contemplates it will be able to realize assets and settle liabilities and commitments in the normal course of business for the foreseeable future. Accordingly, the accompanying unaudited condensed consolidated financial statements do not include any adjustments that may result from the outcome of these uncertainties. Other Uncertainties Generally, the industry in which the Company operates subjects the Company to a number of other risks and uncertainties that can affect its operating results and financial condition. Such factors include, but are not limited to: the timing, costs and results of clinical trials and other development activities versus expectations; the ability to obtain regulatory approval to market product candidates; the ability to manufacture pro",
+   "ich would likely have a material adverse effect on us and our consolidated financial statements. We have discontinued active development of AD04 and do not intend to devote further resources to AD04 absent non-dilutive funding or a partnering arrangement. 32 If we raise additional funds by issuing equity securities or convertible debt, our stockholders will experience dilution. Debt financing, if available, would result in increased fixed payment obligations and may involve agreements that include covenants limiting or restricting our ability to take specific actions, such as incurring additional debt, making capital expenditures or declaring dividends. If we raise additional funds through collaboration and licensing arrangements with third parties, it may be necessary to relinquish valuable rights to our products, future revenue streams or product candidates or to grant licenses on terms that may not be favorable to us. We cannot be certain that additional funding will be available on acceptable terms, or at all. Any failure to raise capital in the future could have a negative impact on our financial condition and our ability to pursue our business strategies. These factors raise substantial doubt about our ability to continue as a going concern. Cash flows For the Nine Months Ended September 30, (in thousands) 2026 2025 Provided by (used in) Operating activities $ (14,608 ) $ (5,168 ) Investing activities 5,282 150 Financing activities 25,489 5,874 Net increase in cash and cash equivalents $ 16,163 $ 856 Net cash used in operating activities Net cash used in operating activities increased by approximately $9.4 million in the nine months ended September 30, 2026 compared to the nine months ended September 30, 2025. The primary driver was merger related cost associated with the acquisition of Legacy Azora, integration costs during the post-Merger transition period, and severance expenses, which mainly attributed to this increase for the nine months ended September 30, 2026 as compared to the nine months ended September 30, 2025. Net cash provided by investing activities Net cash provided by investing activities increased by approximately $5.1 million in the nine months ended September 30, 2026 compared to the nine months ended September 30, 2025. This primary driver was due to the net cash received in the acquisition of Legacy Azora partially offset by recog",
+   "ur ability to generate revenue. Our prior losses and expected future losses have had and will continue to have an adverse effect on our stockholders’ equity and working capital. 36 Our independent registered public accounting firm has expressed doubt about our ability to continue as a going concern on Form 10-K as do our notes to condensed consolidated financial statements included in this Quarterly Report on Form 10-Q. Our consolidated unaudited financial statements as of September 30, 2026 have been prepared assuming we will continue as a going concern. During the nine months ended September 30, 2026, we incurred a net loss of $118.6 million and used $14.6 million of cash in operations. During the year ended December 31, 2025, we incurred a net loss of $8.0 million and used cash in operations of $6.5 million. Losses have principally occurred as a result of the research and development efforts coupled with no operating revenue. The report of our independent registered public accounting firm included in the 2025 Form 10-K contains an explanatory paragraph that our accumulated deficit, incurred recurring losses and need to raise additional funds to sustain our operations has raised substantial doubt about our ability to continue as a going concern. During 2026, the Company received net proceeds of approximately $25.5 million from equity issuances. However, the Company will require additional capital to continue operations and development of AT177. We have identified a material weakness in our internal controls, and we cannot provide assurances that this weakness will be effectively remediated or that additional material weaknesses will not occur in the future If our internal control over financial reporting or our disclosure controls and procedures are not effective, we may not be able to accurately report our financial results, prevent fraud, or file our periodic reports in a timely manner, which may cause investors to lose confidence in our reported financial information and may lead to a decline in our stock price. Our management is responsible for establishing and maintaining adequate internal control over our financial reporting, as defined in Rule 13a- 15(f) under the Exchange Act. During the preparation of our financial statements for the second quarter of 2026, management identified a material weakness in internal control over financial reporting rela"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/ea031102601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/ea031102601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/ea031102601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/ea031102601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/azr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/azr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/azr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/azr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513525/000121390026118910/azr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

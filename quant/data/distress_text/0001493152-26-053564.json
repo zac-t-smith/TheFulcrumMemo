@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-053564",
+ "cik": "1308027",
+ "company": "Vystar Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/form10-q.htm",
+  "chars_total": 117738,
+  "going_concern": [
+   "ars beginning after December 15, 2025. The Company has adopted ASU 2023-09 for the interim period retrospectively. Because the ASU affects disclosures only, the adoption did not affect the Company’s Condensed Consolidated Statements of Operations or Condensed Consolidated Balance Sheets. NOTE 3 - LIQUIDITY AND GOING CONCERN The Company’s financial statements are prepared using the accrual method of accounting in accordance with U.S. GAAP and have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. However, the Company has incurred significant losses and experienced negative cash flow since inception. At September 30, 2026, the Company had cash of $ 65,784 and a deficit in working capital of approximately $ 7.2 million. Further, at September 30, 2026, the accumulated deficit amounted to approximately $ 62.1 million. We use working capital to finance our ongoing operations, and since those operations do not currently cover all our operating costs, managing working capital is essential to our Company’s future success. Because of this history of losses and financial condition, there is substantial doubt about the Company’s ability to continue as a going concern. A successful transition to attaining profitable operations is dependent upon obtaining sufficient financing to fund the Company’s planned expenses and achieving a level of revenue adequate to support the Company’s cost structure. Management plans to finance future operations using cash on hand, increased revenue from RxAir air purification units, Vytex license fees and stock issuances to new and existing shareholders. There can be no assurances the Company will be able to achieve projected levels of revenue in 2026 and beyond. If the Company is not able to achieve projected revenue and obtain alternate additional financing of equity or debt, the Company would need to significantly curtail or reorient operations during 2026, which could have a material adverse effect on the ability to achieve the business objectives, and as a result, may require the Company to file bankruptcy or cease operations. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts classified as liabilities that might be necessary should the Company b",
+   "ns for the nine months ended September 30, 2026 and 2025 was $456. Net Loss Net loss was $681,796 and $1,236,593 for the nine months ended September 30, 2026 and 2025, respectively, a decrease of $554,797 or 44.9%. The overall decrease is attributable to reduced operating expenses and other expenses. LIQUIDITY AND CAPITAL RESOURCES The Company’s financial statements are prepared using the accrual method of accounting in accordance with U.S. GAAP and have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. However, we have incurred significant losses and experienced negative cash flow since inception. At September 30, 2026, the Company had cash of $65,784 and a deficit in working capital of approximately $7.2 million. Further, at September 30, 2026, the accumulated deficit amounted to approximately $62.1 million. We use working capital to finance our ongoing operations, and since those operations do not currently cover all of our operating costs, managing working capital is essential to our Company’s future success. Because of this history of losses and financial condition, there is substantial doubt about the Company’s ability to continue as a going concern. A successful transition to profitable operations is dependent upon obtaining sufficient financing to fund the Company’s planned expenses and achieving a level of revenue adequate to support the Company’s cost structure. 34 Management plans to finance future operations using cash on hand, as well as growing existing product lines from RxAir air purifier sales and Vytex license fees. The Company will also raise capital with common stock subscription issuances and is exploring merger and acquisition opportunities. There can be no assurances that we will be able to achieve projected levels of revenue in 2026 and beyond. If we are not able to achieve projected revenue and obtain alternate additional financing of equity or debt, we would need to significantly curtail or reorient operations during 2026 and 2027, which could have a material adverse effect on our ability to achieve our business objectives, and as a result, may require the Company to file bankruptcy or cease operations. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amount"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/ex-31.htm",
+   "description": "EX-31"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/ex-32.htm",
+   "description": "EX-32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/vyst-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/vyst-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/vyst-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/vyst-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1308027/000149315226053564/vyst-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

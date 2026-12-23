@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-442634",
+ "cik": "2042347",
+ "company": "Seaport Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-20260930.htm",
+  "chars_total": 515692,
+  "going_concern": [
+   "uarter of 2026, the Company completed its IPO, in which the Company sold an aggregate of 14,446,658 shares of its common stock at a public offering price of $ 18.00 per share resulting in aggregate net proceeds of $ 238.4 million, after deducting underwriting discounts, commissions and other offering expenses. Immediately prior to the closing of the IPO, the Company's outstanding convertible preferred stock automatically converted into 36,272,475 shares of common stock. Following the closing of the IPO, no shares of convertible preferred stock were outstanding. In connection with the closing of the IPO, the Company's certificate of incorporation was amended and restated to authorize 700,000,000 shares of common stock, including 500,000,000 shares of voting common stock and 200,000,000 shares of non-voting common stock, par value $ 0.0001 per share and 10,000,000 shares of undesignated preferred stock, par value $ 0.0001 per share. Liquidity In accordance with Accounting Standards Update (“ASU”) 2014-15, Disclosure of Uncertainties About an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40), the Company has evaluated whether there are conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the condensed consolidated financial statements are issued. The accompanying unaudited condensed consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. Since inception, the Company has incurred significant operating losses. During the nine months ended September 30, 2026 and 2025, the Company had a net loss of $ 114.4 million and $ 50.7 million, respectively. As of September 30, 2026, the Company had an accumulated deficit of $ 228.5 million. The Company has not generated any revenue from product sales and does not expect to generate revenue from sales of products in the near term, if at all. The Company expects to incur significant expenses and operating losses for 8 the foreseeable future as it advances its product candidates into and through clinical development and continues to develop additional product candidates. As such, the Company expects research and development and general and administrative costs to continue to increase significan"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042347/000119312526442634/sptx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

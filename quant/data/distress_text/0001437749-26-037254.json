@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001437749-26-037254",
+ "cik": "1621672",
+ "company": "Super League Enterprise, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/slgg20260930_10q.htm",
+  "chars_total": 457535,
+  "going_concern": [
+   "alue-option debt instrument and any separately issued equity-classified warrants based on their relative fair values. Transaction costs related to fair-value-option debt instruments are expensed as incurred. For equity-classified warrants, issuance costs are recorded as a reduction to additional paid-in capital. Changes in the fair value of convertible debt for which the FVO has been elected may reflect changes in the Company’s credit risk, market interest rates, and the value of the conversion feature. Debt Modifications and Extinguishments Modifications to debt obligations are initially analyzed to determine whether the modification qualifies as a troubled debt restructuring (“TDR”). A modification is a troubled debt restructuring if both (1) the borrower is experiencing financial difficulty, and (2) the lender grants the borrower a concession. In determining if a company is experiencing financial difficulties for a TDR, as contemplated by the applicable standard, several factors are considered including whether the Company is currently in payment default on any debt, if there is a high probability of future default without modification, bankruptcy considerations, or if there is substantial doubt about the Company’s ability to continue as a going concern. A lender is granting a concession when the effective borrowing rate on the restructured debt is less than the effective borrowing rate on the original debt. The recognition and measurement of the impact of a TDR on the financial statements depends on whether the future undiscounted cash flows specified by the new terms are less (gain is recorded in the statements of operations and comprehensive income (loss) for the difference) or greater (no gain is recorded in the statements of operations and comprehensive income (loss) for the difference) than the carrying value of the debt. For an exchange of debt instruments or a modification of a debt instrument by a debtor and a creditor in a nontroubled debt situation, the Company initially evaluates whether the modified debt terms are \"substantially different\" from the original debt. An exchange of debt instruments or a modification of a debt instrument by a debtor and a creditor is deemed to have been accomplished with debt instruments that are substantially different if the present value of the cash flows under the terms of the new debt instrument is at least 1"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/ex_1035407.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/ex_1035406.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/ex_1035405.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/sle-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/sle-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/sle-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/sle-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926037254/sle-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

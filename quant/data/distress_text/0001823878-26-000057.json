@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001823878-26-000057",
+ "cik": "1823878",
+ "company": "PLAYSTUDIOS, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000057/myps-20260918.htm",
+  "chars_total": 3818,
+  "items": {
+   "2.06": {
+    "text": "Item 2.06 Material Impairments. On September 18, 2026, PLAYSTUDIOS, Inc. (the “Company”) made the decision cease operation of the Company’s sweepstakes product called The Win Zone. The Company has determined that these events represent an impairment indicator during the third quarter of 2026. An analysis was performed and as a result, a reduction in the The Win Zone assets’ useful life was deemed appropriate, and it was determined that the carrying value was not recoverable. In connection with these developments, on September 18, 2026, the Company concluded that a pre-tax impairment charge in the range of $3.0 million to $3.5 million is required to be recognized, in accordance with U.S. generally accepted accounting principles (“GAAP”) related to the capitalization of internal-use software. The impairment charge is primarily related to limiting the future use of the The Win Zone assets. Management expects to conclude its assessment and finalize the impairment charges along with the assessment of the potential impact to income tax expense with the submission of its Form 10-Q for the period ending on September 30, 2026.",
+    "chars_total": 1135,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000057/myps-20260918.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000057/myps-20260918_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000057/myps-20260918_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823878/000182387826000057/myps-20260918_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001477932-26-006896",
+ "cik": "1696411",
+ "company": "Crona Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona_10q.htm",
+  "chars_total": 40381,
+  "going_concern": [
+   "any re-domiciled from the State of Nevada to the State of Wyoming. Effective December 29, 2022, the Company’s new address is 422 Richards Street, Unit 170 Vancouver, BC V6B 2Z4. Historically, the Company has pursued the funeral and memorial services sector. On September 29, 2026, the Company acquired EC Journey Sdn. Bhd., a Malaysian company. Following the acquisition, EC Journey has commenced software development activities intended to establish an additional revenue stream for Crona Corp. The development initiative is at an early stage and had not generated recognized revenue as of September 30, 2026. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with generally accepted accounting principles (“GAAP”), which contemplate the continuation of the Company as a going concern. The Company generated no revenue through September 30, 2026, and acquired EC Journey Sdn. Bhd. on September 29, 2026. The Company currently has accumulated losses of $ 464,987 as of September 30, 2026, and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses. The Company intends to position itself so that it will be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation and Consolidation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (US GAAP) for interim reporting. The Company’s fiscal year-end is December 31. The financial statements include the accounts of Crona Corp. and its wholly owned subsidiary, EC Journey Sdn. Bhd., from September 29, 2026, the reported acquisition date. Intercompany balances and transactions are eliminated upon consolidation. The accounting for the acquisition remains final and is subject to final det",
+   "esponding 2025 period. The change from net income in the prior-year period to a net loss in the current year reflects professional expenses, financing costs and the effect of the acquisition of EC Journey. Liquidity and Capital Resources As of September 30, 2026, the condensed consolidated cash balance was approximately $250, reflecting cash acquired with EC Journey. Consolidated liabilities were approximately $276,960 and the consolidated stockholders’ deficit was approximately $264,974. Management believes the Company will continue to incur losses and negative cash flows from operating activities for the foreseeable future and will need additional equity or debt financing to sustain its operations until it can achieve profitability and positive cash flows, if ever. The Company’s continuation as a going concern is dependent upon its ability to ultimately attain profitable operations, generate sufficient cash flow to meet its obligations, and obtain additional financing as may be required. The outcome of this uncertainty cannot be assured. Our independent registered public accounting firm, in their reports on our financial statements for the year ended December 31, 2025, expressed substantial doubt about our ability to continue as a going concern. These circumstances could complicate our ability to raise additional capital. 16 Table of Contents The accompanying consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. There can be no assurance that management will be successful in implementing its business plan or that the successful implementation of such business plan will actually improve the Company's operating results. CASH FLOWS FROM OPERATING ACTIVITIES Net cash from operating activities was nil for the nine months ended September 30, 2026, based on the condensed consolidated cash flow reconciliation. Expenses were largely accrued or funded directly by the director, and the acquisition-related charge was noncash. CASH FLOWS FROM INVESTING ACTIVITIES The acquisition of EC Journey added approximately $250 of cash to the consolidated group; this amount is presented as cash acquired in investing activities. CASH FLOWS FROM FINANCING ACTIVITIES Net cash from financing activities was nil for the nine months ended September 30, 2026. Direct payments of company expenses by the director are noncash"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1696411/000147793226006896/crona-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

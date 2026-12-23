@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001683168-26-008927",
+ "cik": "1884164",
+ "company": "KwikClick, Inc.",
+ "form": "10-Q/A",
+ "filed_date": "2026-11-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik_i10qa-093026.htm",
+  "chars_total": 65673,
+  "going_concern": [
+   "laws of the State of Delaware on November 16, 1993. Beginning in 2020, the Company commenced its Kwik business operations to allow sellers to make products or services available on the Kwik platform, at Kwik.com, offering a self-determined incentive budget on goods or services in exchange for exposure and substantially increased sales volume. Kwik is a social interaction, selling, and referral software platform that allows stores and manufacturers (“Brands”) wishing to promote their products or services on the Kwik software platform to connect with promoters, influencers, and customers. The Company aims to provide an industry leading instant word-of-mouth growth with a platform built to turn every customer into your best salesperson—plus loyalty, cashback, and influencer tools that make it all scale. Going Concern Since the commencement of the Kwik platform, the Company has accumulated deficits; experienced negative operating cash flows with the exception of the nine months ended September 30, 2026; and has a working capital deficit. The Company may require additional funding to finance the growth of its future operations as well as to achieve its strategic objectives. This raises substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent on the Company’s ability to continue generating positive cash flows or raise additional capital. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed consolidated financial statements of the Company have been prepared in accordance with the rules and regulations of the Securities and Exchange Commission (the “SEC”), including the instructions to Form 10-Q and Regulation S-X. Certain information and note disclosures normally included in financial statements prepared in accordance with generally accepted accounting principles in the United States of America (“U.S. GAAP”), have been condensed or omitted from these statements pursuant to such rules and regulations and, accordingly, they do not include all the information and notes necessary for comprehensive financial statements and should be read in conjunction with our audited financial statements"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1884164/000168316826008927/kwik-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

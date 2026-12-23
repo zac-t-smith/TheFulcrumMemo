@@ -1,0 +1,39 @@
+{
+ "accession_no": "0001193125-26-458896",
+ "cik": "1479615",
+ "company": "Silence Therapeutics plc",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526458896/sln-20260930.htm",
+  "chars_total": 117966,
+  "going_concern": [
+   "Placement were $ 120.0 million before deducting approximately $ 7.7 million in placement agent fees and other expenses. In 2024, the Group received a $ 10.0 million milestone payment from the AstraZeneca collaboration and received another $ 2.0 million in milestone payments fro m the Hansoh collaboration. On August 11, 2026, the Group announced an underwritten public offering of 14,907,407 ADSs which includes the exercise in full by the underwriters of their option to purchase up to an additional 1,944,444 ADS s , each representing three ordinary shares, at a price of $ 13.50 per ADS, or the Offering. The aggregate gross proceeds of the Offering were $ 201.3 million before deducting approximately $ 13.3 mil lion in underwriting discounts and commissions and other offering expense s . As of September 30, 2026, the Group had cash and cash equivalents of $ 247.7 million. 9 Silence Therapeutics plc Notes to the Condensed Consolidated Financial Statements (Unaudited) - ( Continued ) In accordance with Accounting Standards Codification (\"ASC\") 205-40, Presentation of financial statements: Going concern, the Group has the responsibility to evaluate whether conditions and/or events raise substantial doubt about its ability to meet its future financial obligations as they become due within one year after the date that the financial statements are issued. The forecast for evaluating the going concern basis of the Group includes continued investment in our technology platform and product pipeline. The forecast does not include collaboration milestones which have not been fully achieved or other assumptions for potential future non-dilutive or dilutive funding sources. Based on this evaluation, the Group believes that its current cash and cash equivalents as of September 30, 2026 are sufficient to fund its forecasted operating expenses and capital expenditure requirements at least until 2028. The Group will need to raise additional funds for its operating expenses and capital expenditure requirements in relation to its clinical development activities. The Group may seek additional funding through public or private financings, debt financing or collaboration agreements. Specifically, the Group may receive future milestone payments from collaboration agreements which will extend the ability to fund operations. However, these future milestone payments are dependent on ach"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526458896/sln-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526458896/sln-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526458896/sln-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526458896/sln-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

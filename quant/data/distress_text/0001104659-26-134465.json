@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001104659-26-134465",
+ "cik": "1960355",
+ "company": "Exyn Technologies, Inc.",
+ "form": "10-Q/A",
+ "filed_date": "2026-12-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331x10qa.htm",
+  "chars_total": 316025,
+  "going_concern": [
+   "r making operating decisions and assessing performance as the source for determining the Company’s reportable segments. The Company’s chief operating decision maker (“CODM”) is the Chief Executive Officer (“CEO”) of the Company, who reviews operating results to make decisions about allocating resources and assessing performance for the entire Company. The Company’s primary revenue stream includes the sale of aerial robotic systems and related software solutions that enable data collection, mapping, and inspection. Based on the CODM’s evaluation and internal reporting, the Company has one reportable segment: Aerial Robotic Systems. 15 Table of Contents ​ 4. GOING CONCERN The condensed consolidated financial statements have been prepared on a going concern basis which assumes the Company will be able to realize its assets and discharge its liabilities in the normal course of business for 12 months from the date the condensed consolidated financial statements were available to be issued. The Company has negative cash flows from operations and net losses for the three months ended March 31, 2026 and further losses are anticipated in the development of its business. These factors raise substantial doubts about the Company’s ability to continue as a going concern for a period of 12 months from the date the consolidated financial statements were available to be issued. As of March 31, 2026, the Company had $ 1,102,166 in cash and cash equivalents. The Company expects that its current cash and cash equivalents, approximately $ 7,390,916 as of July 6, 2026, will not be sufficient to support its projected operating requirements for the next 12 months from the date the condensed consolidated financial statements became available. The Company expects to need additional capital in order to increase revenues above current levels, and is actively pursuing additional funding through various sources, including potential debt, equity or other capital-raising alternatives, to meet its future operating and capital needs. Any additional equity financing, if available, may not be on favorable terms and would likely be significantly dilutive to the Company’s current stockholders, and debt financing, if available, may involve restrictive covenants. Management has concluded that substantial doubt is not alleviated by its plans. The Company’s ability to access capital when needed is",
+   "ting of a $122 thousand gain on the Neolync Note derivative asset, partially offset by a $1 thousand loss on the NCH Note derivative liability. For the three months ended March 31, 2026, we recognized a loss on issuance of debt of $0.2 million in connection with the issuance of the NCH Note and NCH Warrant, representing the amount by which the aggregate fair value of the NCH Warrant and the compound derivative bifurcated from the NCH Note exceeded the $0.75 million of proceeds received. There was no comparable loss for the three months ended March 31, 2025. Other Expense For the three months ended March 31, 2026 as compared to the three months ended March 31, 2025, other expense changed from $8 thousand income to ($3) thousand expense, primarily due to an unfavorable swing in foreign currency exchange gains and losses. Liquidity and Capital Resources We have incurred net losses and negative cash flows from operations since inception. As of March 31, 2026, we had cash and cash equivalents of approximately $1.1 million and total indebtedness of approximately $8.1 million, including borrowings under our loan agreements and the Neolync and NCH Convertible Notes. These conditions raise substantial doubt about our ability to continue as a going concern. Over the next twelve months, we expect to finance our operations primarily through cash generated from commercial operations and, as needed, through short-term debt arrangements, private placements of our equity securities, and proceeds from public offerings, if completed. After the closing of our initial public offering, we continue to operate with nominal cash flow, as we have historically. Given all these facts, we are dependent on obtaining funding from operations and the sale of debt or equity to continue as a going concern. If we are unable to obtain a sufficient amount of financing to support all of our operations, we will prioritize deploying resources to the segments that generate the most revenue and have the potential for the greatest long-term growth. 29 Table of Contents ​ Cash Flows The following table summarizes our cash flows for the periods presented: ​ ​ ​ ​ ​ ​ ​ ​ ​ For the Three Months Ended ​ ​ ​ ​ 2026 ​ ​ ​ 2025 Net cash used in operating activities ​ $ (1,626,727) ​ $ (1,510,557) Net cash used in investing activities ​ (3,550) ​ (11,429) Net cash provided by financing activities ​ 1,919,909"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926134465/exyn-20260331_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

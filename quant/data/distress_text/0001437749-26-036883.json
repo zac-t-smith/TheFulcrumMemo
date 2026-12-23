@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001437749-26-036883",
+ "cik": "1134765",
+ "company": "Charlie's Holdings, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1134765/000143774926036883/chuc20261113_nt10q.htm",
+  "chars_total": 3822,
+  "nt_narrative": {
+   "text": "Charlie’s Holdings, Inc. (the “Company”) is unable to file, without unreasonable effort and expense, its Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2026 (the “Form 10-Q”) because the Company requires additional time for compilation and review to ensure adequate disclosure of certain information required to be included in the Form 10-Q. The Company currently anticipates that the Form 10-Q will be filed on or before the fifth calendar day following the prescribed due date.",
+   "chars_total": 505,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

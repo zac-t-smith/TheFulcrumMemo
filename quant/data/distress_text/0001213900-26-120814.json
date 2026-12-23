@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001213900-26-120814",
+ "cik": "1599407",
+ "company": "1847 Holdings LLC",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea0311495-10q_1847holdings.htm",
+  "chars_total": 155292,
+  "going_concern": [
+   "delay or curtail expenditures or programs and its ability to raise additional capital, if necessary, among other factors. Based on this assessment, management made certain assumptions around implementing curtailments or delays in the nature and timing of programs and expenditures to the extent it deems probable those implementations can be achieved and management has the proper authority to execute them within the look-forward period. As of September 30, 2026, the Company had cash and cash equivalents of $ 211,270 , an accumulated deficit of $ 121,139,708 , and a working capital deficit of $ 42,634,728 . For the nine months ended September 30, 2026, the Company incurred an operating loss from continuing operations of $ 1,569,668 and generated net cash from operating activities from continuing operations of $ 1,098,731 . Notwithstanding current period positive operating cash flows, the Company does not expect to have sufficient cash and other liquid resources to meet its obligations as they become due over the next twelve months, primarily due to the magnitude of its current liabilities and significant near-term debt maturities. These conditions, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the condensed consolidated financial statements are issued. Management plans to address these conditions by securing additional capital through debt and equity financing, including potential public and private offerings of the Company’s securities, evaluating opportunities to refinance or extend the maturity of existing debt obligations, implementing reductions in discretionary operating expenditures to the extent practicable, exploring strategic alternatives with respect to its operating subsidiaries to reduce debt obligations, and actively pursuing the sale of CMD. The Company has received non-binding indications of interest from prospective buyers and is actively evaluating alternative transaction structures, including a potential sale to an employee stock ownership plan, but no definitive agreement has been reached. If a sale is consummated, the Company expects to apply a significant portion of the proceeds to the repayment of its outstanding debt obligations. However, there can be no assurance that a definitive agreement will be reached or that any transaction will be co",
+   "to the extent practicable, exploring strategic alternatives with respect to its operating subsidiaries to reduce debt obligations, and actively pursuing the sale of CMD. The Company has received non-binding indications of interest from prospective buyers and is actively evaluating alternative transaction structures, including a potential sale to an employee stock ownership plan, but no definitive agreement has been reached. If a sale is consummated, the Company expects to apply a significant portion of the proceeds to the repayment of its outstanding debt obligations. However, there can be no assurance that a definitive agreement will be reached or that any transaction will be completed on terms acceptable to the Company or at all. Management has evaluated whether it is probable that these plans would be effectively implemented and, if so, whether they would mitigate the relevant conditions or events that raise substantial doubt within the next twelve months. Because these plans are subject to market conditions and reliance on third parties, and because there is no assurance that the Company will be able to raise capital on acceptable terms or at all, management has concluded that substantial doubt about the Company’s ability to continue as a going concern has not been alleviated as of the date these condensed consolidated financial statements are issued. The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of assets and their carrying amounts, or the amounts and classification of liabilities that might result should the Company be unable to continue as a going concern. If the Company is unable to obtain adequate capital, it could be forced to cease or curtail its operations. F- 7 1847 HOLDINGS LLC NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) NOTE 3 —DISCONTINUED OPERATIONS CMD Assets Held-for-Sale As described in Note 1—Basis of Presentation and Other Information , during the first quarter of 2026, the Company received approval from its board of directors to engage in an active program to sell CMD. The",
+   "nine months ended September 30, 2025. The change was primarily attributable to the change in fair value of warrant liabilities, which resulted in a loss of $1,827,600 in the current period as compared to a gain of $59,727,340 in the prior year period. Liquidity and Capital Resources As of September 30, 2026, we had cash and cash equivalents of $211,270, an accumulated deficit of $121,139,708, and a working capital deficit of $42,634,728. For the nine months ended September 30, 2026, we incurred an operating loss from continuing operations of $1,569,668 and generated net cash from operating activities from continuing operations of $1,098,731. To date, we have financed our operations primarily through revenue generated from operations, cash proceeds from financing activities, borrowings, and equity contributions by our shareholders. Notwithstanding current period positive operating cash flows, we do not expect to have sufficient cash and other liquid resources to meet our obligations as they become due over the next twelve months, primarily due to the magnitude of our current liabilities and significant near-term debt maturities. These conditions, considered in the aggregate, raise substantial doubt about our company’s ability to continue as a going concern within one year after the date our condensed consolidated financial statements are issued. 13 Management plans to address these conditions by securing additional capital through debt and equity financing, including potential public and private offerings of our securities, evaluating opportunities to refinance or extend the maturity of existing debt obligations, implementing reductions in discretionary operating expenditures to the extent practicable, exploring strategic alternatives with respect to our operating subsidiaries to reduce debt obligations, and actively pursuing the sale of CMD. We have received non-binding indications of interest from prospective buyers and are actively evaluating alternative transaction structures, including a potential sale to an employee stock ownership plan, but no definitive agreement has been reached. If a sale is consummated, we expect to apply a significant portion of the proceeds to the repayment of our outstanding debt obligations. However, there can be no assurance that a definitive agreement will be reached or that any transaction will be completed on terms accepta"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea031149501ex10-1.htm",
+   "description": "SECOND AMENDED AND RESTATED LEASE AGREEMENT, DATED SEPTEMBER 25, 2026, BETWEEN C"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea031149501ex10-2.htm",
+   "description": "SECOND AMENDED AND RESTATED LEASE AGREEMENT, DATED SEPTEMBER 25, 2026, BETWEEN D"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea031149501ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea031149501ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea031149501ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/ea031149501ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/efsh-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/efsh-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/efsh-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/efsh-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1599407/000121390026120814/efsh-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

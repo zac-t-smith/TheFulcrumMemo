@@ -1,0 +1,114 @@
+{
+  "window": [
+    "2026-12-15",
+    "2026-12-17"
+  ],
+  "found": 103,
+  "new": 41,
+  "new_by_tier": {
+    "1": 0,
+    "2": 3,
+    "3": 38
+  },
+  "new_by_signal": {
+    "8k_credit_amendment": 18,
+    "8k_forbearance": 13,
+    "8k_consent_solicitation": 3,
+    "8k_supplemental_indenture": 2,
+    "8k_3.01": 2,
+    "8k_unrestricted_sub": 1,
+    "8k_rsa": 1,
+    "8k_missed_payment": 1
+  },
+  "new_with_ticker": 38,
+  "top_companies": [
+    {
+      "company": "CVR ENERGY INC",
+      "ticker": "CVI",
+      "rows": 3
+    },
+    {
+      "company": "PYXUS INTERNATIONAL, INC.",
+      "ticker": "PYYX",
+      "rows": 3
+    },
+    {
+      "company": "Andersons, Inc.",
+      "ticker": "ANDE",
+      "rows": 2
+    },
+    {
+      "company": "Optimum Communications, Inc.",
+      "ticker": "OPTU",
+      "rows": 2
+    },
+    {
+      "company": "FORD MOTOR CO",
+      "ticker": "F",
+      "rows": 1
+    },
+    {
+      "company": "8X8 INC /DE/",
+      "ticker": "EGHT",
+      "rows": 1
+    },
+    {
+      "company": "Irenic Acquisition Corp.",
+      "ticker": "IACQ",
+      "rows": 1
+    },
+    {
+      "company": "XCel Brands, Inc.",
+      "ticker": "XELB",
+      "rows": 1
+    },
+    {
+      "company": "ARES CAPITAL CORP",
+      "ticker": "ARCC",
+      "rows": 1
+    },
+    {
+      "company": "DT Midstream, Inc.",
+      "ticker": "DTM",
+      "rows": 1
+    }
+  ],
+  "listed": {
+    "8-K filings": 565,
+    "NT 10-K / NT 10-Q / T-3 filings": 16,
+    "8k_forbearance: 8-K filings matching the phrase": 21,
+    "8k_rsa: 8-K filings matching the phrase": 2,
+    "8k_missed_payment: 8-K filings matching the phrase": 18,
+    "8k_cro: 8-K filings matching the phrase": 2,
+    "8k_restructuring_advisor: 8-K filings matching the phrase": 2,
+    "8k_unrestricted_sub: 8-K filings matching the phrase": 11,
+    "8k_consent_solicitation: 8-K filings matching the phrase": 8,
+    "8k_supplemental_indenture: 8-K filings matching the phrase": 13,
+    "10-K / 10-Q filings with both phrases": 28,
+    "8-K Item 1.01 / 2.03 filings read for credit-agreement changes": 114
+  },
+  "skipped": {
+    "8k_forbearance: phrase present, 8-K lacks the required item": 8,
+    "8k_missed_payment: phrase only in an exhibit type that is boilerplate for this signal": 16,
+    "8k_missed_payment: phrase present, 8-K lacks the required item": 1,
+    "8k_cro: phrase present, 8-K lacks the required item": 1,
+    "8k_cro: phrase only in an exhibit type that is boilerplate for this signal": 1,
+    "8k_restructuring_advisor: phrase only in an exhibit type that is boilerplate for this signal": 2,
+    "8k_unrestricted_sub: phrase only in an exhibit type that is boilerplate for this signal": 9,
+    "8k_consent_solicitation: phrase only in an exhibit type that is boilerplate for this signal": 5,
+    "8k_supplemental_indenture: phrase only in an exhibit type that is boilerplate for this signal": 8,
+    "8k_unrestricted_sub: phrase present, confirming pattern absent": 1,
+    "8k_supplemental_indenture: phrase present, confirming pattern absent": 3
+  },
+  "no_snippet": {},
+  "requests": 186,
+  "requests_by_host": {
+    "efts.sec.gov": 48,
+    "www.sec.gov": 138
+  },
+  "retries": 19,
+  "runtime_seconds": 109.3,
+  "csv_rows_total": 2518,
+  "ts_rows": 2518,
+  "index_check": {}
+}

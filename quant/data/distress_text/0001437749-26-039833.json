@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001437749-26-039833",
+ "cik": "1415744",
+ "company": "NORTHERN MINERALS & EXPLORATION LTD.",
+ "form": "10-Q",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex20261031_10q.htm",
+  "chars_total": 55897,
+  "going_concern": [
+   "ll new accounting pronouncements that are in effect. These pronouncements did not have any material impact on the financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations NOTE 3 — GOING CONCERN The accompanying condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”), which contemplate the continuation of the Company as a going concern and the realization of assets and satisfaction of liabilities in the normal course of business. For the three months ended October 31, 2026, the Company incurred a net loss of $ 48,823 and used $ 32,418 in cash from operating activities. As of October 31, 2026, the Company had an accumulated deficit of $ 4,445,536 , a working capital deficit of $ 307,437 , and cash of $ 15,070 . The Company has incurred recurring operating losses and has limited financial resources available to fund its ongoing operations and contractual obligations. These conditions raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued. Management intends to address these conditions by seeking additional financing through the issuance of equity securities, debt financing arrangements, and other available sources of capital. The Company also intends to continue generating revenue from its existing oil and gas production activities while managing operating expenditures and pursuing opportunities to improve its financial position. However, there can be no assurance that the Company will be successful in obtaining sufficient additional financing or generating adequate cash flows from operations to meet its obligations as they become due. 11 Management's plans have not alleviated the substantial doubt regarding the Company's ability to continue as a going concern. The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern and do not include any adjustments to the carrying amounts or classification of assets and liabilities that might be necessary if the Company is unable to continue operations. NOTE 4 —"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/ex_1057221.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/ex_1057220.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/ex_1057219.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex-20261031_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

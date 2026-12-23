@@ -1,0 +1,71 @@
+{
+ "accession_no": "0001214659-26-014565",
+ "cik": "896493",
+ "company": "Hyperscale Data, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/hd111226110q.htm",
+  "chars_total": 219764,
+  "going_concern": [
+   "megawatts (“MW”) of critical power capacity under the Company’s master services agreement with an AI infrastructure customer, the Company currently estimates that the total cost to construct, equip and commission the applicable service areas, power modules and related infrastructure will be approximately $122.1 million. Through October 31, 2026, the Company had paid approximately $47.3 million of these costs. The Company currently expects to pay the remaining approximately $74.8 million between November 2026 and March 2027. The estimated total cost and the timing of these expenditures may change depending on, among other factors, construction progress, equipment procurement, installation costs, customer deployment schedules and the availability of financing. The Company’s existing cash and other presently available sources of liquidity are not expected to be sufficient to fund its anticipated operating requirements, existing obligations and planned capital expenditures, including those associated with the Michigan data center, through the twelve-month period following the issuance of these condensed consolidated financial statements. Accordingly, these conditions and events raise substantial doubt about the Company’s ability to continue as a going concern. Management intends to address the Company’s liquidity requirements through a combination of capital-raising activities, including sales of equity securities, debt or other financing arrangements, cash generated from operations, potential sales or monetization of investments or other assets, and other strategic financing transactions. The Company has an effective shelf registration statement; however, sales under its at-the-market offering program are currently suspended. Management continues to evaluate available capital-raising alternatives, including financing arrangements to support development of the Michigan data center. As discussed in Note 25, “Subsequent Events,” the Company received aggregate gross proceeds of $ 15.0 million from the initial and second closings of a convertible note financing with an institutional investor on November 6, 2026 and November 18, 2026, respectively. The financing provides for up to $10.0 million in further gross proceeds if the parties mutually agree, subject to stockholder approval. Also on November 6, 2026, the Company sold approximately 211.6 Bitcoin for gross pro",
+   "vely. The financing provides for up to $10.0 million in further gross proceeds if the parties mutually agree, subject to stockholder approval. Also on November 6, 2026, the Company sold approximately 211.6 Bitcoin for gross proceeds of approximately $ 16.0 million. The Company used a portion of those proceeds to repay its JGB convertible notes in full, including approximately $ 12.8 million of outstanding principal and a $ 1.3 million prepayment premium. The Company’s ability to obtain additional capital is subject to numerous factors, including market conditions, the trading price of its Class A common stock, operating performance, the value and liquidity of its assets and investments, and investor and lender demand. There can be no assurance that additional financing will be available when needed or, if available, that it will be available on terms acceptable to the Company or in amounts sufficient to meet its liquidity requirements. Because the Company’s plans depend on obtaining additional financing and other actions that are not entirely within its control, management cannot conclude that such plans are probable of being effectively implemented and sufficient to alleviate the substantial doubt. Accordingly, substantial doubt about the Company’s ability to continue as a going concern has not been alleviated. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Significant Accounting Policies There have been no material changes to the Company’s significant accounting policies disclosed in the 2025 Annual Report, except as follows: Related Party Receivables The Company evaluates receivables from related parties based on the facts and circumstances of the arrangement, including the nature of the relationship between the parties and the substance of the transaction. Receivables from related parties that are determined to be substantively similar to unpaid capital contributions are presented as a deduction from stockholders’ equity rather than as assets. F- 11 Digital Assets Associated with Decentralized Finance Protocols The Company participates in decentralized finance protocols in connection with certain of its financing activities. In connection with its Bitcoin-backed borrowings through the Morpho decentralized finance lending protocol, the Company exchanges Bitcoin for Coi",
+   "e next 12 months primarily relate to long-term debt obligations, lease commitments, strategic capital expenditures, infrastructure expansion and other operating commitments. Management continually evaluates opportunities to refinance existing indebtedness, extend maturities, raise additional capital, monetize investments or assets, and pursue other strategic transactions to support our liquidity requirements. Based on our current operating plans, existing obligations and anticipated capital expenditures, including the approximately $74.8 million of remaining expected costs to complete the 20 MW deployment at our Michigan data center, our existing cash and presently available sources of liquidity are not expected to be sufficient to meet our anticipated liquidity requirements during the 12 months following issuance of these condensed consolidated financial statements. We therefore expect to require significant additional financing through equity offerings, debt or other financing arrangements, asset monetizations and other strategic transactions. There can be no assurance that sufficient additional capital will be available when needed or on acceptable terms. These conditions raise substantial doubt about our ability to continue as a going concern. Because our financing plans depend on actions and outcomes that are not entirely within our control, management’s plans have not alleviated that substantial doubt. See Note 2 to our condensed consolidated financial statements for additional information. Total cash, cash equivalents and restricted cash decreased by approximately $4.1 million during the nine months ended September 30, 2026. Cash used in operating and investing activities exceeded cash provided by financing activities, and exchange rate changes further reduced cash balances. Net cash used in operating activities was approximately $8.4 million for the nine months ended September 30, 2026, compared to $24.8 million for the same period in 2025. The net loss of $62.1 million was partially offset by a $45.6 million increase in accounts payable and accrued expenses and by non-cash charges. The main non-cash charges were depreciation and amortization of $18.7 million, amortization of debt discount of $6.6 million and the non-cash change in the participation liability of $4.1 million. These were partially offset by non-cash crypto assets mining revenue of $12"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/ex10_2.htm",
+   "description": "EXHIBIT 10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/ex10_3.htm",
+   "description": "EXHIBIT 10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/ex31_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/ex31_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/ex32_1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/gpus-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/gpus-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/gpus-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/gpus-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926014565/gpus-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

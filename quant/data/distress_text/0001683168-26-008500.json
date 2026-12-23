@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001683168-26-008500",
+ "cik": "894556",
+ "company": "CitroTech Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citrotech_i10q-093026.htm",
+  "chars_total": 119273,
+  "going_concern": [
+   "pany will continue as a going concern and in accordance with generally accepted accounting principles in the United States of America. The going concern basis of presentation assumes that the Company will continue in operation one year after the date these financial statements are issued and will be able to realize its assets and discharge its liabilities and commitments in the normal course of business. At September 30, 2026, the Company had cash of approximately $ 1.1 million, working capital of $ 1.6 million, and an accumulated deficit of $ 125.6 million. For the nine months ended September 30, 2026, the Company incurred a net loss of $ 12.4 million and used approximately $ 5.2 million of cash in operating activities. In October 2026, the Company received net proceeds of approximately $ 5.2 million from equity financing (see Note 14). The Company's ability to continue as a going concern depends on its ability to scale commercial sales. Management believes that current cash including the net proceeds from the October 2026 financing is not sufficient to fund commercial-scale production and the related working capital requirements for the next twelve months. These conditions raise substantial doubt about the Company's ability to continue as a going concern for a period of one year following the issuance date of these unaudited interim consolidated financial statements. To alleviate these conditions, management is currently evaluating various funding alternatives and may seek to raise additional funds through the issuance of equity or debt securities. As we seek additional sources of financing, there can be no assurance that such financing would be available to us on favorable terms or at all. Our ability to obtain additional financing in the capital markets is subject to several factors, including market and economic conditions, our performance and investor sentiment with respect to us and our industry. 9 Note 2 – Summary of Significant Accounting Policies Basis of Presentation Our unaudited interim consolidated financial statements and accompanying notes are prepared in accordance with generally accepted accounting principles in the United States of America (“GAAP”) for interim financial information and with the instructions to Form 10-Q and Regulation S-X. Accordingly, the unaudited interim consolidated financial statements do not include all of the inform"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citrotech_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citrotech_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citrotech_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citrotech_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/894556/000168316826008500/citr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

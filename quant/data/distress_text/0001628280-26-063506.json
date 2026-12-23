@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001628280-26-063506",
+ "cik": "1873875",
+ "company": "Incannex Healthcare Inc.",
+ "form": "10-K",
+ "filed_date": "2026-09-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630.htm",
+  "chars_total": 579942,
+  "going_concern": [
+   "ebt, as well as loss on extinguishment of debt which were not incurred to the same extent during the fiscal year ended June 30, 2026. As of June 30, 2026, we had cash and cash equivalents of $67.7 million. We believe our current cash balances, together with anticipated cash flows and available financing arrangements, provide sufficient resources to meet our obligations and sustain operations for at least one year from the issuance date of the financial statements in this Annual Report. For the fiscal year ended June 30, 2026, we experienced net cash outflows from operating activities of $12.9 million, an increase of $0.4 million compared to the fiscal year ended June 30, 2025. As of June 30, 2026, we had cash and cash equivalents of $67.7 million, an increase of $52.7 million compared to our cash and cash equivalents as of June 30, 2025 of $15.0 million. As of June 30, 2026, our current assets exceed our current liabilities by $71.3 million, a $58.4 million increase compared to the difference between our current assets and current liabilities as of June 30, 2025 of $13.0 million. 91 Table of Contents Going Concern As of the date of this Annual Report, we believe there is no longer substantial doubt about our ability to continue as a going concern. Although we have not yet established an ongoing source of revenue sufficient to cover all operating and capital expenditure requirements, including any potential payments pursuant to debentures, recent improvements in our financial position provide reasonable assurance that we will continue as a going concern for at least twelve months from the date of the financial statements. We expect to continue to require substantial capital to fund our operations beyond this period. Historically, we have financed our operations to date primarily through partnerships, funds received from public offerings of common stock, a debt financing facility, as well as funding from governmental bodies. We continue to plan for additional capital through the sale of common stock in public offerings and/or private placements, debt financings, or through other capital sources collaborations with other companies or other strategic transactions. While there can be no assurance that these plans will be completed successfully or at all, our current financial position and resources mitigate prior concerns related to going concern uncertainties. A"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630xex231.htm",
+   "description": "EX-23.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630xex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630xex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630xex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630xex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1873875/000162828026063506/ixhl-20260630_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

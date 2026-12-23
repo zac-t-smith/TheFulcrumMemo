@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-054282",
+ "cik": "1853816",
+ "company": "Dermata Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226054282/form8-k.htm",
+  "chars_total": 7323,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 23, 2026, Dermata Therapeutics, Inc. (the “ Company ”) received a written notice (the “ Notice ”) from the Listing Qualifications Department of The Nasdaq Stock Market (“ Nasdaq ”) indicating that the Company is not in compliance with the $1.00 Minimum Bid Price requirement set forth in Nasdaq Listing Rule 5550(a)(2) for continued listing on The Nasdaq Capital Market (the “ Bid Price Requirement ”). The Notice does not result in the immediate delisting of the Company’s common stock from The Nasdaq Capital Market. The Nasdaq Listing Rules require listed securities to maintain a minimum bid price of $1.00 per share and, based upon the closing bid price of the Company’s common stock for 30 consecutive business days, the Company no longer meets this requirement. The Notice indicated that the Company will be provided 180 calendar days in which to regain compliance, or until May 24, 2027. If at any time during this period the bid price of the Company’s common stock closes at or above $1.00 per share for a minimum of ten consecutive business days, the Nasdaq staff (the “ Staff ”) will provide the Company with a written confirmation of compliance and the matter will be closed. Alternatively, if the Company fails to regain compliance with Rule 5550(a)(2) prior to the expiration of the initial 180 calendar day period, the Company may be eligible for an additional 180 calendar day compliance period, provided (i) it meets the continued listing requirement for market value of publicly held shares and all other applicable requirements for initial listing on The Nasdaq Capital Market (except for the Bid Price Requirement) and (ii) it provides written notice to Nasdaq of its intention to cure this deficiency during the second compliance period by effecting a reverse stock split, if necessary. In the event the Company does not regain compliance with Rule 5550(a)(2) prior to the expiration of the initial 180 calendar day period, and if it appears to the Staff that the Company will not be able to cure the deficiency, or if the Company is not otherwise eligible, the Staff will provide the Company with written notification that its securities are subject to delisting from The Nasdaq Capital Market. At that time, the Company may appeal the delisting determination to a hearings panel (“ Panel ”). However, there can be no assurance that, if the Company receives a delisting notice and appeals the delisting determination by the Staff to the Panel, such appeal would be successful. The Company intends to monitor the closing bid price of its common stock and is considering its options to regain compliance with the Bid Price Requirement, which could include seeking to effect a reverse stock split. However, there can be no assurance that the Company will be able to regain compliance with the Bid Price Requirement or maintain compliance with the other listing requirements. The Company’s receipt of the Notice does not affect the Company’s business, operations or reporting requirements with the Securities and Exchange Commission. Forward-Looking Statements This Current Report on Form 8-K contains “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements can be identified by words such as “aims,” “anticipates,” “believes,” “could,” “expects,” estimates,” “intends,” “may,” “plans,” “potential,” “projects,” “should,” “will,” and “would,” or similar references to future periods. Examples of forward-looking statements in this Current Report on Form 8-K include, without limitation, statements regarding the Company’s intent or ability to regain compliance with the Bid Price Requirement, and the anticipated actions by the Staff and the Company’s responses and their anticipated outcome, and the ability for the Company’s common stock to remain listed on Nasdaq. Any forward-looking statements in this Current Report on Form 8-K are based on management’s current expectations of future events and are subject to a number of risks and uncertainties that could cause actual results to differ materially and adversely from those set forth in or implied by such forward-looking statements. For a discussion of these and other risks and uncertainties, and other important factors, any of which could cause the Company’s actual results to differ from those contained in or implied by the forward-looking statements, see the section entitled “Risk Factors” in the Company’s Annual Report on Form 10-K filed with the Securities and Exchange Commission as well as discussions of potential risks, uncertainties and other important factors in any subsequent Company filings with the Securities and Exchange Commission. All information in this Current Report on Form 8-K is as of the date of the filing; the Company undertakes no duty to update this information unless required by law.",
+    "chars_total": 4996,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226054282/drma-20261123.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226054282/drma-20261123_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226054282/drma-20261123_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

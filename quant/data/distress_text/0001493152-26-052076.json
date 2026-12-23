@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-052076",
+ "cik": "1417926",
+ "company": "INVO Fertility, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/form10-q.htm",
+  "chars_total": 195071,
+  "going_concern": [
+   "f approximately $ 98.2 million and $ 91.4 million as of September 30, 2026 and December 31, 2025. Approximately $ 3.0 million of the net loss was related to non-cash expenses for the nine months ended September 30, 2026, compared to $ 18.7 million for the nine months ended September 30, 2025. The Company has been dependent on raising capital through debt and equity financings to meet its needs for cash used in operating and investing activities. During the first nine months of 2026, the Company received net proceeds of approximately $ 7.1 million from a warrant inducement and the Company received proceeds of $ 3.5 million related to issuance of common shares under an equity line of credit facility. Over the next 12 months, the Company’s plans include growing its clinic revenue organically and pursuing additional profitable fertility clinic acquisitions. Until the Company can generate positive cash from operations, it will need to raise additional funding to meet its liquidity needs and to execute its business strategy. As in the past, the Company will seek debt and/or equity financing, which may not be available on reasonable terms, if at all. 12 These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern for at least one year from the date the accompanying consolidated financial statements are issued. If the Company is unable to raise additional funding to meet its working capital needs in the future, it will be forced to delay or reduce the scope of its growth and acquisition plans and/or limit or cease its operations. If the Company cannot continue as a going concern, its stockholders would likely lose most or all of their investment in the Company. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 3 – Business Combinations Alabama JV Acquisition On June 23, 2026 (the “Acquisition Date”), the Company through its wholly owned subsidiary, INVO Centers, LLC, entered into a Membership Interest Transfer Agreement with Karen Hammond, Lisa Ray, and Nicholas Cataldo (collectively, the “Sellers”), pursuant to which the Company acquired 100 % of their respective membership interests in HRCFG, LLC (“HRCFG”). Upon acquisition, the Company acquired 50 % of the outstanding membership interests in HRCFG INVO, LLC (“HRCFG INVO”) resulting in",
+   "ately $7.2 million as of December 31, 2025. We have been dependent on raising capital through debt and equity financing to secure the cash required to fund our operating expenses and investing activities. During the first nine months of 2026, we received net proceeds of approximately $7.1 million from the exercise of warrants, which was partially used to repay approximately $2.2 million of deferred acquisition consideration and approximately $0.2 million in debt and approximately $3.5 million from the issuance of common shares under the Any Market Purchase Agreement which was partially used to repay approximately $1.3 million of additional payments for the WFI acquisition and approximately $0.2 million in debt. Over the next twelve months, our plan includes growing our clinic revenue organically and pursuing additional profitable fertility clinic acquisitions. Until we can generate a sufficient amount of cash from operations, we will need to raise additional funding to meet our liquidity needs and to execute our business strategy. As in the past, we will seek debt and/or equity financing, which may not be available on reasonable terms, if at all. These factors, among others, raise substantial doubt about our ability to continue as a going concern. If we are unable to raise additional funding to meet our working capital needs in the future, we will be forced to delay or reduce the scope of our growth and acquisition plans and/or limit or cease our operations. If we cannot continue as a going concern, our stockholders would likely lose most or all of their investment in INVO. Our financial statements do not include any adjustments that might result from the outcome of this uncertainty. Cash Flows The following table shows a summary of our cash flows for the nine months ended September 30, 2026 and 2025: 2026 2025 Cash (used in) provided by: Operating activities (4,734,928 ) (7,039,692 ) Investing activities (257,003 ) (38,158 ) Financing activities 6,609,859 6,692,345 Cash Flows from Operating Activities As of September 30, 2026, we had approximately $3.7 million in cash, compared to approximately $0.4 million as of September 30, 2025. Net cash used in operating activities for the first nine months of 2026 was approximately $4.7 million, compared to approximately $7.0 million for the same period in 2025. The decrease in net cash used in operating activities wa"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ivf-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ivf-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ivf-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ivf-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226052076/ivf-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

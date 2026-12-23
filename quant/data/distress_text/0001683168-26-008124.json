@@ -1,0 +1,71 @@
+{
+ "accession_no": "0001683168-26-008124",
+ "cik": "1626644",
+ "company": "Odyssey Health, Inc.",
+ "form": "10-K",
+ "filed_date": "2026-10-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_i10k-073126.htm",
+  "chars_total": 322595,
+  "going_concern": [
+   "immaterial based on information currently available to us may also materially adversely affect us. As a result, you could lose all or part of your investment. Risks Related to Our Financial Position and Need for Capital We are a development stage company with little operating history, a history of losses and we cannot assure profitability. We have been incurring operating losses and cash flow deficits since the inception of such operations. Our lack of operating history, and the lack of historical pro forma consolidated financial information make it difficult for investors to evaluate our prospects for success. Prospective investors should consider the risks and difficulties we might encounter, especially given our lack of an operating history or historical pro forma consolidated financial information. There is no assurance that we will be successful, and the likelihood of success must be considered in light of our relatively early stage of operations. As we have not begun to generate revenue, it is extremely difficult to make accurate predictions and forecasts of our finances. There is no guarantee that our products or services will be attractive to potential consumers. There is substantial doubt about our ability to continue as a going concern. We are in the development stage and are currently seeking additional capital, mergers, acquisitions, joint ventures, partnerships and other business arrangements to expand our product offerings and generate revenue. Our ability to continue as a going concern is dependent upon our future ability to generate revenue and achieve profitable operations and, in the meantime, to obtain the necessary financing to meet our obligations and repay our liabilities when they become due. External financing, predominantly by the issuance of equity and debt, will be sought to finance our operations; however, there can be no certainty that such funds will be available at terms acceptable to us. These conditions indicate the existence of material uncertainties that may cast significant doubt about our ability to continue as a going concern. We have not generated any revenue or profit from operations since our inception. Based on our average monthly expenses and current burn rate, we estimate that our cash on hand will not be sufficient to support our operations through the balance of this calendar year. This amount could increase if",
+   "nce that we will obtain the needed financing or that we will obtain such financing on attractive terms. In addition, our ability to obtain financing depends on a number of other factors, many of which also are beyond our control, such as interest rates and national and local economic conditions. If the cost of obtaining needed financing is too high or the terms of such financing are otherwise unacceptable in relation to the strategic opportunity we are presented with, then we may decide to forego that opportunity. Additional indebtedness could increase our leverage and make us more vulnerable to economic downturns and may limit our ability to withstand competitive pressures. Additional equity financing could result in dilution to our stockholders. 9 Our independent registered public accounting firm has included an explanatory paragraph relating to our ability to continue as a going concern in its report on our audited financial statements. Our independent registered public accounting firm has issued its audit opinion on our consolidated financial statements appearing in our Annual Report on Form 10-K for the fiscal year ended July 31, 2026, including an explanatory paragraph as to substantial doubt with respect to our ability to continue as a going concern. The accompanying consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America, assuming we will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. For the fiscal year ended July 31, 2026, our net loss allocable to common stockholders was $5,729,693, and we had an accumulated deficit of $68,475,530 at July 31, 2026. As of July 31, 2026, we had current liabilities of $12,277,546, current assets of $147,859, and a working capital deficit of $12,129,687. These factors raise substantial doubt about our ability to continue as a going concern which is dependent on our ability to raise the required additional capital or debt financing to meet short and long-term operating requirements. We may also encounter business endeavors that require significant cash commitments or unanticipated problems or expenses that could result in a need for additional cash. Our ability to continue as a going concern is dependent upon raising capital from financing",
+   "ents. The words “anticipates,” “believes,” “estimates,” “expects,” “intends,” “may,” “plans,” “projects,” “will,” “would” and similar expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these identifying words. We have based these forward-looking statements on our current expectations and projections about future events. Although we believe that the expectations underlying our forward-looking statements are reasonable, these expectations may prove to be incorrect, and all of these statements are subject to risks and uncertainties. Therefore, you should not place undue reliance on our forward-looking statements. You should understand that the following important factors could affect our future results and could cause those results or other outcomes to differ materially from those expressed or implied in our forward-looking statements: · our limited operating history and lack of revenue, on which to evaluate our ability to achieve our business objective and projected cash needs and our expected future revenues, operations and expenditures; · our potential ability to obtain additional financing on favorable terms; · the substantial doubt about our ability to continue as a going concern; · If we are unsuccessful in raising additional financing, we may need to curtail, discontinue, or cease operations; · a substantial portion of our indebtedness is scheduled to mature in the near term, and we lack sufficient funds to satisfy these obligations; · the restructuring of our indebtedness or seeking relief under the U.S. Bankruptcy Code, either of which could result in substantial dilution to our existing stockholder’s or the loss of their entire investment; · our public securities’ potential liquidity and trading; · the extent to which we acquire or invest in businesses, products, and technologies; the scope, progress, results and costs of our clinical trials for our drug candidates and medical devices; · the costs, timing, and outcome of regulatory review of our product candidates; 35 · the timing of submissions to, and decisions made by the U.S. Food and Drug Administration (“FDA”) and other regulatory agencies, related to our product candidates to the satisfaction of the FDA and such other regulatory agencies; · the costs of preparing, filing, and prosecuting patent applications and maintaining, enfor"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.74",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_ex1074.htm",
+   "description": "GLOBAL AMENDMENT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyssey_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyy-20260731.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyy-20260731_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyy-20260731_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyy-20260731_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826008124/odyy-20260731_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

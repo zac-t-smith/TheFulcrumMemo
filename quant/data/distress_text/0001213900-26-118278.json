@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-118278",
+ "cik": "2018145",
+ "company": "Rising Dragon Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/ea0311280-10q_rising.htm",
+  "chars_total": 105588,
+  "going_concern": [
+   "ummate the Company’s Initial Business Combination by November 15, 2026 (or up to October 15, 2027, if further extended), the Company will, as promptly as possible but not more than ten business days thereafter, redeem 100 % of the Company’s outstanding public shares for a pro rata portion of the funds held in the Trust Account, including a pro rata portion of any interest earned on the funds held in the Trust Account and not necessary to pay taxes, and then seek to liquidate and dissolve. However, the Company may not be able to distribute such amounts as a result of claims of creditors which may take priority over the claims of the Company’s public shareholders. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern , management has determined that if the Company is unsuccessful in consummating an initial business combination within the prescribed period of time from the closing of the IPO, the requirement that the Company cease all operations, redeem the public shares and thereafter liquidate and dissolve raises substantial doubt about the ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty . NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES ● Basis of presentation These accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial statements and Article 8 of Regulation S-X. They do not include all of the information and notes required by U.S. GAAP for complete financial statements. The unaudited condensed consolidated financial statements should be read in conjunction with the Company’s financial statements and notes thereto for the year ended December 31, 2025 included in the Company’s Form 10-K filed with the SEC on March 30, 2026. Certain information or footnote disclosures normally included in consolidated financial statements prepared in accordance with U.S. GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not inc",
+   "ase we may issue additional securities or incur debt in connection with such business combination. However, we cannot provide any assurance that new financing will be available. Over the time period prior to our initial business combination, we will be using the funds held outside of the Trust Account for paying existing accounts payable, identifying and evaluating prospective initial business combination candidates, performing due diligence on prospective target businesses, paying for travel expenditures, selecting the target business to merge with or acquire, and structuring, negotiating and consummating the business combination. 21 Going Concern Consideration In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern , management has determined that if the Company is unsuccessful in consummating an initial business combination within the prescribed period of time from the closing of the IPO, the requirement that the Company cease all operations, redeem the public shares and thereafter liquidate and dissolve raises substantial doubt about the ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Financing Arrangements We have no obligations, assets, or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations, or long-term liabilities. The underwriters are entitled to a deferred fee of 3.25% of the gross proceeds of the IPO upon closing of an initial business combination, or $1,868,750. The deferred fee will be paid in cash upon the"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/ea031128001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/ea031128001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/ea031128001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/ea031128001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/rdac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/rdac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/rdac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/rdac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2018145/000121390026118278/rdac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

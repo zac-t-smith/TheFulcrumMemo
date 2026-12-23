@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001437749-26-036956",
+ "cik": "1091596",
+ "company": "Nuo Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/aurx20260930_10q.htm",
+  "chars_total": 128868,
+  "going_concern": [
+   "eimbursement coverage in an additional place of service category. We have incurred, and continue to incur, recurring losses. As of September 30, 2026, we have an accumulated deficit of approximately $ 36.1 million and cash of approximately $ 0.1 million. The accompanying unaudited consolidated financial statements have been prepared assuming that we will continue as a going concern, which contemplates continuity of operations, realization of assets, and satisfaction of liabilities in the ordinary course of business. The propriety of using the going-concern basis is dependent upon, among other things, the achievement of future profitable operations, the ability to generate sufficient cash from operations, and potential other funding sources, including cash on hand, to meet our obligations as they become due. We believe based on the operating cash requirements and capital expenditures expected for the next twelve months that our current resources and projected revenue from sales of Aurix products and the Private Label product to Smith+Nephew are insufficient to support our operations for the next 12 months from the date these financial statements are issued. As such, we believe that substantial doubt about our ability to continue as a going concern exists. In response to these conditions, management is actively pursuing plans to mitigate these liquidity constraints, which include the October 2026 Second Funding (see Note 11 – Subsequent Events for additional information) and securing additional equity financing; however, there can be no assurance that management's plans will be successful. The unaudited consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. 6 Table of Contents Even assuming we succeed in raising sufficient additional funds, we require additional capital and may seek to continue financing our operations with external capital for the foreseeable future. Any equity financing may cause further substantial dilution to our stockholders and could involve the issuance of securities with rights senior to the common stock. Any additional debt financing may require us to comply with additional onerous financial covenants and restrict our business operations. Our ability to complete additional financings is dependent on, among other things, market reception of the Company and perceived like",
+   "value option on all of the fundings of secured notes payable while other income (expense) for the nine months ended September 30, 2025 was nominal. 21 Table of Contents Liquidity and Capital Resources Overview As of September 30, 2026, we had cash balances of approximately $0.1 million, total current assets of approximately $2.0 million and total current liabilities of approximately $2.5 million. As an operational business, we have a history of losses and are not currently profitable. For the years ended December 31, 2025, and 2024, we incurred net losses of approximately $2.5 million and $2.3 million, respectively. As of September 30, 2026, our accumulated deficit was approximately $36.1 million and our stockholders’ deficit was approximately $1.8 million. In January 2026, we received funding proceeds from the issuance of secured notes payable of $500,000 in addition to $500,000 of proceeds which were pre-funded on December 31, 2025. The total amount of notes payable at the initial closing was $1,000,000. In May 2026, we received additional proceeds of $675,000 from the issuance of secured notes payable in an interim funding. Our continuing losses and limited cash resources raise substantial doubt about our ability to continue as a going concern, and we need to raise additional funds in order to continue to conduct our business. If we are unable to secure sufficient capital to fund our operating activities, we may be forced to delay further the completion of, or significantly reduce the scope of, our current business plan. It is uncertain whether we will be able to obtain such financing on satisfactory terms or at all. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. We may not be able to obtain additional capital as required to finance our efforts, through equity or debt financing or any combination thereof, on satisfactory terms or at all. Additionally, any such financing, if obtained, may not be adequate to meet our capital needs and to support our operations. As such, we believe that substantial doubt about our ability to continue as a going concern exists. We maintain our cash deposits primarily in financial institutions, which may at times exceed amounts covered by insurance provided by the U.S. Federal Deposit Insurance Corporation (“FDIC”). We have not experienced any losses related to a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/ex_1040331.htm",
+   "description": "EXHIBIT 31"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/ex_1040333.htm",
+   "description": "EXHIBIT 32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/aurx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/aurx-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/aurx-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/aurx-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1091596/000143774926036956/aurx-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

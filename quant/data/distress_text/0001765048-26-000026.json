@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001765048-26-000026",
+ "cik": "1765048",
+ "company": "GUOCHUN INTERNATIONAL INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/gcgj10q_09302026.htm",
+  "chars_total": 33553,
+  "going_concern": [
+   "ommon stock (representing 77.5% of the 3,870,600 shares of common stock issued and outstanding at June 27, 2022) to ZHOU XUAN. In connection therewith, Gediminas Knyzelis resigned as officer and director of the Company and ZHOU XUAN consented to act as the Company’s chief executive officer, chief financial officer, and director. Also, Gediminas Knyzelis agreed to waive the $76,535 amount due to him at June 27, 2022 and the Company agreed to assign the software acquired by the Company on March 17, 2022 to Gediminas Knyzelis. As a result of the ownership and management changes described above, the Company ceased its former business plans and is now keep searching for business opportunities to acquire. NOTE 2 - GOING CONCERN The accompanying condensed financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. As of September 30, 2026, the Company had cash of $ 0 and negative working capital of $ 121,854 . For the nine months ended September 30, 2026, the Company had no revenues and incurred a net loss of $ 29,846 . These factors raise substantial doubt regarding the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses. There is no assurance that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 3 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES The results for the nine months ended September 30, 2026 are not necessarily indicative of the results of operations for the full year. These financial statements and related footnotes should be read in conjunction with the financial statements and footnotes thereto included in the Company's Annual Report on Form 10K for the year ended December 31, 2025, filed with the Securities and Exchange Commission on April 24, 2026. The accompanying condensed financial statements have been prepared by the Company without audit. In the opinion of management, all adjustments (which include only normal recurring adjustments) are necessary to present fairly the financ"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/ex31.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/ex32.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/gcgj-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/gcgj-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/gcgj-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/gcgj-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1765048/000176504826000026/gcgj-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001104659-26-139427",
+ "cik": "1780201",
+ "company": "Lulu's Fashion Lounge Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/tm2632099d1_8k.htm",
+  "chars_total": 6889,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 15, 2026, Lulu’s Fashion Lounge Holdings, Inc. (the “Company” or “Lulus”) was notified by The Nasdaq Stock Market LLC (“Nasdaq”) that the market value of the Company’s listed securities (“MVLS”) was below the minimum of $35 million required for continued listing on the Nasdaq Capital Market under Nasdaq Listing Rule 5550(b)(2) for the 30 consecutive business days from November 2, 2026 through December 14, 2026 (the “MVLS Requirement,” and such notice, the “Notice”). The Notice has no immediate effect on the listing or trading of the Company’s common stock, par value $0.001 per share (the “Common Stock”), which continues to trade on the Nasdaq Capital Market under the symbol “LVLU”. In accordance with Nasdaq Listing Rule 5810(c)(3)(C), the Company has been provided a compliance period of 180 calendar days, or until June 14, 2027 (the “Compliance Date”), to regain compliance with the MVLS Requirement. If, at any time before the Compliance Date, the Company’s MVLS closes at $35 million or more for a minimum of 10 consecutive business days, Nasdaq will provide written confirmation of compliance, and the matter will be closed. Nasdaq may, in its discretion, require the Company to satisfy the MVLS Requirement for a period in excess of 10 consecutive business days, but generally no more than 20 consecutive business days, before determining that the Company has demonstrated an ability to maintain long-term compliance. If the Company does not regain compliance by the Compliance Date, Nasdaq will provide written notification that the Company’s securities are subject to delisting, at which time the Company may appeal the delisting determination to a Nasdaq Hearings Panel. The Company does not currently meet the alternative continued listing standards under Nasdaq Listing Rules 5550(b)(1) and 5550(b)(3), relating to minimum stockholders’ equity and net income from continuing operations, respectively. The Company intends to monitor its MVLS and is evaluating available options to regain compliance with the MVLS Requirement. However, there can be no assurance that the Company will be able to timely regain compliance with the MVLS Requirement by the Compliance Date or otherwise maintain compliance with Nasdaq’s other continued listing requirements. Forward-Looking Statements Statements contained in this Current Report on Form 8-K (“Form 8-K”) regarding matters that may occur in the future are “forward looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995, including but not limited to statements in this Form 8-K regarding any potential impact of the reported Notice on the listing of the Company’s Common Stock or the regaining of compliance with Nasdaq listing rules. Such statements are subject to risks and uncertainties, and actual results may differ materially from those expressed or implied by such forward-looking statements. In particular, the Company’s ability to regain compliance and the Company’s ability in the future to comply with Nasdaq listing standards and maintain the listing of its Common Stock on Nasdaq, could cause results to differ materially from those expressed or implied by such forward-looking statements. These and other important risk factors are discussed in Part I, Item 1A, “Risk Factors” in Lulus’ Annual Report on Form 10-K for the fiscal year ended December 28, 2025, Part II, Item 1A, “Risk Factors” in Lulus’ Quarterly Reports on Form 10-Q for the fiscal quarters ended June 28, 2026 and September 27, 2026, and our other filings with the Securities and Exchange Commission which could cause actual results to differ materially from those indicated by the forward-looking statements made in this Form 8-K. The forward-looking statements in this Form 8-K are based upon information available to us as of the date of this Form 8-K, and while we believe such information forms a reasonable basis for such statements, such information may be limited or incomplete, and our statements should not be read to indicate that we have conducted an exhaustive inquiry into, or review of, all potentially available relevant information. These statements are inherently uncertain, and investors are cautioned not to unduly rely upon these statements. These forward-looking statements speak only as of the date of this Form 8-K. The Company undertakes no obligation to update any forward-looking statement in this Form 8-K, except as required by law.",
+    "chars_total": 4570,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/lvlu-20261215.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/lvlu-20261215_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1780201/000110465926139427/lvlu-20261215_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

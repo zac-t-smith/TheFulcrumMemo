@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-051699",
+ "cik": "1517681",
+ "company": "Propanc Biopharma, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/form10-q.htm",
+  "chars_total": 159994,
+  "going_concern": [
+   "ovements. The amendments in this update are to make other incremental improvements to GAAP and facilitate codification updates for a broad range of Topics arising from technical corrections, unintended application of the codification, clarifications, and other minor improvements. The resulting amendments are collectively referred to as Codification improvements. ASU 2025-12 is effective for all entities for annual reporting periods beginning after December 15, 2026, and interim reporting periods within those annual reporting periods. Management does not believe the adoption of ASU 2025-12 will have a material impact on the consolidated financial statements and disclosures. NOTE 2 – GOING CONCERN The accompanying unaudited condensed consolidated financial statements have been prepared in conformity with US GAAP, which contemplate continuation of the Company as a going concern. For the three months ended September 30, 2026, the Company had no revenues, had a net loss of $ 8,588,159 , and had net cash used in operations of $ 1,970,250 . Additionally, as of September 30, 2026, the Company had accumulated deficit of $ 153,072,389 . It is management’s opinion that these conditions raise substantial doubt about the Company’s ability to continue as a going concern for a period of at least twelve months from the issue date of this Quarterly Report. The unaudited condensed consolidated financial statements do not include any adjustments to reflect the possible future effect on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from the outcome of this uncertainty. In August 2026, the Company received proceeds of $ 2,000,000 from the exercise of Series C warrants (see Note 5). Successful completion of the Company’s development program and, ultimately, the attainment of profitable operations are dependent upon future events, including obtaining adequate financing to fulfill its development activities, acceptance of the Company’s patent applications, obtaining additional sources of suitable and adequate financing and ultimately achieving a level of sales adequate to support the Company’s cost structure and business plan. The Company’s ability to continue as a going concern is also dependent on its ability to further develop and execute on its business plan. However, there can be no assurances that any or all",
+   "ture services which will occur between 1 month to three years. Prepaid expenses principally include prepayments in fully vested, non-forfeitable equity instruments for general consulting, investor relations, and business advisory services, which are being amortized over the terms of their respective agreements. Recent Accounting Pronouncements Please see section captioned “Recent Accounting Pronouncements” in Note 1 to our unaudited condensed consolidated financial statements included in this Quarterly Report for a discussion of recently issued and adopted accounting pronouncements. Going Concern Qualification We did not generate any revenue for the three months ended September 30, 2026 and 2025 and have incurred significant losses and cash used in operations, and such losses and use of cash are expected to continue. Our independent registered public accounting firm has included a “Going Concern Qualification” in their audit report for each of the fiscal years ended June 30, 2026 and 2025. In addition, we have negative working capital and convertible debt that is past maturity that we are currently negotiating with lenders in order to amend the maturity dates. The foregoing raises substantial doubt about our ability to continue as a going concern for a period of 12 months from the issue date of this report. Our ability to continue as a going concern is dependent on our ability to execute our strategy and on our ability to raise additional funds and/or to consummate a public offering. Management is currently seeking additional funds, primarily through the issuance of equity and/or debt securities for cash to operate our business. No assurance can be given that any future financing will be available or, if available, that it will be on terms that are satisfactory to us. Even if we are able to obtain additional financing, it may contain undue restrictions on our operations, in the case of debt financing or cause substantial dilution for our stockholders, in case of equity and/or convertible debt financing. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. The “Going Concern Qualification” might make it substantially more difficult to raise capital. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or futu"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ppcb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ppcb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ppcb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ppcb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226051699/ppcb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

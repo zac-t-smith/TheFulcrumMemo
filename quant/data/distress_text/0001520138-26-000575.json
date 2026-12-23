@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001520138-26-000575",
+ "cik": "2137360",
+ "company": "Youmi Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/youmi-20261031_10q.htm",
+  "chars_total": 30899,
+  "going_concern": [
+   "es ASC 740, Income Taxes. No tax benefit was recognized for the three- or six-month period because the Company maintains a full valuation allowance against its deferred tax assets. At October 31, 2026, the estimated gross deferred tax asset, primarily attributable to net operating loss carryforwards, was approximately $ 67,872 , with an equal valuation allowance and no net deferred tax asset. The statutory federal tax benefit at 21 % of pretax loss was approximately $ 27,300 and $ 67,681 for the three and six months, respectively, fully offset by the valuation allowance. The effective tax rate was 0 % . No unrecognized tax benefits or associated interest or penalties were recorded. NOTE 10 — GOING CONCERN At October 31, 2026, the Company had cash of $ 67,734 , a working capital deficit of $ 183,787 and accumulated deficit of $ 323,198 . The Company has limited revenue, incurred a net loss of $ 322,292 and used $ 70,771 in operating cash during the six months ended October 31, 2026. As described in Note 11, the subsequent settlement discharged the Company’s remaining advisory fee obligations, but cash declined to approximately $ 16,183 as of December 2, 2026. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for one year after issuance of these financial statements. Management plans to seek additional equity or debt financing, management loans or other funding, develop franchise revenue and control expenditures. The Company does not have sufficient committed financing and these plans do not alleviate substantial doubt. The statements assume continuation as a going concern and include no adjustments arising from this uncertainty. NOTE 11 — SUBSEQUENT EVENTS On November 24, 2026, the Company’s sponsoring market maker submitted Form 211 to FINRA in connection with its proposed OTC quotation. As of the date of this report, FINRA clearance and ticker assignment remain pending. On December 1, 2026, the Company entered into a Settlement and Mutual Release Agreement with Wall Street Nasdaq Listing Inc., amending the March 1, 2026 advisory agreement. The Company transferred the $ 30,000 settlement payment on December 2, 2026, which the consultant has received. Accordingly, the $250,000 accrued advisory fees and the $30,000 unearned contingent fee have been fully discharged. The consultant remains obligated to complete",
+   "We may need to delay or scale back development if funding is not obtained. Beyond the next twelve months, we expect our capital requirements to depend primarily on the pace of franchise expansion, digital platform development and continuing public-company compliance obligations. Our cash is held in the United States. We have no intercompany cash flows, dividends or distributions involving PRC subsidiaries or VIEs. The initial franchisee paid its fee directly to our U.S. bank account. Future cross-border payments may be affected by foreign exchange controls, remittance requirements or banking restrictions. We have made no stockholder distributions. Plan of Operations We intend to refine and test our franchise procedures with the initial franchisee; develop our brand, website and planned digital support tools; identify additional franchisees; and maintain SEC reporting and pursue OTC quotation. Execution depends on additional capital and effective cooperation with third-party providers. We expect continuing operating losses and public-company expenses. Going Concern Our limited revenue, recurring losses, quarter-end working capital deficit and insufficient committed financing raise substantial doubt about our ability to continue as a going concern for one year following issuance of the interim financial statements. The subsequent settlement discharged our remaining advisory fee obligations, but the cash payments described above have materially reduced available liquidity. Management’s financing and revenue-development plans do not alleviate that doubt. See Notes 10 and 11. Critical Accounting Policies and Estimates Our principal accounting judgments relate to recognition of franchise revenue over the contractual service period, recognition of advisory fees when the applicable obligations are incurred, and the valuation allowance against deferred tax assets. These policies are consistent with those described in our effective Form S-1. See Notes 3, 4 and 9. 10 Item 3. Quantitative and Qualitative Disclosures About Market Risk. Not required for smaller reporting companies. Item 4. Controls and Procedures. Evaluation of Disclosure Controls and Procedures Our management, with the participation of our Chief Executive Officer and Chief Financial Officer (the same individual), evaluated the effectiveness of our disclosure controls and procedures, as defined in Rule 1"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/youmi-20261031_10qex31z1.htm",
+   "description": "CERTIFICATION PURSUANT TO RULE 15D-14(A) OF THE SECURITIES EXCHANGE"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/youmi-20261031_10qex32z1.htm",
+   "description": "CERTIFICATION PURSUANT TO 18 U.S.C. SECTION 1350, AS ADOPTED PURSUANT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/cik0002137360-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/cik0002137360-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/cik0002137360-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/cik0002137360-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000575/cik0002137360-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}
