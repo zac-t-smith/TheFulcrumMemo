@@ -1,0 +1,30 @@
+3207 filings in the feed, 0 already scored with claude-opus-5-6 / prompt b1, 77 to score, budget $8.00
+  20/77 scored, $1.29 spent
+  40/77 scored, $2.00 spent
+  60/77 scored, $3.34 spent
+{
+  "model": "claude-opus-5-6",
+  "prompt_version": "b1",
+  "scored": 77,
+  "left_unscored": 0,
+  "budget_usd": 8.0,
+  "spent_usd": 4.4413,
+  "budget_hit": false,
+  "tokens": {
+    "input": 613909,
+    "output": 86867,
+    "cache_read": 390469,
+    "cache_write": 18422
+  },
+  "errors": [],
+  "verdicts": {
+    "real_distress": 24,
+    "lme_or_restructuring_move": 4,
+    "watch": 16,
+    "likely_false_alarm": 31,
+    "unclear": 2
+  },
+  "second_pass_run": 56,
+  "quote_retries": 0,
+  "quote_unverified": 0
+}
