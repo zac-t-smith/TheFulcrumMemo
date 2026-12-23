@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001437749-26-037906",
+ "cik": "1831868",
+ "company": "SeaStar Medical Holding Corp",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1831868/000143774926037906/icu20261113_8k.htm",
+  "chars_total": 4387,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 20, 2026, SeaStar Medical Holding Corporation (the “Company”) received a letter (the “Notice”) from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market, LLC (“Nasdaq”) notifying the Company that based on information provided in the Company’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, it is not in compliance with Nasdaq Listing Rule 5550(b)(1), which requires companies listed on The Nasdaq Capital Market with a market value of listed securities of less than $35 million and annual net income of less than $500,000 to maintain a minimum of $2.5 million in stockholder’s equity for continued listing (the “Stockholders’ Equity Requirement”). In accordance with Nasdaq rules, the Company was provided 45 calendar days, or until January 4, 2027, to submit a plan to regain compliance with the Stockholders’ Equity Requirement (the “Compliance Plan”). The Company plans to submit a Compliance Plan. If the Compliance Plan is determined to be acceptable to the Staff, the Staff would have the discretion to grant the Company an extension of 180 calendar days from the date of the Notice to regain compliance with the Stockholders’ Equity Requirement. There can be no assurance that the Compliance Plan will be accepted or that, if it is, the Company will be able to regain compliance. The Notice has no immediate effect on the Company’s continued listing on The Nasdaq Capital Market, subject to the Company’s compliance with other continued listing requirements. If the Staff does not accept the Compliance Plan, the Staff will provide written notification to the Company that the Compliance Plan has been rejected and that the Common Stock is subject to delisting. At that time, the Company may appeal the Staff’s determination to a Nasdaq Hearing Panel.",
+    "chars_total": 1931,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831868/000143774926037906/icu-20261120.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831868/000143774926037906/icu-20261120_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831868/000143774926037906/icu-20261120_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1831868/000143774926037906/icu-20261120_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

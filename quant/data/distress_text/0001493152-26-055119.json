@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-055119",
+ "cik": "1703073",
+ "company": "VIVIC CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/form10-q.htm",
+  "chars_total": 96354,
+  "going_concern": [
+   "53 of cash and cash equivalents and working capital deficit of approximately $ 0.88 million as of September 30, 2026, which included prepayments to related parties of $ 0.40 million, and the Company generated a net loss of $ 84,018 during the three months ended September 30, 2026. The Company had an accumulated deficit of approximately $ 7.0 million as of September 30, 2026 and $ 18,434 negative cash flow from operating activities during the period. The Company does not have sustained and stable income, and there is also significant uncertainty regarding its income for the next 12 months. The continuation of the Company as a going concern within one year after the date of the consolidated financial statements are issued is dependent upon continued financial support from its related parties or loans or investments by third parties, increasing its sales and the diversity of its customer base. The Company is actively pursuing additional financing for its operations via potential loans and equity issuances. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain its operations. Management has determined that the above conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued. The consolidated financial statements contained in this report do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets and liabilities that may result if the Company is unable to continue as a going concern. To date the Company has financed its operations primarily through equity investments and loans made by related parties and their affiliates in addition to loans from commercial banks and third parties. The Company may also seek funding through public or private financings, collaborative arrangements, and other possible means of financing. In addition, the Company will seek to expand the yacht brands the Company can offer for sale, the territories in which the Company markets its yachts, and, if appropriate based on the Company’s capabilities and what the Company can offer, seek to become the exclusive distributor for yacht manufacturers in Taiwan and other territories. The Company will also seek to enter other areas related to the marine industry where the Co",
+   ", 2026, and we had an accumulated deficit of approximately $7.0 million as of September 30, 2026 and generated negative cash flow from operating activities during the period of $18,434. We do not have sustained and stable income, and there is also significant uncertainty regarding its income for the next 12 months. The Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued is dependent upon continued financial support from related parties and obtaining additional financing through loans or investments from third parties. The Company is actively pursuing additional financing for its operations via potential loans and equity issuances, as management acknowledges that its current cash balance of $11,953 is insufficient to fully meet future operational needs and maturing debt obligations. Concurrently, the Company is evaluating the allocation of existing funds, essential expenditures, and payment arrangements for maturing liabilities. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain its operations. Management has determined that the above conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued. The consolidated financial statements included in this report do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets and liabilities that may result in the Company not being able to continue as a going concern. PLAN OF OPERATION AND FUNDING We expect that working capital requirements will continue to be funded through a combination of our existing funds, cash generated from operations, loans from and further issuances of securities to our principal shareholders. Our working capital requirements are expected to increase in line with the growth of our business. Based on current cash resources and anticipated support from related parties, management believes the Company may be able to fund limited operations in the near term. However, there can be no assurance that such support or additional financing will be available when needed or on acceptable terms. We have no lines of credit or other bank financing arrangements apart from amounts outstanding under our EIDL lo"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/vivc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/vivc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/vivc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/vivc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703073/000149315226055119/vivc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

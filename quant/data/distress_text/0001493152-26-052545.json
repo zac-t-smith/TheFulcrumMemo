@@ -1,0 +1,85 @@
+{
+ "accession_no": "0001493152-26-052545",
+ "cik": "795800",
+ "company": "NexMetals Mining Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/form10-q.htm",
+  "chars_total": 153537,
+  "going_concern": [
+   "cts, operational risks inherent in the mining industry, and global economic and metal price volatility, and there is no assurance management will be successful in its endeavours. These unaudited condensed interim consolidated financial statements have been prepared on the assumption that the Company will continue as a going concern, meaning it will continue in operation for the foreseeable future and will be able to realize assets and discharge liabilities in the ordinary course of operations. The ability of the Company to continue operations as a going concern is ultimately dependent upon achieving profitable operations and its ability to obtain adequate financing. The Company incurred a net loss of $ 8,903,557 and $ 31,390,291 for the three and nine months ended September 30, 2026, respectively. To date, the Company has not generated profitable operations from its resource activities and will need to invest additional funds in carrying out its planned evaluation, development and operational activities. It is not possible to predict whether future financing efforts will be successful or if the Company will attain a profitable level of operations. These material uncertainties cast substantial doubt about the Company’s ability to continue as a going concern. These unaudited condensed interim consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts and classification of liabilities and the reported expenses and comprehensive loss that might be necessary should the Company be unable to continue as a going concern. These adjustments could be material. The properties in which the Company currently has an interest are in pre-revenue stage. As such, the Company is dependent on external financing to fund its activities. In order to carry out the planned activities and cover administrative costs, the Company will use its existing working capital and raise additional amounts as needed. Although the Company has been successful in its past fundraising activities, the Company will need further funding to support advancement of the Selebi Mines and the Selkirk Mine toward the development stage and there is no assurance as to the success of future fundraising efforts or as to the sufficiency of funds raised in the future. 7 Notes to the Unaudited Condensed Interim Consolidated Financial Sta",
+   "g of equity. To meet the Company’s funding requirements for the continued advancement of the Selebi Mines and the Selkirk Mine toward development, it intends to announce one or more of these financing transactions prior to year-end 2026. The Company is working diligently to conclude its evaluations of available funding options. Although the Company has been successful in prior financing activities, there can be no assurance that future financing efforts will be successful or that sufficient funds will be available on terms acceptable to the Company. Going Concern The ability of the Company to continue operations as a going concern is ultimately dependent upon achieving profitable operations and its ability to obtain adequate financing. The Company incurred a net loss of $8,903,557 and $31,390,291 for the three and nine months ended September 30, 2026 (September 30, 2025 - $16,004,468 and $46,321,544), respectively. To date, the Company has not generated profitable operations from its resource activities. It is not possible to predict whether future financing efforts will be successful or if the Company will attain a profitable level of operations. These material uncertainties cast substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited condensed interim consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts and classification of liabilities, and the reported expenses and comprehensive loss that might be necessary should the Company be unable to continue as a going concern. These adjustments could be material. In assessing whether a going concern assumption is appropriate, management considers all available information about the future, which is at least, but not limited to, twelve months from the date of this Report. Contractual Obligations and Contingencies As of September 30, 2026, the Company had commitments for capital expenditures over the next 12 months of $nil and the following other contractual obligations and commitments: Selebi Mines As per the Selebi APA, the final US$30 million milestone payment remains outstanding and is payable on the earlier of completion of mine construction and production start-up (commissioning) by the Company, or December 1, 2029. In addition to the Selebi APA, the purchase of the Selebi Mi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex23-1.htm",
+   "description": "EX-23.1"
+  },
+  {
+   "type": "EX-23.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex23-2.htm",
+   "description": "EX-23.2"
+  },
+  {
+   "type": "EX-23.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex23-3.htm",
+   "description": "EX-23.3"
+  },
+  {
+   "type": "EX-23.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex23-4.htm",
+   "description": "EX-23.4"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-96.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/ex96-1.htm",
+   "description": "EX-96.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/nexm-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/nexm-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/nexm-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/nexm-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/795800/000149315226052545/nexm-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

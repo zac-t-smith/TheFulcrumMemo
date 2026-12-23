@@ -1,0 +1,40 @@
+{
+ "accession_no": "0001193125-26-449984",
+ "cik": "1098972",
+ "company": "AGENUS INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.htm",
+  "chars_total": 134034,
+  "going_concern": [
+   "ugh the third quarter of 2027, assuming no exercise of the Series A or Series B Warrants. These projections reflect anticipated revenues from our early access programs and scheduled debt payments in the look-forward period, the majority of which is secured by certain real estate properties. However, advancing our planned registration and commercialization strategy for BOT and BAL, and funding the company through achievement of profitability, will require additional capital. We have historically financed our operations through corporate partnerships, advance royalty transactions, and debt and equity financings. We are actively pursuing additional financing and strategic alternatives, including corporate transactions, out-licensing arrangements, asset sales, project financing, additional debt or equity financings, and other strategic transactions, and we are in active discussions with potential strategic and financial partners regarding several of these alternatives. We have also implemented cost management measures to preserve liquidity. 7 Because the timing and completion of these transactions are not entirely within our control, in accordance with applicable accounting standards, substantial doubt exists about our ability to continue as a going concern for at least one year after the date these condensed consolidated financial statements are issued. The consolidated financial statements have been prepared assuming we will continue as a going concern and contemplate the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. Basis of Presentation: The accompanying unaudited interim condensed consolidated financial statements have been prepared in accordance with U.S. generally accepted accounting principles (“U.S. GAAP”) for interim financial information and with the instructions to Article 10 of Regulation S-X. Accordingly, they do not include all of the information and footnotes required by U.S. GAAP for complete annual consolidated financial statements. In the opinion of our management, the condensed consolidated financial statements include all normal and recurring adjustments considered necessary for a fair presentation of our financial position and operating results. All significant intercompany transactions and accounts have been eliminated in consolidation. Operating results for the nine months ended",
+   "om the Private Placement, are expected to fund operations and capital expenditure requirements through the third quarter of 2027, assuming no exercise of the Series A or Series B Warrants. These projections reflect anticipated revenues from our early access programs and scheduled debt payments in the look-forward period. If all such warrants are exercised for cash, the Company expects these resources to fund operations through year-end 2031. Advancing our planned registration and commercialization strategy for BOT/BAL, and funding the Company through achievement of profitability, will require additional capital. We are actively pursuing additional financing and strategic alternatives, including corporate transactions, out-licensing arrangements, asset sales, project financing, additional debt or equity financings, and other strategic transactions, and we are in active discussions with potential strategic and financial partners regarding several of these alternatives. We have also implemented cost management measures to preserve liquidity. Because the timing and completion of these transactions are not entirely within our control, in accordance with applicable accounting standards, substantial doubt exists about our ability to continue as a going concern for at least one year after the filing date of this Quarterly Report on Form 10-Q. The consolidated financial statements have been prepared assuming we will continue as a going concern and contemplate the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. We have also implemented cost management measures to preserve liquidity. Contractual Commitments Our operating expenses for the nine months ended September 30, 2026, include cash and non-cash expenses. Non-cash expenses for the period include share-based compensation expense, depreciation and amortization expense and certain other non-cash items. Operating expenses in the nine months ended September 30, 2026 also included expenses associated with our manufacturing facilities in the period before the facilities were sold to Zydus and costs incurred for services provided by Zydus that will be settled through the first contingent payment under the Zydus Purchase Agreement. Our future cash requirements include, but are not limited to, supporting clinical trial and regulatory efforts and continuing our other"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1(1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-ex4_11.htm",
+   "description": "EX-4.1(1)"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526449984/agen-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

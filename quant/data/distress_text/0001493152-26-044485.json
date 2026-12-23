@@ -1,0 +1,99 @@
+{
+ "accession_no": "0001493152-26-044485",
+ "cik": "79661",
+ "company": "PORTSMOUTH SQUARE INC",
+ "form": "10-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/form10-k.htm",
+  "chars_total": 142898,
+  "going_concern": [
+   "of the facility remained unchanged. As of June 30, 2026, $ 38,108,000 was outstanding under the $ 40,000,000 facility. See Note 8 – Related Party and Other Financing Transactions. 39 Item 9. Changes in and Disagreements with Accountants on Accounting and Financial Disclosure . As previously disclosed, on March 19, 2026, the Company dismissed WithumSmith+Brown, PC (“Withum”) as its independent registered public accounting firm, and the Audit Committee approved the engagement of Whitley Penn LLP (“Whitley”) as the Company’s new independent registered public accounting firm, subject to completion of Whitley’s standard client acceptance and independence procedures and execution of an engagement letter. Whitley completed those procedures and accepted the engagement on March 26, 2026. Withum’s report on the Company’s consolidated financial statements for the fiscal year ended June 30, 2025 did not contain an adverse opinion or disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles. Withum’s report on the Company’s consolidated financial statements for the fiscal year ended June 30, 2024 included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern; however, Withum stated that its opinion was not modified with respect to that matter. During the fiscal years ended June 30, 2025 and 2024 and the subsequent interim period through March 19, 2026, there were no disagreements with Withum on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, and there were no “reportable events,” as defined in Item 304(a)(1)(v) of Regulation S-K. During those periods, neither the Company nor anyone on its behalf consulted with Whitley regarding any matter required to be disclosed under Item 304(a)(2) of Regulation S-K. Item 9A. Controls and Procedures. EVALUATION OF DISCLOSURE CONTROLS AND PROCEDURES The Company’s management, with the participation of the Company’s Chief Executive Officer and Principal Financial Officer, evaluated the effectiveness of the Company’s disclosure controls and procedures (as defined in Rules 13a-15(e) and 15d-15(e) under the Exchange Act) as of June 30, 2026. Based upon such evaluation, the Company’s Chief Executive Officer and Principal Financial Officer concluded that the Company’s"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex10-4.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-10.9",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex10-9.htm",
+   "description": "EX-10.9"
+  },
+  {
+   "type": "EX-10.10",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex10-10.htm",
+   "description": "EX-10.10"
+  },
+  {
+   "type": "EX-14.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex14-1.htm",
+   "description": "EX-14.1"
+  },
+  {
+   "type": "EX-19.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex19-1.htm",
+   "description": "EX-19.1"
+  },
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex21-1.htm",
+   "description": "EX-21.1"
+  },
+  {
+   "type": "EX-23.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex23-2.htm",
+   "description": "EX-23.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/prsi-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/prsi-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/prsi-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/prsi-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/79661/000149315226044485/prsi-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

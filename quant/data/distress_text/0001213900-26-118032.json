@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-118032",
+ "cik": "2064683",
+ "company": "Cohen Circle Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/ea0309998-10q_cohen2.htm",
+  "chars_total": 103360,
+  "going_concern": [
+   "Concern,” as of this filing, the Company does not believe it will have sufficient funds for the working capital needs of the Company within one year after the financial statements are issued. Moreover, the Company will need to obtain additional financing either to complete a Business Combination, or because the Company becomes obligated to redeem a significant number of Public Shares upon completion of the Business Combination, in which case the Company may issue additional securities or incur debt in connection with such Business Combination. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. The Company’s liquidity condition and mandatory liquidation in the event the Company does not complete a Business Combination within the Combination Period raise substantial doubt about the Company’s ability to continue as a going concern for a period of time within one year from the date of the accompanying unaudited condensed financial statements. Management plans to address this uncertainty by completing a Business Combination. If a Business Combination is not consummated by the end of the Combination Period, currently July 2, 2027, there will be a mandatory liquidation and subsequent dissolution of the Company, which raises substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. NOTE 2. SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for in",
+   "ny does not believe it will have sufficient funds for the working capital needs of the Company until a minimum of one year from the date of the accompanying condensed financial statements. Moreover, the Company will need to obtain additional financing either to complete a Business Combination, or because the Company becomes obligated to redeem a significant number of Public Shares upon completion of the Business Combination, in which case the Company may issue additional securities or incur debt in connection with such Business Combination. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. 21 The Company’s liquidity condition and mandatory liquidation in the event the Company does not complete a Business Combination within the Combination Period raise substantial doubt about the Company’s ability to continue as a going concern for a period of time within one year from the date of the accompanying unaudited condensed financial statements. Management plans to address this uncertainty by completing a Business Combination. If a Business Combination is not consummated by the end of the Combination Period, currently July 2, 2027, there will be a mandatory liquidation and subsequent dissolution of the Company, which raises substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated e"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/ea030999801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/ea030999801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/ea030999801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/ea030999801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/cciiu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/cciiu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/cciiu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/cciiu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064683/000121390026118032/cciiu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

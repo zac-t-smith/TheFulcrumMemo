@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001683168-26-007792",
+ "cik": "2086503",
+ "company": "YAN CHUANG GROUP INC.",
+ "form": "10-K",
+ "filed_date": "2026-10-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/yanchuang_i10k-063026.htm",
+  "chars_total": 63034,
+  "going_concern": [
+   "ce on any such forward-looking statements, which speak only as of the date made. Any forward-looking statements represent management’s best judgment as to what may occur in the future. However, forward-looking statements are subject to risks, uncertainties and important factors beyond our control that could cause actual results and events to differ materially from historical results of operations and events and those presently anticipated or projected. We disclaim any obligation subsequently to revise any forward-looking statements to reflect events or circumstances after the date of such statement or to reflect the occurrence of anticipated or unanticipated events. Financial information contained in this annual report and in our consolidated financial statements is stated in United States dollars and are prepared in accordance with United States generally accepted accounting principles. Going Concern In accordance with Accounting Standards Update ASU No. 2014-15, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40), or ASU 205-40, we evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern within one year after the date that the consolidated financial statements are issued. The Company has not generated any operating revenue to date. The Company incurred operating expenses of $28,767 for the period from June 4, 2025 to June 30, 2025, and $75,448 for the twelve months ended June 30, 2026. This may raise doubts regarding the Company’s ability to continue as a going concern. Unless the Company can raise sufficient capital through its initial public offering to implement its business plan, its current cash position may not be adequate to sustain ongoing operations over the long term. The Company’s ability to continue as a going concern is highly dependent on the success of its fundraising efforts and the execution of its business plan, neither of which can be assured. The assets and liabilities of the financial statements reported in this filing were not adjusted to reflect the Company’s condition should it become unable to continue as a going concern. DESCRIPTION OF BUSINESS Description of Business YAN CHUANG GROUP INC. aims to revolutionize the financial service application software development industry",
+   "of June 30, 2026, and 2025, and the related statements of operations, changes in stockholders’ equity (deficit), for each of the two years for the period ended June 30, 2026, and 2025, and cash flows for the years ended June 30, 2026, and 2025, and the related notes and schedules (collectively referred to as the “Consolidated Financial Statements”). In our opinion, the financial statements present fairly, in all material respects, the consolidated financial position of the Company as of June 30, 2026, and 2025 and the results of its consolidated operations and its cash flows for the years ended June 30, 2026, and 2025, in conformity with the accounting principles generally accepted in the United States of America. Going Concern Uncertainty The Company’s financial statements are prepared using the generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and liquidation of liabilities in the normal course of business. The Company has an accumulated deficit of $104,215 and a Net Loss from operations amounting to $75,448 for the period ended June 30, 2026. These factors as discussed in Note 2 of the financial statements raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of these uncertainties. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As p"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/yanchuang_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/yanchuang_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/none-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/none-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/none-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/none-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086503/000168316826007792/none-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

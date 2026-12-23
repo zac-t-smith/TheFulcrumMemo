@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-007453",
+ "cik": "2079546",
+ "company": "Cibatella Corp.",
+ "form": "10-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/cibatella_i10k-063026.htm",
+  "chars_total": 79421,
+  "going_concern": [
+   "Changes in Stockholders’ deficit for the year ended June 30, 2026 and from April 10, 2025 (Inception) through June 30, 2025 F-4 Statements of Cash Flows for the year ended June 30, 2026 and from April 10, 2025 (Inception) through June 30, 2025 F-5 Notes to Financial Statements F-6 17 REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To: Board of Director and Stockholders of Cibatella Corp. Opinion on the Financial Statements We have audited the accompanying statement of balance sheets of Cibatella Corp. (the ‘Company’) as of June 30, 2026 and 2025, and the related statements of operations, stockholders’ deficit, and cash flows, for the year ended June 30, 2026 and from April 10, 2025 (Inception) through June 30, 2025, and the related notes (collectively referred to as the \"financial statements\"). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of June 30, 2026 and 2025, and the results of its operations and its cash flows for year ended June 30, 2026 and from April 10, 2025 (Inception) through June 30, 2025, in conformity with accounting principles generally accepted in the United States of America. Substantial Doubt about the Company's ability to continue as a Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2, Going Concern to the financial statements, the Company has an accumulated deficit of $83,006 as of June 30, 2026, and a net loss of $74,757. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Management's plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in",
+   ", 2026 Note 1 – ORGANIZATION AND NATURE OF BUSINESS Cibatella Corp. (“the Company”) was incorporated on April 10, 2025 under the laws of the state of Wyoming. We are a development-stage company focused on launching and expanding Cibatella, a web culinary platform designed to inspire, educate, and empower individuals to explore international cuisines and develop culinary skills. Our executive and business office is located at Astangu tanav 62, Tallinn, Harju 13519, Estonia, and our telephone number is +1 (307) 655-6080. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States (“GAAP”), which contemplate continuation of the Company as a going concern. The Company had $ 6,300 revenues for the year ended June 30, 2026. The Company currently has losses and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. As reflected in the financial statements, the Company had an accumulated deficit of $ 83,006 as of June 30, 2026, a net loss of $ 74,757 for the year ended June 30, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses. The Company intends to position itself so that it will be able to raise additional funds through the capital markets. Under the terms of the Consulting Agreement effective May 1, 2025, the Company pays a monthly consulting fee of $4,000 to Janek Innos, represented as related party payables. As of June 30, 2026, the outstanding related party payable was $ 56,000 . In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements have been prepared in accordance with GAAP. The Company’s year-end is June 30. Use of Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions tha"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/cibatella_ex1900.htm",
+   "description": "INSIDER TRADING POLICY"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/cibatella_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/cibatella_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/cibatella_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/none-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/none-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/none-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/none-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826007453/none-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-053648",
+ "cik": "2099232",
+ "company": "Future Money Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/form10-q.htm",
+  "chars_total": 89304,
+  "going_concern": [
+   "nation. In addition, the Company currently has until June 30, 2027 (unless the Company exercises extension options) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Completion Window. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Therefore, management has determined that such additional conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. 7 Note 2 - Significant Accounting Policies Basis of Presentation The accompanying financial statements are presented in conformity with accounting principles generally accepted in the United States of America (the “U.S. GAAP”) and pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (the “SEC”). Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012, (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, bu",
+   "until June 30, 2027 (unless the Company exercises the extension options) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Completion Window. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of July 31, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations Promissory Note — Related Party On October 2, 2025, the sponsor agreed to loan the Company up to $600,000 to be used, in part, for transaction costs incurred in connection with the initial public offering (the “Promissory Note”). As of July 3"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/fmac-20260731.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/fmac-20260731_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/fmac-20260731_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/fmac-20260731_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053648/fmac-20260731_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

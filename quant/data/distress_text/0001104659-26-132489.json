@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001104659-26-132489",
+ "cik": "924822",
+ "company": "MILLER INDUSTRIES INC /TN/",
+ "form": "8-K",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/924822/000110465926132489/tm2630701d1_8k.htm",
+  "chars_total": 4535,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 27, 2026, Miller Industries, Inc. (the “Company”) notified the New York Stock Exchange (“NYSE”) that Peter Jackson, a member of the Audit Committee (the “Audit Committee”) of the Board of Directors (the “Board”) of the Company had ceased to be independent within the meaning of Section 303A.06 of the NYSE Listed Company Manual and Rule 10A-3(b)(ii)(A) of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), as a result of Mr. Jackson’s promotion in October 2026 to chief operating officer of Providence Consulting Group, Ltd., a company that provides consulting services to the Company. Effective November 27, 2026, Mr. Jackson resigned from the Audit Committee. Following his resignation, the Audit Committee consists of four members, each of whom the Board has determined is independent under Section 303A.02 of the NYSE Listed Company Manual, satisfies the independence requirements of Rule 10A-3 under the Exchange Act, and is financially literate, as interpreted by the Board in its business judgment. In addition, the Board has determined that a continuing member of the Audit Committee qualifies as an audit committee financial expert as defined in Item 407 of Regulation S-K. On November 27, 2026, the Company reported to the NYSE that, as a result of Mr. Jackson’s resignation, the Company had regained compliance with Section 303A.06 of the NYSE Listed Company Manual and Rule 10A-3 of the Exchange Act. Following Mr. Jackson’s resignation from the Audit Committee, the Board reaffirmed that Mr. Jackson meets the NYSE independence standards applicable to directors, including for purposes of serving on the Compensation Committee of the Board (the “Compensation Committee”). Accordingly, Mr. Jackson continues as a director of the Company and a member of the Compensation Committee and the Governance & Sustainability Committee of the Board.",
+    "chars_total": 1994,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/924822/000110465926132489/mlr-20261127.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/924822/000110465926132489/mlr-20261127_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/924822/000110465926132489/mlr-20261127_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

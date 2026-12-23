@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001437749-26-034681",
+ "cik": "1415744",
+ "company": "NORTHERN MINERALS & EXPLORATION LTD.",
+ "form": "10-K",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/nmex20260731_10k.htm",
+  "chars_total": 107188,
+  "going_concern": [
+   "eficit of $251,303. The Company had an accumulated deficit of $4,396,713 and incurred a net loss of $474,918 during the year ended July 31, 2026. Net cash used in operating activities was $283,432 for the year ended July 31, 2026, compared to $176,580 for the year ended July 31, 2025. The Company has historically financed its operations primarily through related-party borrowings and the issuance of equity securities. During the year ended July 31, 2026, the Company received $332,000 in proceeds from related-party financing arrangements. The Company's existing cash resources and operating cash flows are insufficient to meet its anticipated operating expenses and contractual obligations over the next twelve months. Management intends to seek additional financing through equity issuances, debt arrangements, and other available sources of capital while continuing to generate revenue from its oil and gas production activities and managing operating expenditures. There can be no assurance that the Company will obtain additional financing on acceptable terms, or at all, or that its operating activities will generate sufficient cash flows to fund ongoing operations. These conditions raise substantial doubt about the Company's ability to continue as a going concern. Management's plans have not alleviated this substantial doubt. Off-Balance Sheet Arrangements We have no off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that is material to stockholders. Critical Accounting Estimates The preparation of our consolidated financial statements in accordance with accounting principles generally accepted in the United States of America requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenues, and expenses. Certain accounting estimates require significant judgment and are subject to uncertainties that could result in materially different financial results if underlying assumptions or conditions change. Management believes the following accounting estimates are particularly relevant to our financial condition and results of operations. Impairment of Oil and Gas Properties We account for our oil and gas properti",
+   "pany has implemented all new accounting pronouncements that are in effect. These pronouncements did not have any material impact on the financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations NOTE 3 — GOING CONCERN The accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”), which contemplate the continuation of the Company as a going concern and the realization of assets and satisfaction of liabilities in the normal course of business. For the year ended July 31, 2026, the Company incurred a net loss of $ 474,918 and used $ 283,432 in cash from operating activities. As of July 31, 2026, the Company had an accumulated deficit of $ 4,396,713 , a working capital deficit of $ 251,303 , and cash of $ 10,488 . The Company has incurred recurring operating losses and has limited financial resources available to fund its ongoing operations and contractual obligations. These conditions raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued. Management intends to address these conditions by seeking additional financing through the issuance of equity securities, debt financing arrangements, and other available sources of capital. The Company also intends to continue generating revenue from its existing oil and gas production activities while managing operating expenditures and pursuing opportunities to improve its financial position. However, there can be no assurance that the Company will be successful in obtaining sufficient additional financing or generating adequate cash flows from operations to meet its obligations as they become due. Management's plans have not alleviated the substantial doubt regarding the Company's ability to continue as a going concern. The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern and do not include any adjustments to the carrying amounts or classification of assets and liabilities that might be necessary if the Company is unable to continue operations. NOTE 4 — OIL AND GAS"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/ex_1031764.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/ex_1031763.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/ex_1031762.htm",
+   "description": "EXHIBIT 32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/nmex-20260731.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/nmex-20260731_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/nmex-20260731_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/nmex-20260731_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926034681/nmex-20260731_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

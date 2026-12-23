@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051715",
+ "cik": "1897245",
+ "company": "EnerSyn Global Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/form10-q.htm",
+  "chars_total": 152107,
+  "going_concern": [
+   "eighted-average number of shares of common stock outstanding during the period, adjusted to give effect to all potentially dilutive securities, including stock options, warrants, and convertible debt securities. During the nine months ended September 30, 2026 and 2025 there were 160,909,874 and 909,874 potentially dilutive warrants outstanding, respectively. For the periods ended September 30, 2026 and 2025, basic and diluted earnings per share (EPS) were the same, as the effect of potentially dilutive securities was anti-dilutive during periods of net loss and therefore did not reduce the loss per share. Non-controlling Interests Non-controlling interests represent the equity in a subsidiary not attributable, directly or indirectly, to owners of the Company, and are presented separately in the Consolidated Statements of Operations and Other Comprehensive Loss, and within equity in the Consolidated Balance Sheets, separately from equity attributable to owners of the Company. 13 Liquidity and Capital Resources In the nine months ended September 30, 2026, we incurred a net loss, a loss from operations and negative cash flow from operating cafés during the period. These factors raise substantial doubt about our ability to continue as a going concern. Notwithstanding the above, the Company believes that the available cash in the Company’s bank accounts, anticipated cash from operations are sufficient to alleviate substantial doubt about the Company’s ability to continue as a going concern for at least the next 12 months. The Company’s capital requirements for the planned expansion are based on, among other items, location-specific property costs, team requirements, and marketing steps needed. Executing these plans will require a minimum investment for each Hapi Café location. There is no guarantee, however, that we will be able to achieve these plans as described. On April 24, 2024, the Company entered into a Credit Facility Agreement (the “Credit Agreement”) with Alset Inc., a Texas corporation and, at the time of the agreement, the Company’s majority stockholder, pursuant to which Alset Inc. provided the Company a non-revolving line of credit facility (the “Credit Facility”), which provided a maximum, aggregate credit line of up to $ 1,000,000 . During 2024, $ 300,000 was drawn from the loan, which was converted to equity on September 24, 2024. Pursuant to the",
+   "rom debt extinguishment for the nine months ended September 30, 2026, $383,677 gain on disposal of subsidiaries for the nine months ended September 30, 2025. This was partially offset by foreign exchange transaction gain (loss), which changed from a gain of $294,807 in the nine months ended September 30, 2025 to a gain of $93,313 in the nine months ended September 30, 2026. Net income (loss) Net loss increased from $299,618 for the three months ended September 30, 2025 to $2,996,746 for the three months ended September 30, 2026. Net loss increased from $710,613 for the nine months ended September 30, 2025 to $3,412,862 for the nine months ended September 30, 2026. 34 Liquidity and Capital Resources Our cash has increased from $2,085,918 as of December 31, 2025 to $10,872,568 as of September 30, 2026. Our liabilities increased from $1,883,133 at December 31, 2025 to $5,072,435 at September 30, 2026. Our total assets have increased from $4,567,858 as of December 31, 2025 to $17,823,474 as of September 30, 2026. In the nine months ended September 30, 2026, we incurred a net loss, a loss from operations and negative cash flow from operating cafés during the period. These factors raise substantial doubt about our ability to continue as a going concern. The Company believes that the available cash in the Company’s bank accounts, anticipated cash from operations are sufficient to alleviate substantial doubt about the Company’s ability to continue as a going concern for at least the next 12 months. The Company’s capital requirements for the planned expansion are based on, among other items, location-specific property costs, team requirements, and marketing steps needed. Executing these plans will require a minimum investment for each Hapi Café location. There is no guarantee, however, that we will be able to achieve these plans as described. On April 24, 2024, the Company entered into a Credit Facility Agreement (the “Credit Agreement”) with Alset Inc., a Texas corporation and the Company’s then-majority stockholder, pursuant to which Alset Inc. provided the Company a line of credit facility (the “Credit Facility”) which provides a maximum, aggregate credit line of up to $1,000,000. As of September 30, 2026, there are no outstanding amounts related to the Credit Facility, as the debt with Alset Inc. was converted to equity on September 24, 2024. The remaining credit"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/esyn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/esyn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/esyn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/esyn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226051715/esyn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

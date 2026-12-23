@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001683168-26-007862",
+ "cik": "1985554",
+ "company": "ALPHA DIGITAL VOLTZ INC.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/alpha_10q-083126.htm",
+  "chars_total": 36155,
+  "going_concern": [
+   "tary, and sole director. The Company relocated its principal executive offices and the location of its books and records to 201 E. Fifth Street, Suite 1900, Cincinnati, Ohio 45202. The Company’s telephone number is (513) 766-9313. Effective July 22, 2026, the Wyoming Secretary of State accepted Articles of Amendment changing the Company’s legal name from Londax Corp. to Alpha Digital Voltz Inc. NOTE 2 – GOING CONCERN The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company has incurred recurring losses, had no cash or cash equivalents as of August 31, 2026, and had an accumulated deficit of $ 409,169 as of that date. For the three months ended August 31, 2026, the Company incurred a net loss of $ 368,547 . During the quarter, the Company relied on advances from its controlling shareholder and noncash equity issuances to satisfy operating, legal, regulatory, and service obligations. The Company will require additional capital to fund its contemplated operations and compliance obligations. There can be no assurance that additional financing will be available on acceptable terms, or at all. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with the instructions to Form 10-Q. In the opinion of management, the financial statements include all adjustments, consisting of normal recurring adjustments, considered necessary for a fair presentation of the results for the periods presented. Certain information and footnote disclosures normally included in financial statements prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) have been condensed or omitted. These interim financial statements should be read in conjunction with the Company’s Annual Report on Form 10-K for the year ended May 31, 2026. The results of operations for the three months ended August 31, 2026 are not necessarily indicative of results for future periods or the full fiscal year. 8 Interim financial statements The unaudited interim financial st"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/alpha_ex3101.htm",
+   "description": "CERTIFICATION OF CHIEF EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/alpha_ex3102.htm",
+   "description": "CERTIFICATION OF ACTING CHIEF FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/alpha_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/ldxc-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/ldxc-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/ldxc-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/ldxc-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1985554/000168316826007862/ldxc-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

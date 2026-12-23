@@ -1,0 +1,62 @@
+{
+ "accession_no": "0001213900-26-124574",
+ "cik": "1838987",
+ "company": "SunPower Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea0313709-8k_sunpower.htm",
+  "chars_total": 4805,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 23, 2026, SunPower Inc. (the “Company”) received a letter from the Listing Qualifications Staff of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that, as a result of the Company’s delay in filing its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026 (the “Q3 Form 10-Q”), the Company is not in compliance with the timely filing requirements for continued listing under Nasdaq Listing Rule 5250(c)(1). The Nasdaq letter provides that the Company has until January 22, 2027 to submit to Nasdaq a plan to regain compliance. If Nasdaq accepts such plan, it may grant an extension of up to 180 calendar days to regain compliance. The Nasdaq letter has no immediate effect on the listing or trading of the Company’s common stock or warrants. The Company’s Form 12b-25 notice (the “Form 12b-25”) filed with the Securities and Exchange Commission (the “SEC”) on November 12, 2026 stated that the Q3 Form 10-Q was delayed because the Company required more time to compile and process certain information for inclusion in the Q3 Form 10-Q. The Company continues to work diligently to complete its Q3 Form 10-Q. The Company intends to file its Q3 Form 10-Q as promptly as possible to retain compliance with Nasdaq Listing Rule 5250(c)(1).",
+    "chars_total": 1375,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01. Regulation FD Disclosure. On November 27, 2026, the Company issued a press release disclosing the Company’s receipt of the Nasdaq letter discussed in Item 3.01 above. A copy of the press release is attached as Exhibit 99.1 hereto and incorporated herein by reference. In accordance with General Instruction B.2 of Form 8-K, the information furnished under this Item 7.01, including Exhibit 99.1, shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, nor shall such information be deemed incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act except as shall be expressly set forth by specific reference in such a filing.",
+    "chars_total": 815,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm",
+   "description": "PRESS RELEASE DATED NOVEMBER 27, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/spwr-20261123.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/spwr-20261123_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/spwr-20261123_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/spwr-20261123_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026124574/ea031370901ex99-1.htm",
+   "description": "PRESS RELEASE DATED NOVEMBER 27, 2026",
+   "text": "EX-99.1 2 ea031370901ex99-1.htm PRESS RELEASE DATED NOVEMBER 27, 2026 Exhibit 99.1 SunPower Receives Notice of Deficiency from Nasdaq Related to Delayed Filing of Quarterly Report on Form 10-Q for Third Quarter 2026 OREM, Utah (November 27, 2026) – SunPower Inc. (Nasdaq “SPWR”) today announced that it received a deficiency notification letter from the Listing Qualifications staff of The Nasdaq Stock Market LLC (“Nasdaq”) on November 23, 2026 (the “Notice”). The Notice indicated that the Company was not in compliance with Nasdaq Listing Rule 5250(c)(1) (the “Listing Rule”) because it did not timely file its Quarterly Report on Form 10-Q for the quarter ended September 27, 2026 (the “Q3 Form 10-Q”). The Listing Rules require Nasdaq-listed companies to timely file all required periodic reports with the SEC. The Notice has no immediate effect on the listing of the Company’s common stock or warrants. In accordance with Nasdaq’s listing rules, the Company has 60 calendar days after the Notice to submit a plan to regain compliance with the Listing Rule. The Company continues to work diligently to complete its Q3 Form 10-Q. The Company intends to file its Q3 Form 10-Q as promptly as possible to retain compliance with Nasdaq Listing Rule 5250(c)(1). About SunPower SunPower Inc. (Nasdaq: SPWR) is a leading residential solar services provider in North America. The Company’s digital platform and installation services support energy needs for customers wishing to make the transition to a more energy-efficient lifestyle. For more information visit www.sunpower.com. Company Contacts: Sioban Hickie VP Investor Relations IR@sunpower.com (801) 515-8727 Source: SunPower Inc.",
+   "chars_total": 1684,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-119687",
+ "cik": "1397795",
+ "company": "MEDO Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ea0311372-10q_medo.htm",
+  "chars_total": 46990,
+  "going_concern": [
+   "icals in the pharmaceutical industry: specialty retail, specialty mail-order, and SNF/ALF Institutional. NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in accordance with the Financial Accounting Standards Board (“ FASB ”) “FASB Accounting Standard Codification™” (the “ Codification ”) which is the source of authoritative accounting principles recognized by the FASB to be applied by nongovernmental entities in the preparation of financial statements in conformity with generally accepted accounting principles (“ GAAP ”) in the United States. Going Concern The accompanying financial statements have been prepared on a going concern basis, which assumes that the Company will continue to operate and will realize its assets and discharge its liabilities in the normal course of business. The Company has incurred significant operating losses since inception and, as of September 30, 2026, had a working capital deficit of $ 395,562 and an accumulated deficit of $ 117,963,021 . These conditions, together with the Company’s anticipated future cash requirements and limited sources of operating cash flows, raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year following the date these financial statements are issued. The Company’s ability to continue as a going concern is dependent upon its ability to obtain additional financing, generate sufficient revenues, and ultimately achieve profitable operations. Management intends to address the Company’s liquidity requirements through a combination of additional debt and equity financing, continued financial support from existing funding sources, and the issuance of common stock in exchange for services, where appropriate. The Company currently receives financial support from Medo Healthcare, LLC, which has provided interest-free loans payable on demand to fund certain operating and working capital requirements. Historically, the Company has also financed its operations through private placements of equity securities and short-term borrowings. Management intends to pursue similar financing arrangements as necessary to support the Company’s ongoing operations. Although management continues to explore alternative sources of financing, there can be no assurance that additional funding will be avai",
+   "pendent upon its ability to obtain additional financing, generate sufficient revenues, and ultimately achieve profitable operations. Management intends to address the Company’s liquidity requirements through a combination of additional debt and equity financing, continued financial support from existing funding sources, and the issuance of common stock in exchange for services, where appropriate. The Company currently receives financial support from Medo Healthcare, LLC, which has provided interest-free loans payable on demand to fund certain operating and working capital requirements. Historically, the Company has also financed its operations through private placements of equity securities and short-term borrowings. Management intends to pursue similar financing arrangements as necessary to support the Company’s ongoing operations. Although management continues to explore alternative sources of financing, there can be no assurance that additional funding will be available when required or on terms acceptable to the Company. Furthermore, the continued availability of financial support from Medo Healthcare, LLC is not guaranteed. Accordingly, management’s plans do not alleviate the substantial doubt regarding the Company’s ability to continue as a going concern. The accompanying financial statements do not include any adjustments relating to the recoverability and classification of assets or the amounts and classification of liabilities that might be necessary if the Company is unable to continue as a going concern. F- 7 Reverse Split On September 23, 2026 the Company effected a 1 for 100,000 reverse split of its common stock. All reference to common shares in this Report have been retroactively adjusted to reflect this split unless specifically stated otherwise. Earnings (Loss) Per Share The weighted-average common shares outstanding for both basic and diluted (loss) per share for all periods presented were calculated, in accordance with the Financial Accounting Standards Board’s (the “FASB”) Accounting Standards Codification (“ASC”) 260, Earnings Per Share. To the extent the 10,000,000 shares of Series A Convertible Preferred Stock, which is convertible into 25,000 common shares, is anti-dilutive, it is excluded from the calculation of diluted earnings (loss) per share. Use of Estimates The preparation of financial statements in conformity with US GAAP requ"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ea031137201ex31.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ea031137201ex32.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ck0001397795-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ck0001397795-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ck0001397795-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ck0001397795-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1397795/000121390026119687/ck0001397795-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

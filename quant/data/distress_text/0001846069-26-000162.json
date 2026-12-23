@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001846069-26-000162",
+ "cik": "1846069",
+ "company": "Nextdoor Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-01",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1846069/000184606926000162/nxdr-20261001.htm",
+  "chars_total": 4077,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 1, 2026, Nextdoor Holdings, Inc. (the “Company”), acting pursuant to authorization from its Board of Directors, notified the New York Stock Exchange (the “NYSE”) of its intention to voluntarily withdraw the listing of its Class A common stock, par value $0.0001 per share (the “Common Stock”), from the NYSE and transfer the listing to The Nasdaq Stock Market LLC (“Nasdaq”). The Company expects that listing and trading of its Common Stock on the NYSE will end at market close on October 13, 2026 and trading will begin on Nasdaq at market open on October 14, 2026. The Common Stock has been approved for listing on Nasdaq, where it will continue to trade under its current ticker symbol \"NXDR.\"",
+    "chars_total": 818,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure. The Company issued the news release attached hereto as Exhibit 99.1 in connection with the transfer of the listing of its Common Stock to Nasdaq. The information furnished under this Item 7.01 and in the accompanying Exhibit 99.1 shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, nor incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, regardless of any general incorporation language in such filing, unless expressly incorporated by specific reference in such filing.",
+    "chars_total": 694,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1846069/000184606926000162/ex991nxdrtotransferstockex.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1846069/000184606926000162/nxdr-20261001.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1846069/000184606926000162/nxdr-20261001_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1846069/000184606926000162/nxdr-20261001_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1846069/000184606926000162/ex991nxdrtotransferstockex.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 2 ex991nxdrtotransferstockex.htm EX-99.1 Document Exhibit 99.1 Nextdoor to Transfer Stock Exchange Listing to Nasdaq Capital Market SAN FRANCISCO, CA — October 1, 2026 — Nextdoor Holdings, Inc. (NYSE: NXDR), the essential neighborhood network, today announced that it will voluntarily transfer its stock exchange listing to the Nasdaq Capital Market from the New York Stock Exchange, effective October 13, 2026 after market close. Nextdoor Holdings, Inc. common stock is expected to begin trading as a Nasdaq-listed security on October 14, 2026. The Company will retain its current ticker symbol “NXDR”. “Our stock exchange move will allow us to leverage Nasdaq’s cutting-edge technology and information in serving our shareholders while also driving efficiencies,” said Nextdoor CEO and Co-Founder Nirav Tolia. “We are excited to be joining many of the world’s largest and most innovative companies on Nasdaq.” Nextdoor uses its Investor Relations website ( investors.nextdoor.com ), its X handle ( x.com/ Nextdoor ), its LinkedIn Home Page ( linkedin.com/company/nextdoor-com ), and Nirav Tolia’s LinkedIn posts ( https://www.linkedin.com/in/niravtolia/ ) and X posts ( https://x.com/niravtolia ) as a means of disseminating or providing notification of, among other things, news or announcements regarding its business or financial performance, investor events, press releases, and earnings releases, and as a means of disclosing material nonpublic information and for complying with its disclosure obligations under Regulation FD. About Nextdoor Nextdoor (NYSE: NXDR) is the essential neighborhood network for over 110 million verified neighbors, offering trusted local news, real-time safety alerts, neighbor recommendations, for sale and free listings, and events. Nextdoor connects neighbors to the people, places, and information that matter most in their local communities. In addition, businesses, news publishers, and public agencies use Nextdoor to share important information and engage with neighborhoods at scale. Download the app or join the neighborhood at nextdoor.com . For more information and media assets, visit nextdoor.com/newsroom . Safe Harbor Statement This press release contains “forward-looking” statements that are based on our beliefs and assumptions and on information currently available to us. Forward-looking statements may involve known and unknown risks, uncertainties, and other factors that may cause our actual results, performance, or achievements to be materially different from those expressed or implied by the forward-looking statements. These statements include, but are not limited to, statements regarding the transfer of our stock exchange listing from NYSE to Nasdaq. Except as required by law, we assume no obligation to update these forward-looking statements publicly or to update the reasons actual results could differ materially from those anticipated in the forward-looking statements, even if new information becomes available in the future. Important factors that could cause our actual results to differ materially are detailed from time to time in the reports we file with the Securities and Exchange Commission (“SEC”), including those more fully described in our Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, and other filings and reports that we may file from time to time with the SEC. Copies of reports filed with the SEC are available on the Investor Relations page of our website at investors.nextdoor.com and on the SEC’s website at www.sec.gov. Contacts Investor Relations: Colin Bourland ir@nextdoor.com Media Relations: Kelsey Grady press@nextdoor.com",
+   "chars_total": 3653,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

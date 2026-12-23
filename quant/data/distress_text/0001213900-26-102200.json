@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-102200",
+ "cik": "1707910",
+ "company": "Reborn Coffee, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-22",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026102200/ea0306128-8k_reborn.htm",
+  "chars_total": 6217,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Periodic Filing Requirement As previously disclosed by Reborn Coffee, Inc. (the “Company”) in its Current Report on Form 8-K filed on September 2, 2026, the Company received a notice from Nasdaq Listing Qualifications (“Nasdaq”) notifying the Company that, as it has not yet filed its Quarterly Report on Form 10-Q for the period ended June 30, 2026 (the “June 30 Form 10-Q”), the Company no longer complies with Listing Rule 5250(c)(1) (the “Nasdaq Listing Rule”) for continued listing on Nasdaq. On September 16, 2026, the Company received a notice from Nasdaq notifying the Company that based on the September 14, 2026, filing of the June 30 Form 10-Q, the Nasdaq has determined that the Company complies with the Nasdaq Listing Rule, and accordingly, the matter is closed. Stockholders’ Equity Requirement On September 16, 2026, the Company received a notice (the “Notice”) from Nasdaq notifying the Company that it is no longer in compliance with the minimum stockholders’ equity requirement for continued listing on The Nasdaq Capital Market. Nasdaq Listing Rule 5550(b)(1) requires listed companies to maintain stockholders’ equity of at least $2,500,000. In the June 30 Form 10-Q, the Company reported stockholders’ equity of $735,642, which is below the minimum stockholders’ equity required for continued listing pursuant to Nasdaq Listing Rule 5550(b)(1). In addition, the Company does not currently meet the alternative compliance standards relating to the market value of listed securities or net income from continuing operations. Under Nasdaq rules, the Company has 45 calendar days, or until November 2, 2026, to submit a plan to regain compliance. If the Company’s plan to regain compliance is accepted, Nasdaq can grant an extension of up to 180 calendar days from the date of the Notice for the Company to regain compliance. The Company is presently evaluating various courses of action to regain compliance and intends to timely submit a plan to Nasdaq to regain compliance with the Nasdaq Listing Rule 5550(b)(1). However, there can be no assurance that the Company’s plan will be accepted or that if it is, the Company will be able to regain compliance and maintain its listing on The Nasdaq Capital Market. If the Company’s plan is not accepted, the Company will have the opportunity to appeal the decision to a Nasdaq Hearings Panel. The Notice has no immediate effect on the listing of the Company’s Common Stock. Cautionary Statement Regarding Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. These forward-looking statements include, but are not limited to, statements regarding the Company’s ability to regain compliance with Nasdaq’s minimum stockholders’ equity requirement, the Company’s plans to consider available options to regain compliance, and the Company’s eligibility for an additional compliance period. Forward-looking statements are based on current expectations and assumptions, are subject to risks and uncertainties, and are not guarantees of future performance. Actual results could differ materially from those contemplated by the forward-looking statements as a result of certain factors detailed in the Company’s filings with the Securities and Exchange Commission (the “SEC”), including the risks and uncertainties described in more detail in the Company’s filings with the SEC, including its Annual Report on Form 10-K for the fiscal year ended December 31, 2025, and subsequent reports filed with the SEC. The Company undertakes no obligation to update or revise any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law. 1",
+    "chars_total": 3946,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026102200/rebn-20260916.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026102200/rebn-20260916_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707910/000121390026102200/rebn-20260916_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

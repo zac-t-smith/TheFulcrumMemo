@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-056471",
+ "cik": "1211805",
+ "company": "My Size, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/form8-k.htm",
+  "chars_total": 5368,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On December 11, 2026, My Size, Inc. (the “Company”) received written notice (the “Notification Letter”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that the Company was not in compliance with the minimum bid price requirement of $1.00 per share for continued listing on the Nasdaq Capital Market under Nasdaq Listing Rule 5550(a)(2) (the “Bid Price Rule”). The determination was based on the closing bid price of the Company’s common stock, par value $0.001 per share (the “Common Stock”), for the 30 consecutive business days ended December 10, 2026. On December 10, 2026, the Company effected a previously announced 1-for-2.65 reverse stock split of its Common Stock (the “Reverse Stock Split”) with the objective of regaining compliance with the Bid Price Rule. The Company believes that the Reverse Stock Split will enable it to regain compliance with the Bid Price Rule, subject to Nasdaq’s applicable requirements for demonstrating sustained compliance. The Notification Letter further indicated that, pursuant to Nasdaq Listing Rule 5810(c)(3)(A)(iv), the Company is not eligible for the customary 180-calendar-day compliance period as a result of its implementation of a 1-for-8 reverse stock split on August 12, 2026. Accordingly, the Company intends to timely request a hearing before the Nasdaq Hearings Panel (the “Panel”) to seek continued listing while it demonstrates compliance with the Bid Price Rule. The hearing request, which must be submitted by December 18, 2026, will automatically stay any suspension or delisting action pending the Panel’s decision, and the Common Stock will continue to trade on Nasdaq during that period. The Company believes that the Reverse Stock Split will enable it to demonstrate compliance with the Bid Price Rule without the need for a hearing before the Panel. However, there can be no assurance that the Company will regain compliance with the Bid Price Rule or maintain its Nasdaq listing. Forward-Looking Statements This Current Report on Form 8-K (“Current Report”) contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements contained in this Current Report that do not relate to matters of historical fact should be considered forward-looking statements, including without limitation statements regarding the Company’s intent or ability to regain compliance with the Bid Price Rule, the anticipated effects of the Reverse Stock Split on the bid price of the Common Stock, the outcome of any Nasdaq hearing process and the Company’s intent or ability to maintain the Common Stock’s listing on Nasdaq. All forward-looking statements reflect the Company’s beliefs and assumptions only as of the date of this Current Report. The Company undertakes no obligation to update forward-looking statements to reflect future events or circumstances, except as required by applicable law.",
+    "chars_total": 3062,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/mysz-20261211.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/mysz-20261211_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1211805/000149315226056471/mysz-20261211_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

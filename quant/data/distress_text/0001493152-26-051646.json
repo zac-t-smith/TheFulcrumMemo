@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001493152-26-051646",
+ "cik": "1527762",
+ "company": "Chaince Digital Holdings Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/form10-q.htm",
+  "chars_total": 221987,
+  "going_concern": [
+   "perations have been reclassified and presented as separate line items in the condensed consolidated balance sheets for all periods presented. See Note 5 — “Discontinued Operations.” 13 CHAINCE DIGITAL HOLDINGS INC. (FORMERLY KNOWN AS MERCURITY FINTECH HOLDING INC.) NOTES TO UNAUDITED CONSOLIDATED FINANCIAL STATEMENTS (CONTINUED) (In U.S. dollars, except for number of shares and per share data) 3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Going concern The accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”), which contemplate continuation of the Company as a going concern. As of September 30, 2026, the Company had an accumulated deficit of approximately $ 688 million and incurred a net loss of approximately $ 2.2 million for the nine months ended September 30, 2026. The Company has experienced recurring operating losses. The Company generated negative cash flows from operating activities during the current period, and it has historically experienced negative cash flows from operating activities. These conditions, when considered in the aggregate, initially raised substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the consolidated financial statements are issued, in accordance with ASC 205-40, Presentation of Financial Statements—Going Concern. As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 34 million, short-term investments of approximately $ 14 million that are readily convertible into cash, and stablecoin holdings of approximately $ 13 million. Although the Company made a $ 20 million investment in a private investment fund subsequent to September 30, 2026, management believes that the Company’s remaining financial resources and liquidity are sufficient to support its planned business operations, future growth initiatives, capital expenditures, and working capital requirements for at least twelve months following the issuance of these consolidated financial statements. In response to the conditions described above, management has implemented and continues to implement plans designed to improve the Company’s operating results and liquidity. These plans include (i) increasing customer acquisition efforts and expanding service offerings with",
+   "nt plans designed to improve the Company’s operating results and liquidity. These plans include (i) increasing customer acquisition efforts and expanding service offerings within the Company’s financial services and advisory businesses, which have become the Company’s primary revenue-generating activities, (ii) continuing to strengthen and expand the Company’s professional services team to support revenue growth and operational scalability, and (iii) pursuing selective growth opportunities in blockchain and digital asset solutions and AI-enabled intelligent manufacturing, where management believes the Company can leverage its existing expertise and infrastructure. Management believes that these actions, together with the Company’s current liquidity position, will enable the Company to meet its obligations as they become due and support the continued execution of its business strategy. While management’s plans are subject to inherent uncertainties, including the Company’s ability to successfully attract new clients and execute its growth initiatives, management has concluded that the implementation of these plans, combined with the Company’s available cash resources, alleviates the substantial doubt previously identified regarding the Company’s ability to continue as a going concern for a period of at least one year from the date of issuance of these consolidated financial statements. The consolidated financial statements do not include any adjustments that might result from the outcome of these uncertainties. Basis of presentation and use of estimates The accompanying consolidated financial statements have been prepared in accordance with United States Generally Accepted Accounting Principles (“U.S. GAAP”). The preparation of consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, disclosures of contingent assets and liabilities at the balance sheet dates and the reported amounts of revenue and expenses during the reporting periods. Significant estimates and assumptions reflected in the Company’s consolidated financial statements include, but are not limited to, allowance for credit losses, useful lives of property and equipment and intangible assets, impairment of long-lived assets, long-term investments and goodwill, the valuation of cry"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/ex3-2.htm",
+   "description": "EX-3.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/cd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/cd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/cd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/cd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/cd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-116918",
+ "cik": "2081536",
+ "company": "White Pearl Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/ea0308541-10q_whitepearl.htm",
+  "chars_total": 113394,
+  "going_concern": [
+   "ich case, subject to compliance with applicable securities laws, the Company may issue additional securities or incur debt prior to or in connection with such Business Combination. The Company initially has until August 3, 2027 to consummate the initial Business Combination (assuming no extensions). If the Company does not complete a Business Combination, the Company will wind up, dissolve and liquidate pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. Notwithstanding management’s belief that the Company would have sufficient funds to execute its business strategy, there is a possibility that business combination might not happen within the completion window, and there is no assurance that the Company’s plans to consummate a business combination will be successful. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, management has determined that the mandatory liquidation, should a business combination not occur, and potential subsequent dissolution, raises substantial doubt about the Company’s ability to continue as a going concern. Therefore, management believes that it would be prudent to include in its disclosure language about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The unaudited condensed financial statements do not include any adjustments to the carrying amounts of assets or liabilities that might result from the outcome of this uncertainty. Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including rising trade tensions between the U.S. and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. As a result of these circumstances and the ongoing conflicts and/or other future global conflicts, including but not limited to the Russia/Belarus/Ukraine and the Hamas/Iran/Lebanon/Israel conflicts, the Company’s ability to consummate a Business Co",
+   "of our public shares upon completion of our Business Combination, in which case we may issue additional securities or incur debt in connection with such Business Combination. The Company initially has until August 3, 2027 to consummate the initial Business Combination (assuming no extensions). If the Company does not complete a Business Combination, the Company will wind up, dissolve and liquidate pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. Notwithstanding management’s belief that the Company would have sufficient funds to execute its business strategy, there is a possibility that business combination might not happen within the completion window, and there is no assurance that the Company’s plans to consummate a business combination will be successful. In connection with the Company’s assessment of going concern considerations in accordance with the Financial Accounting Standards Board’s Accounting Standards Codification Subtopic 205-40, “Presentation of Financial Statements - Going Concern,” management has determined that the mandatory liquidation, should a business combination not occur, and potential subsequent dissolution, raises substantial doubt about the Company’s ability to continue as a going concern. Therefore, management believes that it would be prudent to include in its disclosure language about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments to the carrying amounts of assets or liabilities that might result from the outcome of this uncertainty, should the Company be required to liquidate after August 3, 2027 (assuming no extensions). The management’s plan in addressing this uncertainty is through the Working Capital Loan. 22 Off-Balance Sheet Financing Arrangements We had no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements,"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/ea030854101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/ea030854101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/wptg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/wptg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/wptg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/wptg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2081536/000121390026116918/wptg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

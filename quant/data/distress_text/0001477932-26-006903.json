@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001477932-26-006903",
+ "cik": "2133770",
+ "company": "Arterior Solutions Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete_10q.htm",
+  "chars_total": 34309,
+  "going_concern": [
+   "pany’s ability to implement its business plan depends on its ability to raise additional capital and generate revenues from future operations. NOTE 2 - GOING CONCERN The Company’s financial statements as of October 31, 2026, have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) on a going concern basis, which contemplates the realization of assets and settlement of liabilities in the normal course of business. As of October 31, 2026, the Company had an accumulated deficit of $ 1,207 and negative cash flows from operating activities of $ 470 for the six months ended October 31, 2026. Management believes that existing cash resources, together with anticipated cash flows from operations, may not be sufficient to meet the Company’s obligations and fund its planned operations for at least the next twelve months. Management plans to address these conditions by continuing the sale of common stock under the Company’s registration statement, seeking additional customer engagements, and controlling operating costs; however, there can be no assurance that these plans will be successful. Accordingly, these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 3 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“US GAAP”). New Accounting Pronouncements Management of Arterior Solutions Corp continues to monitor and evaluate recently issued accounting pronouncements that are not yet effective. Management will adopt these standards as required and does not expect that recently issued standards will have a material impact on the Company’s financial statements. Use of Estimates The preparation of financial statements in conformity with US GAAP requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, and expenses, as well as disclosures of contingent assets and liabilities. Actual results could differ from these estimates. Cash and Cash Equivalents The Company conside",
+   "f Contents OFF-BALANCE SHEET ARRANGEMENTS As of the date of this Quarterly Report, we do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that are material to investors. GOING CONCERN The Company’s financial statements have been prepared on a going concern basis. As of October 31, 2026, the Company had an accumulated deficit of $1,207 and negative cash flows from operating activities of $470 for the six months ended October 31, 2026. Management believes that existing cash resources, together with anticipated cash flows from operations, may not be sufficient to meet the Company’s obligations and fund its planned operations for at least the next twelve months. Management plans to address these conditions by continuing the sale of common stock under the Company’s registration statement, seeking additional customer engagements, and controlling operating costs; however, there can be no assurance that these plans will be successful. Accordingly, these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date of this report. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK. As a “smaller reporting company” as defined by Item 10 of Regulation S-K, the Company is not required to provide information required by this Item. ITEM 4. CONTROLS AND PROCEDURES Disclosure Controls and Procedures Our disclosure controls and procedures are designed to ensure that information required to be disclosed in reports that we file or submit under the Securities Exchange Act of 1934 is recorded, processed, summarized and reported within the time periods specified in the rules and forms of the Securities and Exchange Commission. Our principal executive officer and principal financial and accounting officer have reviewed the effectiveness of our “disclosure controls and procedures” (as defined in the Securities Exchange Act of 1934 Rules 13a-15(e) and 15d-15(e)) as of the end of the period covered by this Quarterly Report on Form 10-Q and have concluded that the disclosure con"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete-20261031_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226006903/arete-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-051802",
+ "cik": "1618835",
+ "company": "Evofem Biosciences, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/form10-q.htm",
+  "chars_total": 187109,
+  "going_concern": [
+   "orce existing alleged defaults or additional events of default occur under its outstanding debt arrangements there will be a material adverse effect on commercialization operations and the Company’s ability to execute its strategic development plan for future growth. If the Company cannot successfully raise additional capital and implement its strategic development plan, the Company may be forced to make further reductions in spending, including spending in connection with its commercialization activities, extend payment terms with suppliers, liquidate assets where possible at a potentially lower amount than as recorded in the condensed consolidated financial statements, suspend or curtail planned operations, or cease operations entirely. Any of these could materially and adversely affect the Company’s liquidity, financial condition and business prospects, and the Company would not be able to continue as a going concern. The Company has concluded that these circumstances and the uncertainties associated with the Company’s ability to obtain additional equity or debt financing on terms that are favorable to the Company, or at all, and otherwise succeed in its future operations raise substantial doubt about the Company’s ability to continue as a going concern. 2. Summary of Significant Accounting Policies Use of Estimates The preparation of interim condensed consolidated financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the amounts reported in the interim condensed consolidated financial statements and the notes thereto. Significant estimates affecting amounts reported or disclosed in the interim condensed consolidated financial statements include, but are not limited to: the assumptions used in measuring the revenue gross-to-net variable consideration items; the allowance for expected credit losses estimate; the assumptions used in estimating the notes carried at fair value, preferred stock, and purchase rights; and the assumptions used in the valuation of inventory, the intangible asset, and contingent liabilities; the useful lives and recoverability of long-lived assets; and the valuation of deferred tax assets. The Company bases its estimates on historical experience and other market-specific or other relevant assumptions that it believes to be reasonable under the circumstances and adjusts when f",
+   ", or other means, or is unable to obtain funding on terms favorable to the Company, there will be a material adverse effect on commercialization and development operations and the Company’s ability to execute its strategic development plan for future growth. If the Company cannot successfully raise additional funding and implement its strategic development plan, the Company may be forced to make further reductions in spending, including spending in connection with its commercialization activities, extend payment terms with suppliers, liquidate assets where possible at a potentially lower amount than as recorded in the interim condensed consolidated financial statements, suspend, or curtail planned operations, or cease operations entirely. Any of these could materially and adversely affect the Company’s liquidity, financial condition and business prospects, and the Company would not be able to continue as a going concern. The Company has concluded that these circumstances and the uncertainties associated with the Company’s ability to obtain additional equity or debt financing on terms that are favorable to the Company, or at all, and otherwise succeed in its future operations raise substantial doubt about the Company’s ability to continue as a going concern. If we are unable to continue as a going concern due to our significant debt, much of which is due within the next six to twelve months, due to the default which Future Pak has alleged, or any number of other factors, we may have to liquidate our assets and, in doing so, we may receive less than the value at which those assets are carried on our consolidated financial statements. Any of these developments would materially and adversely affect the price of our stock and the value of an investment in our stock. As a result, our interim condensed consolidated financial statements include explanatory disclosures expressing substantial doubt about our ability to continue as a going concern. The opinion of our independent registered public accounting firm on our audited consolidated financial statements as of and for the years ended December 31, 2025 and 2024 contained an explanatory paragraph regarding substantial doubt about our ability to continue as a going concern. Future reports on our consolidated financial statements may include an explanatory paragraph with respect to our ability to continue as a going"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/evfm-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/evfm-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/evfm-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/evfm-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1618835/000149315226051802/evfm-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

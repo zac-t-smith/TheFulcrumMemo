@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-012521",
+ "cik": "2070900",
+ "company": "Quantumsphere Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/quantumsphereacq_10q.htm",
+  "chars_total": 109364,
+  "going_concern": [
+   "amending its Amended and Restated Memorandum and Articles of Association) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“U.S. GAAP”) and pursuant to the rules and regulations of the SEC. Accordingly, they do not include all of the information and footnotes required by the U.S. GAAP. In the opinion of management, the unaudited condensed financial statements reflect all adjustments, which include only normal recurring adjustments necessary for the fair statement of the balances and results for the periods presented. They should be read in conjunction with the Company’s Annual Report on Form 10-K, as filed with the SEC on June 15, 2026. The interim results for the three and six months ended September 30, 2026 are not necessarily indicative of the results th",
+   "amending its Amended and Restated Memorandum and Articles of Association) to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statement does not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 23 Contractual Obligations Promissory Note — Related Party On March 9, 2025 and July 22, 2025, the Sponsor agreed to loan the Company up to an aggregate amount of $200,000 and $500,000, respectively, to be used, in part, for transaction costs incurred in conne"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/quantumsphereacq_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/quantumsphereacq_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/quantumsphereacq_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/quantumsphereacq_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/qumsu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/qumsu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/qumsu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/qumsu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070900/000182912626012521/qumsu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001213900-26-118962",
+ "cik": "2028293",
+ "company": "Rain Enhancement Technologies Holdco, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026118962/ea0312095-8k_rain.htm",
+  "chars_total": 6121,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 6, 2026, Rain Enhancement Technologies Holdco, Inc. (the “Company”) received a deficiency letter (the “Letter”) from the Nasdaq Listing Qualifications Department (the “Staff”) notifying the Company that, based upon the closing bid price of the Company’s Class A common stock, par value $0.0001 per share (the “Class A Common Stock”), for the 30 consecutive business day period ended November 5, 2026, the Company no longer satisfies the requirement to maintain a minimum bid price of $1.00 per share required for continued listing on The Nasdaq Capital Market pursuant to Nasdaq Listing Rule 5550(a)(2) (the “Minimum Bid Price Requirement”). The Letter has no immediate effect on the listing of the Class A Common Stock, which continues to trade on The Nasdaq Capital Market under the symbol “RAIN”. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has until May 5, 2027 to regain compliance with the Minimum Bid Price Requirement (the “Compliance Period”). To regain compliance, the closing bid price for the Class A Common Stock must be at least $1.00 per share for a minimum of ten consecutive business days during the Compliance Period, unless the Staff exercises its discretion to extend this ten business day period. If the Company does not regain compliance with the Minimum Bid Price Requirement within the Compliance Period (including any extensions that may be granted by Nasdaq), the Staff will provide written notice to the Company that the Class A Common Stock will be subject to delisting. At that time, the Company may appeal the Staff’s delisting determination to a hearings panel, however, there can be no assurance that, if the Company receives a delisting notice and appeals the delisting determination by the Staff, that such appeal would be successful. There can be no assurance that the Company will be able to regain compliance with the Minimum Bid Price Requirement. Forward Looking Statements Certain information contained in this Current Report on Form 8-K consists of forward-looking statements that involve risks, uncertainties and assumptions that are difficult to predict. Words such as “must,” “will,” “may,” “intends,” “expects,” and similar expressions, or the use of future tense, identify forward-looking statements, but their absence does not mean that a statement is not forward-looking. Such forward-looking statements are not guarantees of performance and actual actions or events could differ materially from those contained in such statements. For example, there can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the Compliance Period. Additional factors that could cause actual results to differ from the forward-looking statements herein include potential adverse effects on the Company’s business related to the disclosures made in this Current Report on Form 8-K, or the initiation of new legal proceedings, volatility of the Company’s stock price, and the other risk factors discussed under the caption “Risk Factors” in the Company’s most recent Annual Report on Form 10-K and the Company’s other filings with the Securities and Exchange Commission. The forward-looking statements contained in this Current Report on Form 8-K speak only as of the date of this report and the Company undertakes no obligation to publicly update any forward-looking statements to reflect changes in information, events or circumstances after the date of this report, unless required by law. 1",
+    "chars_total": 3616,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026118962/rain-20261106.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026118962/rain-20261106_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026118962/rain-20261106_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026118962/rain-20261106_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

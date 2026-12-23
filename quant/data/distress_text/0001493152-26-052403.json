@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052403",
+ "cik": "1068689",
+ "company": "Data443 Risk Mitigation, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/form10-q.htm",
+  "chars_total": 105121,
+  "going_concern": [
+   "ost-Implementation Review (PIR) activities have included forming a Credit Losses Transition Resource Group, conducting outreach with stakeholders of all types, developing educational materials and staff question-and-answer guidance, conducting educational workshops, and performing an archival review of financial reports. ASU No. 2022-02 is effective for annual and interim periods beginning after December 15, 2022. The adoption of this standard did not have a significant impact on the Company’s consolidated financial statements. Recently Issued Accounting Pronouncements The Company has considered all other recently issued accounting pronouncements and does not believe the adoption of such pronouncements will have a material impact on its consolidated financial statements. NOTE 2: LIQUIDITY AND GOING CONCERN The accompanying financial statements have been prepared assuming that we will continue as a going concern. As reflected in the financial statements, we have incurred significant current period losses and we have negative working capital and an accumulated deficit. We have relied upon loans and issuances of our equity to fund our operations. These conditions, among others, raise substantial doubt about our ability to continue as a going concern. Management’s plans regarding these matters, include raising additional debt or equity financing, the terms of which might not be acceptable and Management may not mitigate the conditions that raise to substantial doubt. The accompanying financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 3: PROPERTY AND EQUIPMENT The following table summarizes the components of our property and equipment as of the dates presented: SCHEDULE OF COMPONENTS OF PROPERTY AND EQUIPMENT September 30, December 31, 2026 2025 Furniture and Fixtures $ 6,103 $ 6,103 Computer Equipment 1,053,193 1,053,193 Property and equipment, gross 1,059,296 1,059,296 Accumulated depreciation ( 997,385 ) ( 923,342 ) Property and equipment, net of accumulated depreciation $ 61,911 $ 135,954 Depreciation expense for the nine months ended September 30, 2026 and 2025, was $ 74,043 and $ 87,737 , respectively. During the three months ended September 30, 2026 and 2025, we purchased property and equipment of $- 0 - and $- 0 -, respectively. 8 NOTE 4: INTELLECTUAL PROPERTY The following table summarizes the",
+   "cal facts contained in this Quarterly Report may be forward-looking statements. These forward-looking statements can generally be identified by the use of forward-looking terminology, including the terms “believes,” “estimates,” “continues,” “anticipates,” “expects,” “seeks,” “projects,” “intends,” “plans,” “may,” “will,” “would” or “should” or, in each case, their negative or other variations or comparable terminology. They appear in a number of places throughout this Quarterly Report, and include statements regarding our intentions, beliefs, or current expectations concerning, among other things, our results of operations, financial condition, liquidity, prospects, growth, strategies, future acquisitions, and the industry in which we operate. By their nature, forward-looking statements involve risks and uncertainties because they relate to events and depend on circumstances that may or may not occur in the future. We believe that these risks and uncertainties include, but are not limited to, those described in the “Risk Factors” section of the Annual Report, which include, but are not limited to, the following: ● we will need additional capital to fund our operations; ● there is substantial doubt about our ability to continue as a going concern; ● we will face intense competition in our market, and we may lack sufficient financial and other resources to maintain and improve our competitive position; ● we are dependent on the continued services and performance of our founder and Chief Executive Officer, Jason Remillard; ● our common stock is currently quoted on the OTC Pink and is thinly traded, reducing your ability to liquidate your investment in us; ● we have had a history of losses and may incur future losses, which may prevent us from attaining profitability; ● the market price of our common stock may be volatile and may fluctuate in a way that is disproportionate to our operating performance; ● we have shares of preferred stock that have special rights that could limit our ability to undertake corporate transactions, inhibit potential changes of control, and reduce the proceeds available to our common stockholders in the event of a change in control; ● we have never paid and do not intend to pay cash dividends; ● our Chief Executive Officer has the ability to control all matters submitted to stockholders for approval, which limits our stockholders’ ab"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/atds-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/atds-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/atds-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/atds-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1068689/000149315226052403/atds-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

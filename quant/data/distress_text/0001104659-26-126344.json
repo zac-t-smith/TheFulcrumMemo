@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001104659-26-126344",
+ "cik": "1575793",
+ "company": "Energous Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-20260930x10q.htm",
+  "chars_total": 121503,
+  "going_concern": [
+   "3 million for the nine months ended September 30, 2025. Critical Accounting Policies and Estimates Use of Estimates. The preparation of financial statements in conformity with generally accepted accounting principles in the United States of America (“U.S. GAAP”) requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and the disclosure of contingent liabilities at the date of the financial statements as well as the reported expenses during the reporting periods. Some of these judgments can be subjective and complex, and, consequently, actual results may differ from these estimates. Although we believe that management’s estimates and assumptions are reasonable, they are based upon information available at the time the estimates and assumptions were made. Actual results could differ from those estimates. Going Concern . Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” requires management to assess our ability to continue as a going concern. In accordance with this guidance, we have evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern within one year after the date that the financial statements are issued. We anticipate that cash flows generated from operations and our cash and cash equivalents will be sufficient to meet our liquidity needs for at least the next 12 months. Determining the extent to which conditions or events raise substantial doubt about our ability to continue as a going concern requires significant judgment and estimation by us. Our significant estimates related to this analysis may include identifying business factors used in the forecasted financial results and liquidity. We believe that the estimated values used in our going concern analysis are based on reasonable assumptions. However, such assumptions are inherently uncertain, and actual results could differ materially from those estimates. Warrants. We account for warrants as either equity-classified or liability-classified instruments based on an assessment of the warrant’s specific terms and applicable authoritative guidance in ASC 480, “Distinguishing Liabilities from Equity” (“ASC 480”), and ASC 815, “Derivatives and Hedging” (“ASC 815”). The assessment considers whet"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575793/000110465926126344/watt-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

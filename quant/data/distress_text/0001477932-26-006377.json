@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001477932-26-006377",
+ "cik": "1938338",
+ "company": "GlobalTech Corp",
+ "form": "10-K/A",
+ "filed_date": "2026-10-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global_10ka.htm",
+  "chars_total": 857162,
+  "going_concern": [
+   "risdictions. New or proposed legislation, regulations or enforcement practices in the UK, the EU or other markets could increase Moda in Pelle’s compliance costs, restrict its operations, require changes to its products or business practices, or otherwise materially and adversely affect its business, financial condition and results of operations. Item 1A. Risk Factors Investing in our common stock involves a high degree of risk. You should carefully consider each of the following risks including the financial statements and the related notes, before making a decision to buy our common stock. If any of the following risks actually occurs, our business could be harmed. In that case, the trading price of our common stock could decline, and you may lose all or part of your investment. Summary Risks Associated with Our Company Our business is subject to numerous risks and uncertainties, including those below and elsewhere in this report. These risks include, but are not limited to, the following: Risks Relating to Our Liquidity and Need for Capital · We require additional capital to fund operations and meet obligations, which may not be available on acceptable terms, if at all, raising substantial doubt about our ability to continue as a going concern. Our significant indebtedness and debt service obligations may reduce cash flow, and we may be unable to meet existing or future obligations, including defaults under certain agreements. Risks Relating to Our Operations and Industry Risks Relating to Our Operations and Industry · Our telecommunications and footwear businesses are capital-intensive and depend on access to third-party infrastructure, interconnect agreements and cost management, which may limit profitability. · Cybersecurity threats and data breaches could disrupt services, compromise information and reduce customer confidence. · We may face increased licensing costs, regulatory requirements or loss of licenses. · Intellectual property risks, including loss of rights or infringement claims, could harm our business. · We may not be able to raise additional capital, or only at higher cost, and future equity issuances may dilute stockholders and reduce ownership below 50%. · We operate in highly competitive markets and may have difficulty expanding or retaining customers. · Rapid technological changes may impair our ability to remain competitive. 45 Table"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global-20251231.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global-20251231_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global-20251231_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global-20251231_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006377/global-20251231_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

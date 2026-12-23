@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001493152-26-052071",
+ "cik": "1438943",
+ "company": "RANGE IMPACT, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/form10-q.htm",
+  "chars_total": 131576,
+  "going_concern": [
+   "iquidity to operate our business over the next 12 months. If additional capital is required beyond our existing resources, we intend to pursue financing options to support the funding and execution of our growth strategy and shareholder value creation plan. 25 Our estimated cash needs for the 12-month period ending September 30, 2027 could increase if we experience lower-than-anticipated revenues or higher-than-anticipated expenses in connection with our planned business. In addition, our estimates of the cash required to operate our business may also prove to be too low, and we may spend our available financial resources faster than expected. If our existing liquidity sources are insufficient, we may need to raise additional capital. If we are unable to raise the additional capital when needed, we may be required to delay, scale back or eliminate some or all of our proposed operations, which could materially and adversely affect our business, financial condition and results of operations. Management has evaluated the Company’s liquidity and capital resources for the twelve-month period from the date of issuance of these unaudited interim financial statements and concluded that no substantial doubt exists about the Company’s ability to continue as a going concern based on the Company’s improved cash position and anticipated cash flows. Until the Company achieves positive cash flow, we expect to fund our operations, in part, through equity and debt financings. Any issuance of equity or convertible debt securities – whether to raise capital or to fund acquisitions - may result in substantial dilution to existing stockholders and involve securities with rights, preferences and privileges senior to those of our existing stockholders. Incurring additional debt would increase interest expense, liabilities and future cash commitments. In addition, capital-raising activities may result in substantial costs, including investment banking fees, legal fees, and other related costs. Net Cash Provided By (Used In) Operating Activities For the nine months ended September 30, 2026, net cash used in operating activities was $(6,122,723), comprised of: (i) a net loss of $7,671,859, (ii) non-cash depreciation of $43,002, (iii) non-cash amortization of long-term assets of $2,371,268, (iv) non-cash accretion expense of $4,459,941, (v) a loss on asset disposals of $2,039, (vi) ad"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-95",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/ex95.htm",
+   "description": "EX-95"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/rnge-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/rnge-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/rnge-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/rnge-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438943/000149315226052071/rnge-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

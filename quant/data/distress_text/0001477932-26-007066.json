@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001477932-26-007066",
+ "cik": "1525306",
+ "company": "Metech Group Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj_10q.htm",
+  "chars_total": 40709,
+  "going_concern": [
+   "tate changing its name to Metech Group Inc. Effective October 15, 2026, Metech Group Inc. changed its OTC Markets symbol from FSTJ to MEGR. Metech Group Inc. (MEGR), a Nevada corporation, is a holding company conducting business through its wholly owned operating subsidiary, METech Recycling, Inc., a Delaware corporation (collectively, the Company). The Company provides IT asset disposition (ITAD) and data center decommissioning services, including equipment removal and logistics, asset tracking, testing, data sanitization and physical destruction, refurbishment and resale. These services support customers retiring, upgrading or relocating technology infrastructure. Retired equipment is evaluated for reuse, resale or materials recovery based on its condition and the applicable customer arrangements. The Company also provides recycling and materials recovery services for end-of-life electronics and certain renewable energy equipment, including solar panels and electric vehicle batteries, through a network of U.S. processing facilities and service partners. Going Concern The Company has a limited history of profitable operations and a working capital deficit, conditions which raised substantial doubt about its ability to continue as a going concern. However, the Company's recent operations have been profitable, and management's projections indicate positive cash flows through at least November 16, 2027. In addition, the Company's significant shareholders (Note 5) have demonstrated the ability and intent to fund the Company's operations through at least November 16, 2027. Management has concluded these factors alleviate the substantial doubt, and the financial statements have been prepared on a going concern basis. Note 2 – Summary of Significant Accounting Policies Basis of Presentation The accompanying interim unaudited condensed consolidated financial statements and footnotes have been prepared in accordance with generally accepted accounting principles in the United States of America (GAAP) for interim financial information and the instructions to Rule 8-03 of Regulation S-X of the Securities and Exchange Commission. Accordingly, they do not include all of the information and footnotes required by GAAP for complete financial statements. In the opinion of management, these unaudited condensed consolidated financial statements contain all adjustments, consist"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1525306/000147793226007066/fstj-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

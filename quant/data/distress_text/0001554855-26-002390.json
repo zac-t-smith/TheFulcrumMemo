@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001554855-26-002390",
+ "cik": "1946563",
+ "company": "60 DEGREES PHARMACEUTICALS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/sxtp-20260930.htm",
+  "chars_total": 210567,
+  "going_concern": [
+   "ment timing. If those vendors do not continue to do so, or if the Company is unable to obtain additional financing in the near term, it may be required to significantly curtail or cease operations. To date, the Company has funded its operations primarily with proceeds from sales of common stock and warrants for the purchase of common stock, sales of preferred stock, proceeds from the issuance of convertible debt and borrowings under loan and security agreements. Continuation as a going concern is dependent upon the Company’s ability to meet its financial requirements, raise additional capital, and achieve gross profitability from the Company’s single marketed product. To achieve profitability, the Company expects it will need to raise additional capital to fund its activities relating to commercial support for its existing product and any future clinical research trials and operating activities. However, there can be no assurance that it will ever achieve or maintain profitability. Accordingly, there is no assurance that the Company will be able to obtain the additional capital necessary to fund its operations during the look ‑ forward period. These conditions, among others, raise substantial doubt about the ability of the Company to continue as a going concern for one year from the date these consolidated condensed financial statements are issued. 6 Management plans to fund operations of the Company through third party and related party debt/advances, private placement of restricted securities and the issuance of stock in a subsequent offering until such a time as the business achieves profitability or a business combination may be achieved. However, there can be no assurance that the Company will be successful in raising additional capital or that such capital, if available, will be on terms that are favorable to the Company. Debt financing and equity financing, if available, may involve agreements that include covenants limiting or restricting the Company’s ability to take specific actions, such as incurring additional debt, making capital expenditures or declaring dividends. If the Company raises funds through collaborations, or other similar arrangements with third parties, it may have to relinquish valuable rights to its technologies, future revenue streams, research programs or product candidates or grant licenses on terms that may not be favorable to",
+   "r that such capital, if available, will be on terms that are favorable to the Company. Debt financing and equity financing, if available, may involve agreements that include covenants limiting or restricting the Company’s ability to take specific actions, such as incurring additional debt, making capital expenditures or declaring dividends. If the Company raises funds through collaborations, or other similar arrangements with third parties, it may have to relinquish valuable rights to its technologies, future revenue streams, research programs or product candidates or grant licenses on terms that may not be favorable to the Company and/or may reduce the value of its common stock. If the Company is unable to raise additional funds through equity or debt financings when needed, it may be required to delay, limit, reduce or terminate its product development or future commercialization efforts or grant rights to develop and market its product candidates even if the Company would otherwise prefer to develop and market such product candidates itself. Management has evaluated these conditions and its plans to mitigate them and concluded that, collectively, such plans do not alleviate the substantial doubt about the Company’s ability to continue as a going concern for at least one year after the date these consolidated condensed financial statements are issued. The consolidated condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of obligations in the normal course of business, and do not include any adjustments to the amount and classification of assets and liabilities that may be necessary should the Company be unable to continue as a going concern. 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The financial statements of 60P and its subsidiary are prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”). The Company has prepared the accompanying consolidated condensed financial statements pursuant to the instructions to Form 10-Q and Article 8 of Regulation S-X of the Securities and Exchange Commission (“SEC”). These financial statements are unaudited and, in the opinion of management, all adjustments considered necessary for a fair presentation of the Company’s financial position, results of oper",
+   "ement because of the limitations of General Instruction I.B.6 of Form S-3 described above. Based on current internal projections, and taking into account the proceeds of the November 2026 warrant inducement, we estimate that our existing cash, together with expected product revenues, will be sufficient to fund our operations only through early December 2026, and we require additional capital immediately to continue operations beyond that date. This estimate reflects our management of the timing of our payments, including deferrals agreed with certain vendors, officers and directors, and assumes that our other vendors continue to accommodate extended payment timing. We are actively evaluating financing alternatives, including additional equity financings and potential business development transactions; however, no definitive arrangements are in place as of the date of this Quarterly Report, and we cannot assure you that we will be able to raise additional capital on acceptable terms, or at all. We do not currently have sufficient cash and cash equivalents to fund our operating plan for at least the next 12 months from the date of issuance of these financial statements, which raises substantial doubt about our ability to continue as a going concern, and our plans to address these conditions are not currently sufficient to alleviate that doubt. If our vendors do not continue to accommodate extended payment timing, or if we are unable to obtain additional capital in the near term, we may be required to delay, reduce or terminate our clinical programs and commercial activities, and could be forced to cease operations. Going Concern In their audit report for the fiscal year ended December 31, 2025 , our auditors have expressed substantial doubt as to our ability to continue as a going concern. Our ability to continue as a going concern is dependent upon our ability to generate cash flows from operations and obtain financing. The audited consolidated financial statements for the year ended December 31, 2025 included an explanatory paragraph in the auditor’s report referring to our recurring operating losses and expressing substantial doubt in our ability to continue as a going concern. Our future results are subject to substantial risks and uncertainties. Since our inception, we have not demonstrated the ability to generate enough revenues to date to cover operatin"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/ex311_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/ex312_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/ex321_3.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/ex322_4.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/sxtp-20260930_def.xml",
+   "description": "DEFINITION"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/sxtp-20260930_pre.xml",
+   "description": "PRESENTATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/sxtp-20260930_cal.xml",
+   "description": "CALCULATION"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/sxtp-20260930_lab.xml",
+   "description": "LABEL"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1946563/000155485526002390/sxtp-20260930.xsd",
+   "description": "SCHEMA"
+  }
+ ],
+ "exhibits": []
+}

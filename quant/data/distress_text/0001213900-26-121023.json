@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-121023",
+ "cik": "1956741",
+ "company": "Zone Frontier Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026121023/ea0312550-nt10q_zone.htm",
+  "chars_total": 3723,
+  "nt_narrative": {
+   "text": "State below in reasonable detail the reasons why Forms 10-K, 20-F, 11-K, 10-Q, 10-D, N-CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed period. Zone Frontier Inc. (the “Company”) could not complete the filing of its Quarterly Report on Form 10-Q for the period ended September 30, 2026, because additional time is needed to complete the review of the accounting for warrants issued in the August 2026 offering and the effects of the reverse stock split, which could not be completed by the Company without unreasonable effort or expense.",
+   "chars_total": 586,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

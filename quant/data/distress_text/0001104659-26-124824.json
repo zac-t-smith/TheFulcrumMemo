@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001104659-26-124824",
+ "cik": "1662684",
+ "company": "KULR Technology Group, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-20260930x10q.htm",
+  "chars_total": 158091,
+  "going_concern": [
+   "r accounts payable and accrued expenses, and $0.6 million for future payments under our operating leases to be made within the next year. Future cash requirements for our long-term liabilities include $2.3 million for future payments under operating leases. Effective July 31, 2026, we terminated our digital asset mining services agreement and we were relieved of future commitments of $2.0 million in exchange for an early termination fee of $0.15 million. Because borrowings under the Coinbase Master Loan Agreement were collateralized by our BTC, we have no borrowing availability under the facility following the sale of all of our BTC. Our ATM transactions remain paused through December 31, 2026. Our primary source of liquidity has historically been cash generated from equity and debt offerings and, most recently, proceeds from the sale of our BTC. Because we no longer hold digital assets, BTC is no longer available to us as a source of liquidity. We have a history of recurring net losses and recurring use of cash in operations. Under ASC Subtopic 205-40, Presentation of Financial Statements—Going Concern, we have the responsibility to evaluate whether conditions and/or events raise substantial doubt about our ability to meet future financial obligations as they become due within one year after the date that the financial statements are issued. As of September 30, 2026, we believe that our cash on hand and working capital balances will be sufficient to meet our obligations as they become due over the next twelve months from the date these condensed consolidated financial statements were issued. The Company is exploring its capital raising options, including the possible resumption of ATM transactions. Off-Balance Sheet Arrangements There are no off-balance sheet arrangements between us and any other entity that have, or are reasonably likely to have, a current or future effect on financial conditions, changes in financial conditions, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that is material to stockholders. Critical Accounting Estimates We prepare our condensed consolidated financial statements in accordance with U.S. generally accepted accounting principles, which require our management to make estimates and assumptions that affect the reported amounts of assets, liabilities and disclosures of contingen"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124824/tmb-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

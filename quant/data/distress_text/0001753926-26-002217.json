@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001753926-26-002217",
+ "cik": "1318268",
+ "company": "Madison Technologies Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/g086038_10q.htm",
+  "chars_total": 103790,
+  "going_concern": [
+   "ACTIVITIES Issuance of Common Stock to pay interest $ 12,500 $ — See the accompanying notes to the unaudited condensed consolidated interim financial statements 6 MADISON TECHNOLOGIES, INC. NOTES TO THE CONDENSED CONSOLIDATED INTERIM FINANCIAL STATEMENTS September 30, 2026 (Unaudited) Note 1 Nature of Operations Madison Technologies Inc. (the “Company”) was incorporated on June 15, 1998 in the State of Nevada, and our shares of Common Stock are quoted on the Experts Market tier of the over-the-counter market operated by OTC Markets, Inc. Note 2 Going Concern The accompanying unaudited condensed consolidated interim financial statements have been prepared assuming we will continue as a going concern, which contemplates the recoverability of assets and the satisfaction of liabilities in the normal course of business. For the period ended September 30, 2026, we generated no revenues from operations, incurred a net loss of $ 1,825,838 (September 30, 2025 - $ 2,074,314 ) and had a working capital deficit of $ 25,124,006 (December 31, 2025 - $ 23,310,668 ) and an accumulated deficit of $ 36,464,588 (December 31, 2025 - $ 34,638,750 ). It is management’s opinion that these matters raise substantial doubt about our ability to continue as a going concern for a period of twelve months from the issuance date of these consolidated financial statements. Our ability to continue as a going concern is dependent upon management’s ability to raise additional capital as needed from the sales of stock or debt, ongoing support from the Company’s largest shareholder, potential amalgamation or similar strategies that management is working on and to further implement our business plan. However, the Company may not be able to secure such financing in a timely manner or on favorable terms, if at all. Furthermore, if the Company issues equity securities to raise additional funds, its existing stockholders may experience dilution, and the new equity securities may have rights, preferences and privileges senior to those of the Company’s existing stockholders. The accompanying unaudited condensed consolidated interim financial statements do not include any adjustments that might be required should we be unable to continue as a going concern. Note 3 Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated interim financial stateme",
+   "usted to reflect the current best estimate of the expected future cash flows. ● Contingencies Contingencies can be either possible assets or possible liabilities arising from past events, which, by their nature, will be resolved only when one or more uncertain future events occur or fail to occur. The assessment of the existence and potential impact of contingencies inherently involves the exercise of significant judgment and the use of estimates regarding the outcome of future events. ● Going concern The Company evaluates its ability to continue as a going concern in accordance with ASC 205-40, Presentation of Financial Statements – Going Concern. This assessment requires significant judgment and involves the evaluation of relevant conditions and events that are known or reasonably knowable at the date the financial statements are issued, including the Company’s current financial condition, obligations due within one year, expected future cash flows, access to capital, and management’s plans. The assessment involves inherent uncertainty, as it requires management to project future conditions and the effectiveness of any plans intended to address potential liquidity shortfalls. If substantial doubt about the Company’s ability to continue as a going concern is identified, management evaluates whether its plans will mitigate that doubt, and appropriate disclosures are made in the financial statements. Consolidation The accompanying unaudited condensed consolidated interim financial statements include the accounts of our wholly owned subsidiary, Blockchain.tv, Inc., which is dormant has not had operations since its inception. The functional and reporting currency of the Company and its subsidiaries are U.S. Dollar. Segment reporting Operating segments are defined as components of an entity where discrete financial information is evaluated regularly by the chief operating decision maker in deciding how to allocate resources and assessing performance. We identified our Chief Executive Officer as the chief operating decision maker. We operate in one operating segment. Our operating decision maker allocates resources and assesses performance at the consolidated level. 8 Fair Value of Financial Instruments ASC 820 defines fair value, establishes a framework for measuring fair value and expands required disclosure about fair value measurements of assets and liabiliti"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/g086038_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/g086038_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/mdex-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/mdex-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/mdex-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/mdex-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318268/000175392626002217/mdex-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

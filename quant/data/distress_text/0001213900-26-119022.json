@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-119022",
+ "cik": "2069238",
+ "company": "Pyrophyte Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/ea0310627-10q_pyrophyte2.htm",
+  "chars_total": 126461,
+  "going_concern": [
+   "ated to redeem a significant number of its Public Shares upon completion of an initial Business Combination, in which case the Company may issue additional securities or incur debt in connection with such initial Business Combination. In addition, in order to finance transaction costs in connection with an initial Business Combination, the Company’s officers, directors and initial shareholders may, but are not obligated to, provide it with loans up to $ 1,500,000 as the Company may require (“Working Capital Loans”). The Company expects to incur additional significant costs in pursuit of its financing and acquisition plans. The Company has until 24 months from the IPO to complete a Business Combination or cease all operations other than those required for the purpose of liquidation. In connection with management’s evaluation of the Company’s ability to continue as a going concern in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements – Going Concern,” the Company’s liquidity condition and mandatory liquidation date, which falls within one year after the date these financial statements are issued unless the period is extended with shareholder approval, raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date the unaudited condensed financial statements are available to be issued. The Company intends to satisfy its liquidity needs through the Working Capital Loans that may be provided by its officers, directors and initial shareholders. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be unable to satisfy its obligations. 8 Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended, or the “Securities Act”, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the auditor attestation requirements of Section 404 of the Sarbanes-Oxley Act of 2002, reduced disclosure obligations regarding executive compensation in its periodic reports and proxy statements, and exemptions from the require"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/ea031062701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/ea031062701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/ea031062701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/ea031062701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/paii-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/paii-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/paii-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/paii-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2069238/000121390026119022/paii-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

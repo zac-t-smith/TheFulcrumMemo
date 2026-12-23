@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001520138-26-000513",
+ "cik": "1840102",
+ "company": "SPECIFICITY, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_10q.htm",
+  "chars_total": 88676,
+  "going_concern": [
+   "our digital marketing solution offerings. NOTE 2 – GOING CONCERN The Company is a development stage corporation. The Company has performed an annual assessment of its ability to continue as a going concern as required under Financial Accounting Standards Board (“FASB”) Accounting Standards Update (“ASU”) No. 2014-15, Presentation of Financial Statements – Going Concern (“ASU No. 2014-15”) and concluded that the ability of the Company to continue as a going concern is dependent upon the Company’s ability to increase revenues and raise additional funds to implement its full business plan. The Company’s unaudited financial statements have been prepared assuming that it will continue as a going concern, which contemplates continuity of operations and liquidation of liabilities in the normal course of business. As reflected in the financial statements, the Company has $ 1,555,208 in assets, and an accumulated deficit and working capital deficit of $ 9,158,305 and $ 1,367,323 , respectively, as of September 30, 2026, and incurred a net loss and cash used in operations of $ 522,346 and $ 218,523 , respectively, for the nine month period ended September 30, 2026. These circumstances raise substantial doubt about the Company’s ability to continue as a going concern for a period of 12 months from the date of this report. Although the Company has generated revenue from contracts with customers since its inception, the Company has reported a cumulative net loss due to costs associated with sale growth initiatives and capital raises. In the interim, the Company raised capital through short term convertible bridge loans and a Strata Purchase Agreement (“Strata Agreement”) with a private investor who previously committed to purchase up to $ 5,000,000 of the Company’s registered common stock (see Note 9 – Strata Purchase Agreement). The Company has the ability to access up to $ 875,000 in convertible debt capital with Vanquish Funding Group, Inc. (“Vanquish”) pursuant to the Convertible debt agreement dated September 15, 2026. The Company intends to leverage this Strata Agreement and Vanquish as necessary to execute its full business plan. In the long run, the ability of the Company to continue as a going concern is dependent on its ability to implement the business plan, raise capital, and generate sufficient revenues to generate positive net income and cash flow. There is"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_10qex10z1.htm",
+   "description": "EX-10"
+  },
+  {
+   "type": "EX-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_10qex10z2.htm",
+   "description": "EX-10"
+  },
+  {
+   "type": "EX-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_10qex10z3.htm",
+   "description": "EX-10"
+  },
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_10qex31z1.htm",
+   "description": "EX-31"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_10qex32z1.htm",
+   "description": "EX-32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000513/spty-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001254699-26-000034",
+ "cik": "1254699",
+ "company": "QVC Group, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930.htm",
+  "chars_total": 348571,
+  "going_concern": [
+   "ical financial statements, the Company’s unaudited financial statements and related footnotes are presented with a “black line” that separates the Predecessor Periods and Successor Period to emphasize the lack of comparability between amounts presented after the Plan Effective Date and amounts presented for all prior periods. The Successor’s financial results for future periods following the application of fresh start accounting will be different from historical trends and the differences may be material. Refer to Item 1, Note 3 “Fresh Start Accounting” for additional information. The condensed consolidated financial statements in this Quarterly Report on Form 10-Q have been prepared in accordance with GAAP assuming the Company will continue as a going concern. The going concern assumption contemplates the realization of assets and satisfaction of liabilities and commitments in the normal course of business. The conditions and events that gave rise to the prior going-concern uncertainty have been substantially resolved through the Chapter 11 Cases, the confirmation and consummation of the Plan, and the Company’s emergence on the Plan Effective Date. Accordingly, there is no longer substantial doubt about the Company’s ability to continue as a going concern and I-16 Table of Contents QVC GROUP, INC. AND SUBSIDIARIES Notes to Condensed Consolidated Financial Statements (Continued) (unaudited) management believes it is probable that we will be able to satisfy our obligations as they become due during the next 12 months. Refer to Item 1, Note 2 “Emergence from Chapter 11 Proceedings” and Item 1, Note 3 “Fresh Start Accounting” for discussion of the Company's Chapter 11 Cases. Liberty Media Agreements Old QVC Group, Inc. entered into certain agreements with Liberty Media Corporation (“LMC”), a separate publicly traded company, that were assumed by QVC Group as of the Plan Effective Date. These agreements include a reorganization agreement, services agreement and facilities sharing agreement. As a result of certain corporate transactions, LMC and QVC Group may have obligations to each other for certain tax-related matters. Neither QVC Group nor LMC has any stock ownership, beneficial ownership or otherwise, in the other. In connection with a split-off transaction that occurred in the first quarter of 2018 (the “GCI Liberty Split-Off”), Old QVC Group and an entity"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvc-interimceoemployment.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930ex31111.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930ex312111.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930ex32111.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1254699/000125469926000034/qvcg-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001712543-26-000063",
+ "cik": "878932",
+ "company": "EQUUS TOTAL RETURN, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/f10q_equus09302026.htm",
+  "chars_total": 155202,
+  "going_concern": [
+   "uating potential opportunities that could enable us to effect a change to our business and become an operating company as described in Note 7 – Conversion to an Operating Company . The accompanying unaudited condensed financial statements of the Fund have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and other commitments in the normal course of business. Our cash and cash equivalents totaled $0.01 million as of September 30, 2026. We do not currently have the necessary cash on hand and/or projected future cash flows to fund our operating activities. It is possible the Fund will require loans, capital investment from one or more sources, or will be required to dispose of certain of its portfolio investments, to cover a potential cash shortfall. The Fund does not presently have any existing commitments to fund any such shortfall, should it occur, and cannot guarantee that it will be able to execute on such plans in the future. Because we do not currently have committed financing to fund our operations for at least twelve months from the issuance of these unaudited condensed consolidated financial statements, substantial doubt exists about our ability to continue as a going concern. The unaudited condensed financial statements do not include adjustments relating to the recoverability and classification of assets and their carrying amount, or the amount and classification of liabilities that may result should the Fund be unable to continue as a going concern. 14 Table of Contents (3) Significant Accounting Policies The following is a summary of significant accounting policies followed by the Fund in the preparation of our financial statements: Use of Estimates— The preparation of financial statements in accordance with accounting principles generally accepted in the United States (“GAAP”) requires us to make estimates and assumptions that affect the reported amounts and disclosures in the financial statements. Although we believe the estimates and assumptions used in preparing these financial statements and related notes are reasonable in light of known facts and circumstances, actual results could differ from those estimates. We have identified valuation of investments and revenue recognition as our most critical accounting estimates. Consolidation— In accordance with Article 6 of Regul",
+   "ad been fully-drawn. On May 13, 2026, we agreed to extend the maturity date of the facility to May 13, 2028. Going-Concern —The accompanying unaudited condensed consolidated financial statements of Morgan have been prepared on a going concern basis, which contemplates the near-term sale of quantities of oil and gas, realization of assets and the satisfaction of liabilities and other commitments in the normal course of business. As such, the unaudited condensed consolidated financial statements do not include adjustments relating to the recoverability and classification of assets and their carrying amount, or the amount and classification of liabilities that may result should Morgan be unable to continue as a going concern. As of September 30, 2026, Morgan does not have sufficient cash resources to fund its present operations. Morgan is presently seeking external financing to enable it to continue operations over the twelve months from the date of this quarterly report, but we cannot assure you that Morgan will be successful in doing so, or that such endeavors will generate sufficient liquidity to enable Morgan to continue operations over the next twelve months. These factors raise substantial doubt about Morgan’s ability to continue as a going concern. Senior Loan Overdue— On August 14, 2025, Morgan obtained a senior short-term loan of $3.0 million for near-term drilling and work-over operations. As of September 30, 2026, this loan has matured and remains unpaid. We do not consolidate the financial results of Morgan with the financial results of the Fund and, accordingly, only the value of our investment in Morgan is included on our balance sheets. Our investment in Morgan is valued in accordance with our normal valuation procedures and is based in part on a reserve report prepared for Morgan by Cawley, Gillespie, & Associates, Inc., an independent petroleum engineering firm, the transactions and values of comparable companies in this sector, and the estimated value of leasehold mineral interests associated with the acreage held by Morgan. A valuation of Morgan was performed by a third-party valuation firm, who recommended a value range of Morgan consistent with the fair value determined by our Management (See Schedule of Investments). Below is summarized unaudited condensed financial information for Morgan E&P, Inc. as of September 30, 2026 and December 31,"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/ex311_302ceocertification.htm",
+   "description": "302 CEO CERTIFICATION"
+  },
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/ex312_302cfocertification.htm",
+   "description": "302 CFO CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/ex321_906ceocertification.htm",
+   "description": "906 CEO CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/ex322_906cfocertification.htm",
+   "description": "906 CFO CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/eqs-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/eqs-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000063/eqs-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,51 @@
+{
+ "accession_no": "0001575872-26-000711",
+ "cik": "1677897",
+ "company": "UPAY",
+ "form": "10-Q",
+ "filed_date": "2026-10-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy035_10q.htm",
+  "chars_total": 72851,
+  "going_concern": [
+   "Securities 24 Item 4. Mine Safety Disclosures 24 Item 5. Other Information 24 Item 6. Exhibits 25 SIGNATURES 26 CAUTIONARY NOTE REGARDING FORWARD-LOOKING STATEMENTS This Quarterly Report on Form 10-Q contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the \"Securities Act\"), and Section 21E of the Securities Exchange Act of 1934, as amended (the \"Exchange Act\"). Forward-looking statements include, without limitation, statements about our expected revenues, expenses, liquidity and capital needs, our ability to continue as a going concern, the integration and expected contribution of Acheron Systems (Pty) Ltd., our plans to fund operations through equity financing, and other statements that are not historical facts. Words such as \"anticipate,\" \"believe,\" \"estimate,\" \"expect,\" \"intend,\" \"may,\" \"plan,\" \"project,\" \"should,\" \"will,\" \"would\" and similar expressions identify forward-looking statements. Forward-looking statements are based on management's current expectations and assumptions and are subject to risks and uncertainties that could cause actual results to differ materially. These include our history of losses and the substantial doubt about our ability to continue as a going concern; our dependence on loans and advances from related parties; our ability to raise additional capital on acceptable terms; customer concentration; fluctuations in the South African rand against the U.S. dollar; economic, regulatory and political conditions in South Africa and in the credit provider industry we serve; competition; our ability to integrate acquired businesses; and the other risks described in our Annual Report on Form 10-K for the fiscal year ended February 28, 2026 (the \"2026 Annual Report\"). Readers should not place undue reliance on forward-looking statements, which speak only as of the date of this report. Except as required by law, we undertake no obligation to update them. Unless the context otherwise requires, references in this report to \"UPAY,\" the \"Company,\" \"we,\" \"us\" and \"our\" refer to UPAY, Inc. and its consolidated subsidiaries. All dollar amounts are in U.S. dollars unless otherwise indicated; \"R\" or \"ZAR\" refers to the South African rand. Our fiscal year ends on February 28 (or February 29). \"Fiscal 2027\" refers to the fiscal year ending February 28, 2027. 2 PART I – FINANCIAL INFORMATIO",
+   "re results of operations will be affected. d) Business Combination The business combination method of accounting is used to account for the acquisition of businesses by the Company. The cost of an acquisition is measured as the fair value of the assets given, equity instruments issued, and debt incurred or assumed at the acquisition date. Costs directly attributable to the acquisition are expensed in the period incurred. The fair value of the assets and liabilities acquired is determined and compared to the fair value of the consideration paid. If the fair value of the consideration paid exceeds the fair value of the net assets acquired, then goodwill is recognized. e) Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the liquidation of liabilities in the normal course of business. As of August 31, 2026, the Company does not have revenues sufficient to execute its business plan. The Company intends to fund operations through equity financing arrangements. There is no assurance that this will be successful. These factors, among others, raise substantial doubt about the Company's ability to continue as a going concern. The accompanying consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. f) Segment Information In accordance with the provisions of ASC 280-10, \"Disclosures about Segments of an Enterprise and Related Information,\" the Company is required to report financial and descriptive information about its reportable operating segments. The Company has one operating segment as of August 31, 2026, and February 28, 2026. The Company manages its operations as a single operating segment for the purpose of assessing performance and making operating decisions. Accordingly, all assets are considered to relate to the single operating segment and are consistent with the total assets presented on the Company's consolidated balance sheet. The Company's Chief Operating Decision Maker (\"CODM\") is its executive management committee. The CODM allocates resources and evaluates the performance of the Company using the information about combined net income from operations. All significant operating decisions are based upon an analysis of the Company as one operating se",
+   "read together with our unaudited consolidated financial statements and related notes in Item 1 of this report, and with the audited consolidated financial statements, related notes and Management's Discussion and Analysis in the 2026 Annual Report. This discussion contains forward-looking statements that involve risks and uncertainties. See \"Cautionary Note Regarding Forward-Looking Statements\" above. UPAY, Inc. is referred to “we,” “our” or “us.” Overview UPAY, Inc. is a Nevada holding company. Through its operating subsidiaries, principally Rent Pay (Pty) Ltd. and, since June 17, 2026, Acheron Systems (Pty) Ltd., it develops and licenses software and provides related services to the credit provider industry, mainly in South Africa. We manage the business as a single operating segment. Most of our revenue and operating costs are in South African rand, while we report in U.S. dollars. Our reported results are therefore affected by changes in the rand/dollar exchange rate. We have a history of operating losses. At August 31, 2026, we had an accumulated deficit of $4,452,327, a working capital deficit of $144,731 and a total stockholders' deficit of $287,698. These conditions raise substantial doubt about our ability to continue as a going concern. See \"Liquidity and Capital Resources – Going Concern\" below. Results of Operations Three Months Ended August 31, 2026 Compared to Three Months Ended August 31, 2025 Three Months Three Months Change Change 2026 2025 $ % Revenue 285,256 188,947 96,309 51.0 % Cost of revenue 99,146 45,201 53,945 119.3 % Gross profit 186,110 143,746 42,364 29.5 % Depreciation 1,604 1,757 (153 ) (8.7 )% General and administrative 426,234 247,260 178,974 72.4 % Total operating expenses 427,838 249,017 178,821 71.8 % Loss from operations (241,728 ) (105,271 ) (136,457 ) (129.6 )% Interest income 237 1,646 (1,409 ) (85.6 )% Interest expense (13,360 ) (13,627 ) 267 2.0 % Loss on settlement of notes payable (515,595 ) – (515,595 ) n/m Net loss (770,446 ) (117,252 ) (653,194 ) (557.1 )% Net loss attributable to noncontrolling interest 9,371 – 9,371 n/m Net loss attributable to UPAY, Inc. (761,075 ) (117,252 ) (643,823 ) (549.1 )% Costs and expenses are shown as positive amounts; losses and other expense items are shown in parentheses. Percentage changes are calculated on the absolute value of the prior-period amount. \"n/m\" means not meaningfu"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy035_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy035_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy035_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy035_ex10-1.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy035_ex10-2.htm",
+   "description": "EXHIBIT 10.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677897/000157587226000711/upyy-20260831.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  }
+ ],
+ "exhibits": []
+}

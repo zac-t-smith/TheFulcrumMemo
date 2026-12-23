@@ -1,0 +1,74 @@
+{
+ "accession_no": "0001493152-26-052598",
+ "cik": "1803977",
+ "company": "Limitless X Holdings Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/form10-q.htm",
+  "chars_total": 125875,
+  "going_concern": [
+   "ments. In the opinion of management, all adjustments (consisting only of normal recurring accruals) considered necessary for a fair presentation have been included. All intercompany balances and transactions have been eliminated in consolidation. Operating results for the three and nine months ended September 30, 2026 and 2025 are not necessarily indicative of the results that may be expected for any future periods or the year ending December 31, 2026. The accompanying unaudited consolidated financial statements should be read in conjunction with the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 (“2026 10-K”) filed with the Securities and Exchange Commission (“SEC”) on April 15, 2026. 5 Going Concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates, among other things, the realization of assets and satisfaction of liabilities in the normal course of business. The Company had an accumulated deficit of approximately $ 119.1 million on September 30, 2026, and had a net loss of $ 34.1 million for the nine months ended September 30, 2026. These matters raise substantial doubt about the Company’s ability to continue as a going concern. To support our existing and planned business model, the Company needs to raise additional capital to fund our future operations. The Company has not experienced any difficulty in raising funds through loans and has not experienced any liquidity problems in settling payables in the normal course of business and repaying loans when they fall due. Successful renewal of our loans, however, is subject to numerous risks and uncertainties. In addition, the increasingly competitive industry conditions under which we operate may negatively impacted our results of operations and cash flows. Additional debt financing is anticipated to fund the Company’s operations in near future. However, there are no current agreements or understandings with regard to the form, time or amount of such financing and there is no assurance that any of this financing can be obtained or that the Company can continue as a going concern. Acquisition of Remaining Ownership Interest in Limitless Film, Inc. On January 1, 2026, Limitless Holdings, Inc. (the “Company”) acquired the remaining 80 % ownership interest in Limitless Entertainment Gr"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/ex10-4.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/ex10-5.htm",
+   "description": "EX-10.5"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/limx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/limx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/limx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/limx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1803977/000149315226052598/limx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

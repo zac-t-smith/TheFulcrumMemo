@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-056381",
+ "cik": "2094076",
+ "company": "Starlink AI Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/form10-q.htm",
+  "chars_total": 118653,
+  "going_concern": [
+   "applicable Cayman Islands law. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. Management plans to address this uncertainty through the consummation of the Proposed Business Combination with Spider Digital and, if necessary, obtaining third-party equity or equity-linked financing. However, the consummation of the Proposed Business Combination is subject to conditions outside of the Company’s control, including shareholder and regulatory approvals. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The unaudited condensed financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including tariffs, rising trade tensions between the U.S. and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. As a result of these circumstances and the ongoing global conflicts and/or other future global conflicts, the Company’s ability to consummate a Business Combination, or the operations of a target business with which the Company ultimately consummates a Business Combination, may be materially and adversely affected. Although the length and impact of the ongoing conflicts are highly unpredictable, they could lead to ma",
+   "m and Articles of Association. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, the Company has determined that it has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. Management plans to address this uncertainty through the consummation of the Proposed Business Combination with Spider Digital and, if necessary, obtaining third-party equity or equity-linked financing. However, the consummation of the Proposed Business Combination is subject to conditions outside of the Company’s control, including shareholder and regulatory approvals. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. Therefore, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The unaudited condensed financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. 18 Commitments and Contractual Obligations Administrative Services Agreement The Company entered into an Administrative Services Agreement with the Sponsor, effective from the date of the Final Prospectus through the earlier of the consummation by the Company of an initial business combination or the Company’s liquidation, to pay the Sponsor a total of $10,000 per month for office space and administrative and support services. Underwriting Agreement We granted the underwriters a 45-day option following the date of the Final Prospectus to purchase up to 1,500,000 additional Units to cover over-allotments, if any, at the IPO price less the underwriting discounts and commissions. On May 20, 2026, the underwriters partially exercised the over-allotment option to purchase the Option Units at $10.00 per unit. The closing of the issuance and sale"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/otai-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/otai-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/otai-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/otai-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2094076/000149315226056381/otai-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001104659-26-112399",
+ "cik": "1815903",
+ "company": "Petros Pharmaceuticals, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1815903/000110465926112399/tm2626722d1_8k.htm",
+  "chars_total": 5381,
+  "items": {
+   "1.03": {
+    "text": "Item 1.03 Bankruptcy or Receivership On September 30, 2026, Petros Pharmaceuticals, Inc. (the “Company”) entered into a General Assignment for the Benefit of Creditors (the “Assignment”), pursuant to California law, in which it assigned all of its right, title, and interest in its assets to PT Liquidation, LLC, as Assignee, for the benefit of the Company’s creditors (the “ABC”). The execution of the Assignment constitutes a liquidation event. The Assignee will take possession of the Company’s assets and administer them in accordance with applicable state law in order to satisfy creditor claims to the extent possible. As a result of the Assignment, the Company has ceased substantially all of its business operations and no longer has the ability to continue as a going concern.",
+    "chars_total": 785,
+    "truncated": false
+   },
+   "2.04": {
+    "text": "Item 2.04 Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation Under an Off-Balance Sheet Arrangement The execution of the Assignment described under Item 1.03 above constituted an event of default or otherwise triggered obligations under certain of the Company’s contractual obligations and constituted a triggering event under the Certificate of Designations for the Company's Series A Convertible Preferred Stock. As a result, all outstanding obligations under such agreements may be immediately due and payable, and the Company is required to immediately redeem all outstanding shares of the Series A Convertible Preferred Stock pursuant to the applicable Certificate of Designations.",
+    "chars_total": 728,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. In connection with the ABC, the following members of the Company’s Board of Directors have resigned effective as of September 30, 2026: ● Joshua N. Silverman, Executive Chairman ● Bruce T. Bernstein, Director ● Wayne R. Walker, Director On September 30, 2026, Fady Boctor was terminated as President and Chief Commercial Officer of the Company. In addition, effective as of September 30, 2026 at 5:30 p.m. Eastern time, Robert Weinstein resigned as Chief Accounting Officer, Principal Financial Officer, and Principal Accounting Officer of the Company. These resignations or termination, as applicable, were not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies, or practices. For any further information, please contact: PT Liquidation, LLC 2261 Market Street, Suite 95526 San Francisco, CA 94114 Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements that involve risks and uncertainties. Forward-looking statements include, but are not limited to, statements regarding the effect of the ABC process and the potential for distributions to creditors. Actual results may differ materially from those expressed or implied due to various factors, including the Assignee’s ability to administer the assets and claims effectively. The Company disclaims any obligation to update any forward-looking statements.",
+    "chars_total": 1561,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815903/000110465926112399/ptpi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815903/000110465926112399/ptpi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1815903/000110465926112399/ptpi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

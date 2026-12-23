@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001437749-26-036867",
+ "cik": "2119322",
+ "company": "Digimarc Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/desp20260930_10q.htm",
+  "chars_total": 134630,
+  "going_concern": [
+   "on under Accounting Standards Codification (\"ASC\") Topic 810 \"Consolidation\" . Ownership interests in DMRC LLC and its subsidiaries held by other members are reflected as non-controlling interest (\"NCI\"), as applicable. All intercompany transactions and balances have been eliminated. Non-controlling Interest NCI reflects the portion of income or loss and the corresponding equity attributable to other members' equity interests in DMRC LLC and its subsidiaries, measured using the Hypothetical Liquidation at Book Value method. NCI is presented as a separate component of Shareholders' Equity on the Company's Consolidated Balance Sheets to clearly distinguish between the Company's equity interests and the economic interests of other members. Net loss and comprehensive loss attributable to Digimarc, as reported in the Consolidated Statements of Operations and Comprehensive Loss, is presented net of the portion of net income (loss) and comprehensive income (loss) attributable to other members. Liquidity Under the rules of ASC Subtopic 205 - 40 \" Presentation of Financial Statements-Going Concern\" (\"ASC 205 - 40\" ), companies are required to evaluate whether conditions and/or events raise substantial doubt about their ability to meet their future financial obligations as they become due within one year after the date that the financial statements are issued. This evaluation takes into account a company’s current available cash and projected cash needs over the one year evaluation period but may not consider things beyond its control, such as increasing revenue or the future exercise of outstanding financial assets. The Company previously disclosed in its interim consolidated financial statements for the period ended June 30, 2026 that substantial doubt existed about its ability to continue as a going concern. Following the completion of a registered direct offering, the Company had $ 22.1 million of cash, cash equivalents, and short-term marketable securities as of September 30, 2026. The Company believes these resources will provide sufficient liquidity to meet its obligations for at least the next 12 months from the issuance of these consolidated financial statements and, therefore, has concluded that the conditions and events that previously raised substantial doubt no longer exist. The accompanying interim consolidated financial statements have been prepared ass"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/ex_1012157.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/ex_1012158.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/ex_1012159.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/ex_1012160.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/dmrc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/dmrc-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/dmrc-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/dmrc-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926036867/dmrc-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

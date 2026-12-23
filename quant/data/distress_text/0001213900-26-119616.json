@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119616",
+ "cik": "1218683",
+ "company": "Big Digital Energy, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/ea0310269-10q_bigdigital.htm",
+  "chars_total": 173344,
+  "going_concern": [
+   "h 31, 2026. The results of the interim period are not necessarily indicative of the results to be expected for the full year ending December 31, 2026. These unaudited consolidated condensed financial statements reflect all adjustments which, in the opinion of management, are necessary to present fairly the financial position, the results of operations and cash flows of the Company for the periods presented. Going Concern The accompanying unaudited consolidated condensed financial statements have been prepared assuming the Company will continue on a going concern basis and in accordance with GAAP. The going concern basis of presentation assumes that the Company will continue in operation one year after the date these financial statements are issued and will be able to realize its assets and discharge its liabilities and commitments in the normal course of business. Pursuant to the requirements of the Financial Accounting Standards Board’s Accounting Standards Codification (“ASC”) Topic 205-40, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern , management must evaluate whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern for one year from the date these financial statements are issued. This evaluation does not take into consideration the potential mitigating effect of management’s plans that have not been fully implemented or are not within control of the Company as of the date the financial statements are issued. When substantial doubt exists under this methodology, management evaluates whether the mitigating effect of its plans sufficiently alleviates substantial doubt about the Company’s ability to continue as a going concern. The mitigating effect of management’s plans, however, is only considered if both (1) it is probable that the plans will be effectively implemented within one year after the date that the financial statements are issued, and (2) it is probable that the plans, when implemented, will mitigate the relevant conditions or events that raise substantial doubt about the entity’s ability to continue as a going concern within one year after the date that the financial statements are issued. For the nine months ended September 30, 2026, the Company incurred a net loss of $ 13.2 million and used $ 23.1 million",
+   "financial statements are issued. For the nine months ended September 30, 2026, the Company incurred a net loss of $ 13.2 million and used $ 23.1 million in cash related to operations, and as of September 30, 2026, had negative working capital of $ 26.0 million, and an accumulated deficit of $ 265.9 million. The Company’s cash position as of September 30, 2026, was $ 3.1 million. The Company’s revenue is dependent on a number of external factors, including commercial terms, payments from customers, payments from partners, counterparty risks, and market conditions, including those related to digital assets, AI, HPC and other markets. These factors are outside the Company’s direct control, and the Company may not be able to practically mitigate their impact. The Company cannot predict with any certainty whether these trends will reverse or persist. The Company has ongoing litigation related to the Marshall Loan, W Capital Loan, Celsius Promissory Note and Celsius Colocation Agreement (each defined below). See Note 9 – Commitments and Contingencies. 8 NOTE 1 – GENERAL (Cont.) Going Concern (Cont.) The Company has evaluated the above conditions and concluded that these conditions raise substantial doubt regarding our ability to continue as a going concern for a period of at least one year from the date of issuance of these consolidated financial statements. To mitigate these conditions, the Company has explored various avenues to enhance liquidity, fund the Company’s expenditures, and meet debt servicing requirements. These strategies include, among others: ● Expanding its digital infrastructure platform and increasing capacities for either digital colocation services and/or AI and HPC markets; ● Executing new customer digital colocation service agreements in either AI, HPC, and/or digital assets mining to diversify its exposure across customers and/or markets; ● Engaging in discussions with capital providers, relating to equity and/or debt; ● Considering equity issuances such as capital raises and at-the-market transactions; ● Assessing and evaluating corporate and strategic transactions; ● Assessing and evaluating commercial opportunities or other business opportunities under consideration; ● Conducting assessments to identify and implement operational improvements and/or efficiencies and other actions aimed at enhancing revenue and/or optimizing expenses; and"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/ea031026901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/ea031026901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/ea031026901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/ea031026901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/migi-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/migi-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/migi-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/migi-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/migi-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

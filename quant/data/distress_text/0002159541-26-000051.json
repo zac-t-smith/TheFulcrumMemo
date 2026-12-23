@@ -1,0 +1,59 @@
+{
+ "accession_no": "0002159541-26-000051",
+ "cik": "1347491",
+ "company": "ALEXANDER TECH CORP",
+ "form": "10-Q",
+ "filed_date": "2026-12-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander_atc6-10q.htm",
+  "chars_total": 37280,
+  "going_concern": [
+   "continue to realize its assets and discharge its liabilities in the normal course of business. The Company has not generated any revenue since its inception. As of July 31, 2026, the Company has a working capital deficiency of $ 423,035 and has accumulated losses of $ 877,251 since inception. In addition, the Company’s liabilities include $ 348,374 owed to 9A Technologies and Holdings, LLC, a company controlled by the Company’s Chief Executive Officer, which is unsecured, non-interest bearing and due on demand. On December 3, 2026, 9A Technologies and Holdings, LLC (“9A”) provided the Company with a letter of financial support in which it committed to provide financial support to the Company, and not to demand repayment of amounts due to it, for a period of not less than twelve months from the date these financial statements are issued. However, 9A is controlled by the Company’s Chief Executive Officer; the commitment is not secured, and there can be no assurance that 9A will have the resources to fulfil it. A demand for repayment would require the Company to obtain alternative financing, which may not be available on acceptable terms, or at all. These factors, among others, raise substantial doubt regarding the Company’s ability to continue as a going concern within one year after the date the financial statements are issued, and management’s plans, including the financial support committed by 9A, do not alleviate that substantial doubt. The continuation of the Company as a going concern is dependent upon the continued financial support from its stockholders, and the ability of the Company to obtain necessary equity financing to continue operations. These financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. The Company intends to fund its activities through debt and equity financing arrangements. There is no assurance that the Company will obtain the necessary financing to complete its objectives. F- 6 3. Summary of Significant Accounting Policies a) Basis of Presentation The accompanying unaudited financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America for interim financial statements and with Rule 8"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander_atc6ex31-1.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER PURSUANT TO RULE 13A-14(A) OR RULE"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander_atc6ex31-2.htm",
+   "description": "CERTIFICATION OF PRINCIPAL FINANCIAL OFFICER PURSUANT TO RULE 13A-14(A) OR RULE"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander_atc6ex32.htm",
+   "description": "CERTIFICATIONS OF PRINCIPAL EXECUTIVE OFFICER AND PRINCIPAL FINANCIAL OFFICER PU"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander-20260731.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander-20260731_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander-20260731_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander-20260731_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1347491/000215954126000051/alexander-20260731_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

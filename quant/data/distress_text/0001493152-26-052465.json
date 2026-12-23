@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-052465",
+ "cik": "912544",
+ "company": "NovelStem International Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/form10-q.htm",
+  "chars_total": 62194,
+  "going_concern": [
+   "fund NewStem (see Note 4). All funds available pursuant to these agreements have been received. During the nine months ended September 30, 2026 and the year ended December 31, 2025, the Company’s Executive Chairman advanced a cumulative net amount of approximately $ 140,000 to the Company as an interim bridge loan to fund ongoing expenses. The Company will need to obtain additional funds to continue operations for the next 12 months. On May 9, 2025, the Company entered into a Settlement Agreement and Release whereby the investment in NetCo was monetized to settle the litigation funding liability to Omni Bridgeway in full. See Note 4. On March 13, 2026, the Company received $ 250,000 in exchange for 2,450,980 shares of common stock from an individual accredited investor. As of the date of this filing, the Company is in negotiations with all debt holders to convert their debt to equity in the Company. In view of the matters described above, the Company’s ability to meet financing requirements is dependent upon the ability to complete additional fundraising or obtain additional financing, and/or monetize the rights to intangible assets from NewStem. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts and classification of liabilities that might be necessary should the Company be unable to continue in existence. 7 NOTE 2— SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and the instructions to Form 10-Q and Article 10 of Regulation S-X. Accordingly, they do not include all the information and footnotes required by GAAP for complete financial statements. In the opinion of management, the unaudited condensed financial statements reflect all adjustments, which include only normal recurring adjustments necessary to present fairly the results for the periods presented. Certain information and footnote disclosures normally included in the Company’s annual financial statements prepared in accordance with GAAP have been condensed or omitted. Thes"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/nstm-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/nstm-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/nstm-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/nstm-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/912544/000149315226052465/nstm-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

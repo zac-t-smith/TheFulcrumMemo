@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-129935",
+ "cik": "1175151",
+ "company": "Cytosorbents Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-19",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930x10q.htm",
+  "chars_total": 149107,
+  "going_concern": [
+   "to correct immaterial errors in the foreign currency transaction loss recognized on the remeasurement of a US dollar denominated intercompany balance with its German subsidiary. The Company concluded that the errors were not material to any previously issued interim financial statements. Amounts for those periods presented in these condensed consolidated financial statements, including the quarterly activity in the condensed consolidated statements of stockholders’ equity (deficit), have been revised accordingly. See Note 12, Revision of Previously Issued Interim Financial Statements, for additional information. Going Concern As of September 30, 2026, the Company’s total cash and cash equivalents and restricted cash was approximately $ 5.7 million, with $ 1.5 million classified as restricted, and $ 4.2 million as unrestricted and available to fund operations. These cash and restricted cash balances considered with the Company’s historical and expected future cash used in operations, notwithstanding the Company’s Strategic Workforce and Cost Reduction Plan (see Note 11, “Restructuring”) and the impact of the Amended Loan and Security Agreement (see Note 6, “Long-Term Debt”) raises substantial doubt about the Company’s ability to continue as a going concern within twelve months after the date that the accompanying condensed consolidated financial statements are issued. The Company’s expected future capital requirements may depend on many factors, including the ability to continue to drive efficiencies and remain at or near operating cash flow breakeven (excluding restructuring-related payments) while expanding the Company’s customer base and sales force and the timing and extent of spending in obtaining regulatory approval and introduction of new products, including the potential regulatory approval and introduction of DrugSorb™-ATR, in the United States. Additional sources of liquidity available to the Company include the 2024 Shelf (the “Shelf”), other public or private equity offerings, debt financing or from other sources. The sale of additional equity may result in dilution to shareholders. There is no assurance that the Company will be able to secure funding on terms acceptable, or at all. Although the Company has taken actions to achieve cash flow breakeven (excluding restructuring-related payments), if it does not maintain operating cash flow breakeve",
+   "n increase in gross margins to 75% and a 59% improvement in operating income for the three months ended September 30, 2026.As a result, the Company achieved its goal of operating cash flow breakeven in the three months ended September 30, 2026, excluding restructuring payments of $0.2 million. Our focus now turns to sustaining operating cash flow breakeven. Quarterly results can fluctuate with the timing of revenue, collections, and working capital, but we intend to manage the business to remain at or near operating cash flow breakeven while making targeted investments to support growth. As of September 30, 2026, we had approximately $5.7 million in cash, including approximately $4.2 million in unrestricted cash and cash equivalents and $1.5 million of non-current restricted cash which may not be sufficient to fund the Company’s operations beyond the next twelve months from the issuance of these condensed consolidated financial statements. These cash and restricted cash balances considered with our historical and expected future cash used in operations, notwithstanding our Strategic Workforce and Cost Reduction Plan and the impact of the Amended Loan and Security Agreement, raises substantial doubt about the Company’s ability to continue as a going concern within twelve months after the date that the accompanying condensed consolidated financial statements are issued. 37 Table of Contents ​ Our expected future capital requirements may depend on many factors, including our ability to continue to drive efficiencies and remain at or near operating cash flow breakeven, while, expanding our customer base and sales force, and the timing and extent of spending in obtaining regulatory approval and introduction of new products, including the potential regulatory approval and introduction of DrugSorb-ATR in the United States. Additional sources of liquidity available to us include the 2024 Shelf, other public or private equity offerings, debt financing or from other sources. The sale of additional equity may result in dilution to our shareholders. There is no assurance that we will be able to secure funding on terms acceptable to us, or at all. Although the Company has taken actions to achieve cash flow breakeven, if it does not maintain operating cash flow breakeven, the potential increased need for capital could also make it more difficult to obtain funding through"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

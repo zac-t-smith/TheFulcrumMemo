@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001929980-26-000605",
+ "cik": "2116230",
+ "company": "Southern Cross Acquisition I Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc_10q.htm",
+  "chars_total": 106446,
+  "going_concern": [
+   "any’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” management believes that the funds held outside the Trust Account, together with the availability of Working Capital Loans, if necessary, will be sufficient to meet the Company’s working capital needs for at least one year from the date the unaudited condensed financial statements are issued. However, the Company is required to complete an initial Business Combination within 12 months from the closing of the Initial Public Offering, unless such period is extended pursuant to the Company’s amended and restated memorandum and articles of association. If the Company is unable to complete an initial Business Combination within the required period, the Company will cease all operations except for the purpose of winding up, redeem the Public Shares and thereafter liquidate and dissolve, subject to its obligations under applicable law. The mandatory liquidation date is less than one year after the date these unaudited condensed financial statements are issued. Accordingly, management has determined that the mandatory liquidation provision raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date the unaudited condensed financial statements are issued. The unaudited condensed financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. Note 2 — SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“US GAAP”) and pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (“SEC”). The interim financial information provided is unaudited but includes all adjustments which management considers necessary for the fair presentation of the results for the period. Operating results for the interim period ended September 30, 2026 are not necessarily indicative of the results that may be expected for the fiscal year ending December 31, 2026. Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended, (the “Securities Act”), as modified by",
+   "financing in order to meet our obligations. As of September 30, 2026, we had cash of $545,039 and working capital of $520,921. On April 7, 2026, we issued an unsecured promissory note to the Sponsor to evidence the loans previously provided to us by the Sponsor, pursuant to which the Sponsor agreed to loan us up to $500,000 to fund a portion of the expenses related to the IPO, of which an aggregate of $469,300 had been drawn down prior to the closing of the IPO. In connection with the closing of the IPO on July 22, 2026, $433,000 of the outstanding balance under the promissory note was settled and the remaining $36,300 was reclassified as other payable – related party. As of September 30, 2026, there was no outstanding balance under the promissory note. We have incurred and expect to continue to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of a business combination. In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” management has determined that these conditions raise substantial doubt about our ability to continue as a going concern. Our management’s plan in addressing this uncertainty is through the funds held outside the Trust Account, together with working capital loans from our founders, officers, directors or their affiliates or designees, if necessary. In addition, if we are unable to complete a business combination within 12 months from the closing of the IPO, or by July 22, 2027 (unless such period is extended pursuant to our amended and restated memorandum and articles of association) (the “Combination Period”), our board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of us. There is no assurance that our plans to consummate a business combination will be successful within the Combination Period. As a result, management has determined that such additional conditions also raise substantial doubt about our ability to continue as a going concern. Our financial statements do not include any adjustments that might result from the outcome of this uncertainty. For the nine months ended September 30, 2026, net cash used in operating activities was $290,649, which consisted of net income of $529,"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2116230/000192998026000605/sxgc-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

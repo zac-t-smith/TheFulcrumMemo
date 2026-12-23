@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-052265",
+ "cik": "1832161",
+ "company": "VIP Play, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/form10-q.htm",
+  "chars_total": 82759,
+  "going_concern": [
+   "that affect the amounts reported in the unaudited condensed consolidated financial statements and accompanying notes. Significant estimates and assumptions include, but are not limited to, the valuation of derivative liabilities and equity-based awards, the assessment of long-lived assets and internally developed software for impairment, the estimated useful lives of property, equipment and intangible assets, the capitalization of internally developed software costs, the accounting for contingencies, and accrued liabilities. Actual results could differ from those estimates, and such differences may be material. Going Concern The Company’s unaudited condensed consolidated financial statements are prepared using the accrual method of accounting in accordance with U.S. GAAP and have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. The Company has an accumulated deficit of $ 72.2 million as of September 30, 2026. The Company had an operating loss of $ 2.2 million and negative operating cash flows of $ 668 thousand for the three months ended September 30, 2026. These conditions raise substantial doubt about the entity’s ability to continue as a going concern for a period of one year from the issuance of these unaudited condensed consolidated financial statements. F- 8 As of September 30, 2026, the Company had cash of $ 34 thousand and a working capital deficit of approximately $ 40.7 million. Net cash used in operating activities was $ 668 thousand for the three months ended September 30, 2026. The Company remains dependent on external financing to fund its operations and meet its obligations as they become due. The Company’s related-party lines of credit, with approximately $ 30.4 million of outstanding principal as of September 30, 2026, are payable on demand and do not represent committed sources of future financing. Subsequent to September 30, 2026, the Company received approximately $ 672.5 thousand in net proceeds from a financing arrangement with LGH Investments, LLC. The arrangement requires the Company to complete an exchange of substantially all of certain outstanding related-party indebtedness for preferred stock by November 22, 2026, with failure to complete the exchange constituting an event of default. The financing is secured by substantially all",
+   "endent on external financing to fund its operations and meet its obligations as they become due. The Company’s related-party lines of credit, with approximately $ 30.4 million of outstanding principal as of September 30, 2026, are payable on demand and do not represent committed sources of future financing. Subsequent to September 30, 2026, the Company received approximately $ 672.5 thousand in net proceeds from a financing arrangement with LGH Investments, LLC. The arrangement requires the Company to complete an exchange of substantially all of certain outstanding related-party indebtedness for preferred stock by November 22, 2026, with failure to complete the exchange constituting an event of default. The financing is secured by substantially all of the Company’s assets. See Note 12 – Subsequent Events for additional information. Management intends to seek additional debt or equity financing and pursue opportunities to generate revenue from its AI and software operations. However, there can be no assurance that additional financing will be available when needed or that the Company will generate sufficient operating cash flows to meet its obligations. These plans do not alleviate substantial doubt about the Company’s ability to continue as a going concern. Cash and Equivalents Cash and cash equivalents consist of cash held in demand deposit accounts with financial institutions. The Company’s cash balances are maintained at financial institutions that are insured by the Federal Deposit Insurance Corporation (“FDIC”). As of September 30, 2026, the Company’s cash balances did not exceed applicable FDIC insurance limits. The Company has not experienced any losses on its cash deposits. Allowance for Credit Losses The Company evaluates financial assets measured at amortized cost for expected credit losses in accordance with ASC 326, Financial Instruments—Credit Losses. The allowance for credit losses represents management’s estimate of expected credit losses over the contractual life of the financial assets and is based on relevant available information, including historical experience, current conditions, and reasonable and supportable forecasts. Changes in the allowance for credit losses are recognized in earnings. Lease Commitments The Company leases office space in Las Vegas, Nevada under a month-to-month lease arrangement with monthly payments of approximate",
+   "these proceeds provided additional liquidity, the Company continues to require additional funding to support its operations. Its related-party credit facilities, with approximately $30.4 million of outstanding principal as of September 30, 2026, are payable on demand and are not committed sources of financing. In addition, the LGH financing requires the exchange of certain related-party indebtedness for preferred stock by November 22, 2026, with failure to complete the exchange constituting an event of default. These conditions create significant uncertainty regarding the Company’s ability to meet its obligations as they become due. See Note 12 – Subsequent Events. Off Balance Sheet Arrangements As of September 30, 2026, we had no off-balance sheet arrangements. Going Concern As of September 30, 2026, we had a working capital deficit of $40.7 million. We incurred an operating loss of $2.2 million for the three months ended September 30, 2026. We have not generated revenue from our artificial intelligence and software operations and expect to continue incurring operating costs associated with technology development, personnel, and legal and professional fees. These conditions raise substantial doubt about our ability to continue as a going concern for a period of one year from the issuance of these unaudited condensed consolidated financial statements. Because of these conditions, we will require additional working capital to fund our business operations. Management’s plans include raising additional working capital through debt and/or equity financing arrangements and generating revenues from our technology-related activities. There can be no assurance that we will generate sufficient revenues or obtain additional financing when needed or on terms acceptable to us. If adequate working capital is not available, we may be unable to continue our operations. 5 The accompanying unaudited condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of assets or the amounts and classification of liabilities that might be necessary should we be unable to continue as a going concern. Item 3. Quantitative and Qualitative Disclosure About Market Risk A smaller reporting company is not required to provide the information required by this Item. Item 4. Controls and Procedures Evaluation of Effectiveness of D"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/vipz-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/vipz-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/vipz-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/vipz-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226052265/vipz-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

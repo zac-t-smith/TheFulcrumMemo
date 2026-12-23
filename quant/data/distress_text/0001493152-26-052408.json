@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052408",
+ "cik": "1714562",
+ "company": "GameSquare Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/form10-q.htm",
+  "chars_total": 269122,
+  "going_concern": [
+   "m those in the consolidated financial statements. Such adjustments could be material. It is not possible to predict whether the Company will be able to raise adequate financing or ultimately attain profit levels of operations. The Company has not yet realized profitable operations and has incurred significant losses to date resulting in an accumulated deficit of $ 180.5 million as of September 30, 2026 and of $ 162.3 million as of December 31, 2025. The recoverability of the carrying value of the assets and the Company’s continued existence is dependent upon the achievement of profitable operations, or the ability of the Company to raise alternative financing, if necessary. While management has been historically successful in raising the necessary capital, it cannot provide assurance that it will be able to execute its business strategy or be successful in future financing activities. As of September 30, 2026, the Company had a working capital surplus of $ 6.2 million and a working capital deficiency of $ 18.7 million as of December 31, 2025, which is comprised of current assets less current liabilities. These conditions indicate the existence of a material uncertainty that raises substantial doubt about the Company’s ability to continue as a going concern and, therefore, the Company may be unable to realize its assets and discharge its liabilities in the normal course of business. Subsequent to September 30, 2026, the Company executed a series of open-market transactions to liquidate the bulk of its digital asset holdings. Between October 1, 2026, and November 16, 2026, the Company sold an aggregate of 9,412.65 ETH for total gross cash proceeds of $ 19.3 million. Further, the Company made cash payments totaling $ 10.53 million to pay down the principal on its outstanding ETH-backed promissory notes payable. Following these repayments, the remaining outstanding principal balance on the ETH-backed notes payable is $ 270 thousand. The Company does not have any immediate plans to raise additional funds, but it is possible its existing working capital, including its remaining digital asset treasury, would not be sufficient to fund operations and other management objectives over the next twelve months. The recent acquisition of the assets of FanEngine Holdings Ltd. (“FanEngine”) (See Note 21) is expected to significantly contribute to go forward operating cash fl",
+   "e additional financing. The recoverability of the carrying value of the assets and our continued existence is dependent upon our ability to raise financing in the near term, and ultimately the achievement of profitable operations. The Company has not yet realized profitable operations and has incurred significant losses to date resulting in an accumulated deficit of $180.5 million as of September 30, 2026 and of $162.3 million as of December 31, 2025. The recoverability of the carrying value of the assets and the Company’s continued existence is dependent upon the achievement of profitable operations, or the ability of the Company to raise alternative financing, if necessary. While management has been historically successful in raising the necessary capital, it cannot provide assurance that it will be able to execute its business strategy or be successful in future financing activities. As of September 30, 2026, the Company had a working capital surplus of $6.2 million and a working capital deficiency of $18.7 million as of December 31, 2025, which is comprised of current assets less current liabilities. These conditions indicate the existence of a material uncertainty that raises substantial doubt about the Company’s ability to continue as a going concern and, therefore, the Company may be unable to realize its assets and discharge its liabilities in the normal course of business. Subsequent to September 30, 2026, the Company executed a series of open-market transactions to liquidate the bulk of its digital asset holdings. Between October 1, 2026, and November 16, 2026, the Company sold an aggregate of 9,412.65 ETH for total gross cash proceeds of $19.3 million. Further, the Company made cash payments totaling $10.53 million to pay down the principal on its outstanding ETH-backed promissory notes payable. Following these repayments, the remaining outstanding principal balance on the ETH-backed notes payable is $270 thousand. The Company does not have any immediate plans to raise additional funds, but it is possible its existing working capital, including its remaining digital asset treasury, would not be sufficient to fund operations and other management objectives over the next twelve months. The recent acquisition of the assets of FanEngine Holdings Ltd. (“FanEngine”) is expected to significantly contribute to go forward operating cash flows. If required,"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/game-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/game-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/game-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/game-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/game-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

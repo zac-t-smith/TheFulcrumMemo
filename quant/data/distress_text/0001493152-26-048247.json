@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-048247",
+ "cik": "1847986",
+ "company": "Dragonfly Energy Holdings Corp.",
+ "form": "8-K",
+ "filed_date": "2026-10-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226048247/form8-k.htm",
+  "chars_total": 4499,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on August 20, 2026, Dragonfly Energy Holdings Corp. (the “Company”) received a letter from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”), indicating that the Company was not in compliance with the minimum stockholders’ equity requirement for continued listing on the Nasdaq Capital Market, under Listing Rule 5550(b)(1), because the Company’s stockholders’ equity (deficit) of $(184,000) as reported in the Company’s Quarterly Report on Form 10-Q for the period ended June 30, 2026 was below the required minimum of $2.5 million, and because, as of August 20, 2026, the Company did not meet the alternative compliance standards relating to the market value of listed securities of $35 million or net income from continuing operations of $500,000 in the most recently completed fiscal year or in two of the last three most recently completed fiscal years. On October 5, 2026, the Company submitted a plan to the Staff to regain compliance with the minimum stockholders’ equity requirement and on October 22, 2026, the Staff notified the Company that Nasdaq had granted the Company an extension through December 31, 2026, to regain compliance. Under the terms of the extension, on or before December 31, 2026, the Company must furnish to the Securities and Exchange Commission (the “SEC”) and Nasdaq a publicly available report evidencing compliance with the minimum stockholders’ equity requirement. In addition, if the Company fails to evidence compliance with the minimum stockholders’ equity requirement upon filing its subsequent periodic report for the period ending December 31, 2026 with the SEC and Nasdaq, the Company may be subject to delisting. In the event the Company does not satisfy the terms of the extension, the Staff will provide written notification that the Company’s securities will be delisted, at which time the Company may appeal the Staff’s determination to a Nasdaq hearings panel.",
+    "chars_total": 2092,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226048247/dfli-20261022.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226048247/dfli-20261022_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226048247/dfli-20261022_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226048247/dfli-20261022_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001326190-26-000060",
+ "cik": "1326190",
+ "company": "Altimmune, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000060/alt-20261027x8k.htm",
+  "chars_total": 3680,
+  "items": {
+   "2.03": {
+    "text": "Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. On October 27, 2026, Altimmune, Inc. (the “Company”), has drawn $10.0 million in an aggregate principal amount (“Tranche Three”) from its $125.0 million Loan and Security Agreement, dated as of May 13, 2025 (as amended by the Amendment to Loan and Security Agreement, dated as of November 5, 2025, the “Loan Agreement”), with Hercules Capital, Inc., and other lenders party thereto, which amount was made available upon achievement of certain clinical and financial milestones and subject to other terms and conditions set out in the Loan Agreement (the “Tranche 3 Milestone”). As a result of occurrence and satisfaction of the Tranche 3 Milestone, (i) the Amortization Date and interest-only period has been extended to June 1, 2028, and (ii) pursuant to the Minimum Cash covenant set forth in Section 7.19(a)(i) of the Loan Agreement, the Company shall maintain Qualified Cash in an amount greater than or equal to the outstanding principal amount of the Term Loan Advances multiplied by 60%. A Tranche Facility Charge of 1.0% has been netted from the Tranche Three funding, and the end of term charge remains at 6.25% of the amounts funded. ​ ​ ​ ​",
+    "chars_total": 1277,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000060/alt-20261027.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000060/alt-20261027_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326190/000132619026000060/alt-20261027_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

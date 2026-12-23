@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001104659-26-128265",
+ "cik": "1852019",
+ "company": "IX Acquisition Corp.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1852019/000110465926128265/tm2624433d2_nt10q.htm",
+  "chars_total": 4410,
+  "nt_narrative": {
+   "text": "We could not timely file our Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2026, because the financial statements could not be completed in sufficient time to solicit and obtain the necessary review of the subject report and signatures thereto in a timely fashion prior to the due date of the report.",
+   "chars_total": 329,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

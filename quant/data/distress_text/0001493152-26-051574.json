@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051574",
+ "cik": "1978528",
+ "company": "Quetta Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/form10-q.htm",
+  "chars_total": 112435,
+  "going_concern": [
+   "(as applicable). The Sponsor Support Agreement also provides for certain put and call rights between PubCo and the Sponsor with respect to certain PubCo Class A ordinary shares held by the Sponsor following the closing of the Business Combination, and provides for the allocation and sharing of certain deferred underwriting fees of QETA between SKG and the Sponsor, in each case subject to the terms and conditions set forth therein. Going Concern Consideration As of September 30, 2026, the Company had cash of $ 384 and a working capital deficit of $ 2,856,405 . The Company has incurred and expects to continue to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of a Business Combination. There is no assurance that the Company’s plans to raise capital will be successful. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. In addition, if the Company is unable to complete a Business Combination within the Combination Period, the Company’s board of directors would proceed to commence voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. As a result, management has determined that such additional condition also raises substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. 8 Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including rising trade tensions between the U.S. and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and ot",
+   "as consideration to complete our initial business combination, the remaining proceeds held in the trust account, as well as any other net proceeds not expended, will be used as working capital to finance the operations of the target business, make other acquisitions and pursue our business strategy. As of September 30, 2026, the Company had cash of $384, cash and investments held in the Trust Account of $20,216,920, and a working capital deficit of $2,856,405. As of December 31, 2025, the Company had cash of $1,195 and a working capital deficit of $2,630,904. The Company has incurred and expects to continue to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of a Business Combination. There is no assurance that the Company’s plans to raise capital will be successful. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern, within one year after the date that the consolidated financial statements are issued. In addition, if the Company is unable to complete a Business Combination within the Combination Period, the Company’s board of directors would proceed to commence voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. As a result, management has determined that such additional condition also raises substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The consolidated financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. As of September 30, 2026, the Company’s deadline to complete an initial Business Combination was October 10, 2026. Following stockholder approval of additional monthly extensions on October 9, 2026, a $5,000 deposit was made into the Trust Accou"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/qeta-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/qeta-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/qeta-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/qeta-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226051574/qeta-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

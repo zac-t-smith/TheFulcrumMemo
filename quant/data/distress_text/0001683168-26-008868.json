@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001683168-26-008868",
+ "cik": "1830072",
+ "company": "iPower Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipower_i10q-093026.htm",
+  "chars_total": 178525,
+  "going_concern": [
+   "gains and losses that arise from exchange rate fluctuations on transactions denominated in a currency other than the functional currency are included in the results of operations as incurred. The balance sheet amounts of the WFOE, with the exception of equity, on June 30, 2026, were translated at 6.7940 RMB to $1.00. The equity accounts were stated at their historical rates. The average translation rates applied to statements of operations and comprehensive income (loss) accounts for the three months ended September 30, 2025 was 7.157 RMB to $1.00. Cash flows were also translated at average translation rates for the period and, therefore, amounts reported on the statement of cash flows would not necessarily agree with changes in the corresponding balances on the consolidated balance sheet. For the three months ended September 30, 2026, the Company had no foreign subsidiaries whose functional currencies were other than the U.S. dollar. Going Concern The Company evaluates its ability to continue as a going concern in accordance with ASC 205-40, Presentation of Financial Statements—Going Concern . Management evaluates whether conditions and events, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued. In performing this evaluation, management considers, among other factors, the Company’s current financial condition, liquidity and available sources of financing, obligations due or anticipated within the assessment period, historical and expected operating results and cash flows, and other relevant conditions and events. When substantial doubt is raised, management evaluates whether its plans that are intended to mitigate those conditions and events, when implemented, will alleviate the substantial doubt. Such plans are considered only to the extent that it is probable that they will be effectively implemented and, if implemented, will mitigate the conditions and events giving rise to substantial doubt. As of September 30, 2026, the Company had cash and cash equivalents of $ 1.6 million and working capital of $ 7.8 million. In assessing the Company’s liquidity requirements for the 12 months following the issuance of these unaudited condensed consolidated financial statements, management considered the Company’s expected cash"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipower_ex0305.htm",
+   "description": "CERTIFICATE OF AMENDMENT TO THE SIXTH AMENDED AND RESTATED ARTICLES OF INCORPORA"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipower_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipower_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipower_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipw-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipw-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipw-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipw-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipw-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001171843-26-007457",
+ "cik": "1376321",
+ "company": "ZW Data Action Technologies Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/cnet20260930_10q.htm",
+  "chars_total": 145796,
+  "going_concern": [
+   "principals and the related interest income within the next 12 months; (2) equity financing; (3) we plan to reduce our operating costs through optimizing the personnel structure among different offices and reduce our office leasing spaces, if needed. This may incur incremental costs related to employee layoff compensation and contract termination penalty. If the Company fails to achieve these goals, the Company may need additional financing to execute its business plan. If additional financing is required, the Company cannot predict whether this additional financing will be in the form of equity, debt, or another form, and the Company may not be able to obtain the necessary additional capital on a timely basis, on acceptable terms, or at all. In the event that financing sources are not available, or that the Company is unsuccessful in increasing its gross profit margin and reducing operating losses, the Company may be unable to implement its current plans for expansion, repay debt obligations or respond to competitive pressures, any of which would have a material adverse effect on the Company’s business, prospects, financial condition and results of operations. These factors raise substantial doubt about the Company's ability to continue as a going concern within one year after the date that the financial statements are issued. The unaudited condensed consolidated financial statements as of September 30, 2026 have been prepared under the assumption that the Company will continue as a going concern, which contemplates, among other things, the realization of assets and the satisfaction of liabilities in the normal course of business over a reasonable period of time. The Company's ability to continue as a going concern is dependent upon its uncertain ability to increase gross profit margin and reduce operating loss from its core business and/or obtain additional equity and/or debt financing. The accompanying financial statements as of September 30, 2026 do not include any adjustments that might result from the outcome of these uncertainties. If the Company is unable to continue as a going concern, it may have to liquidate its assets and may receive less than the value at which those assets are carried on the financial statements. 4. Summary of significant accounting policies a) Basis of presentation The unaudited condensed consolidated interim financial stateme",
+   "principals and the related interest income within the next 12 months; (2) equity financing; (3) we plan to reduce our operating costs through optimizing the personnel structure among different offices and reduce our office leasing spaces, if needed. This may incur incremental costs related to employee layoff compensation and contract termination penalty. If the Company fails to achieve these goals, the Company may need additional financing to execute its business plan. If additional financing is required, the Company cannot predict whether this additional financing will be in the form of equity, debt, or another form, and the Company may not be able to obtain the necessary additional capital on a timely basis, on acceptable terms, or at all. In the event that financing sources are not available, or that the Company is unsuccessful in increasing its gross profit margin and reducing operating losses, the Company may be unable to implement its current plans for expansion, repay debt obligations or respond to competitive pressures, any of which would have a material adverse effect on the Company’s business, prospects, financial condition and results of operations. These factors raise substantial doubt about the Company's ability to continue as a going concern within one year after the date that the financial statements are issued. The unaudited condensed consolidated financial statements as of September 30, 2026 have been prepared under the assumption that we will continue as a going concern, which contemplates, among other things, the realization of assets and the satisfaction of liabilities in the normal course of business over a reasonable period of time. Our ability to continue as a going concern is dependent upon our uncertain ability to increase gross profit margin and reduce operating loss from our core business and/or obtain additional equity and/or debt financing. The accompanying financial statements as of September 30, 2026 do not include any adjustments that might result from the outcome of these uncertainties. If we are unable to continue as a going concern, we may have to liquidate our assets and may receive less than the value at which those assets are carried on the financial statements. In the long term, beyond the next 12 months, we plan to continue expanding our core Internet advertising and marketing business through acquisitions, and develo"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/ex_1039956.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/ex_1039957.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/ex_1039958.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/cnet-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/cnet-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/cnet-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/cnet-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326007457/cnet-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

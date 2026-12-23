@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001849820-26-000174",
+ "cik": "1849820",
+ "company": "Nauticus Robotics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/kitt-20260930.htm",
+  "chars_total": 165848,
+  "going_concern": [
+   "aquaculture, port security, oceanographic research, and subsea mining. Currently, our primary focus is on oil and gas operations and defense applications. Liquidity and Going Concern — The Company has incurred recurring losses each year since its inception and currently does not generate sufficient revenue to cover operating expenses, working capital and capital expenditures. The Company continues to develop its principal products and conduct research and development activities. The Company currently funds its operations with cash on hand, availability under the November 2024 Debentures (see Note 8 - Notes Payable) and the offer and sale of additional shares of Common Stock under the At The Market Offering Agreement (see Note 15 - Common Stock). The Company will require additional liquidity to continue its operations over the next twelve months. While a current investor has expressed an intention to provide financial support, factors such as stock price, volatility, trading volume, market conditions, demand and regulatory requirements may adversely affect the Company's ability to raise capital in an efficient manner. Because of these factors, the Company believes that this creates substantial doubt about the Company's ability to continue as a going concern for a period of at least twelve months from the date these consolidated financial statements were issued. The accompanying Condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern and do not include any adjustments that might result from the outcome of this uncertainty. Reverse Stock Split - On September 5, 2025, the Company effected a 1-for-9 reverse stock split of the shares of the Company's common stock, par value $ 0.0001 per share. No fractional shares were issued in connection with the reverse stock split, but were instead rounded up to the nearest whole share. The Board of Directors of the Company approved the Certificate of Amendment to meet the share bid price requirements of the NASDAQ Capital Market. The Company’s stockholders authorized the reverse stock split and the Certificate of Amendment at a special meeting held on June 25, 2025. On April 21, 2026, the Company effected a 1-for-8 reverse stock split of the shares of the Company's common stock, par value $ 0.0001 per share. No fractional shares were issued in connection with the re",
+   "term loans due to conversions. Liquidity and Capital Resources - The Company has incurred recurring losses each year since its inception and currently does not generate sufficient revenue to cover operating expenses, working capital and capital expenditures. The Company continues to develop its principal products and conduct capability advancement activities. The Company currently funds its operations with cash on hand, availability under the November 2024 Debentures (see Note 8 - \"Notes Payable\"), the Equity Purchase Facility Agreement (see Note 17 - \"Equity Purchase Facility Agreement and Derivative Liability\") and the offer and sale of additional shares of Common Stock under the At The Market Offering Agreement (see Note 15 - \"Common Stock\"). The Company will require additional liquidity to continue its operations over the next twelve months. While a current investor has expressed an intention to provide financial support, factors such as stock price, volatility, trading volume, market conditions, demand and regulatory requirements may adversely affect the Company's ability to raise capital in an efficient manner. Because of these factors, the Company believes that this creates substantial doubt about the Company's ability to continue as a going concern for a period of at least twelve months from the date the September 30, 2026 financial statements were issued. As of September 30, 2026, the Company h ad $5,572,356 of cash, cash equivalents and restricted cash. Significant sources and uses of cash during the nine months ended September 30, 2026 and 2025 Sources of cash: • During the nine months ended September 30, 2026, the Company received net proceeds of $9,004,955 from financing activities attributable to proceeds from ATM share offering and $5,985,000 from the November 2024 debentures. • During the nine months ended September 30, 2025, the Company received net proceeds of $27,171,088 from equity financing primarily attributable to the ATM share offering and issuance of Series B Preferred Stock. 43 Table of Contents Uses of cash: • Cash used in operating activitie s was $17,088,659 and $18,943,935 during the nine months ended September 30, 2026 and 2025, respectively. • Cash used in investing activities during the nine months ended September 30, 2026 related to capital expenditure of $146,267. Cash used in investing activities during the nine months end"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/q3kitt-20260930x10qxex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/q3kitt-20260930x10qxex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/q3kitt-20260930x10qxex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/q3kitt-20260930x10qxex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/kitt-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/kitt-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/kitt-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/kitt-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1849820/000184982026000174/kitt-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

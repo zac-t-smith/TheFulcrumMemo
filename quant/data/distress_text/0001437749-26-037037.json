@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001437749-26-037037",
+ "cik": "727273",
+ "company": "CADIZ INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/cdzi20260930c_10q.htm",
+  "chars_total": 144693,
+  "going_concern": [
+   "tober 30, 2026, the Company completed the sale and issuance of 5,000,000 shares of its common stock to certain institutional investors in a registered direct offering. The shares of common stock were sold at a purchase price of $ 4.20 per share, for aggregate gross proceeds of approximately $ 21 million and aggregate net proceeds of approximately $ 20 million. The Company may meet its debt and operating and development costs requirements through a variety of means, including extension, refinancing, equity placements, the sale or other disposition of assets, or reductions in operating costs. The covenants in the senior secured debt do not prohibit the Company’s use of additional equity financing and allow the Company to retain 100% of the proceeds of any common equity financing. The Company does not expect the loan covenants to materially limit its ability to finance its Mojave Groundwater Bank, agricultural operations and water treatment business activities. Management assesses whether the Company has sufficient liquidity to fund its costs for the next twelve months from each financial statement issuance date. Management evaluates the Company’s liquidity to determine if there is a substantial doubt about the Company’s ability to continue as a going concern. In the preparation of this liquidity assessment, management applies judgement to estimate the projected cash flows of the Company including the following: (i) projected cash outflows (ii) projected cash inflows, (iii) categorization of expenditures as discretionary versus non-discretionary and (iv) the ability to raise capital. The cash flow projections are based on known or planned cash requirements for operating costs as well as planned costs for project development. Limitations on the Company’s liquidity and ability to raise capital may adversely affect it. Sufficient liquidity is critical to meet the Company’s resource development activities. Although the Company currently expects its sources of capital to be sufficient to meet its liquidity needs for at least the next twelve months from the date these financial statements are issued, there can be no assurance that its liquidity requirements will continue to be satisfied in the long-term. If the Company cannot raise needed funds, it might be forced to make substantial reductions in its operating expenses, which could adversely affect its ability to im"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/ex_1018058.htm",
+   "description": "EXHIBIT 31.1 CERTIFICATION PURSUANT TO SECTION 302 OF THE SARBANES-OXLEY ACT OF"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/ex_1018059.htm",
+   "description": "EXHIBIT 31.2 CERTIFICATION PURSUANT TO SECTION 302 OF THE SARBANES-OXLEY ACT OF"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/ex_1018060.htm",
+   "description": "EXHIBIT 32.1 CERTIFICATION PURSUANT TO 18 U.S.C. 1350, AS ADOPTED PURSUANT TO SE"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/ex_1018061.htm",
+   "description": "EXHIBIT 32.2 CERTIFICATION PURSUANT TO 18 U.S.C. 1350, AS ADOPTED PURSUANT TO SE"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/cdzi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/cdzi-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/cdzi-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/cdzi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/727273/000143774926037037/cdzi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

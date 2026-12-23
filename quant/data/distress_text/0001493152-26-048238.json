@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-048238",
+ "cik": "1807887",
+ "company": "Laser Photonics Corp",
+ "form": "8-K",
+ "filed_date": "2026-10-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226048238/form8-k.htm",
+  "chars_total": 4624,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 20, 2026, Laser Photonics Corporation (the “Company”) received a letter (the “Notification Letter”) from The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that it has not been in compliance with the minimum bid price requirement set forth in Nasdaq Listing Rule 5550(a)(2) because the closing bid price of the Company’s common stock was below $1.00 per share for the last 30 consecutive business days.. The Notification Letter has no immediate effect on the listing or trading of the Company’s common stock on The Nasdaq Capital Market, and the Company’s common stock will continue to trade on The Nasdaq Capital Market under the symbol “LASE.” In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has a period of 180 calendar days, or until April 19, 2027, to regain compliance with the minimum bid price requirement. The Company will regain compliance if, at any time during this 180-day period, the closing bid price of its common stock is at least $1.00 per share for a minimum of 10 consecutive business days (or such longer period of time as the Nasdaq staff may require in some circumstances, but generally not more than 20 consecutive business days). If the Company does not regain compliance by April 19, 2027, it may be eligible for an additional 180-day compliance period, provided that the Company meets the continued listing requirement for market value of publicly held shares and all other applicable initial listing standards for The Nasdaq Capital Market, other than the bid price requirement, and provides written notice to Nasdaq of its intention to cure the deficiency during the second compliance period. If the Company does not qualify for a second compliance period or fails to regain compliance during the second compliance period, Nasdaq will notify the Company of its determination to delist the Company’s common stock, at which point the Company would have the opportunity to appeal that determination to a hearings panel. The Company intends to actively monitor the closing bid price of its common stock and will consider its available options to regain compliance with the minimum bid price requirement within the periods permitted by Nasdaq. - 2 -",
+    "chars_total": 2323,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226048238/lase-20261020.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226048238/lase-20261020_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1807887/000149315226048238/lase-20261020_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

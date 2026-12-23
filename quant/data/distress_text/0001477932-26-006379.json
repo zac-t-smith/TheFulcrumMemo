@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001477932-26-006379",
+ "cik": "1938338",
+ "company": "GlobalTech Corp",
+ "form": "10-Q/A",
+ "filed_date": "2026-10-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global_10qa.htm",
+  "chars_total": 263946,
+  "going_concern": [
+   "1 142,296 Bsoleful 3,025 - MIP Distribution Limited - 1,439 Total $ 114,299 158,203 Due to related parties (current liabilities) Key management personnel $ 401,137 $ 347,416 Due to related parties (non-current liabilities) Babar Ali Syed Payable $ 117,840 $ 267,253 Ben Buck Payable 1,467,746 499,965 C Buck Payable 979,336 673,160 D Buck Payable 948,402 803,442 Total $ 3,513,324 $ 2,243,820 As on June 30, 2026, and December 31, 2025, the outstanding balance from key management personnel was approximately $ 401,137 and $ 347,416 , respectively, against miscellaneous expenses including salaries and other employee benefits. The Company’s subsidiaries owe an approximately $ 3.51 million interest free loan to a subsidiary’s director, Babar Ali Syed and family members of Stephen Andrew Buck, a director of 123 Investments Limited, as of June 30, 2026, which do not accrue interest. 31. GOING CONCERN AND RISKS RELATED TO WTL GOING CONCERN UNCERTAINTY Worldcall Telecom Limited (WTL) has incurred recurring losses from operations, has overdue borrowings, and is dependent on continued financial support from its shareholders, including the Company, to meet its obligations. These conditions raise substantial doubt about WTL’s ability to continue as a going concern. Risks and Restrictions Pursuant to ASC 810-10-50 , the Company has considered risks and restrictions relating to WTL, including: • Restrictions on transfer of funds: Due to WTL’s financial condition and local regulatory environment, there are restrictions on the upstreaming of dividends and other transfers of cash to the Company. • Exposure to losses: As majority shareholder and financial supporter, the Company may be required to provide additional financial support to WTL in the future. • Carrying amounts: As of June 30, 2026, WTL’s consolidated assets and liabilities included in the Company’s consolidated balance sheet were approximately $ 40.48 million and $ 57.23 million, respectively. Management will continue to monitor WTL’s financial condition, liquidity requirements, and regulatory environment. Any material changes in WTL’s ability to continue as a going concern or transfer funds to the Company will be disclosed in future filings. 123 Investments Limited incurred a loss of $ 0.58 million for the six months ended June 30, 2026. However, management believes such loss is temporary and seasonal in nature. The"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global-20260630.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global-20260630_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global-20260630_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global-20260630_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226006379/global-20260630_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

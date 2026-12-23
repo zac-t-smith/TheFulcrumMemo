@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119705",
+ "cik": "2052162",
+ "company": "Digital Asset Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/ea0310067-10q_digital.htm",
+  "chars_total": 114153,
+  "going_concern": [
+   "es mutually agreed to terminate the OGB Business Combination Agreement and the transactions contemplated thereby (the “OGB Transactions”) as of August 13, 2026. Under the Termination Agreement, the OGB Business Combination Agreement was terminated in its entirety and will impose no further liability or obligation on the Company, Old Glory Bank or their respective representatives, subject to certain exceptions as described therein, and all ancillary documents relating to the OGB Transactions will be automatically terminated without further action, concurrent with the termination of the OGB Business Combination Agreement in accordance with the Termination Agreement. Liquidity, Capital Resources and Going Concern As of September 30, 2026, the Company had a working capital surplus of $ 162,583 . The Company does not expect its available liquidity to be sufficient to meet its obligations for the twelve months following the issuance of these condensed financial statements. 8 DIGITAL ASSET ACQUISITION CORP. NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS September 30, 2026 The Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed financial statements are issued. The Company’s limited liquidity and anticipated cash requirements raise substantial doubt about its ability to continue as a going concern during this period. In addition, the Company will have until the end of the Completion Period to consummate a Business Combination. If a Business Combination is not consummated by the end of the Completion Period, there will be a mandatory liquidation of the Company. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after January 30, 2027. The Company intends to complete the initial Business Combination before the mandatory liquidation date. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Completion Period, January 30, 2027. Accordingly, the Company has concluded that its liquidity condition, together with the mandatory liquidation date if a Business Combination is not completed, raises substantial doubt about its ability to continue as a going",
+   "mation of the Initial Public Offering, we do not believe we will need to raise additional funds in order to meet the expenditures required for operating our business. However, if our estimates of the costs of identifying a target business, undertaking in-depth due diligence and negotiating an initial Business Combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our initial Business Combination. Moreover, we may need to obtain additional financing either to complete our initial Business Combination or because we become obligated to redeem a significant number of our Public Shares upon completion of our initial Business Combination, in which case we may issue additional securities or incur debt in connection with such Business Combination. In connection with our assessment of going concern considerations in accordance with ASC Topic 205-40, “Presentation of Financial Statements - Going Concern,” we have determined that our limited liquidity and anticipated cash requirements, together with the mandatory liquidation of the Company if a Business Combination is not consummated by January 30, 2027, raise substantial doubt about our ability to continue as a going concern. Management continues to seek to complete the Business Combination prior to the mandatory liquidation date. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate. Off-Balance Sheet Arrangements As of September 30, 2026 and December 31, 2025, we did not have any off-balance sheet arrangements. 24 Contractual Obligations Registration Rights The holders of the (i) Class B ordinary shares, which were issued in a private placement prior to the closing of the Initial Public Offering (the “Founder Shares”), (ii) Private Placement Warrants and the Class A ordinary shares underlying such Private Placement Warrants and (iii) Private Placement Warrants that may be issued upon conversion of working capital loans will have registration rights to require the Company to register a sale of any of the Company’s securities held by them and any other securities of the Company acquired by them prior to the consummation of the Company’s initial Business Combination pursuant to a registration rights agreement signed on the effective date of the Initial Public Offering. Pursuant"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/ea031006701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/ea031006701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/ea031006701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/ea031006701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/daaq-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/daaq-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/daaq-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/daaq-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052162/000121390026119705/daaq-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

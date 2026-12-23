@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001213900-26-127306",
+ "cik": "1641398",
+ "company": "GD Culture Group Ltd",
+ "form": "8-K",
+ "filed_date": "2026-12-07",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea0314714-8k_gdculture.htm",
+  "chars_total": 6835,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 1, 2026, GD Culture Group Limited (the “Company”) received a letter (the “Notice”) from the Listings Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, because the Company has not yet filed its Quarterly Report on Form 10-Q for the quarterly period ended September 30, 2026 (the “Form 10-Q”), the Company no longer complies with Nasdaq Listing Rule 5250(c)(1) (the “Periodic Filing Rule”), which requires listed companies to timely file all required periodic financial reports with the Securities and Exchange Commission (the “SEC”). Under Nasdaq rules, the Company has 60 calendar days, or until February 1, 2027, to submit a plan to regain compliance with the Periodic Filing Rule. If Nasdaq accepts the Company’s plan, Nasdaq may grant an exception of up to 180 calendar days from the due date of the Form 10-Q, or until May 24, 2027, for the Company to regain compliance. Any subsequent periodic report that becomes due within the exception period must also be filed no later than the end of that period. If Nasdaq does not accept the Company’s plan, the Company will have the opportunity to appeal that decision to a Nasdaq Hearings Panel. The Notice has no immediate effect on the listing or trading of the Company’s common stock, which continues to trade on The Nasdaq Capital Market under the symbol “GDC.” The Company intends to submit a plan to regain compliance to Nasdaq within the required timeframe. There can be no assurance that Nasdaq will accept the Company’s plan or that the Company will regain compliance with Nasdaq Listing Rule 5250(c)(1) by February 1, 2027.",
+    "chars_total": 1751,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure. On December 7, 2026, the Company issued a press release disclosing receipt of the Notice, as required by Nasdaq Listing Rule 5810(b). A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K. The information contained in this Item 7.01 and Exhibit 99.1 attached hereto is being furnished and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, and shall not be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such filing. The information contained in this Report on Form 8-K of the Company is hereby incorporated by reference into the Company’s Registration Statement on Form S-3 (File No. 333-292934). Forward-Looking Statements All statements included in this Current Report on Form 8-K, other than statements or characterizations of historical fact, are forward-looking statements. These forward-looking statements are based on our current expectations, estimates and projections about our industry, management’s beliefs, and certain assumptions made by us, all of which are subject to change. Forward-looking statements can often be identified by words such as “anticipates,” “expects,” “intends,” “plans,” “predicts,” “believes,” “seeks,” “estimates,” “may,” “will,” “should,” “would,” “could,” “potential,” “continue,” “ongoing,” similar expressions, and variations or negatives of these words. These forward-looking statements are not guarantees of future results and are subject to factors, risks, uncertainties and assumptions that could cause our actual results to differ materially and adversely from those expressed in any forward-looking statement. The forward-looking statements included in this Current Report on Form 8-K speak only as of the date hereof. Additional discussions of factors affecting the Company’s business and prospects are reflected under the caption “Risk Factors” and in other sections of the Company’s Annual Report on Form 10-K for the Company’s fiscal year ended December 31, 2025, and other filings made with the SEC. The Company expressly disclaims any intent or obligation to update any forward-looking statements, whether written or oral, that may be made from time to time by or on behalf of the Company or its subsidiaries, whether as a result of new information, changed circumstances or future events, or for any other reason.",
+    "chars_total": 2597,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm",
+   "description": "PRESS RELEASE OF GD CULTURE GROUP LIMITED, DATED DECEMBER 7, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/gdc-20261201.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/gdc-20261201_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/gdc-20261201_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm",
+   "description": "PRESS RELEASE OF GD CULTURE GROUP LIMITED, DATED DECEMBER 7, 2026",
+   "text": "EX-99.1 2 ea031471401ex99-1.htm PRESS RELEASE OF GD CULTURE GROUP LIMITED, DATED DECEMBER 7, 2026 Exhibit 99.1 GD Culture Group Limited Announces Receipt of Delinquency Notice from Nasdaq Regarding Delayed Form 10-Q JERSEY CITY, N.J., December 7, 2026 (GLOBE NEWSWIRE) -- GD Culture Group Limited (Nasdaq: GDC) (the “Company” or “GDC”) announced today that on December 1, 2026, the Company received a written notice (the “Notice”) from the Listing Qualifications staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it currently does not satisfy Listing Rule 5250(c)(1), as a result of not having timely filed with the U.S. Securities and Exchange Commission (the “Commission”) its Form 10-Q for the period ended September 30, 2026 (the “Form 10-Q”). The Notice is a notification of deficiency, not of imminent delisting, and has no immediate effect on the listing or trading of the Company’s common stock on the Nasdaq Capital Market. The Company has 60 calendar days from the date of the Notice, or until February 1, 2027, to submit to Nasdaq a plan to regain compliance with the Nasdaq Listing Rule 5250(c)(1). If the Company submits a plan to Nasdaq and Nasdaq accepts the plan, Nasdaq can grant an exception of up to 180 calendar days from the due date of the filing of the Form 10-Q, or until May 24, 2027, to regain compliance. If the Company does not regain compliance within the allotted compliance periods, including any extensions that may be granted by Nasdaq, Nasdaq will provide notice that the Company’s common stock will be subject to delisting. The Company would then be entitled to appeal that determination to a Nasdaq hearings panel. The Company is currently working to complete the preparation and review of its financial statements for the period ended September 30, 2026, and intends to submit its plan to Nasdaq within the required period. There can be no assurance that Nasdaq will accept the Company’s plan or that the Company will regain compliance with Nasdaq Listing Rule 5250(c)(1) by February 1, 2027. About GD Culture Group Limited GD Culture Group Limited is a Nevada corporation and holding company. The Company is currently undergoing a strategic transition toward leveraging its artificial intelligence and virtual content generation technologies to enter the interactive reading and narrative entertainment market. The Company’s main businesses include AI-driven digital human technology. For more information, please visit the Company’s website at https://www.gdculturegroup.com/. Forward-Looking Statements This communication contains “forward-looking statements” within the meaning of the safe harbor provisions of the U.S. Private Securities Litigation Reform Act of 1995. Forward-looking statements include all statements that are not historical facts. Such statements may be, but need not be, identified by words such as “may,” “believe,” “anticipate,” “could,” “should,” “intend,” “plan,” “will,” “aim(s),” “can,” “would,” “expect(s),” “estimate(s),” “project(s),” “forecast(s),” “positioned,” “approximately,” “potential,” “goal,” “strategy,” “outlook” and similar expressions. Examples of forward-looking statements include, among other things, statements regarding assembly and distribution capabilities, decentralized production, and fully digitalized autonomous driving solutions. All such forward-looking statements are based on management’s current beliefs, expectations and assumptions, and are subject to risks, uncertainties and other factors that could cause actual results to differ materially from the results expressed or implied in this communication. For additional risks and uncertainties that could impact the Company’s forward-looking statements, please see disclosures contained in the Company’s public filings with the SEC, including the “Risk Factors” in the Company’s Annual Report on Form 10-K filed with the Securities and Exchange Commission on March 27, 2026 and subsequent Quarterly Reports on Form 10-Q that the Company has filed or may file with the SEC, which may be viewed at www.sec.gov. For more information, please contact: GD Culture Group Limited Investor Relations Department Email: ir@gdculturegroup.com Ascent Investor Relations LLC Tina Xiao Phone: +1-646-932-7242 Email: investors@ascent-ir.com",
+   "chars_total": 4317,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

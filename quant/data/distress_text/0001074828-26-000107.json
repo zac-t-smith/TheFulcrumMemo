@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001074828-26-000107",
+ "cik": "1074828",
+ "company": "USBC, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930.htm",
+  "chars_total": 175947,
+  "going_concern": [
+   "nd managed by the Company's Chairman and Chief Executive Officer. The note permits advances of up to $ 22.0 million, bears interest at 8.5 % per annum and matures on September 25, 2029. No amounts were outstanding at September 30, 2026. See Note 14. On July 1, 2026, the Company entered into a Consulting Agreement with Hard Yaka Ventures Management Co., LLC (“Hard Yaka”), an affiliate of the Company’s Chairman and Chief Executive Officer, to support the continued development of the tokenized deposit program. During the nine months ended September 30, 2026, the Company received approximately $ 3.0 million in capital contributions from Hard Yaka. See Note 13. In accordance with Accounting Standards Codification (“ASC”) 205-40, management evaluated the Company’s ability to continue as a going concern for a period of one year from the date the financial statements are issued. This evaluation considered projected cash requirements and available liquidity resources, including cash on hand, Bitcoin holdings available to be monetized or pledged as collateral to generate liquidity, and access to external financing arrangements. Based on this evaluation, management concluded that there is no substantial doubt about the Company’s ability to continue as a going concern for the twelve months following the issuance of these consolidated financial statements. 3. SIGNIFICANT ACCOUNTING POLICIES: ADOPTION OF ACCOUNTING STANDARDS Basis of Presentation – These consolidated financial statements were prepared in conformity with U.S. generally accepted accounting principles (“GAAP”). Certain prior-period amounts have been reclassified to conform to the current-period presentation. As of December 31, 2025, operating lease right-of-use assets of $ 186,900 , previously presented separately, have been reclassified to other non-current assets. This reclassification had no effect on total assets, total liabilities, stockholders’ equity, results of operations or cash flows. Effective beginning in fiscal year 2026, the Company changed its fiscal year-end from September 30 to December 31 to better align the Company's financial reporting calendar with its operating cycle, internal budgeting and financial planning process, and to improve comparability with industry peers that report their financial results on a calendar-year basis. The Company filed a Transition Report on Form 10-K that incl",
+   "ure volatility or interest rate changes could have resulted in material non-cash gains or losses each period. Going Concern In accordance with ASC 205-40, management evaluates the Company's ability to continue as a going concern for a period of one year after the date the financial statements are issued. Management's assessment considered the Company's projected cash requirement during the evaluation period and available sources of liquidity, including cash and cash equivalents, digital assets available for monetization or use as collateral, available borrowing capacity under its Bitcoin-collateralized Master Loan Agreement, the Note with Goldeneye, the Consulting agreement with Hard Yaka, anticipated cash generated from the Company's Bitcoin treasury strategy, and available capacity under its At-The-Market (\"ATM\") equity program. In November 2026, the Company analyzed its cash requirements and operations through November 2027 and determined that, based upon its available cash and cash equivalents, digital assets, available financing arrangements, projected cash generated from its Bitcoin treasury strategy, and available capacity under its ATM program, management concluded that no substantial doubt about its ability to continue as a going concern. Management will continue to monitor its liquidity position, operating performance, and capital resources as it executes its operating plan. The Company's business model remains dependent on external financing and the value of digital assets, both of which are subject to market volatility and investor sentiment. ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK. Not applicable as a smaller reporting company. 41 Table of Contents ITEM 4. CONTROLS AND PROCEDURES a) Evaluation of Disclosure Controls and Procedures We conducted an evaluation, under the supervision and with the participation of our management, of the effectiveness of the design and operation of our disclosure controls and procedures. The term “disclosure controls and procedures,” as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended (“Exchange Act”), means controls and other procedures of a company that are designed to ensure that information required to be disclosed by the company in the reports it files or submits under the Exchange Act is recorded, processed, summarized and reported, within"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930x10qxexx3111.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930x10qxexx3121.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930x10qxexx3211.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930x10qxexx3221.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/usbc-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001171843-26-007435",
+ "cik": "1677940",
+ "company": "BeyondSpring Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/bysi20260930_10q.htm",
+  "chars_total": 144917,
+  "going_concern": [
+   "lated to the deconsolidated subsidiary is reclassified from accumulated other comprehensive income (loss) into earnings as part of the gain or loss. Going concern The Company has incurred operating losses and negative cash flows from operations since inception. To date, the Company has no product revenue, and management expects operating losses to continue for the foreseeable future. The Company has primarily funded these losses through equity financings. The Company incurred net losses from continuing operations of $ 2,064 and $ 5,736 for the three and nine months ended September 30, 2026, respectively. As of September 30, 2026, the Company had an accumulated deficit of $ 360,647 , net current liabilities of $ 3,333 and cash and cash equivalents of $ 580 . The Company is evaluating and pursuing various alternatives to preserve liquidity and fund the Company’s operations, including managing expenditures, and seeking additional sources of capital. If the Company is unable to successfully implement these plans, the business and future success will be adversely affected, including eliminating its research and development programs or suspending business operations. These factors raise substantial doubt regarding the Company’s ability to continue as a going concern within one year after the date that these condensed consolidated financial statements are issued. These financial statements have been prepared in accordance with U.S. GAAP on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. These financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts, or amounts and classification of liabilities, that might result from this uncertainty. On September 17, 2026, we received a written notification from the Listing Qualifications Department of The Nasdaq Stock Market LLC, or Nasdaq, notifying us that, because the closing bid price of our ordinary shares had been below $1.00 per share for 30 consecutive business days, we no longer complied with the minimum bid price requirement for continued listing on the Nasdaq Capital Market set forth in Nasdaq Listing Rule 5550(a)(2), or the Bid Price Requirement. We have until March 16, 2027 to regain compliance with the Bid Price Requirement and may be eligibl",
+   "ther things, additional capital resources. We are evaluating various financing alternatives to fund our operations, including equity and debt financings, potential licensing and partnership arrangements, sale of subsidiary or investee interests, as well as other strategic transactions. There can be no assurance that capital will be available as necessary to meet our working capital requirements or, if the capital is available, that it will be on terms acceptable to us. The issuances of additional equity securities by us may result in dilution in the equity interests of our current shareholders. Obtaining commercial loans, assuming those loans will be available, will increase our liabilities and future cash commitments and may include financial covenants and restrictions. If we are unable to obtain financing in the amounts and on terms deemed acceptable, our business and future success will be materially and adversely affected. Although we expect the Sale to substantially reduce our cash requirements associated with the China portion of DUBLIN-4, we will require substantial additional funding to conduct the remainder of DUBLIN-4 and to fund our other operations. These factors raise substantial doubt regarding our ability to continue as a going concern. The following table provides information regarding our consolidated cash flows for the nine months ended September 30, 2026 and 2025: Nine Months Ended September 30, 2026 2025 (in thousands of U.S. Dollars (“$”)) Net cash used in operating activities (10,648 ) (14,265 ) Net cash provided by investing activities 4,769 15,934 Net cash provided by financing activities 4,098 2,997 Net effect of foreign exchange rate changes (174 ) (10 ) Net increase (decrease) in cash and cash equivalents (1,955 ) 4,656 The following table provides information regarding cash flows of discontinued operations for the nine months ended September 30, 2026 and 2025: Nine Months Ended September 30, 2026 2025 (in thousands of U.S. Dollars (“$”)) Net cash used in discontinued operating activities (7,400 ) (8,881 ) Net cash provided by discontinued investing activities 3,769 8,580 Net cash provided by discontinued financing activities 3,864 2,997 Cash inflows generated by our discontinued operations were used to support their own operations, including funding their own R&D activities, rather than being transferred to or used by the continui"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/ex_1039438.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/ex_1039439.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/ex_1039440.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/ex_1039441.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/bysi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/bysi-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/bysi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/bysi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677940/000117184326007435/bysi-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

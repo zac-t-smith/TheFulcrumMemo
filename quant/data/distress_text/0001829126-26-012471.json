@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-012471",
+ "cik": "1740742",
+ "company": "TransparentBusiness, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/transparentbusiness_10q.htm",
+  "chars_total": 173453,
+  "going_concern": [
+   "hrough customer attrition, and are no longer the focus of the Company’s efforts. Going Concern These condensed consolidated financial statements have been prepared in accordance with United States (“U.S.”) generally accepted accounting principles (“GAAP”) assuming the Company will continue as a going concern. The going concern assumption contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The Company incurred net losses from continuing operations of $(7,124) 7,124,321 thousand and $(6,766) 6,765,527 thousand for the nine months ended September 30, 2026 and 2025, respectively. Net income from discontinued operations amounted to $ 0 thousand and $ 85 thousand for the nine months ended September 30, 2026 and 2025, respectively. The Company had net cash used in operating activities of $( 7,070 ) thousand and $( 5,357 ) thousand for the nine months ended September 30, 2026 and 2025, respectively. The Company had an accumulated deficit of $( 186,668 ) thousand and $( 179,724 ) thousand as of September 30, 2026, and December 31, 2025, respectively, and expects to incur additional significant losses in the future. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s long-term success is dependent upon its ability to successfully raise additional capital, market its existing services, increase revenues, and, ultimately, to achieve profitable operations. The Company is evaluating strategies to obtain the required additional funding for future operations. These strategies may include, but are not limited to, issuing Unicoin rights, obtaining equity financing, issuing debt, or entering into other financing arrangements, and restructuring of operations to grow revenues and decrease expenses. However, in view of uncertainties in the U.S. and global financial markets, the Company may be unable to access further equity or debt financing when needed. As such, there can be no assurance that the Company will be able to obtain additional liquidity when needed or under acceptable terms, if at all. The condensed consolidated financial statements do not include any adjustments to the carrying amounts and classification of assets, liabilities, and reported expenses that may be necessary if the Company were unable to continue as a going concern. 6 NOTE 2 – SIGNIFICANT A",
+   "rent cash “burn rate”, the Company will not be able to operate for more than 1 month. For the company to maintain operations for at least twelve months, we would need to receive further equity or debt financing of approximately $9,073 thousand. For the period from October 1, 2026 through the date of this Quarterly Report on Form 10-Q, we have received cash proceeds of $3 thousand from the issuance of Unicoin rights. However, given the impact of the economic downturn on the U.S. and global financial markets, the Company may be unable to access further equity or debt financing when needed. In addition, the Company has recorded a significant financing obligation that we believe the Company would be required to pay in the event the Unicoins have not been launched and there remains significant uncertainty as to if, and when, this launch may occur. There can be no assurance that the Company will be able to obtain additional liquidity when needed or under acceptable terms, if at all. Our auditors have included an explanatory paragraph in their audit opinion, included as part of our Annual Report on Form 10-K for the year ended December 31, 2025, that our current liquidity position raises substantial doubt about our ability to continue as a going concern for the next twelve months unless we obtain additional capital. The Company anticipates that such conditions will continue to exist until either significant financing has been obtained and/or the uncertainty surrounding the launch of the Unicoin has been resolved. From January 1, 2026 through September 30, 2026, the Company issued Unicoin rights to investors and service providers in exchange of consideration consisting of cash $6,128 thousand and $326 thousand cryptocurrencies and incurred operating expenses paid with Unicoin rights with a fair value of $893 thousand, together amounting to approximately $7,346 thousand. Through September 30, 2026, the Company has recorded a financing obligation of $124 million associated with Unicoin rights issued to date which represents the Company’s estimate of what it would be obligated to pay in the event the Unicoin is never launched. Although it is the Company’s intention to ultimately launch the Unicoin and settle Unicoin rights obligations by issuing Unicoins to rights holders, there are aspects of the launch process, including certain regulatory approvals of the Unicoin, t"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/transparentbusiness_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/transparentbusiness_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/transparentbusiness_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/transparentbusiness_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/cik0001740742-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/cik0001740742-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/cik0001740742-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/cik0001740742-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740742/000182912626012471/cik0001740742-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

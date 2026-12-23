@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-118951",
+ "cik": "1367993",
+ "company": "Holistic Asset Finance Group Co., Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/ea0311590-10q_holistic.htm",
+  "chars_total": 92969,
+  "going_concern": [
+   "er 15, 2026. The adoption method of this ASU may vary, on an issue-by-issue basis. Early adoption is permitted. The Group is currently evaluating the adoption of this guidance whether or not a material impact on the Group’s condensed consolidated financial statements. The Group does not believe other recently issued but not yet effective accounting standards, if currently adopted, would have a material effect on the Group’s condensed consolidated balance sheets, statements of operations and comprehensive loss and statements of cash flows. NOTE 3 — Going concern The accompanying financial statements have been prepared assuming that the Group will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. As reflected in the accompanying financial statements, the Group had an accumulated deficit on September 30, 2026 of $ 71,172,746 and on December 31, 2025 of $ 71,175,182 . As of September 30, 2026, the Group had net current liability of $ 373,255 . The Group had net cash used in operating activities of $ 20,482 for the nine months ended September 30, 2026. These conditions raised substantial doubt about the Group’s ability to continue as a going concern. The Group’s ability to continue as a going concern will require the Group to obtain additional financing to fund its operations. In assessing the going concern, the board of directors has considered: - Additional equity financing from major shareholders or financial support from the Group’s related parties. - Based on the business plans of the Group, the management is actively developing new business that will generate revenue and cash inflows to the Group. The board of directors believes the Group has adequate financial resources to continue in operational existence for the foreseeable future, a period of at least 12 months from the date of this report. Accordingly, the going concern basis of accounting continues to be used in the preparation of the condensed consolidated financial statements for the nine months ended September 30, 2026. F- 15 NOTE 4 — Revenue Three months ended September 30, 2026 Three months ended September 30, 2025 Product sales $ 2,579,863 - Service revenue 299,848 1,235,465 $ 2,879,711 $ 1,235,465 Nine months ended September 30, 2026 Nine months ended September 30, 2025 Product sales",
+   "d the US dollar. 6 Net Income/(Loss) Net income was $2,436 for the nine months ended September 30, 2026, compared to a net loss of $36,331 for the same period in 2025. The improvement was primarily attributable to higher gross profit resulting from the expansion of the Company's product sales and export trading activities, together with contributions from its marketing and integrated supply chain consulting services, partially offset by higher operating expenses, foreign exchange losses and income tax expenses incurred during the period. Liquidity & Capital Resources The accompanying financial statements have been prepared assuming that the Group will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. As reflected in the accompanying financial statements, the Group had an accumulated deficit on September 30, 2026 of $71,172,746 and on December 31, 2025 of $71,175,182. As of September 30, 2026, the Group had net current liability of $373,255. The Group had net cash used in operating activities of $20,482 for the nine months ended September 30, 2026. These conditions raised substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern will require the Company to obtain additional financing to fund its operations. In assessing the going concern, the board of directors has considered: - Additional equity financing from major shareholders or financial support from the Group’s related parties. - Based on the business plans of the Group, the management is actively developing new business that will generate revenue and cash inflows to the Group. The board of directors believes the Group has adequate financial resources to continue in operational existence for the foreseeable future, a period of at least 12 months from the date of this report. Accordingly, the going concern basis of accounting continues to be used in the preparation of the condensed consolidated financial statements for the nine months ended September 30, 2026. Off-Balance Sheet Arrangements We have not entered into any other financial guarantees or other commitments to guarantee the payment obligations of any third parties. We have not entered into any derivative contracts that are indexed to our shares and classified as s"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/ea031159001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/ea031159001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/ea031159001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/ea031159001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/hafg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/hafg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/hafg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/hafg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1367993/000121390026118951/hafg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

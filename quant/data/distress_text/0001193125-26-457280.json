@@ -1,0 +1,40 @@
+{
+ "accession_no": "0001193125-26-457280",
+ "cik": "1840229",
+ "company": "MiNK Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1840229/000119312526457280/inkt-20260930.htm",
+  "chars_total": 86254,
+  "going_concern": [
+   "d infected cells, and suppress graft-versus-host-disease. MiNK’s proprietary platform is designed to facilitate scalable and reproducible manufacturing for off-the-shelf delivery. As such, the Company believes that its approach represents a highly versatile application for therapeutic development in cancer and immune diseases. MiNK is leveraging its platform and manufacturing capabilities to develop a wholly owned or exclusively licensed pipeline of both native and engineered iNKT cells. Since its inception in 2017, MiNK has incurred losses and expects to continue incurring operating losses and negative cash flows in the future until it is able to generate sales and profits. As of September 30, 2026, MiNK had an accumulated deficit of $ 165.1 million and cash and cash equivalents of $ 7.5 million. MiNK believes that its cash and cash equivalents balance, plus the subsequent cash received and additional anticipated funding, will be sufficient to satisfy its liquidity requirements for more than one year from when these financial statements were issued. Because the completion of anticipated funding is not entirely within the Company’s control, the Company is required to disclose that substantial doubt exists about its ability to continue as a going concern for a period of one year after the date of filing of this Quarterly Report on Form 10-Q. The financial statements have been prepared on a basis that assumes MiNK will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business . Management continually monitors MiNK's liquidity position and adjusts spending as needed in order to preserve liquidity. To support its liquidity requirements, the Company will require additional funding. Potential sources of additional funding for the Company include: (1) seeking strategic partnerships and collaborations, as well as out-licensing opportunities, for the Company's portfolio programs and product candidates, (2) exploring avenues for securing non-dilutive financing, such as grants, collaborations, and providing fee-based services to strengthen the Company's balance sheet, and (3) potential of equity or debt financing options. MiNK’s product candidates are in various stages of development and additional expenditures will be required if the Company starts new trials, encount",
+   "7, 2025, we filed a registration statement on Form S-3 (File No. 333-291388) (the “2025 Registration Statement”) with the Securities and Exchange Commission to replace the 2022 Registration Statement. We sold approximately 313,478 shares of our common stock pursuant to the Sales Agreement during the nine months ended September 30, 2026 and received aggregate net proceeds totaling $4.4 million; no shares were sold during the three months ended September 30, 2026. As of September 30, 2026, approximately $30.6 million remained available under the Sales Agreement. We had a Note outstanding as of December 31, 2025 of $5.0 million in principal plus accrued and unpaid interest of approximately $179,000. In January 2026, in accordance with the terms of the Note, we repaid the Note in full. Our cash and cash equivalents balance as of September 30, 2026 was $7.5 million. We believe that our cash and cash equivalents balance, plus anticipated funding, will be sufficient to satisfy our liquidity requirements for more than one year from when these financial statements were issued. Because the completion of anticipated funding is not entirely within our control, we are required to disclose that substantial doubt exists about our ability to continue as a going concern for a period of one year after the date of filing of this Quarterly Report on Form 10-Q. The financial statements have been prepared on a basis that assumes we will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. Management continually monitors the Company's liquidity position and adjusts spending as needed in order to preserve liquidity. To support our liquidity requirements we will require additional funding. Potential sources of additional funding include: (1) seeking strategic partnerships and collaborations, as well as out-licensing opportunities, for our portfolio programs and product candidates, (2) exploring avenues for securing non-dilutive financing, such as grants, collaborations, and providing fee-based services to strengthen our balance sheet, and (3) potential equity or debt financing options. 18 Net cash used in operating activities for the nine months ended September 30, 2026 and 2025 was $5.1 million and $3.9 million, respectively. Our future ability to generate cash from operation"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840229/000119312526457280/inkt-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840229/000119312526457280/inkt-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840229/000119312526457280/inkt-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840229/000119312526457280/inkt-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

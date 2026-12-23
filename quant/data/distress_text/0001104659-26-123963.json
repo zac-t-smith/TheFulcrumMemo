@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001104659-26-123963",
+ "cik": "1600983",
+ "company": "Knightscope, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926123963/kscp-20261104x8k.htm",
+  "chars_total": 5397,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. ​ On November 4, 2026, Knightscope, Inc. (the “Company”) received a deficiency letter from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (\"Nasdaq\") notifying the Company that for the last 30 consecutive business days, the bid price for the Company’s Class A Common Stock closed below the $1.00 per share minimum bid price requirement for continued inclusion on The Nasdaq Capital Market pursuant to Nasdaq Listing Rule 5550(a)(2) (the “Minimum Bid Price Requirement”). ​ In accordance with Nasdaq Listing Rule 5810(c)(3)(A) (the “Compliance Period Rule”), the Company has been provided a period of 180 calendar days, or until May 3, 2027 (the “Compliance Date”), to regain compliance with the Minimum Bid Price Requirement. If, at any time before the Compliance Date, the bid price of the Company’s Class A Common Stock closes at $1.00 or more per share for a minimum of ten consecutive business days as required under the Compliance Period Rule, the Staff will provide written notification to the Company that it has regained compliance with the Minimum Bid Price Requirement. ​ If the Company does not regain compliance with the Minimum Bid Price Requirement by the Compliance Date, the Company may be eligible for an additional 180 calendar day compliance period. To qualify, the Company would be required to meet the continued listing requirements for market value of its publicly held shares and all other initial listing standards for The Nasdaq Capital Market, with the exception of the Minimum Bid Price Requirement, and would need to provide written notice of its intention to cure the bid price deficiency during the second 180 calendar day compliance period, by effecting a reverse stock split, if necessary. ​ If the Company does not regain compliance with the Minimum Bid Price Requirement by the Compliance Date and is not eligible for an additional compliance period at that time, or the Staff concludes that the Company will not be able to cure the deficiency during the additional compliance period, the Staff will provide written notification to the Company that its Class A Common Stock will be subject to delisting. At that time, the Company may appeal the Staff’s delisting determination to a Nasdaq Hearings Panel. However, there can be no assurance that such appeal would be successful. ​ The notification has no immediate effect on the Company’s Nasdaq listing. The Company’s Class A Common Stock will continue to trade on The Nasdaq Capital Market under the symbol \"KSCP\" at this time. ​ The Company intends to actively monitor the closing bid price of its Class A Common Stock and may, if appropriate, consider implementing available options to regain compliance with the Minimum Bid Price Requirement. There can be no assurance that the Company will be able to regain compliance with the Minimum Bid Price Requirement. ​ ​ ​ SIGNATURES ​ Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. ​ ​ KNIGHTSCOPE, INC. ​ ​ ​ Date: November 6, 2026 By: /s/ William Santana Li ​ Name: William Santana Li ​ Title: Chairman, Chief Executive Officer and President ​",
+    "chars_total": 3360,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926123963/kscp-20261104.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926123963/kscp-20261104_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1600983/000110465926123963/kscp-20261104_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

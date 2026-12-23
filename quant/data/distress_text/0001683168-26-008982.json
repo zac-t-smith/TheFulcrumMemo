@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001683168-26-008982",
+ "cik": "836564",
+ "company": "Mosaic ImmunoEngineering Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/mosaic_i10q-093026.htm",
+  "chars_total": 67905,
+  "going_concern": [
+   "d Management’s Plans The accompanying unaudited condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern. At September 30, 2026, the Company had cash and cash equivalents of $ 151 and has not yet generated any revenues. Therefore, our ability to continue our operations is highly dependent on our ability to raise capital to fund future operations. We anticipate, based on currently proposed plans and assumptions, that our cash and cash equivalents on hand will not satisfy our operational and capital requirements through twelve months from the filing date of this Quarterly Report on Form 10-Q. There are a number of uncertainties associated with our ability to raise additional capital and we have no current arrangements with respect to any additional financing. Consequently, there can be no assurance that any additional financing on commercially reasonable terms, or at all, will be available when needed. The inability to obtain additional capital will delay our ability to conduct our business operations. Any additional equity financing may involve substantial dilution to our then existing stockholders. The above matters raise substantial doubt regarding our ability to continue as a going concern. The accompanying consolidated financial statements do not include any adjustments that might be necessary should the Company be unable to continue as a going concern. Management is actively engaged in discussions with potential investors and strategic partners and is pursuing a range of financing and business development opportunities that may include debt financings, equity offerings, and potential partnering arrangements. These efforts are intended to secure the capital necessary to support the Company’s ongoing operations and advance its development programs. No assurances can be given as to the Company’s ability to execute its plan to raise additional capital to fund ongoing operations or that available debt or equity financing will be available on favorable terms, if at all. If adequate funds are not available on acceptable terms, or at all, the Company will need to curtail operations, or cease operations completely. 8 2. Basis of Presentation and Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared pursuant to the r",
+   "ted technologies), the terms of the debt may involve significant cash payment obligations as well as covenants and specific financial ratios that may restrict our ability to operate our business. Since the closing date of the Reverse Merger, our limited cash position has required us to perform only limited development activities and to delay and scale back our development programs and other activities to remain afloat. If we continue to have insufficient funds, we may be required to cease our operations altogether. In addition, the continuation of disruptions caused by COVID-19 or other related variants, broad-based inflation, and various economic indicators that the United States economy may be entering a recession in upcoming quarters may cause investors to slow down or delay their decision to deploy capital which will adversely impact our ability to fund future operations. Consequently, there can be no assurance that any additional financing on commercially reasonable terms, or at all, will be available when needed. If we are unable to raise additional capital and continue to have insufficient funds, we may be required to cease our operations altogether. The above matters raise substantial doubt regarding our ability to continue as a going concern. Cash Flow Summary The following table provides a summary of our net cash flow activity for the nine months ended September 30, 2026 and 2025: Nine Months Ended September 30, 2026 Nine Months Ended September 30, 2025 Net cash used in operating activities $ (3,471 ) $ (83,258 ) Net change in cash and cash equivalents $ (3,471 ) $ (83,258 ) 21 Cash Flows From Operating Activities Net cash used in operating activities for the nine months ended September 30, 2026 consisted of our net loss of $518,741, which amount was offset by (i) non-cash interest expense of $54,848 and (ii) a net change in operating assets and liabilities of $460,422, primarily due to an increase in accrued compensation of $353,815 and accounts payable of $64,333. Net cash used in operating activities for the nine months ended September 30, 2025 consisted of our net loss of $518,709, which amount was offset by (i) non-cash interest expense of $54,848 and (ii) a net change in operating assets and liabilities of $380,603, primarily due to an increase in accrued compensation of $367,457. Recently Adopted Accounting Standards There have been no new a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/mosaic_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/mosaic_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/cpmv-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/cpmv-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/cpmv-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/cpmv-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/836564/000168316826008982/cpmv-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050545",
+ "cik": "2030954",
+ "company": "TEN Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/form10-q.htm",
+  "chars_total": 104623,
+  "going_concern": [
+   "stock split of the Company’s issued common stock at a ratio of 15:1, which became effective on December 1, 2025. On May 19, 2026, Apexmind Solutions Inc. (“Apexmind Solutions”) was incorporated under the Business Corporations Act of British Columbia, Canada, as a wholly owned subsidiary of the Company. Apexmind Solutions is authorized to issue an unlimited number of common shares without par value. Upon incorporation, Apexmind Solutions issued one common share to the Company for consideration of CAD 1. During the period from its incorporation through September 30, 2026, the Company made a capital contribution of approximately $ 3.0 million to Apexmind Solutions. Apexmind Solutions had not commenced substantive operations and has not generated significant revenue or operating expenses through September 30, 2026. The capital contribution and the corresponding investment in Apexmind Solutions were eliminated in consolidation. The accounts of Apexmind Solutions have been included in the Company’s consolidated financial statements from its date of incorporation. Going concern The Company has evaluated whether there are certain conditions and events, considered in aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the consolidated financial statements are issued. 5 The Company’s consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the liquidation of liabilities in the normal course of business. The Company’s ability to continue as a going concern is dependent upon its ability to attract and retain revenue-generating customers, obtain new customer contracts and secure additional financing. The Company has incurred and continues to incur losses from operations as well as negative cash flow from operations. For the nine months ended September 30, 2026, the Company had a net loss of $ 9.62 million, net cash used in operations of $ 5.44 million, and as of September 30, 2026, the Company had an accumulated deficit of $ 31.05 million. These factors raise substantial doubt regarding the Company’s ability to continue as a going concern . Management’s plans to address these conditions include pursuing additional revenue-generating customer contracts, implementing cost control measure",
+   "million and short-term related-party debt obligations of $0.1 million, all of which will mature within the next twelve months. 27 Our ability to continue as a going concern depends upon our ability to attract and retain revenue-generating customers, acquire new customer contracts, implement cost control measures, and secure additional debt or equity financing. Management is always evaluating additional debt or equity financing alternatives, although there can be no assurance that any such financing will be available on acceptable terms or at all. Based on our current cash resources, recurring losses, negative operating cash flows, and short-term debt obligations, we will require additional liquidity to fund our operating expenses and cash obligations over the next twelve months. There can be no assurance that we will be successful in obtaining new customer contracts, receiving related-party support when needed, implementing cost reductions, or securing additional financing. If we are unable to obtain sufficient liquidity, we may be required to delay, reduce, or eliminate certain operating activities or otherwise modify our business plans. As a result, management has concluded that substantial doubt exists about our ability to continue as a going concern. See Note 1 to our condensed consolidated financial statements, which are included in Part I, Item 1 of this Quarterly Report on Form 10-Q. Contractual Obligations and Commitments As of September 30, 2026, the Company had a total of $0.2 million in contractual obligations for future payments. As of September 30, 2026 (in thousands) Payments due by period: Total Less than 1 year 1 – 3 years 4 – 5 years More than 5 years Short-term debt $ 120 $ 120 $ — $ — $ — Operating lease payments — — — — — Total $ 120 $ 120 $ — $ — $ — As of September 30, 2026, we had outstanding short-term debt obligations of $0.1 million which mature within the next twelve months. Capital Expenditures Our capital expenditures primarily consist of acquisitions of computer hardware equipment and capitalized software. During the nine months ended September 30, 2026 and 2025, we spent nil and $0.8 million, respectively, on capitalized software. 28 Off-Balance Sheet Arrangements As of September 30, 2026, the Company did not have any off-balance sheet arrangements, as defined in the rules and regulations of the SEC. Cash flows for the nine mon"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/xhld-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/xhld-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/xhld-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/xhld-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226050545/xhld-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

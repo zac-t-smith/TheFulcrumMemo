@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-120990",
+ "cik": "2088807",
+ "company": "Xsolla SPAC 1",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2088807/000121390026120990/ea031235102-nt10q_xsolla1.htm",
+  "chars_total": 4448,
+  "nt_narrative": {
+   "text": "The quarterly report of XSOLLA SPAC 1 (the “Company”) on Form 10-Q for the quarter ended September 30, 2026 (the “Form 10-Q”), could not be filed within the prescribed time period because the Company was unable to finalize its financial results as well as the disclosure requirements of Form 10-Q without unreasonable expense or effort. As a result, the Company could not solicit and obtain the necessary review of the Form 10-Q in a timely fashion prior to the due date of the report.",
+   "chars_total": 485,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

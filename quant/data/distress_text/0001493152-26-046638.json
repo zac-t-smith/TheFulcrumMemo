@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-046638",
+ "cik": "1978528",
+ "company": "Quetta Acquisition Corp",
+ "form": "8-K",
+ "filed_date": "2026-10-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226046638/form8-k.htm",
+  "chars_total": 4870,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 7, 2026, Quetta Acquisition Corporation (the “Company”) received a written notice (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company of Nasdaq’s determination to delist the Company’s common stock, rights and units from Nasdaq. The Notice stated that, pursuant to Nasdaq Listing Rule IM-5101-2, a special purpose acquisition company must complete one or more business combinations within 36 months of the effectiveness of its initial public offering registration statement. The Company’s registration statement became effective on October 5, 2023, and the Company did not complete its initial business combination by October 5, 2026. Accordingly, Nasdaq determined that the Company failed to comply with Nasdaq Listing Rule IM-5101-2. The Notice further stated that trading in the Company’s common stock, rights and units, which trade under the symbols “QETA,” “QETAR” and “QETAU,” respectively, will be suspended at the opening of business on October 14, 2026 and Nasdaq will file a Form 25-NSE with the U.S. Securities and Exchange Commission to remove the Company’s securities from listing and registration on Nasdaq. The Company does not intend to appeal Nasdaq’s determination. After delisting from Nasdaq, the Company expects that its common stock, rights and units will be quoted on the Pink Limited Market operated on The OTC Market systems (“OTC Market”) under the same symbols. There is no guarantee, however, that a broker will continue to make a market in the Company’s securities or that trading thereof will continue on the OTC Market or otherwise. Notwithstanding the delisting of the Company’s securities from Nasdaq, it remains the intention of the Company to complete its previously announced business combination (the “Transaction” or the “Business Combination”), with Smart Kreate Group Limited, as well as the listing of its securities on Nasdaq or another national securities exchange in connection therewith as soon as practicable. However, there can be no assurance that an initial business combination will ultimately be successful or that the Company’s securities will ultimately be listed on Nasdaq in connection therewith.",
+    "chars_total": 2342,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226046638/qeta-20261007.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226046638/qeta-20261007_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226046638/qeta-20261007_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978528/000149315226046638/qeta-20261007_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

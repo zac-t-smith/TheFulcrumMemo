@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119842",
+ "cik": "2052243",
+ "company": "Twelve Seas Investment Co III/Cayman",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/ea0310827-10q_twelve3.htm",
+  "chars_total": 109794,
+  "going_concern": [
+   "in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors may, but are not obligated to, loan the Company funds as may be required (“Working Capital Loans”). If the Company completes a Business Combination, the Company would repay such loaned amounts at that time. Up to $ 1,500,000 of such Working Capital Loans may be convertible into Private Placement Units of the post Business Combination entity at a price of $ 10.00 per unit at the option of the lender. As of September 30, 2026, the Company had no borrowings under the Working Capital Loans (see Note 5). In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements - Going Concern,” the Company’s management has since reevaluated the Company’s liquidity and financial condition, and determined that the Company still does not have sufficient cash and working capital to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty with the Business Combination and with additional financing. There is no assurance that additional financing or the Company’s plans to complete the Business Combination will be successful. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2 — Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X. Certain information or footnote disclosures normally included in annual financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of opera",
+   "n does not close, we may use a portion of the working capital held outside the Trust Account to repay such Working Capital Loans, but no proceeds from our Trust Account will be used for such repayment. Up to $1,500,000 of such Working Capital Loans may be converted into units of the post-Business Combination entity at a price of $10.00 per unit. Such units (and underlying securities) would be identical to the Private Placement Units (and underlying securities). Other than as set forth above, the terms of such Working Capital Loans, if any, have not been determined and no written agreements exist with respect to such Working Capital Loans. As of September 30, 2026, we did not have any borrowings under any Working Capital Loans. Going Concern In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements — Going Concern,” we have since reevaluated our liquidity and financial condition, and determined that we still lack the liquidity to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. These conditions raise substantial doubt about our ability to continue as a going concern. Management plans to address this uncertainty with the Business Combination and with additional financing. There is no assurance that additional financing or our plans to complete the Business Combination will be successful. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. 18 Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: Administrative Services Agreement Commencing on December 11, 2025, and until the completion of our Business Combination or liquidation, we reimburse an affiliate of the Sponsor $10,000 per month for office space, utilities, and secretarial and administrative support pursuant to the Administrative Services Agreement. For the three and nine months ended September 30, 2026, the Company incurred fees of $30,000 and $90,000, respectively, for these services pursuant to the Administrative Services Agreement and recorded it as Due to Sponsor on the accompanying unaudited condensed balance sheet. For the three and nine months ende"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/ea031082701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/ea031082701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/ea031082701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/ea031082701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/twlv-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/twlv-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/twlv-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/twlv-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026119842/twlv-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

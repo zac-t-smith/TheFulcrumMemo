@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-051949",
+ "cik": "1375348",
+ "company": "Golden Star Resource Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/form10-q.htm",
+  "chars_total": 27242,
+  "going_concern": [
+   "a commercial minable reserve, the Company expects to actively prepare the site for its extraction and enter a development stage. Going Concern The general business strategy of the Company is to acquire and explore mineral properties. The continued operations of the Company and the recoverability of mineral property costs is dependent upon the existence of economically recoverable mineral reserves, the ability of the Company to obtain necessary financing to complete the development of its properties, and upon future profitable production. The Company has not generated any revenues or completed development of any properties to date. Further, the Company has a working capital deficit of $ 965,666 (June 30, 2026 - $ 948,299 ), has incurred losses of $ 1,072,726 since inception, and further significant losses are expected to be incurred in the exploration and development of its mineral properties. The Company will require additional funds to meet its obligations and maintain its operations. There can be no guarantee that the Company will be successful in raising the necessary financing. Management’s plans in this regard are to raise equity financing as required. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. These condensed interim financial statements do not include any adjustments that might result from this uncertainty. 2. BASIS OF PRESENTATION The accompanying condensed interim financial statements have been prepared in accordance with Generally Accepted Accounting Principles (“GAAP”) in the United States of America (“U.S.”) as promulgated by the Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) and with the rules and regulations of the U.S Securities and Exchange Commission (“SEC”) for interim financial information. In management’s opinion, the condensed interim financial statements reflect all normal recurring adjustments, which are considered necessary for a fair presentation of the results for the periods shown. The results of operations for the periods presented are not necessarily indicative of the results expected for any future period. These financial statements and related footnotes should be read in conjunction with the consolidated financial statements and footnotes thereto included in the Company’s Annual Report on Form 10K for the year ended June 30, 2026"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/glns-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/glns-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/glns-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/glns-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375348/000149315226051949/glns-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001104659-26-126843",
+ "cik": "1066684",
+ "company": "THEGLOBE COM INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-20260930x10q.htm",
+  "chars_total": 35607,
+  "going_concern": [
+   "-dilutive. There were no potentially dilutive securities and common stock equivalents for the period ended September 30, 2026. RECENT ACCOUNTING PRONOUNCEMENTS Management has determined that all recently issued accounting pronouncements will not have a material impact on the Company’s financial statements or do not apply to the Company’s operations. ​ (2) LIQUIDITY AND GOING CONCERN CONSIDERATIONS The accompanying condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. Accordingly, the financial statements do not include any adjustments relating to the recoverability of assets and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. However, for the reasons described below, Company management does not believe that cash on hand and cash flows generated internally by the Company will be adequate to fund its limited overhead and other cash requirements over the next twelve months. These reasons raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Delfin, the Company’s majority stockholder, has continued to fund the Company through loans to the Company (see Note 3). At September 30, 2026, the Company had a net working capital deficit of approximately $ 1,894,000 . Such working capital deficit included accrued expenses of approximately $ 35,000 , accounts payable of approximately $ 6,000 and approximately $ 1,874,000 in principal and accrued interest owed under the Promissory Note with Delfin. MANAGEMENT’S PLANS Management anticipates continued funding from Delfin over the next twelve months as it determines the direction of the Company. ​ (3) DEBT In March 2018, the Company executed a promissory note with Delfin for $ 50,000 (as amended and restated from time to time, the “Promissory Note”), which was amended and restated several times over the years to $ 1,220,000 , which was our balance at December 31, 2025. In January 2026 it was amended and restated to $ 1,256,000 . In May 2026 it was amended and restated to $ 1,304,000 . In August 2026 it was amended and restated to $ 1,33"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-ex10d1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1066684/000110465926126843/tglo-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

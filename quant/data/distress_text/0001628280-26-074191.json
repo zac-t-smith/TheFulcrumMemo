@@ -1,0 +1,76 @@
+{
+ "accession_no": "0001628280-26-074191",
+ "cik": "1898496",
+ "company": "Getty Images Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930.htm",
+  "chars_total": 182484,
+  "going_concern": [
+   "intercompany accounts and transactions have been eliminated in consolidation. Certain prior-period amounts previously included within “ Other operating expenses, net ” have been separately presented to conform to the current-period presentation. This presentation change had no impact on previously reported net income (loss), stockholders' equity (deficit), or cash flows. Estimates and Assumptions The preparation of the condensed consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of 6 Table of Contents contingent assets and liabilities at the date of the financial statements and the reported amounts of revenue and expenses during the reporting period. Actual results could differ from those estimates. Liquidity and Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern. Pursuant to ASC 205-40, Presentation of Financial Statements—Going Concern , management is required to evaluate whether conditions and events, considered in the aggregate, raise substantial doubt about the Company’s ability to meet its obligations as they become due within one year after the date these unaudited condensed consolidated financial statements are issued. As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 66.2 million, with no remaining availability under its $ 150.0 million revolving credit facility maturing on May 4, 2028 (the “Revolving Credit Facility”). The Company’s liquidity position has been adversely affected by: • ongoing Warrant Litigation, with the Company paying $ 110.9 million in judgment and associated interest in the second quarter of 2026, entering into a standstill agreement with certain plaintiffs and requiring a payment of approximately $ 4.2 million in the third quarter of 2026, and carrying a remaining litigation reserve of approximately $ 96.9 million as of September 30, 2026. See “ Note 13 - Legal Proceedings and Contingencie s”; • approximately $ 100.0 million of costs incurred through September 30, 2026 in connection with the terminated Merger (which was terminated by the Company on July 7, 2026) consisting primarily of: ◦ approximately $ 61.7 million of legal, accounting and other d",
+   "he second quarter of 2026, entering into a standstill agreement with certain plaintiffs and requiring a payment of approximately $ 4.2 million in the third quarter of 2026, and carrying a remaining litigation reserve of approximately $ 96.9 million as of September 30, 2026. See “ Note 13 - Legal Proceedings and Contingencie s”; • approximately $ 100.0 million of costs incurred through September 30, 2026 in connection with the terminated Merger (which was terminated by the Company on July 7, 2026) consisting primarily of: ◦ approximately $ 61.7 million of legal, accounting and other direct transaction costs; and ◦ high interest expense associated with the financing that was obtained in anticipation of the Merger, with the Company incurring approximately $ 32.3 million of interest expense, net of interest earned on the escrowed funds through July 7, 2026 (redemption date of the associated financing), along with $ 13.5 million in associated financing fees. Management has concluded that the magnitude and timing of the current accrued and future obligations, together with the Company’s limited available liquidity following the substantial cash expenditures described above, give rise to substantial doubt about the Company’s ability to continue as a going concern for one year after the date these unaudited condensed consolidated financial statements are issued. Management evaluated potential alternatives to address the Company's liquidity constraints and capital structure. Subsequent to September 30, 2026, the Company entered into an RSA (defined below) with key stakeholders and commenced prepackaged Chapter 11 proceedings to implement a comprehensive recapitalization transaction, as described in “ Note 2 - Chapter 11 Proceedings and Restructuring Transactions .” Although the Company expects these actions to significantly reduce its debt burden and improve its liquidity position upon emergence, the restructuring remains subject to Bankruptcy Court (defined below) approval and other conditions, and there can be no assurance that it will be completed as currently contemplated or on what timeline. In addition, the Company cannot accurately predict or quantify the effect that the Chapter 11 proceedings will have on its business, financial condition and results of operations. Accordingly, management concluded that the substantial doubt about the Company's ability to con",
+   "Note 2 - Chapter 11 Proceedings and Restructuring Transactions .” As of the date of issuance of these financial statements, no plan of reorganization has been confirmed and the ultimate settlement of the Company's debt obligations remains subject to the Chapter 11 process. The Company’s non-financial assets and liabilities, which include goodwill and long-lived assets held and used, are not required to be measured at fair value on a recurring basis. However, if certain triggering events occur or if an annual impairment test is required, the Company would evaluate the non-financial assets and liabilities for impairment. If an impairment was to occur, the asset or liability would be recorded at its estimated fair value. See “ Note 6 - Goodwill and Other Identifiable Intangible Assets - Net ” for additional disclosure on impairments. Note 6 - Goodwill and Other Identifiable Intangible Assets - Net During the third quarter of 2026, the Company concluded that triggering events had occurred indicating that the carrying amounts of goodwill and certain indefinite-lived intangible assets may not be recoverable. The triggering events included the Company's deteriorating liquidity position, substantial doubt regarding its ability to continue as a going concern, significant litigation and transaction-related cash expenditures, and management's evaluation of restructuring alternatives. Subsequent to September 30, 2026, the Company entered into the RSA and commenced Chapter 11 proceedings to implement a comprehensive recapitalization transaction, further evidencing the adverse conditions affecting 11 Table of Contents the Company. See “ Note 2 - Chapter 11 Proceedings and Restructuring Transactions ” . Accordingly, the Company performed quantitative impairment tests as of September 30, 2026 and recognized the impairment charges discussed below. Goodwill The Company performed a quantitative goodwill impairment test as of September 30, 2026. The fair value of the reporting unit was estimated using a combination of the income approach and market approach. Significant assumptions utilized in the valuation included projected future cash flows, long-term growth rates, discount rates, market multiples and estimates regarding future operating performance. Based on the results of the quantitative assessment, the Company determined that the carrying value of the reporting unit exc"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/ex101-independentdirectora.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/ex102-independentdirectora.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930xex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930xex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930xex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930xex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898496/000162828026074191/gety-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

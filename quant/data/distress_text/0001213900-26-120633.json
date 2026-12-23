@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-120633",
+ "cik": "1676163",
+ "company": "SS Innovations International, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ea0309946-10q_ssinnova.htm",
+  "chars_total": 163106,
+  "going_concern": [
+   "d transactions have been eliminated in consolidation. The Company follows a monthly reporting calendar, with its fiscal year ending on December 31. Reclassifications Certa in prior period amounts have been reclassified to conform with the current presentation period. Going Concern The accompanying condensed consolidated financial statements have been prepared on a going concern basis which implies the Company will continue to meet its obligations for the next 12 months as of the date these financial statements are issued. The Company had a working capital surplus of $ 36,934,343 and an accumulated deficit of $ 67,815,554 as of September 30, 2026. The Company also had net losses of $ 5,749,389 and $ 12,025,620 for three months and nine months ended September 30, 2026 respectively, which losses primarily resulted from non-cash items such as stock compensation expense of $ 2,153,984 and $ 7,476,455 for the three months and nine months ended September 30, 2026, and depreciation of $ 359,249 and $ 1,029,360 for the three months and nine months ended September 30, 2026 respectively. In addition, the Company has been dependent on related parties to fund operations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited interim condensed consolidated financial statements are issued. On March 6, 2026 (the “ Closing Date ”), the Company completed a private placement of its common stock which generated net proceeds of $ 18,446,498 , after deducting offering expenses. In the offering, the Company offered and sold a total of 5,774,839 shares of common stock consisting of: ● an aggregate of 1,300,006 shares of common stock at an average price of $ 4.00 per share for a total of $ 5,197,000 to directors, details of the same are as below: Ø 498,753 shares to Dr. Sudhir Srivastava, our Chairman and Chief Executive Officer at $ 4.01 per share amounting to $ 2,000,000 ; Ø 501,253 shares to Dr. Frederic Moll, our Vice Chairman at $ 3.99 per share amounting to $ 2,000,000 ; Ø 300,000 shares to Tim Adams, a director at $ 3.99 per share amounting to $ 1,197,000 ; and ● an aggregate of 4,474,833 shares of common stock at $ 3.00 per share and total consideration of $ 13,424,498 , to existing and new investors, led by Manipal Global Health Services, an existing shareholder. 7 On October 9, 2",
+   "an approved treatment modality from an insurance coverage perspective. Our manufacturing operations being based in India derive significant operating cost advantages in terms of availability of quality and cost-effective fabrication/3D printing solutions, electronic/electrical/mechanical components, outsourced services and skilled manpower. All these factors help achieve lower costs of production and make our surgical robotic system cost effective and relatively affordable. During the nine months ended September 30, 2026, the Company sold 54 SSi Mantra surgical robotic systems, installed 8 systems under a pay-per-use arrangement (including sale type leases), installed 1 system for demonstration purposes, and upgraded 3 previously installed systems. Results of Operations Introduction The financial statements appearing elsewhere in this report have been prepared assuming that we will continue as a going concern. We are still in our initial years of revenue generation by way of the sale of our product and have not yet established consistent operational revenue cash flows to meet all its fixed operating costs and hence may continue to incur losses for some time. These conditions raise substantial doubt about our ability to continue as a going concern. Balance Sheet Data September 30, 2026 December 31, 2025 Cash and cash equivalents $ 8,113,767 $ 3,206,406 Restricted cash 10,491,166 6,396,614 Total Assets 96,507,411 74,226,217 Total Liabilities 46,566,800 36,007,966 Total stockholders’ equity $ 49,940,611 $ 38,218,251 ** Represents Fixed Deposits held by bank as security for bank facilities and certain performance guarantees. To date, we have mainly relied on debt and equity raised in private and public offerings to finance its operations. During the balance of the year ending December 31, 2026, we plan to raise additional capital through further private or public offerings of our securities. However, if we are unable to do so and if we experience a shortfall in operating capital, we could be faced with having to limit our expansion plans, research and development efforts and marketing activities. On June 18, 2026, we entered into an ATM Sales Agreement with Virtu Americas LLC, as sales agent, under which we may offer and sell shares of our common stock having an aggregate offering price of up to $50,000,000 from time to time in “at the market” offerings pursuant"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ea030994601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ea030994601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ssii-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ssii-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ssii-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ssii-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026120633/ssii-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

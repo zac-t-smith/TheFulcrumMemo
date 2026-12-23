@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001501697-26-000089",
+ "cik": "1501697",
+ "company": "X4 Pharmaceuticals, Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930.htm",
+  "chars_total": 104432,
+  "going_concern": [
+   "e accrual of operational and financial license milestones, the accrual of reserves for variable consideration related to product revenue, and the impairment or lack of impairment of long-lived assets including operating lease right-of-use assets and goodwill. The Company bases its estimates on historical experience, known trends and other market-specific or other relevant factors that it believes to be reasonable under the circumstances. On an ongoing basis, management evaluates its estimates when there are changes in circumstances, facts and experience. Changes in estimates are recorded in the period in which they become known. As of the date of issuance of these condensed consolidated financial statements, the Company is not aware of any specific event or circumstance that would require the Company to update its estimates, assumptions and judgments or revise the carrying value of its assets or liabilities. Actual results could differ from those estimates, and any such differences may be material to the Company’s condensed consolidated financial statements. Liquidity The Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. Although the Company has an approved drug product, licensing and sales of the Company’s drug product over the next 12 months will not be sufficient to fund the Company’s operating expenses. Since inception, the Company has incurred significant operating losses and negative cash flows from operations, and the Company expects to continue to generate operating losses and negative cash flows from operations for the foreseeable future. For the nine months ended September 30, 2026, the Company’s net loss was $ 56.6 million and net cash used in operating activities was $ 60.6 million. As of September 30, 2026, the Company had $ 187.7 million of cash, cash equivalents and short-term marketable securities, and an accumulated deficit of $ 651.2 million. Based on its current operating plan, the Company believes (a) that its current cash, cash equivalents and short-term marketable securities will be sufficient to fund its operations and debt obligations for at least the next 12 months and (b) it will continue to comply with"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/ex-102loanandsecurityagree.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/ex-311q32026.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/ex-312q32026.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/ex-321q32026.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1501697/000150169726000089/xfor-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

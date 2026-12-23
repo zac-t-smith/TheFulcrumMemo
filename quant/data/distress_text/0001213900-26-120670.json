@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120670",
+ "cik": "2095161",
+ "company": "D. Boral Acquisition I Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/ea0311103-10q_dboral1.htm",
+  "chars_total": 97183,
+  "going_concern": [
+   "es or entities within 18 months from the closing of the Initial Public Offering (or up to 21 months from the closing of the Initial Public Offering if the Company extends the period of time to consummate a business combination in accordance with the terms of the Company’s charter). As of September 30, 2026, the Company had $ 218,108 of cash held outside the Trust Account, current liabilities of $ 339,344 and working capital of $ 103,423 . The Company expects to continue to incur significant costs in pursuit of a Business Combination, including the $ 20,000 monthly administrative services fee payable to the Sponsor, and the funds held outside the Trust Account may not be sufficient to fund the Company’s operations through the earlier of the consummation of a Business Combination or one year from the issuance of these financial statements. The Sponsor or its affiliates may, but are not obligated to, provide Working Capital Loans (see Note 5), and there is no assurance that such financing will be available on acceptable terms or at all. Management has determined that these liquidity conditions and the mandatory liquidation date, should a Business Combination not be consummated, raise substantial doubt about the Company’s ability to continue as a going concern for the next twelve months from the issuance of these unaudited financial statements. No adjustments have been made to the carrying amounts of assets or liabilities. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“US GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in annual financial statements prepared in accordance with US GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited financial statements include all adjustments, consisting of a normal recurring nature, which are necessary for a fai",
+   "inesses or entities within 18 months from the closing of the Initial Public Offering (or up to 21 months from the closing of the Initial Public Offering if the Company extends the period of time to consummate a business combination in accordance with the terms of the Company’s charter). As of September 30, 2026, the Company had $218,108 of cash held outside the Trust Account, current liabilities of $339,344 and working capital of $103,423. The Company expects to continue to incur significant costs in pursuit of a Business Combination, including the $20,000 monthly administrative services fee payable to the Sponsor, and the funds held outside the Trust Account may not be sufficient to fund the Company’s operations through the earlier of the consummation of a Business Combination or one year from the issuance of these financial statements. The Sponsor or its affiliates may, but are not obligated to, provide Working Capital Loans (see Note 5), and there is no assurance that such financing will be available on acceptable terms or at all. Management has determined that these liquidity conditions and the mandatory liquidation date, should a Business Combination not be consummated, raise substantial doubt about the Company’s ability to continue as a going concern for the next twelve months from the issuance of these unaudited financial statements. No adjustments have been made to the carrying amounts of assets or liabilities. Off-Balance Sheet Arrangements As of September 30, 2026, we did not have any off-balance sheet arrangements. 20 Commitments and Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than an agreement to pay an affiliate an aggregate of $20,000 per month for office space, utilities and secretarial and administrative support. We began incurring these fees on February 11, 2026 and will continue to incur these monthly fees until the completion of the initial Business Combination or the liquidation of the Company. The underwriters had a 45-day option from the date of the initial public offering to purchase up to an additional 3,750,000 units to cover over-allotments, if any. On February 12, 2026, simultaneously with the closing of the initial public offering, the underwriters elected to fully exercise the over-allotment option to purchase the additional 3,75"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/ea031110301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/ea031110301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/ea031110301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/ea031110301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/dbcau-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/dbcau-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/dbcau-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/dbcau-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026120670/dbcau-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

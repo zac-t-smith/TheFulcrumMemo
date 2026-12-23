@@ -1,0 +1,22 @@
+{
+ "accession_no": "0001193125-26-501466",
+ "cik": "1651721",
+ "company": "GENERATION INCOME PROPERTIES, INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1651721/000119312526501466/2026.12.17_nasdaq_mvphs_.htm",
+  "chars_total": 4643,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 11, 2026, Generation Income Properties Inc. (the “Company”) received a written notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that, based upon Nasdaq’s review of the Company’s market value of publicly held shares (“MVPHS”) for the last 30 consecutive business days, from October 29, 2026 to December 10, 2026, the Company no longer meets the requirement under Nasdaq Listing Rule 5550(a)(5) (the “MVPHS Rule”) that listed securities maintain a minimum MVPHS of $1,000,000 for continued listing on The Nasdaq Capital Market. Nasdaq calculates MVPHS based upon the most recent publicly held shares information multiplied by the closing bid price. In accordance with Nasdaq Listing Rule 5810(c)(3)(D), the Company has been provided a compliance period of 180 calendar days, or until June 9, 2027, to regain compliance with the MVPHS Rule. If at any time during this compliance period the Company’s MVPHS closes at $1,000,000 or more for a minimum of ten consecutive business days, Nasdaq will provide the Company written confirmation of compliance and the matter will be closed, although Nasdaq may, in its discretion, require the Company to satisfy the requirement for a longer period, generally no more than 20 consecutive business days, before determining that the Company has demonstrated an ability to maintain long-term compliance. If the Company does not regain compliance with the MVPHS Rule prior to the expiration of the compliance period, it will receive written notification that its securities are subject to delisting, at which time the Company may appeal the delisting determination to a Nasdaq Hearings Panel. There can be no assurance that the Company will be able to regain compliance with the MVPHS Rule. 3 DOCPROPERTY DOCXDOCID DMS=NetDocuments Format=<<ID>>.<<VER>> \\* MERGEFORMAT 4968-6274-8650.1",
+    "chars_total": 1994,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

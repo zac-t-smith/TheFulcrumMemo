@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-008801",
+ "cik": "1594968",
+ "company": "Loan Artificial Intelligence Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/loan_i10q-093026.htm",
+  "chars_total": 58882,
+  "going_concern": [
+   "nting pronouncements that are in effect. These pronouncements did not have any material impact on the unaudited financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its unaudited financial position or results of operations. NOTE 3 – GOING CONCERN The accompanying unaudited financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has no revenue and has an accumulated deficit as of September 30, 2026. The Company requires capital for its contemplated operational and marketing activities. The Company’s ability to raise additional capital through the future issuances of common stock is unknown. The obtainment of additional financing, the successful development of the Company’s contemplated plan of operations, and its transition, ultimately, to the attainment of profitable operations are necessary for the Company to continue operations. These conditions and the ability to successfully resolve these factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. To alleviate these conditions, management’s plan relies on securing continued financial support from related parties to fund ongoing working capital requirements. In addition, the Company is actively pursuing a business combination with an operating entity to commence revenue-generating operations. While management is actively executing these plans, there can be no assurance that the Company will be successful in securing the necessary funding or consummating a business combination on acceptable terms. Accordingly, management has concluded that the substantial doubt about the Company’s ability to continue as a going concern is not alleviated. The unaudited financial statements of the Company do not include any adjustments that may result from the outcome of these uncertainties. 10 NOTE 4 – EQUITY Preferred Stock On August 25, 2023, a change in control of the Company occurred by virtue of the Company’s largest shareholder sold 300,000 shares of the Convertible Series D Preferred Stock and issued 381,250 shares of Restricted Common Stoc",
+   "roup provided its first set of audited financial statements for its subsidiary Richyork Intl Ents Limited for the financial years ended December 31, 2023 and December 31, 2024, prepared in accordance with the Hong Kong Small and Medium-sized Entity Financial Reporting Standard (SME-FRS). With receipt of these audited financial statements, LAAI has satisfied a key prerequisite for advancing the acquisition process. The transaction will be subject to negotiation of definitive documentation customary for a transaction of this nature (“Definitive Documents”). The Definitive Documents will contain representations, warranties and covenants that are customary for transactions of this nature. The Definitive Documents will require that the consummation of the transaction will be subject to the satisfaction of various conditions required prior to closing as are customary for transactions of this nature. Results of Operations The financial statements appearing elsewhere in this report have been prepared assuming the Company will continue as a going concern. The Company was recently formed and has not established sufficient operations or revenues to sustain the Company. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The following table sets forth key components of our results of operations for the three months ended September 30, 2026 and 2025. Three Months Ended September 30, 2026 2025 $ Changed % Changed Revenues, net $ – $ – – – Cost of sales – – – – Gross Margin – – – – Gross Margin % – – – – Operating expenses: Selling, general and administrative 17,552 32,641 (15,089 ) (46.2)% Total operating expenses 17,552 32,641 (15,089 ) (46.2)% Total other (expenses) income – – – – Income tax expenses (benefits) – – – – Net income (loss) $ (17,552 ) $ (32,641 ) (15,089 ) (46.2)% 16 The following table sets forth key components of our results of operations for the nine months ended September 30, 2026 and 2025. Nine Months Ended September 30, 2026 2025 $ Changed % Changed Revenues, net $ – $ – – – Cost of sales – – – – Gross Margin – – – – Gross Margin % – – – – Operating expenses: Selling, general and administrative 46,425 46,897 (472 ) (1.0)% Total operating expenses 46,425 46,897 (472 ) (1.0)% Total other (expenses) income – – – – Income tax expenses (benefits) – – – – Net income (loss) $ (46,425 ) $ (46,897 ) (472 ) (1.0"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/loan_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/loan_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/loan_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/loan_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/laai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/laai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/laai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/laai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1594968/000168316826008801/laai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

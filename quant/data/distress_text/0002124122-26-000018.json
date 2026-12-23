@@ -1,0 +1,19 @@
+{
+ "accession_no": "0002124122-26-000018",
+ "cik": "2124122",
+ "company": "TRIC Global, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2124122/000212412226000018/nt10q326.htm",
+  "chars_total": 3758,
+  "nt_narrative": {
+   "text": "Management is in the process of finalizing the operating results for the Registrant’s quarterly period ended September 30, 2026. The information could not be assembled and analyzed without unreasonable effort or expense to the Registrant. The Form 10-Q will be filed as soon as practicable and within the 5 calendar day period permitted by Rule 12b-25.",
+   "chars_total": 352,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

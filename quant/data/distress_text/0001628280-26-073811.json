@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001628280-26-073811",
+ "cik": "1829247",
+ "company": "BullFrog AI Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.htm",
+  "chars_total": 84926,
+  "going_concern": [
+   ". 6 Table of Contents Liquidity and Going Concern The Company has generated negative cash flows from operations and operated at a net loss since inception. As of September 30, 2026, the Company has a cash balance of approximately $ 5.1 million, which includes restricted cash of $ 0.1 million held by a financial institution as collateral for the Company’s corporate credit card program. During the nine months ended September 30, 2026, the Company received net cash proceeds of approximately $ 2.0 million from the sale of its common stock pursuant to the Company’s At-The-Market Sales Agreement with BTIG, LLC (the “ATM Agreement”). Also, during the nine months ended September 30, 2026, the Company sold common stock for net cash proceeds of approximately $ 5.8 million under the Company’s equity line of credit facility pursuant to its purchase agreement with Lincoln Park Capital Fund, LLC (the “ELOC Facility”). As of September 30, 2026, the Company's cash and cash equivalents position is not sufficient to fund the Company's planned operations for at least a year beyond the filing date of the unaudited condensed consolidated financial statements. This factor as well as other factors raise substantial doubt about the Company's ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company obtaining the necessary financing or revenues to meet its obligations arising from normal business operations when they become due. Accordingly, the Company will require additional capital to continue to execute its strategy. The Company anticipates securing this additional capital through various avenues, including revenues earned from the performance services, licensing agreements and commercial collaborations within its operating business as well as the sale of equity securities or entry into debt transactions. Although management believes that such funding sources will be available, including pursuant to the ATM Agreement and ELOC Facility, there can be no assurance that any such arrangements will provide sufficient capital when needed to allow the Company to continue its operations, or if available, be on terms acceptable to it. If the Company does not raise sufficient funds in a timely manner, among other things, it may be forced to delay, scale back or eliminate some or all of its research and product development programs and",
+   "ation of preclinical studies with our in-licensed drug programs. We are actively engaged in developing and pursuing new intellectual property as it strives to continuously evolve its AI/ML platform. Internally, we have added incremental staff to accelerate execution and the development of processes and custom scripts for use in performing new drug target discovery and analytical services for customers, while also launching initiatives targeting large public health data sources and seeking access to proprietary health data sources, such as our agreement with LIBD. We have had negative cash flows from operations and operated at a net loss since inception. From inception of the ATM Agreement (April 2025) and ELOC Facility (September 2025) through September 30, 2026 we have received approximately $4.4 million and $5.8 million, respectively, of net cash proceeds from the sale of our common stock pursuant to these agreements. As of September 30, 2026, we have a cash balance of approximately $5.1 million, which includes restricted cash of $0.1 million held by a financial institution as collateral for our corporate credit card program. As discussed under “Liquidity and Capital Resources”, substantial doubt exists about our ability to continue as a going concern. Our Strategy We have a strategy designed to reduce risk and increase the frequency of cash flow. The first part of the strategy is to generate revenues through strategic relationships with biopharma companies. These relationships are structured as fees in cash and, in some instances, equity in our partners, or other consideration and intellectual property based on the specific scope of the engagement. The objective of these engagements will be to uncover valuable insights to reduce the risk and increase the speed of the drug development process, which can be achieved through manual or automated integration into the client’s workflow or analysis of discrete data sets. In the future, the second part of our strategy involves acquiring the rights to late stage failed drugs and using our proprietary AI/ML technology to advance the development of such drugs, with the objective of creating near term value and then exiting and monetizing as quickly as possible, preferably within approximately 30 months. Critical Accounting Policies and Estimates Our financial statements are prepared in accordance with U.S. GAAP. The",
+   "tions over the next twelve months include: • minimum annual royalty payments to JHU-APL of $300,000 for 2026, of which $225,000 was accrued at September 30, 2026, and the remaining $50,000 is due in 2027, of which $16,667 was accrued at September 30, 2026; • minimum annual royalties under our Johns Hopkins University Mebendazole license of $50,000 for 2026, of which $37,500 was accrued at September 30, 2026; • remaining payments on our directors and officers insurance premium financing, which had a balance of $45,516 at September 30, 2026 and is payable in monthly installments of $15,373 through December 2026; and • approximately $80,000 of unpaid ATM offering costs accrued at September 30, 2026. We expect to fund these requirements from existing cash and cash equivalents, collections net of royalties under our feasibility agreement and other client agreements and sales under the ELOC Facility and, to the extent available, the ATM Agreement. Going Concern Assessment As of September 30, 2026, our cash and cash equivalents position is not sufficient to fund our planned operations for at least a year beyond the filing date of the consolidated financial statements. These factors raise substantial doubt about our ability to continue as a going concern. The ability to continue as a going concern is dependent upon us utilizing the financing facilities available to us or obtaining necessary additional financing or revenues to meet our obligations arising from normal business operations when they become due. Accordingly, we will seek additional capital to continue to execute our strategy as discussed above. Following a hearing before a Nasdaq Hearings Panel (the “Panel”), on April 21, 2026, we regained compliance with Nasdaq Listing Rule 5550(b)(1), which requires stockholders’ equity of at least $2,500,000 (the “Stockholders’ Equity Rule”). Our stockholders’ equity was approximately $5.1 million at September 30, 2026. We are also subject to a mandatory panel monitor for a period of one year commencing April 21, 2026. If, within the one-year monitoring period, the Nasdaq Listing Qualifications Staff finds us out of compliance with the Stockholders’ Equity Rule, we will not be permitted additional time to regain compliance. However, in such case, we will have an opportunity to request a new hearing with the Nasdaq Hearings Panel prior to our securities being delisted"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930xex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930xex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930xex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930xex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026073811/bfrg-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

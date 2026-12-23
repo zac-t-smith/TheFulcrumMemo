@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001654954-26-009771",
+ "cik": "829323",
+ "company": "Inuvo, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo_10q.htm",
+  "chars_total": 121088,
+  "going_concern": [
+   "assurance that we will be able to achieve this objective. As of September 30, 2026, we had approximately $ 1.0 million in unrestricted cash and cash equivalents and $ 6.2 million in restricted cash held pursuant to the DACA described above, for total cash, cash equivalents, and restricted cash of approximately $ 7.3 million. Our net working capital deficit was approximately $ 4.4 million. Our investing activities totaled $ 0.8 million for the nine-month period ended September 30, 2026, primarily consisting of internally developed software costs, largely comprised of fixed labor costs, along with other capitalized expenditures. We have encountered recurring losses and cash outflows from operations, which historically we have funded through equity offerings and debt facilities. Through September 30, 2026, our accumulated deficit was $ 185.4 million. Our recurring operating losses, our working capital deficit of approximately $4.4 million as of September 30, 2026, decline in our Legacy Search revenue, and our contractual debt obligations, including Streeterville's right to redeem up to $750,000 per month under the A Notes (as defined below) beginning March 29, 2027, have resulted in substantial doubt about our ability to continue as a going concern for one year after the date these condensed consolidated financial statements are issued. Management has implemented several measures to improve liquidity, reduce operating costs, and support the Company's long-term financial position. These measures include reducing headcount from 80 employees as of September 30, 2025, to 47 employees as of September 30, 2026, completing the sale of certain proprietary software and a related advertising account for $450,000 in October 2026, and completing a $1.2 million Note Exchange that resulted in the release of previously restricted cash for general corporate purposes. 10 Table of Contents In addition, management continues to evaluate opportunities to raise additional capital through equity or debt financing arrangements, implement further cost reductions, and expand revenue within its Audience Modeling business. While these initiatives are intended to strengthen the Company's liquidity position and support its ongoing operations, there can be no assurance that additional financing will be available on acceptable terms, that planned operating improvements will be achieved, or t",
+   "sued. Management has implemented several measures to improve liquidity, reduce operating costs, and support the Company's long-term financial position. These measures include reducing headcount from 80 employees as of September 30, 2025, to 47 employees as of September 30, 2026, completing the sale of certain proprietary software and a related advertising account for $450,000 in October 2026, and completing a $1.2 million Note Exchange that resulted in the release of previously restricted cash for general corporate purposes. 10 Table of Contents In addition, management continues to evaluate opportunities to raise additional capital through equity or debt financing arrangements, implement further cost reductions, and expand revenue within its Audience Modeling business. While these initiatives are intended to strengthen the Company's liquidity position and support its ongoing operations, there can be no assurance that additional financing will be available on acceptable terms, that planned operating improvements will be achieved, or that these measures will generate sufficient liquidity to meet the Company's obligations as they become due. Accordingly, management has concluded that substantial doubt about the Company's ability to continue as a going concern has not been alleviated. The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which assumes the Company will continue to realize its assets and discharge its liabilities in the normal course of business. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 2 – Summary of Significant Accounting Policies Basis of presentation The condensed consolidated financial statements presented are for Inuvo and its subsidiaries. The accompanying unaudited condensed consolidated financial statements have been prepared based upon SEC rules that permit reduced disclosure for interim periods. Certain information and footnote disclosures have been condensed or omitted in accordance with those rules and regulations. The accompanying condensed consolidated balance sheet as of December 31, 2025, was derived from audited financial statements, but does not include all disclosures required by accounting principles generally accepted in the United States (\"GAAP\"). In our opinion, these condensed consolidated financi",
+   "However, there is no assurance that we will be able to achieve this objective. As of September 30, 2026, we have over $1.0 million in unrestricted cash and cash equivalents and $6.2 million in restricted cash held pursuant to the DACA described above, for total cash, cash equivalents, and restricted cash of approximately $7.3 million. Our net working capital deficit was approximately $4.4 million. Our investing activities totaled $0.8 million for the nine-month period ended September 30, 2026, primarily consisting of internally developed software costs, largely comprised of fixed labor costs, along with other capitalized expenditures. We have encountered recurring losses and cash outflows from operations, which historically we have funded through equity offerings and debt facilities. Through September 30, 2026, our accumulated deficit was $185.4 million. 28 Table of Contents Our recurring operating losses, our working capital deficit of approximately $4.4 million as of September 30, 2026, decline in Legacy Search revenue, and contractual debt obligations, including Streeterville's right to redeem up to $750,000 per month under the A Notes beginning March 29, 2027, have resulted in substantial doubt about our ability to continue as a going concern for one year after the date these condensed consolidated financial statements are issued. Management has implemented several measures to improve liquidity, reduce operating costs, and support the Company's long-term financial position. These measures include reducing headcount from 80 employees as of September 30, 2025, to 47 employees as of September 30, 2026, completing the sale of certain proprietary software and a related advertising account for $450,000 in October 2026, and completing a $1.2 million Note Exchange that resulted in the release of previously restricted cash for general corporate purposes. In addition, management continues to evaluate opportunities to raise additional capital through equity or debt financing arrangements, implement further cost reductions, and expand revenue within its Audience Modeling business. While these initiatives are intended to strengthen the Company's liquidity position and support its ongoing operations, there can be no assurance that additional financing will be available on acceptable terms, that planned operating improvements will be achieved, or that these measures wi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426009771/inuvo-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

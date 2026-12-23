@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-456903",
+ "cik": "2123613",
+ "company": "Kardigan, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-20260930.htm",
+  "chars_total": 667261,
+  "going_concern": [
+   "the proceeds from the IPO. The Company may seek to raise additional capital in the future through equity or debt financings, license agreements, or other sources of financing, although there can be no assurance that such financing will be available on terms acceptable to the Company, or at all. Even if the Company is able to acquire additional financing, the financial terms may not be satisfactory or sufficient to support its operations. Failure to generate sufficient cash flows from operations, upon approval and commercialization of one of its product candidates, if ever, raise additional capital, and reduce discretionary spending, should additional capital not become available, could have a material adverse effect on the Company’s ability to achieve its intended business objectives. As discussed in the Company's audited financial statements for the year ended December 31, 2025, included in the Company's final prospectus dated June 17, 2026, filed with the Securities and Exchange Commission pursuant to Rule 424(b) under the Securities Act of 1933, as amended, the Company previously concluded that recurring losses, negative cash flows from operations, and limited liquidity raised substantial doubt about its ability to continue as a going concern. In June 2026, the Company completed its IPO and received net proceeds of approximately $ 422.5 million. Upon closing of the IPO and receipt of the associated net proceeds, the Company alleviated the substantial doubt that previously existed. As of September 30, 2026, the Company’s cash, cash equivalents and investments totaled $ 591.4 million, which the Company expects will be sufficient to fund the Company’s operations for at least twelve months from the issuance date of these unaudited condensed consolidated financial statements. 9 2. Summary of significant accounting policies Basis of presentation The accompanying unaudited condensed consolidated financial statements have been prepared in conformity with U.S. generally accepted accounting principles (“GAAP”). Any reference in these notes to applicable guidance refers to the authoritative pronouncements contained in the Accounting Standards Codification (“ASC”) and Accounting Standards Updates (“ASUs”) of the Financial Accounting Standards Board (“FASB”). The condensed consolidated financial statements include the accounts of Kardigan, Inc. and its wholly owned s"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526456903/ck0002123613-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

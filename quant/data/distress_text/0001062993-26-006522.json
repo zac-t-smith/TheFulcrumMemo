@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001062993-26-006522",
+ "cik": "1424864",
+ "company": "Rise Gold Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/form10q.htm",
+  "chars_total": 121775,
+  "going_concern": [
+   "400,000,000 shares. On January 29, 2016, the Company completed an initial public offering in Canada and began trading on the Canadian Securities Exchange (\"CSE\") on February 1, 2016. The Company is in the early stages of exploration and as is common with any exploration company, it raises financing for its acquisition activities. The accompanying condensed interim consolidated financial statements have been prepared on the going concern basis, which presumes that the Company will continue operations for the foreseeable future and will be able to realize its assets and discharge its liabilities in the normal course of business. The Company incurred a loss of $ 2,353,540 for the three-month period ended October 31, 2026 and has accumulated a deficit of $ 40,098,403 . The ability of the Company to continue as a going concern is dependent on the Company's ability to maintain continued support from its shareholders and creditors and to raise additional capital and implement its business plan. There is no assurance that the Company will be able to obtain adequate financing in the future or that such financing will be on terms advantageous to the Company. These events and conditions cast substantial doubt about the Company’s ability to continue as a going concern. The consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. On October 31, 2026, the Company had working capital surplus of $ 5,228,215 (July 31, 2026 - working capital surplus of $ 7,575,505 ). 2. BASIS OF PREPARATION Generally Accepted Accounting Principles These unaudited condensed consolidated interim financial statements have been prepared in conformity with generally accepted accounting principles of the United States of America (\"US GAAP\") for financial information and with the instructions to Form 10-Q and the applicable SEC rules regarding financial reporting. Results are not necessarily indicative of results which may be achieved in the future. The unaudited condensed consolidated interim financial statements should be read in conjunction with the Company's Annual Report on Form 10-K, which contains the audited financial statements and notes thereto, together with Management's Discussion and Analysis, for the year ended July 31, 2026. Certain information and footnote disclosures normally included in the fin"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/exhibit31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/exhibit31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/exhibit32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/exhibit32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/ryes-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/ryes-20261031_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/ryes-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/ryes-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006522/ryes-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

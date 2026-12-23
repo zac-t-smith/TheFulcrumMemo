@@ -1,0 +1,55 @@
+{
+ "accession_no": "0002065287-26-000017",
+ "cik": "2065287",
+ "company": "Dankon Corp",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/dankon_10q31aug2026.htm",
+  "chars_total": 39162,
+  "going_concern": [
+   "ed) Note 1 – Nature of Business Dankon Corporation (“the Company”) was incorporated under the laws of the State of Wyoming, U.S. on November 11, 2024 (Inception). Dankon Corporation is an online service designed to elevate the art of congratulatory messaging. It offers a service for crafting thoughtful, customized messages for any occasion, from birthdays and anniversaries to professional milestones and special celebrations. With its advanced features and user-friendly interface, Dankon aims to ensure that every message is meaningful, impactful, and tailored to leave a lasting impression. Note 2 – Going Concern The accompanying condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. For the six months ended August 31, 2026, the Company generated revenue of $ 54,694 and incurred a net loss of $5,710. As of August 31, 2026, the Company had an accumulated deficit of $ 53,555 , a cash balance of $3,621, a working capital deficit of $ 101,970 , and remained dependent on loans from its Chief Executive Officer, which totaled $ 95,080 . These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these financial statements are issued. The Company’s ability to continue as a going concern depends on its ability to generate sufficient revenue and/or obtain the financing necessary to meet its obligations as they become due. Management intends to fund operating costs over the next twelve months through revenue from its subscription-based API service, continued loans from its director, and/or a private offering of common stock. There can be no assurance that such financing will be available on acceptable terms, or at all, or that management’s plans will alleviate the substantial doubt. These financial statements do not include any adjustments that might result from the outcome of this uncertainty. Note 3 – Summary of Significant Accounting Policies Basis of Presentation The financial statements of the Company have been prepared in accordance with generally accepted accounting principles in the United States of America. The Company has adopted a February 28 fiscal year-end. Amounts are presented in U.S. dollars and rounded to the nearest dollar. 9 Fair Value of Financia",
+   "nk service charges ($103), office expense ($174), professional fees ($32,760), registered agent services ($90), server lease expense ($7,500), website support services ($7,800) and an exchange loss of ($7). For the six months ended August 31, 2025 the operating expenses included bank service charges ($163), amortization expense ($3,557), professional fees ($9,615), marketing services ($9,650), server lease expense ($7,500), IT and Development services ($16,540). Net Loss Our Net Loss for three months ended August 31, 2026 was $16,686, compared to $23,642 for the three months ended August 31, 2025. Our Net Loss for six months ended August 31, 2026 was $5,710, compared to $37,444 for the six months ended August 31, 2025. Liquidity and Capital Resources As of August 31, 2026, our accumulated deficit was $53,555. During the six months ended August 31, 2026, the Company incurred a net loss of $5,710 and used cash in operations of $3,413, compared to a net loss of $37,444 and cash used in operations of $46,068 for the six months ended August 31, 2025. The Company's low cash balance of $3,621 as of August 31, 2026 and continued reliance on financing from its Chief Executive Officer raise substantial doubt about our ability to continue as a going concern. In the opinion of our management, additional funding may be required to meet our development goals for the next twelve months. Funding may be raised through continued revenue generation, equity financing, debt financing, or other sources, which may result in the dilution in the equity ownership of our shares. Operational Cash Flows We had operating cash outflows of $3,413 for the six months ended August 31, 2026, compared to $46,068 for the six months ended August 31, 2025. The primary allocation of cash has been directed towards general working capital needs, reflecting the ongoing operational requirements of the business. 18 Investing Cash Flows Our Company invested $7,200 to develop intangible assets during the six months ended August 31, 2026, compared to $39,200 during the six months ended August 31, 2025. Financing Cash Flow Net cash provided by financing activities for the six months ended August 31, 2026 was $10,350, which included loans from related parties. For the six months ended August 31, 2025 net cash provided by financing activities was $85,250, which included loans from related parties of $60,500,"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/ex31_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/ex32_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/dnkc-20260831.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/dnkc-20260831_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/dnkc-20260831_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/dnkc-20260831_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2065287/000206528726000017/dnkc-20260831_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

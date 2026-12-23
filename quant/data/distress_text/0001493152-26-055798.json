@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-055798",
+ "cik": "1172178",
+ "company": "LIBERTY STAR URANIUM & METALS CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/form10-q.htm",
+  "chars_total": 100265,
+  "going_concern": [
+   "United States of America (“US GAAP”) have been omitted, as permitted by the SEC, although we believe the disclosures which are made are adequate to make the information presented not misleading. The consolidated financial statements reflect, in the opinion of management, all normal recurring adjustments necessary to present fairly our financial position at October 31, 2026, and the results of our operations and cash flows for the periods presented. Interim results are subject to significant seasonal variations and the results of operations for the three and nine months ended October 31, 2026, and are not necessarily indicative of the results to be expected for the full year. NOTE 2 – Going Concern The Company has a history of and expects to continue to report stockholders’ deficit, negative cash flows from operations and loss from operations. Additional funds are required for further exploratory activity and to maintain its claims prior to attaining a revenue generating status. There are no assurances that a commercially viable mineral deposit exists on any of our properties. In addition, the Company may not find sufficient ore reserves to be commercially mined. As such, there is substantial doubt about the Company’s ability to continue as a going concern. Management is working to secure additional funds through the exercise of stock warrants already outstanding, equity financing, debt financing or joint venture agreements. The consolidated financial statements do not include any adjustments that might result from the outcome of these uncertainties. NOTE 3 – Summary of Significant Accounting Policies Fair Value Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) ASC 820 Fair Value Measurements and Disclosures (“ASC 820”), defines fair value, establishes a framework for measuring fair value and enhances disclosures about fair value measurements. It defines fair value as the exchange price that would be received for an asset or paid to transfer a liability (an exit price) in the principal or most advantageous market for the asset or liability in an orderly transaction between market participants on the measurement date. ASC 820 also establishes a fair value hierarchy which requires an entity to maximize the use of observable inputs and minimize the use of unobservable inputs when measuring fair value. The standard describes"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/lbsr-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/lbsr-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/lbsr-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/lbsr-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1172178/000149315226055798/lbsr-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

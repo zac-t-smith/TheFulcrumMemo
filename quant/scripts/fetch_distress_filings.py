@@ -13,19 +13,31 @@ No LLM calls. Standard library only.
 
 Signals (see quant/DEFERRED.md for the ones left out and why):
 
-  Tier 1  8k_1.03          8-K Item 1.03, bankruptcy or receivership
-          t3               Form T-3, indenture qualification (exchange offers)
-  Tier 2  8k_2.04          8-K Item 2.04, acceleration / triggering event
-          8k_3.01          8-K Item 3.01, delisting notice
-          8k_4.02          8-K Item 4.02, non-reliance on prior financials
-          nt_10k, nt_10q   late annual / quarterly report notice
-          going_concern    10-K / 10-Q containing both "substantial doubt"
-                           and "going concern" (text match, NOT a judgement
-                           that doubt exists; read the snippet)
-  Tier 3  8k_2.06          8-K Item 2.06, material impairment
-          8k_forbearance   8-K with Item 1.01 or 2.03 whose own text (not just
-                           an exhibit) mentions forbearance
-          8k_rsa           same, mentioning a restructuring support agreement
+  Tier 1  8k_1.03                    8-K Item 1.03, bankruptcy or receivership
+          t3                         Form T-3, indenture qualification (exchange offers)
+  Tier 2  8k_2.04                    8-K Item 2.04, acceleration / triggering event
+          8k_3.01                    8-K Item 3.01, delisting notice
+          8k_4.02                    8-K Item 4.02, non-reliance on prior financials
+          nt_10k, nt_10q             late annual / quarterly report notice
+          going_concern              10-K / 10-Q containing both "substantial doubt" and
+                                     "going concern" (a text match, NOT a judgement)
+          8k_missed_payment          8-K (1.01/2.04/7.01/8.01) saying a payment was skipped,
+                                     deferred, or is inside a grace period
+          8k_cro                     8-K Item 5.02 naming a Chief Restructuring Officer
+          8k_restructuring_advisor   8-K naming restructuring advisors or counsel
+  Tier 3  8k_2.06                    8-K Item 2.06, material impairment
+          8k_forbearance             8-K Item 1.01 / 2.03 mentioning forbearance
+          8k_rsa                     8-K mentioning a restructuring support agreement
+          8k_credit_amendment        8-K Item 1.01 / 2.03 amending, waiving or restating a
+                                     credit or loan agreement
+          8k_unrestricted_sub        8-K whose own text designates, or moves value into, an
+                                     unrestricted or non-guarantor subsidiary
+          8k_consent_solicitation    8-K on a consent solicitation or exit consents
+          8k_supplemental_indenture  8-K on a supplemental indenture tied to consents,
+                                     waivers or stripped covenants
+
+Nothing is dropped for looking like a false alarm. Rows that are probably
+routine get a risk flag from enrich_distress_filings.py and stay in the feed.
 
 How it finds them (verified against the live endpoint, Dec 2026):
   - Item-based 8-K signals come from listing EVERY 8-K in the window with
@@ -71,24 +83,24 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from distress_text import ARCHIVES, MAX_DOC_BYTES, FetchError, Http, split_items, to_text  # noqa: E402
+
 REPO = Path(__file__).resolve().parents[2]
 CSV_PATH = REPO / "quant" / "data" / "distress_filings.csv"
+CHECKED_PATH = REPO / "quant" / "data" / "distress_text" / "_checked_8k.txt"
 TS_PATH = REPO / "src" / "data" / "distressRadarFeed.ts"
 
 SEARCH_URL = "https://efts.sec.gov/LATEST/search-index"
-ARCHIVES = "https://www.sec.gov/Archives/edgar"
 PAGE_SIZE = 100            # the endpoint ignores larger sizes
 RESULT_CAP = 9000          # the endpoint errors near 10,000 results; split below this
-MIN_INTERVAL = 1.0 / 7.0   # ~7 requests/second, under the 8/s cap
-MAX_ATTEMPTS = 7           # 1 try + 6 retries: waits 2, 4, 8, 16, 32, 60 s
-MAX_DOC_BYTES = 25_000_000
 SNIPPET_MAX = 300
 TS_WINDOW_DAYS = 180
 
 FIELDS = [
     "accession_no", "cik", "company", "ticker", "form", "items", "signal",
     "severity_tier", "filed_date", "filing_url", "doc_url", "sic", "snippet",
-    "fetched_at",
+    "fetched_at", "match_in", "risk_flags",
 ]
 
 ITEM_SIGNALS = {            # 8-K item -> (signal, tier)
@@ -103,65 +115,63 @@ FORM_SIGNALS = {            # root form -> (signal, tier)
     "NT 10-K": ("nt_10k", 2),
     "NT 10-Q": ("nt_10q", 2),
 }
-TEXT_8K = {                 # signal -> (search text, regex for the snippet)
-    "8k_forbearance": ('"forbearance"', r"forbearance"),
-    "8k_rsa": ('"restructuring support agreement"', r"restructuring\s+support\s+agreement"),
-}
-TEXT_8K_ITEMS = {"1.01", "2.03"}
 
+# 8-K signals found by phrase search, then confirmed by a pattern in the matched
+# document. `items`: the 8-K must carry one of these (None = any). `exhibits`:
+# which exhibit types may carry the match when the 8-K's own text does not
+# ("" = none). A row matched only in an exhibit is kept and marked, never dropped.
+_PAY = r"(scheduled |semi-?annual |quarterly |required )?"
+TEXT_SIGNALS = [
+    dict(signal="8k_forbearance", tier=3, items={"1.01", "2.03"}, exhibits=r"^EX-",
+         queries=['"forbearance"'], pattern=r"forbearance"),
+    dict(signal="8k_rsa", tier=3, items=None, exhibits=r"^EX-",
+         queries=['"restructuring support agreement"'], pattern=r"restructuring\s+support\s+agreement"),
+    dict(signal="8k_missed_payment", tier=2, items={"1.01", "2.04", "7.01", "8.01"}, exhibits=r"^EX-99",
+         queries=['"grace period" "interest payment"', '"elected not to make"',
+                  '"deferred the interest payment"', '"not make the interest payment"'],
+         pattern=(r"(elected|determined|decided|chose|chosen) not to (make|pay)\b[^.]{0,120}"
+                  r"(interest|principal|coupon|payments? (due|on|under)|notes|loans?|debentures)"
+                  r"|deferr\w+ (the |its |such )?" + _PAY + r"interest payment"
+                  r"|(did|will|would) not (make|pay) (the |its |a |such )?" + _PAY + r"(interest|principal|coupon)"
+                  r"|grace period.{0,250}(interest payment|payment of interest)"
+                  r"|(interest payment|payment of interest).{0,250}grace period")),
+    dict(signal="8k_cro", tier=2, items={"5.02"}, exhibits=r"^EX-99",
+         queries=['"Chief Restructuring Officer"'], pattern=r"chief restructuring officer"),
+    dict(signal="8k_restructuring_advisor", tier=2, items=None, exhibits=r"^EX-99",
+         queries=['"restructuring advisor"', '"restructuring advisors"', '"restructuring counsel"'],
+         pattern=r"restructuring (advisors?|advisers?|counsel)"),
+    dict(signal="8k_unrestricted_sub", tier=3, items=None, exhibits="",
+         queries=['"unrestricted subsidiary"', '"unrestricted subsidiaries"',
+                  '"non-guarantor subsidiary"', '"non-guarantor subsidiaries"'],
+         # An actual designation or transfer, not the covenant list every indenture summary
+         # carries ("the indenture limits the ability to ... designate unrestricted subsidiaries").
+         pattern=(r"(designated|designation of)\b[^.]{0,140}\bas (an? )?[\"“”]?unrestricted subsidiar"
+                  r"|(has|have|was|were|been) designated [^.]{0,60}unrestricted subsidiar"
+                  r"|(transferred|contributed|assigned|conveyed|dropped down)\b[^.]{0,140}\b(to|into) "
+                  r"(an? |one or more |certain |the |its |our )?(newly (formed|created) )?(unrestricted|non-guarantor) subsidiar")),
+    dict(signal="8k_consent_solicitation", tier=3, items=None, exhibits=r"^EX-99",
+         queries=['"consent solicitation"', '"exit consent"', '"exit consents"'],
+         # Debt consents only: a "proxy statement/prospectus/consent solicitation statement"
+         # is a shareholder vote on a merger, not a move against noteholders.
+         pattern=(r"exit consents?"
+                  r"|(?<!prospectus/)(?<!prospectus / )consent solicitations?(?! statement/).{0,300}"
+                  r"(\bnotes\b|indenture|debentures|noteholders|holders of (the|its|our) )"
+                  r"|(\bnotes\b|indenture|debentures|noteholders).{0,300}(?<!prospectus/)(?<!prospectus / )consent solicitations?")),
+    dict(signal="8k_supplemental_indenture", tier=3, items=None, exhibits="",
+         queries=['"supplemental indenture"'],
+         pattern=(r"supplemental indenture.{0,400}(proposed amendments|requisite consents?|consent solicitation"
+                  r"|exit consents?|eliminat\w+ (substantially all|certain|most)|waiv\w+ (of )?(certain |any |the )?(defaults?|events? of default|covenants?|provisions))"
+                  r"|(proposed amendments|requisite consents?|consent solicitation|exit consents?"
+                  r"|eliminat\w+ (substantially all|certain|most)|waiv\w+ (of )?(certain |any |the )?(defaults?|events? of default|covenants?|provisions)).{0,400}supplemental indenture")),
+]
 
-class FetchError(RuntimeError):
-    pass
-
-
-# ----------------------------------------------------------------- HTTP
-
-class Http:
-    """One throttle and one retry policy for every request the script makes."""
-
-    def __init__(self, user_agent: str):
-        self.ua = user_agent
-        self.count = 0
-        self.retries = 0
-        self.by_host: Counter = Counter()
-        self._last = 0.0
-
-    def get(self, url: str, ok_missing: bool = False, missing: tuple = (404,)) -> bytes | None:
-        host = url.split("/")[2]
-        last_err = ""
-        for attempt in range(MAX_ATTEMPTS):
-            wait = MIN_INTERVAL - (time.monotonic() - self._last)
-            if wait > 0:
-                time.sleep(wait)
-            self._last = time.monotonic()
-            self.count += 1
-            self.by_host[host] += 1
-            try:
-                req = Request(url, headers={"User-Agent": self.ua, "Accept-Encoding": "gzip"})
-                with urlopen(req, timeout=90) as r:
-                    body = r.read(MAX_DOC_BYTES + 1)
-                    if r.headers.get("Content-Encoding", "").lower() == "gzip":
-                        body = gzip.decompress(body) if len(body) <= MAX_DOC_BYTES else body
-                    return body
-            except HTTPError as e:
-                if ok_missing and e.code in missing:
-                    return None
-                last_err = f"HTTP {e.code}"
-                if e.code not in (429, 500, 502, 503, 504):
-                    break
-            except (URLError, TimeoutError, ConnectionError, OSError) as e:
-                last_err = f"{type(e).__name__}: {e}"
-            if attempt < MAX_ATTEMPTS - 1:
-                self.retries += 1
-                time.sleep(min(60, 2 ** (attempt + 1)))
-        raise FetchError(f"giving up on {url} after {attempt + 1} attempt(s): {last_err}")
-
-    def json(self, url: str) -> dict:
-        body = self.get(url)
-        try:
-            return json.loads(body)
-        except (ValueError, TypeError) as e:
-            raise FetchError(f"non-JSON response from {url}: {e}")
+# 8-K Item 1.01 / 2.03 filings are read directly for credit-agreement changes,
+# because the wording varies too much for a phrase search.
+AMEND_ITEMS = {"1.01", "2.03"}
+AMEND_RE = re.compile(
+    r"(amendment|amended and restated|amend(s|ing)|amended (the|its|that certain|certain)|waiver|modification|forbearance)\b.{0,140}\b"
+    r"(credit agreement|credit facility|loan agreement|loan and security agreement|term loan"
+    r"|revolving (credit|loan)|note purchase agreement|financing agreement)", re.I)
 
 
 # ----------------------------------------------------------------- search
@@ -239,18 +249,6 @@ def by_filing(hits: list[dict]) -> dict[str, dict]:
 
 # ----------------------------------------------------------------- snippets
 
-_DROP_RE = re.compile(r"(?is)<(script|style|ix:header)\b.*?</\1>")
-_TAG_RE = re.compile(r"(?s)<[^>]+>")
-
-
-def to_text(raw: bytes) -> str:
-    t = raw.decode("utf-8", errors="replace")
-    t = _DROP_RE.sub(" ", t)
-    t = _TAG_RE.sub(" ", t)
-    t = html.unescape(t).replace("\xa0", " ")
-    return re.sub(r"\s+", " ", t).strip()
-
-
 def clip(text: str, start: int) -> str:
     """Up to SNIPPET_MAX characters from the start of the sentence holding `start`."""
     lo = max(0, start - 160)
@@ -304,15 +302,19 @@ def snippet_nt(text: str) -> str:
 
 # ----------------------------------------------------------------- collect
 
-def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
-    """All signal rows for the window, with snippets. Returns (rows, stats)."""
+def collect(http: Http, since: date, until: date, have: set, checked: set) -> tuple[list[dict], dict]:
+    """All signal rows for the window, with snippets. Returns (rows, stats).
+
+    `have`: (accession, signal) keys already saved; their documents are not fetched again.
+    `checked`: 8-K accessions already read for credit-agreement changes; updated in place.
+    """
     stats: dict = {"window": [since.isoformat(), until.isoformat()], "listed": {},
                    "no_snippet": Counter(), "skipped": Counter()}
     per_day: Counter = Counter()
     found: dict[tuple[str, str], dict] = {}      # (accession, signal) -> row
     need_doc: list[tuple[tuple[str, str], str, str]] = []   # (key, kind, arg)
 
-    def add(p: dict, signal: str, tier: int, kind: str, arg: str = "") -> None:
+    def add(p: dict, signal: str, tier: int, kind: str, arg: str = "", match_in: str = "filing") -> None:
         key = (p["accession_no"], signal)
         if key in found:
             return
@@ -321,9 +323,9 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
             "ticker": p["ticker"], "form": p["form"], "items": ",".join(p["items"]),
             "signal": signal, "severity_tier": tier, "filed_date": p["filed_date"],
             "filing_url": p["filing_url"], "doc_url": p["doc_url"], "sic": p["sic"],
-            "snippet": "", "fetched_at": "",
+            "snippet": "", "fetched_at": "", "match_in": match_in, "risk_flags": "",
         }
-        if kind and p["doc_url"]:
+        if kind and p["doc_url"] and key not in have:
             need_doc.append((key, kind, arg))
 
     # 1. Every 8-K in the window; item tags decide the signal.
@@ -333,11 +335,6 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
         per_day[p["filed_date"]] += 1
         for item in p["items"]:
             if item in ITEM_SIGNALS:
-                # Item 3.01 filed with Item 5.01 (change in control) and no 1.03 is a
-                # company delisting because it was acquired, not a listing failure.
-                if item == "3.01" and "5.01" in p["items"] and "1.03" not in p["items"]:
-                    stats["skipped"]["8k_3.01 filed with a change in control (acquired)"] += 1
-                    continue
                 sig, tier = ITEM_SIGNALS[item]
                 add(p, sig, tier, "item", item)
     stats["search_8k_by_day"] = dict(per_day)
@@ -351,22 +348,29 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
             sig, tier = FORM_SIGNALS[root]
             add(p, sig, tier, "nt" if root.startswith("NT") else "")
 
-    # 3. 8-K text matches, kept only when the filing carries Item 1.01 or 2.03.
-    for sig, (q, pattern) in TEXT_8K.items():
-        hits = by_filing(search(http, since, until, "8-K", q))
-        kept = 0
-        for acc, p in hits.items():
-            tagged = eightk.get(acc, p)
-            if TEXT_8K_ITEMS & set(tagged["items"]):
-                # Keep only when the 8-K itself uses the term. A match that sits
-                # only in an attached exhibit is usually credit-agreement boilerplate.
-                if not p["is_primary"]:
-                    stats["skipped"][f"{sig} term only in an exhibit"] += 1
-                    continue
-                kept += 1
-                add(dict(p, items=tagged["items"]), sig, 3, "regex", pattern)
-        stats["listed"][f"8-K filings matching {q}"] = len(hits)
-        stats["listed"][f"8-K filings matching {q} with Item 1.01 or 2.03, term in the 8-K itself"] = kept
+    # 3. 8-K phrase searches. Each match is confirmed against the document below.
+    for cfg in TEXT_SIGNALS:
+        sig = cfg["signal"]
+        hits_by_acc: dict[str, list[dict]] = {}
+        for q in cfg["queries"]:
+            for h in search(http, since, until, "8-K", q):
+                p = parse_hit(h)
+                hits_by_acc.setdefault(p["accession_no"], []).append(p)
+        stats["listed"][f"{sig}: 8-K filings matching the phrase"] = len(hits_by_acc)
+        for acc, plist in hits_by_acc.items():
+            tagged = eightk.get(acc, plist[0])
+            if cfg["items"] and not (cfg["items"] & set(tagged["items"])):
+                stats["skipped"][f"{sig}: phrase present, 8-K lacks the required item"] += 1
+                continue
+            pick = next((p for p in plist if p["is_primary"]), None)
+            where = "filing"
+            if pick is None and cfg["exhibits"]:
+                pick = next((p for p in plist if re.match(cfg["exhibits"], p["file_type"], re.I)), None)
+                where = pick["file_type"] if pick else ""
+            if pick is None:
+                stats["skipped"][f"{sig}: phrase only in an exhibit type that is boilerplate for this signal"] += 1
+                continue
+            add(dict(pick, items=tagged["items"]), sig, cfg["tier"], "confirm", cfg["pattern"], where)
 
     # 4. Going-concern language in annual and quarterly reports.
     gc = by_filing(search(http, since, until, "10-K,10-Q", '"substantial doubt" "going concern"'))
@@ -376,25 +380,48 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
 
     # 5. Snippets: one document fetch per (filing, document), shared across signals.
     cache: dict[str, str] = {}
-    for key, kind, arg in need_doc:
-        row = found[key]
-        url = row["doc_url"]
+
+    def doc_text(url: str) -> str:
         if url not in cache:
-            raw = http.get(url, ok_missing=True)
-            cache[url] = to_text(raw) if raw and len(raw) <= MAX_DOC_BYTES else ""
+            cache[url] = to_text(http.get(url, ok_missing=True))
             if len(cache) > 40:                      # keep memory flat on long backfills
                 cache.pop(next(iter(cache)))
-        text = cache.get(url, "")
+        return cache[url]
+
+    for key, kind, arg in need_doc:
+        row = found[key]
+        text = doc_text(row["doc_url"])
         if kind == "item":
             row["snippet"] = snippet_item(text, arg)
-        elif kind == "regex":
+        elif kind == "confirm":
             row["snippet"] = snippet_regex(text, arg)
+            if not row["snippet"]:
+                # The phrase is in the document but not in the shape that makes it this signal.
+                stats["skipped"][f"{row['signal']}: phrase present, confirming pattern absent"] += 1
+                del found[key]
+                continue
         elif kind == "gc":
             row["snippet"] = snippet_going_concern(text)
         elif kind == "nt":
             row["snippet"] = snippet_nt(text)
         if not row["snippet"]:
             stats["no_snippet"][row["signal"]] += 1
+
+    # 6. Credit-agreement changes: read each new Item 1.01 / 2.03 8-K once.
+    read = 0
+    for acc, p in eightk.items():
+        if not (AMEND_ITEMS & set(p["items"])) or acc in checked or (acc, "8k_credit_amendment") in have:
+            continue
+        text = doc_text(p["doc_url"]) if p["doc_url"] else ""
+        sections = split_items(text)
+        body = " ".join(sections[i] for i in sorted(AMEND_ITEMS) if i in sections) or text
+        m = AMEND_RE.search(body)
+        read += 1
+        checked.add(acc)
+        if m:
+            add(p, "8k_credit_amendment", 3, "")
+            found[(acc, "8k_credit_amendment")]["snippet"] = clip(body, m.start())
+    stats["listed"]["8-K Item 1.01 / 2.03 filings read for credit-agreement changes"] = read
 
     rows = sorted(found.values(), key=lambda r: (r["filed_date"], r["accession_no"], r["signal"]))
     return rows, stats
@@ -431,17 +458,43 @@ def read_csv() -> list[dict]:
     if not CSV_PATH.exists():
         return []
     with CSV_PATH.open(newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        for k in FIELDS:
+            r.setdefault(k, "")
+    return rows
+
+
+def write_csv(rows: list[dict]) -> None:
+    CSV_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with CSV_PATH.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
 
 
 def append_csv(new_rows: list[dict]) -> None:
-    CSV_PATH.parent.mkdir(parents=True, exist_ok=True)
-    fresh = not CSV_PATH.exists()
+    """Append rows. If the file predates a column, rewrite it once with the current header."""
+    header = []
+    if CSV_PATH.exists():
+        with CSV_PATH.open(newline="", encoding="utf-8") as f:
+            header = next(csv.reader(f), [])
+    if header != FIELDS:
+        write_csv(read_csv() + new_rows)
+        return
     with CSV_PATH.open("a", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
-        if fresh:
-            w.writeheader()
-        w.writerows(new_rows)
+        csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n").writerows(new_rows)
+
+
+def read_checked() -> set:
+    if not CHECKED_PATH.exists():
+        return set()
+    return {ln.strip() for ln in CHECKED_PATH.read_text(encoding="utf-8").splitlines() if ln.strip()}
+
+
+def write_checked(checked: set) -> None:
+    CHECKED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    CHECKED_PATH.write_text("\n".join(sorted(checked)) + "\n", encoding="utf-8")
 
 
 def write_ts(rows: list[dict]) -> int:
@@ -473,6 +526,8 @@ def write_ts(rows: list[dict]) -> int:
             "severityTier": int(r["severity_tier"]), "filedDate": r["filed_date"],
             "filingUrl": r["filing_url"], "docUrl": r["doc_url"] or None,
             "sic": r["sic"] or None, "snippet": r["snippet"], "fetchedAt": r["fetched_at"],
+            "matchIn": r.get("match_in") or "filing",
+            "riskFlags": [x for x in (r.get("risk_flags") or "").split(";") if x],
         }
         lines.append("  " + json.dumps(obj, ensure_ascii=False) + ",")
     lines += ["];", ""]
@@ -525,16 +580,17 @@ def main() -> int:
 
     http = Http(ua)
     t0 = time.monotonic()
+    existing = read_csv()
+    have = {(r["accession_no"], r["signal"]) for r in existing}
+    checked = read_checked()
     try:
-        rows, stats = collect(http, since, until)
+        rows, stats = collect(http, since, until, have, checked)
         index = index_counts(http, since, until) if a.verify_index else {}
     except FetchError as e:
         print(f"ERROR: {e}", file=sys.stderr)
         print(f"Stopped after {http.count} requests. Nothing was written.", file=sys.stderr)
         return 1
 
-    existing = read_csv()
-    have = {(r["accession_no"], r["signal"]) for r in existing}
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     new = [dict(r, fetched_at=now) for r in rows if (r["accession_no"], r["signal"]) not in have]
 
@@ -542,6 +598,7 @@ def main() -> int:
     if not a.dry_run:
         if new:
             append_csv(new)
+        write_checked(checked)
         if new or not TS_PATH.exists():
             ts_rows = write_ts(read_csv())
 

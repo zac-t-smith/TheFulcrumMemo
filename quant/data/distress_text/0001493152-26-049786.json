@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-049786",
+ "cik": "1083743",
+ "company": "Flux Power Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/form10-q.htm",
+  "chars_total": 142749,
+  "going_concern": [
+   "ng trade policy shifts. These risks could intensify depending on future developments, and management is actively incorporating these considerations into future operation planning, including assessing pricing actions, cost-control measures and long-term sourcing strategies. If tariffs continue to escalate or global inflationary trends persist, customers may face greater economic strain, which could in turn affect demand for Company products. Management remains focused on maintaining operational flexibility and adapting the supply chain to navigate these uncertainties to support long-term business performance. See “Risk Factors” under Part I, Item 1A of this Form for additional information. The Company is also expanding the deployment of a telemetry solution providing customers with state of health, better asset management and a platform for more timely management of service and maintenance requirements. 9 Table of Contents Liquidity and Financial Condition The accompanying condensed consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. However, substantial doubt about the Company’s ability to continue as a going concern exists. Historically, the Company’s revenues and operating cash flows have not been sufficient to sustain its operations, and the Company has relied on debt and equity financing for additional funds. The Company has incurred an accumulated deficit of $ 117.0 million through September 30, 2026. For the three months ended September 30, 2026, the Company generated cash flows from operations of $ 0.4 million and a net loss of $ 3.2 million. For the year ended June 30, 2026, the Company generated negative cash flows from operations of $ 5.9 million and a net loss of $ 7.4 million. Cash balance as of September 30, 2026 was $ 0.4 million. In addition, the Company’s operations have been impacted by delays in new orders of its energy storage solutions due to corresponding deferrals of new forklift purchases mainly caused by lower capital spending in the market sector that the Company serves and by interest rate variability. These conditions have affected selected large customer fleets, thereby impacting the Company’s ability to meet projected revenue targets and to generate cash from operations. Management has eval",
+   "from operations of $ 5.9 million and a net loss of $ 7.4 million. Cash balance as of September 30, 2026 was $ 0.4 million. In addition, the Company’s operations have been impacted by delays in new orders of its energy storage solutions due to corresponding deferrals of new forklift purchases mainly caused by lower capital spending in the market sector that the Company serves and by interest rate variability. These conditions have affected selected large customer fleets, thereby impacting the Company’s ability to meet projected revenue targets and to generate cash from operations. Management has evaluated the Company’s expected cash requirements, including investments in additional selling and marketing and in research and development, its expected capital expenditures and its expected working capital requirements. Management believes the Company’s existing cash, forecasted gross margins and additional funding that the management believes is available under the GBC Credit Facility (as defined herein) will not be sufficient to meet the Company’s anticipated capital requirements to fund planned operations for the next twelve months following the filing date of this Form, which raises substantial doubt about its ability to continue as a going concern over the twelve months following the filing date of this Form. The Company has implemented reductions in labor and overhead costs and has increased selling prices of energy storage solutions; however, management is evaluating strategies to further improve profitability of operations and to obtain additional funding. These steps include planned further price increases for our energy storage solutions, and the implementation of a number of cost saving initiatives including product cost efficiencies and planned operational cost savings. Based on the Company’s existing backlog and customer orders, management anticipates increased revenues which, together with improvements in gross margin, would move the Company closer to profitability. The planned gross margin improvement tasks include, but are not limited to, a plan to drive bill of material costs down while further increasing price of the Company’s products for new orders. The Company also continues to execute cost reduction and sourcing and pricing recovery initiatives in efforts to increase gross margins and improve cash flow from operations. Unforeseen factors beyo",
+   "Private Placement, the Public Offering and the Committed Equity Facility. Going Concern Management has evaluated our expected cash and working capital requirements, which include, but are not limited to, investments in additional sales and marketing, research and development and capital equipment, as well as our expected funding sources, which include, but are not limited to, our existing cash, forecasted gross margin, and funding we believe is available under the GBC Credit Facility, subject to certain restrictions, covenants and borrowing base limitations and GBC allowing us to continue to have access to our line of credit under the GBC Credit Facility despite our event of default. We believe that our existing cash of $0.4 million as of September 30, 2026 will not be sufficient to meet our anticipated capital requirements to fund planned operations for the next twelve months following the filing date of this Report, and since GBC can choose to limit our access to our line of credit under the GBC Credit Facility, call the debt and/or exercise other remedies available to it, which include, among other things, its rights as a secured party under the GBC Credit Facility at any time, substantial doubt exists about our ability to continue as a going concern over the 12 months following the filing date of this Report. See “Future Liquidity Needs” below and Liquidity and Financial Condition in Note 1 – Nature of Business to the condensed consolidated financial statements included in this Report for additional information. 35 Table of Contents Cash Flows Cash Flow Summary The following table represents a summary of our unaudited condensed consolidated statement of cash flows for the three months ended September 30, 2026 and 2025. Three months ended September 30, 2026 2025 Net cash provided by operating activities $ 423,000 $ 889,000 Net cash used in investing activities (122,000 ) (163,000 ) Net cash used in financing activities (197,000 ) (472,000 ) Net change in cash $ 104,000 $ 254,000 Operating Activities Net cash provided by operating activities was $423,000 for the three months ended September 30, 2026. The net loss of $3,170,000 was offset by $2,716,000 provided by changes in operating assets and liabilities and the add-back of $877,000 of non-cash operating costs. The primary changes in operating assets and liabilities were decreases in accounts receivable"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/flux-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/flux-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/flux-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/flux-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083743/000149315226049786/flux-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

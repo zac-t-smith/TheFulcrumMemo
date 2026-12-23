@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001477932-26-006928",
+ "cik": "1130781",
+ "company": "BMP AI Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi_10q.htm",
+  "chars_total": 50380,
+  "going_concern": [
+   "On May 16, 2024, and in connection with the aforementioned Unwind Agreement, Charandeep Gopishetty resigned as Sole-Officer and Director of the Company. The resignations were not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies, or practices. Effective immediately upon the foregoing resignation, the Corporation appointed Mr. Frank Gomez (“Mr. Gomez”) to serve as Sole-Officer and Director of the Corporation to serve until the next annual meeting of the Corporation or until his respective successor is duly appointed. Mr. Gomez accepted the appointments dated even herewith (the “Appointment Date”). 8 Table of Contents NOTE 2 – GOING CONCERN The accompanying financial statements have been prepared in US dollars and in accordance with accounting principles generally accepted in the United States (“GAAP”) on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. During the nine months ended September 30, 2026, the Company incurred net loss from operations of $ 76,800 and accumulated deficits of $ 4,345,511 . These conditions raise substantial doubt about the Company's ability to continue as a going concern within one year after the date the financial statements are issued. We are entirely dependent on our ability to attract and receive funding from either the sale of securities or outside sources such as private investment or a strategic partner. We currently have no firm agreements or arrangements with respect to any such financing and there can be no assurance that any needed funds will be available to us on acceptable terms or at all. The inability to obtain sufficient funding of our operations in the future will restrict our ability to grow and reduce our ability to continue to conduct business operations. Our failure to raise additional funds will adversely affect our business, and may require us to suspend our operations, which in turn may result in a loss to the purchasers of our common stock. If we are unable to obtain necessary financing, we will likely be required to curtail our development plans. Any additional equity financing may involve substantial dilution to our then existing stockholders. NOTE 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Principles of consolidation The consolidated financi",
+   "the three months ended September 30, 2026, as compared with a net loss of $89,134 for the three months ended September 30, 2025. We recorded a net loss of $76,800 for the nine months ended September 30, 2026, as compared with a net loss of $243,801 for the nine months ended September 30, 2025. Liquidity and Capital Resources Going concern – The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred cumulative net losses of $4,345,511 since its inception and requires capital for its contemplated operational and marketing activities to take place. The Company’s ability to generate the necessary funds through licensing of its core products or the ability to raise additional capital through the future issuances of common stock or debt is unknown. The obtainment of additional financing, the successful development of the Company’s contemplated plan of operations, and its transition, ultimately, to the attainment of profitable operations are necessary for the Company to continue operations. These factors, among others, raises substantial doubt about the Company’s ability to continue as a going concern. The condensed consolidated financial statements of the Company do not include any adjustments that may result from the outcome of these aforementioned uncertainties. 14 Table of Contents As of September 30, 2025, we had total current assets in the amount of $0. Our total current liabilities as of September 30, 2026 were $838,317. We had a working capital deficit of $838,317 as of September 30, 2026, compared with a working capital deficit of $761,517 as of December 31, 2025. Operating activities used $17,317 in cash for the nine months ended September 30, 2026, as compared with $240,466 used for the nine months ended September 30, 2025. Our negative operating cash flows for 2026 and 2025 were largely the result of our net loss for those quarters, mainly offset by changes in operating assets and liabilities and the amortization of debt discount and amortization. Cash flow provided from financing activities was $47,317 for the nine months ended September 30, 2026, as compared with $240,466 provided by cash flows for financing activities during the nine months ended September 30, 2025. Our debt from financin"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1130781/000147793226006928/nbbi-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

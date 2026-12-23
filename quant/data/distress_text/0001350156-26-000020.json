@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001350156-26-000020",
+ "cik": "1350156",
+ "company": "PREAXIA HEALTH CARE PAYMENT SYSTEMS INC.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/paxh83126q.htm",
+  "chars_total": 70121,
+  "going_concern": [
+   "nts included in the Company's financial statements as of and for the fiscal year ended May 31, 2026, included in the Company's Annual Report on Form I0-K filed with the Securities and Exchange Commission (the \"SEC\") on September 30, 2025. These financial statements should be read in conjunction with that report. Principles of Consolidation The consolidated financial statements include the accounts of PreAxia Health Care Systems Inc and its wholly owned subsidiaries (i) PreAxia Health Care Payment Ltd., (ii) Zane Inc CA, and (iii) Zane Inc. US. All inter-company accounts and transactions have been eliminated in consolidation. Going Concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. During the three months ended August 31, 2026, the Company incurred a net comprehensive loss of ($ 220,616 ) and provided cash in operating activities of $ 22,096 , and as of August 31, 2026, had a stockholders' deficit of ($ 543,336 ) and an accumulated deficit of ($ 6,578,737 ). These factors, among others, raise substantial doubt about the Company's ability to continue as a going concern within one year of the date that the consolidated financial statements are issued. The Company's consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty should we be unable to continue as a going concern. The Company's ability to continue as a going concern is dependent upon its ability to develop additional sources of capital and to ultimately achieve profitable operations. Currently, the Company does not have significant cash or other material assets, nor does it have operations or a source of revenue sufficient to cover its operating costs and allow it to continue as a going concern. The Company's officers or principal shareholders are committed to making advances or loans to pay certain legal, accounting, and administrative costs. The Company hopes to be able to attract suitable investors for our business plan, which will not require us to use our cash. There can be no assurance that the Company will be successful in this situation. Even if the Company is able to obtain additional financing, it may contain undue restrictions on our operati"
+  ],
+  "shell_company": ""
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/ex311.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/ex321.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/paxh-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/paxh-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/paxh-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/paxh-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1350156/000135015626000020/paxh-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

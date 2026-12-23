@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-054465",
+ "cik": "1892492",
+ "company": "Eightco Holdings Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054465/form8-k.htm",
+  "chars_total": 6737,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 20, 2026, Eightco Holdings Inc. (the “Company”) received a written notification letter (the “Notification Letter”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, based upon the closing bid price of the Company’s common stock for the preceding 30 consecutive business days (from October 8, 2026 to November 19, 2026), the Company no longer meets the minimum bid price of $1.00 per share required for continued listing on The Nasdaq Capital Market pursuant to Nasdaq Listing Rule 5550(a)(2) (the “Minimum Bid Price Requirement”). The Notification Letter has no immediate effect on the listing or trading of the Company’s common stock, which will continue to trade on The Nasdaq Capital Market under the symbol “ORBS.” In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has been provided a compliance period of 180 calendar days, or until May 19, 2027, to regain compliance with the Minimum Bid Price Requirement. If at any time during this compliance period the closing bid price of the Company’s common stock is at least $1.00 per share for a minimum of ten consecutive business days, Nasdaq will provide the Company with written confirmation of compliance and the matter will be closed. Under Nasdaq Listing Rule 5810(c)(3)(H), Nasdaq may, in its discretion, require the Company to satisfy the Minimum Bid Price Requirement for a period in excess of ten consecutive business days, but generally no more than 20 consecutive business days, before determining that the Company has demonstrated an ability to maintain long-term compliance. If the Company does not regain compliance by May 19, 2027, the Company may be eligible for an additional 180-calendar-day compliance period. To qualify, the Company will be required to meet the continued listing requirement for market value of publicly held shares and all other initial listing standards for The Nasdaq Capital Market. If it appears to Nasdaq staff that the Company will not be able to cure the deficiency, or if the Company is otherwise not eligible, Nasdaq will provide notice that the Company’s common stock will be subject to delisting. The Notification Letter further notes that (i) if, during any compliance period, the Company’s common stock has a closing bid price of $0.10 or less for ten consecutive trading days, Nasdaq will issue a Staff Delisting Determination under Nasdaq Listing Rule 5810(c)(3)(A)(iii); and (ii) the Company will not be considered to have regained compliance if an action taken to achieve compliance results in the Company’s common stock falling below the numeric threshold for another listing requirement. The Company intends to monitor the closing bid price of its common stock and may, if appropriate, consider available options to regain compliance with the Minimum Bid Price Requirement. However, there can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the 180-calendar-day compliance period or any additional compliance period, or that it will otherwise remain in compliance with the other Nasdaq continued listing requirements. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. These forward-looking statements include, but are not limited to, statements regarding the Company’s ability to regain compliance with the Minimum Bid Price Requirement, its eligibility for any additional compliance period, and its plans with respect thereto. Forward-looking statements are subject to risks, uncertainties and assumptions that could cause the Company’s actual results to differ materially from those expressed in any forward-looking statements, including the risks described in the Company’s filings with the Securities and Exchange Commission. You should not place undue reliance on these forward-looking statements, which speak only as of the date hereof. The Company undertakes no obligation to publicly update or revise any forward-looking statements, whether as a result of new information, future events or otherwise, except as required by law. Page 2",
+    "chars_total": 4395,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054465/orbs-20261120.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054465/orbs-20261120_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054465/orbs-20261120_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

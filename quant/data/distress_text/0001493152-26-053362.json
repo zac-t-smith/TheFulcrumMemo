@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-053362",
+ "cik": "1850767",
+ "company": "Accustem Sciences Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/form10-q.htm",
+  "chars_total": 71753,
+  "going_concern": [
+   "he foreseeable future due to, among other things, costs related to research funding, further development of its technology and products, and expenses related to the commercialization of its products. Management believes that the Company does not have sufficient cash and current assets to support its operations through at least 12 months from the issuance date of these condensed consolidated financial statements, and will require significant additional cash resources to continue its planned research and development activities The Company will need additional funds for promoting new products and working capital required to support research and development activities and generate sales from its products. There can be no assurance, however, that such financing will be available when needed, if at all, or on favorable terms and conditions. The precise amount and timing of the funding needs cannot be determined accurately at this time, and will depend on a number of factors, including the quality of product development efforts, management of working capital, and the continuation of normal payment terms and conditions for purchase of services. These identified conditions and events raise substantial doubt about the Company's ability to continue as a going concern within one year after the date these financial statements are issued. In order to address its capital needs, including its planned research and development activities and other expenditures, the Company is actively pursuing additional equity financing in the form of a private investment and public equity. The Company has been in ongoing discussions with institutional investors and other parties with respect to such possible offerings. Adequate financing opportunities might not be available to the Company, when and if needed, on acceptable terms or at all. If the Company is unable to obtain additional financing in sufficient amounts or on acceptable terms or if the Company fails to consummate the private placement or a public offering, the Company will be forced to delay, reduce or eliminate some or all of its research and development programs and product portfolio expansion, which could adversely affect its operating results or business prospects. Although management continues to pursue these plans, there is no assurance that the Company will be successful in obtaining sufficient funding in terms acceptabl"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/acut-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/acut-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/acut-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/acut-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850767/000149315226053362/acut-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

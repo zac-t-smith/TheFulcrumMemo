@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008427",
+ "cik": "1709542",
+ "company": "Electronic Servitor Publication Network, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/elecserv_i10q-093026.htm",
+  "chars_total": 47332,
+  "going_concern": [
+   "nt information on an annual and interim basis, primarily disclosure of significant segment expense categories and amounts for each reportable segment. The new standard is effective for annual periods beginning after December 15, 2023, and interim periods within fiscal years beginning after December 15, 2024. The Company adopted ASU 2023-07 for the year ended December 31, 2024 and for interim periods beginning January 1, 2025. The adoption did not have a material effect on the Company’s financial position or results of operations but resulted in expanded segment disclosures. The Company periodically reviews new accounting standards that are issued. Although some of these accounting standards may apply to the Company, the Company has not identified any new standards that it believes merit further discussion or change to adopted policies, and the Company expects that none will have a significant impact on its financial statements. NOTE 3 – GOING CONCERN The Company has incurred recurring operating losses, has had limited revenue, has a working capital deficit of approximately $ 2.8 million, and has an accumulated deficit of $ 8,562,477 as of September 30, 2026. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year after the date these financial statements are issued. The Company’s continuation as a going concern is dependent upon its ability to generate revenue to satisfy its obligations on a timely basis and ultimately to attain profitability. There is no guarantee that the Company’s activities will generate sufficient revenues to sustain its operations, or its ability to sell its services to generate consistent profitability. In order to maintain operations, the Company may have to raise additional capital from equity financing and/or from its officers, directors, or principal stockholders, subject to terms obtainable and satisfactory to the Company. There is no guarantee that the Company will be able to raise additional funds or to do so at an advantageous price. The financial statements of the Company do not include any adjustments that may result from the outcome of these aforementioned uncertainties. NOTE 4 – LOANS PAYABLE On May 19, 2022, the Company issued a note payable for $ 10,000 to a third party. The note matured one year from the date of issuance and bears interest at 6 % per a",
+   ". The Company’s technology provides intelligent interaction management, dynamic content provisioning, and a logic-driven workflow that creates relevant digital experiences that accelerate an audience from awareness to action — driving growth for client companies. The Company’s corporate offices are located at 107 Chestnut Street East, Ste. 100, Stillwater, MN 55082-5524. The Company’s website is www.electronicservitor.com. The Company’s telephone number is (833) 991-0800. 16 The Company’s common stock is listed on the OTC Pink Limited Market under the stock ticker symbol XESP. The Company anticipates that it would need approximately $1,500,000 over the next 12 months to continue as a going concern, satisfy its capital commitments and continue its operations in accordance with its current business plan. In addition to revenues generated from sales, the Chief Executive Officer and several shareholders may fund the Company’s operations, if needed, during the next 12 months or until the Company can generate an ongoing source of capital sufficient to independently continue its operations. For the period ended December 31, 2025, the Company’s independent auditors issued a report raising substantial doubt about the Company’s ability to continue as a going concern. The continuation of the Company as a going concern is dependent upon financial support from its principal stockholders, its ability to obtain necessary equity financing, or its ability to sell its services to generate consistent profitability. Results of Operation for the Three Months Ended September 30, 2026 and 2025 For the three months ended September 30, 2026, the Company had revenues of nil. In comparison, for the three months ended September 30, 2025, the Company had revenues of nil. Operating expenses were $88,423 for the three months ended September 30, 2026, consisting of $45,392 of general and administrative expense (including $42,000 of non-cash expense for common stock issued for services), $21,789 for professional fees and $21,242 of non-cash stock-based compensation expense for the issuance of warrants. In comparison, for the three months ended September 30, 2025, operating expenses were $180,336, consisting of $29,739 of general and administrative expense, $10,750 for professional fees and $139,847 of non-cash stock-based compensation expense for the issuance of warrants. For the three mont"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/elecserv_ex3101.htm",
+   "description": "CEO CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/elecserv_ex3102.htm",
+   "description": "CFO CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/elecserv_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/xesp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/xesp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/xesp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/xesp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1709542/000168316826008427/xesp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-049319",
+ "cik": "65770",
+ "company": "MICROVISION, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-10-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/form10-q.htm",
+  "chars_total": 162643,
+  "going_concern": [
+   "logies, Inc. (“Luminar”). The purchase price of $ 33.0 million was funded with cash on hand and, following the closing of the acquisition, the Company completed the 2026 Notes Financing to support the cash funding. The acquisition resulted in a near-term increase in headcount and leased properties, thereby significantly increasing cash usage and decreasing available liquidity. In light of this increase in operating expenses and cash usage, in March 2026 the Company began the implementation of a consolidation plan, which included a workforce reduction and other operational efficiencies, thereby partially offsetting the increase in cash usage that resulted from the Luminar acquisition. See Note 4. Business Combinations and Note 15. Restructuring Charges for additional discussion. The operating expense and cash usage improvements resulting from the consolidation plan are expected to continue taking effect during the fourth quarter of 2026. In the meantime, however, the combination of the higher cash burn during the first half of 2026 with historical losses and current liquidity, when analyzed in the aggregate in accordance with Accounting Standards Codification (“ASC”) 205-40, raises substantial doubt about the Company’s ability to continue as a going concern through at least twelve months from the date the condensed consolidated financial statements are issued. Bolstering its strategic plan driven by revenue generation and achievement of operational efficiencies, with such efficiencies stemming from both the March 2026 consolidation plan and further restructuring activities commencing October 2026 (see Note 15. Restructuring Charges , the Company intends to increase liquidity through financing activities, which could include utilization of the ATM facility or the issuance of equity, debt, or convertible securities. Notwithstanding such plans, there can be no assurance that financing activities will be successful or timely, or that capital can be raised on commercially acceptable terms, or at all. If the Company is unable to raise additional capital within the expected timeframe, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, streamlining operations and otherwise severely reducing operating expenses. The financial statements do not include any adjustments that might result from the o",
+   "hnologies, Inc. (“Luminar”). The purchase price of $33.0 million was funded with cash on hand and, following the closing of the acquisition, we completed the 2026 Notes Financing to support the cash funding. The acquisition resulted in a near-term increase in headcount and leased properties, thereby significantly increasing cash usage and decreasing available liquidity. In light of this increase in operating expenses and cash usage, in March 2026 we began the implementation of a consolidation plan, which included a workforce reduction and other operational efficiencies, thereby partially offsetting the increase in cash usage that resulted from the Luminar acquisition. See Part I, Item 1, Note 4. Business Combinations and Note 15. Restructuring Charges for additional discussion. The operating expense and cash usage improvements resulting from the consolidation plan are expected to continue taking effect during the fourth quarter of 2026. In the meantime, however, the combination of the higher cash burn during the first half of 2026 with historical losses and current liquidity, when analyzed in the aggregate in accordance with Accounting Standards Codification (“ASC”) 205-40, raises substantial doubt about our ability to continue as a going concern through at least twelve months from the date the condensed consolidated financial statements are issued. 29 Bolstering our strategic plan driven by revenue generation and achievement of operational efficiencies, with such efficiencies stemming from both the March 2026 consolidation plan and further restructuring activities commencing October 2026, we intend to increase liquidity through near-term financing activities, including utilization of the ATM facility. Notwithstanding such plans, there can be no assurance that financing activities will be successful or timely, or that capital can be raised on commercially acceptable terms, or at all. If we are unable to raise additional capital within the expected timeframe, we may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, streamlining operations and otherwise reducing operating expenses. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Operating activities Cash used in operating activities totaled $49.2 million during the nine months en"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/mvis-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/mvis-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/mvis-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/mvis-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226049319/mvis-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

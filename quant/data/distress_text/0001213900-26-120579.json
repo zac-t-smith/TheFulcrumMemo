@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-120579",
+ "cik": "1825452",
+ "company": "Onfolio Holdings, Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/ea0312347-10q_onfolio.htm",
+  "chars_total": 199302,
+  "going_concern": [
+   "entities to assume that current conditions as of the balance sheet date will remain unchanged for the remaining life of the asset when estimating expected credit losses. ASU 2025-05 is effective for interim and annual periods beginning after December 15, 2025. Early adoption is permitted. The Company adopted this standard effective January 1, 2026, which did not have a material impact on the Company’s consolidated financial statements. NOTE 3 – GOING CONCERN These financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which assumes that the Company will be able to meet its obligations and continue its operations for its next fiscal year. Realization values may be substantially different from carrying values as shown and these financial statements do not give effect to adjustments that would be necessary to the carrying values and classification of assets and liabilities should the Company be unable to continue as a going concern. At September 30, 2026, the Company had not yet achieved consistent profitable operations and expects to incur further losses in the development of its business, all of which raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon its ability to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management has no formal plan in place to address this concern but considers that the Company will be able to obtain additional funds by equity or debt financing and/or related party advances. However, there is no assurance of additional funding being available. NOTE 4 – SEGMENT INFORMATION The Company manages its operations under two segments for the purpose of assessing performance and making operating decisions – Business to Business (“B2B”) and Business to Consumer (“B2C)”. The Company’s Chief Operating Decision Maker (“CODM”) is our executive management committee. The CODM allocates resources and evaluates the performance of the Company using information about combined net income from operations. All significant operating decisions are based upon an analysis of the Company as two operating segments, which are the same as its repor",
+   "ital sales. B2C revenue decreased by $2,479,112 or 75% during the nine months ended September 30, 2026 compared to 2025. The decrease is primarily due to lower digital product sales at our Proofread Anywhere subsidiary, reflecting substantially reduced advertising spend, and the absence of revenue from businesses divested or wound down during 2026. B2C incurred total operating income of $193,120 during the nine months ended September 30, 2026 compared to $665,527 in the comparable 2025 period, with the decrease primarily due to the decrease in sales from the Proofread Anywhere subsidiary and the businesses divested or wound down during 2026. Liquidity and Capital Resources Our primary source of operating cash inflows are payments from portfolio companies. In addition, the Company has raised $1,700,000 pursuant to a private offerings of Series A preferred stock and approximately $1,000,000 of common stock private offerings through September 30, 2026, $1,700,000 in notes payable and repaid $2,164,498 on its acquisition notes. Our Company’s recurring losses from operations and negative cash flows from operations and our need to raise additional funding to finance our operations raise substantial doubt about our ability to continue as a going concern. Accordingly, management and our auditor have concluded that substantial doubt exists regarding our ability to continue as a going concern. Our audited financial statements contained in our Company’s Annual Report on Form 10-K for the year ended December 31, 2025 filed with the Securities and Exchange Commission on March 31, 2026 were prepared on a going concern basis, and contemplated the realization of assets and satisfaction of liabilities in the ordinary course of business. We believe that our cash and cash equivalents as of September 30, 2026, and the future operating cash flows of the entity may not provide adequate resources to fund ongoing cash requirements for the next twelve months. If sources of liquidity are not available or if we cannot generate sufficient cash flow from operations during the next twelve months, we may be required to obtain additional sources of funds through additional operational improvements, capital market transactions, asset sales or financing from third parties, a combination thereof or otherwise. We cannot provide assurance that these additional sources of funds will be available",
+   "involved in securities class action litigation that could divert management’s attention and harm our business. 45 We have incurred operating losses since our inception and we may continue to incur substantial operating losses for the foreseeable future. We were incorporated on July 20, 2020, and have conducted operations since May 2019. We have incurred operating losses and experienced negative cash flow since our inception. We incurred a net loss of $2,540,368 for the year ended December 31, 2025 and $19,603,307 for the nine months ended September 30, 2026. We anticipate that we will continue to incur operating losses through at least 2026. We may not be able to generate sufficient revenue from owning and/or managing our online businesses to achieve profitability. We expect to continue to make significant operating and capital expenditures for acquisitions of online businesses, technologies, or other assets; and for marketing, working capital and general corporate purposes. As a result, we will need to generate significant revenue to achieve profitability. We cannot assure you that we will ever achieve profitability. Our independent registered public accounting firm has expressed substantial doubt about our ability to continue as a going concern. As described in Note 3 of our audited financial statements contained in our Company’s Annual Report on Form 10-K for the year ended December 31, 2025 filed with the Securities and Exchange Commission on March 31, 2026, our auditors have issued a going concern opinion on our December 31, 2025 financial statements, expressing substantial doubt that we can continue as an ongoing business for the next twelve months after issuance of their report based on our ability to generate future profitable operations and/or to obtain the necessary financing to meet our obligations and repay our liabilities arising from normal business operations when they come due. Management has no formal plan in place to address this concern but considers that the Company will be able to obtain additional funds by equity financing, debt financing and/or related party advances, however there is no assurance of additional funding being available. Our financial statements do not include any adjustments that may result from the outcome of this uncertainty. If we cannot raise the necessary capital to continue as a viable entity, we could experience"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/ea031234701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/ea031234701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/ea031234701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/ea031234701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/onfo-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/onfo-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/onfo-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/onfo-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/onfo-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

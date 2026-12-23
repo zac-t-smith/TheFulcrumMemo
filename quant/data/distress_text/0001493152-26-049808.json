@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-049808",
+ "cik": "1265521",
+ "company": "Polomar Health Services, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226049808/form8-k.htm",
+  "chars_total": 7633,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review. On November 1, 2026, the Audit Committee of the Board of Directors of Polomar Health Services, Inc. (the “Company”), after discussion with management, concluded that the Company’s unaudited condensed consolidated financial statements for the following periods should no longer be relied upon: ● the three months ended March 31, 2026, included in the Company’s Quarterly Report on Form 10-Q filed with the U.S. Securities and Exchange Commission (the “SEC”) on June 1, 2026; and ● the three and six months ended June 30, 2026, included in the Company’s Quarterly Report on Form 10-Q filed with the SEC on August 14, 2026 These periods are collectively referred to as the “Non-Reliance Periods”. This conclusion was reached because of errors in the accounting for commission expense, purchases, inventory, interest expense, revenue, and misclassification of equity in the Non-Reliance Periods. Accordingly, investors should no longer rely on the financial statements for the Non-Reliance Periods, or on any earnings releases, investor presentations or other communications describing them. In the course of preparing its financial statements for the quarter ended September 30, 2026, management identified unrecorded expenses, expenses improperly capitalized to inventory, revenue recorded in the incorrect period, and misclassification of the Company’s Series A Convertible Preferred Stock as equity as opposed to mezzanine equity. Based on its analysis to date, management currently estimates that correcting these errors will increase its net loss by approximately $421,000 in the aggregate for the Non-Reliance Periods, of which approximately $332,000 relates to the three months ended March 31, 2026, and approximately $89,000 relates to the three months ended June 30, 2026, resulting from decreases in revenue and increases in cost of goods sold, operating expenses and interest expense. The correction of the classification of the Series A Convertible Preferred Stock is not reflected in this estimate. This estimate is preliminary and unaudited. It may change as management completes its review and its independent registered public accounting firms complete their review procedures. The Company intends to restate its financial statements for the Non-Reliance Periods in amendments to the affected Quarterly Reports on Form 10-Q/A, which it expects to file as soon as practicable. Management is also reassessing its disclosure controls and procedures and its internal control over financial reporting and expects to report one or more material weaknesses. The Audit Committee of the Board of Directors and the Company’s Interim Chief Executive Officer and Chief Financial Officer discussed the matters disclosed in this",
+    "chars_total": 2847,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226049808/pmhs-20261103.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226049808/pmhs-20261103_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1265521/000149315226049808/pmhs-20261103_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

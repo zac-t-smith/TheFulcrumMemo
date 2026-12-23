@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-127075",
+ "cik": "887396",
+ "company": "EMPIRE PETROLEUM CORP",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-20260930x10q.htm",
+  "chars_total": 132649,
+  "going_concern": [
+   "ptember 30, 2026, primarily from capital development projects that resulted in minimal to no increase in production. To meet its obligations, the Company has a credit facility with remaining commitments of approximately $ 14.5 million as of September 30, 2026, however, only approximately $ 1.2 million is unused. Additionally, the commitment is reduced monthly by $ 0.25 million. The Company issued warrants to Phil Mulacek, a related party, in connection with a convertible note issued in September 2025. In March 2026, the Company raised approximately $ 10.0 million of gross proceeds from a subscription rights offering. Finally, the Company received approximately $ 3.3 million in the third quarter of 2026 and approximately $ 6.8 million subsequent to the third quarter through respective related-party convertible notes. While these transactions provide additional funding towards the Company’s obligations, the Company expects to have negative working capital for the remainder of 2026 and future expected operating cash flows do not sufficiently meet the Company’s obligations for the next 12 months. Given the negative working capital and insufficient expected operating cash flow there is substantial doubt about the Company’s ability to continue as a going concern. Empire has committed financial support from Energy Evolution Master Fund, Ltd. (“Energy Evolution”), one of our largest stockholders who owns approximately 29.3 % of our common stock as of September 30, 2026, and Petroleum Independent & Exploration, LLC, which is majority owned by Mr. Mulacek, and owns approximately 4.9 % of our common stock outstanding as of September 30, 2026. Both are related parties of the Company. Energy Evolution and Petroleum Independent & Exploration, LLC are willing and able to provide these additional funds for Empire to continue to meet its obligations over the next 12 months. These additional funds may be raised through related party warrants, or a related party note payable that may or may not have conversion rights into shares of common stock of Empire. ​ 6 Table of Contents Management has considered these plans, including if they are within the control of Empire, in evaluating Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, Presentation of Financial Statements - Going Concern . Management believes the above actions are suffici",
+   "etroleum Independent & Exploration, LLC, which is majority owned by Mr. Mulacek, and owns approximately 4.9 % of our common stock outstanding as of September 30, 2026. Both are related parties of the Company. Energy Evolution and Petroleum Independent & Exploration, LLC are willing and able to provide these additional funds for Empire to continue to meet its obligations over the next 12 months. These additional funds may be raised through related party warrants, or a related party note payable that may or may not have conversion rights into shares of common stock of Empire. ​ 6 Table of Contents Management has considered these plans, including if they are within the control of Empire, in evaluating Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) 205-40, Presentation of Financial Statements - Going Concern . Management believes the above actions are sufficient to allow Empire to meet its obligations as they become due for a period of at least 12 months from the issuance of these financial statements. Management believes that its plans, and support from the existing related-party stockholders discussed above, is probable and has alleviated the substantial doubt regarding Empire’s ability to continue as a going concern. Note 2 – Summary of Significant Accounting Policies There have been no material changes to significant accounting policies and estimates from the information provided in the Form 10-K for the year ended December 31, 2025. Principles of Consolidation The unaudited interim condensed consolidated financial statements include the accounts and balances of the Company and have been prepared in accordance with U.S. GAAP. All intercompany accounts and transactions have been eliminated in consolidation. Use of Estimates The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the amounts reported in the financial statements and accompanying notes. Actual results could differ from those estimates. Estimated quantities of crude oil, natural gas and natural gas liquids (“NGLs”) reserves are the most significant of the Company’s estimates. All reserve data used in the preparation of the unaudited interim condensed consolidated financial statements, including depletion, are based on estimates. Reservoir engineering is a subjective process of e"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/887396/000110465926127075/ep-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

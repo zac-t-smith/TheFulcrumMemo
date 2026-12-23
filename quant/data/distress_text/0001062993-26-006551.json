@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001062993-26-006551",
+ "cik": "1539680",
+ "company": "HAMMER TECHNOLOGY HOLDINGS CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/form10q.htm",
+  "chars_total": 74205,
+  "going_concern": [
+   "re considered discontinued operations. Use of estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amount of revenues and expenses during the reporting period. Actual results could differ from those estimates. Significant estimates in the accompanying financial statements include the valuation of intangible assets and the valuation of warrant liabilities. Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. For the three months ended October 31, 2026 the Company incurred a net loss of $ 124,629 , cash used in operating activities of $ 105,174 , and minimal revenue was generated. As of October 31, 2026 the Company had a working capital deficiency of $ 586,350 . Additionally, the Company has consistently sustained losses since its inception. These factors, among others, raise substantial doubt about the ability of the Company to continue as a going concern for the one year period following the issuance date of these financial statements. The Company's continuation as a going concern is dependent upon, among other things, its ability to generate revenues, adequately control operating expenses and raise financing from third parties. No assurance can be given that the Company will be successful in these efforts. Management's plans are not expected to alleviate the substantial doubt about the Company's ability to continue as a going concern. The consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. 8 HAMMER TECHNOLOGY HOLDINGS CORP. NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS OCTOBER 31, 2026 AND 2025 (Unaudited) The Company continues to actively address this condition by seeking to raise additional funding through debt and equity financing until such time that ongoing revenues can sustain the business. The Company is also pursuing",
+   "ayments of accounts payable. During the three months ended October 31, 2025, cash used in operating activities was $187,226, consisting primarily of the net loss of $148,875, a non-cash gain on the change in fair value of warrant liability of $18,600 and a decrease in accounts payable and accrued expenses of $52,076, partially offset by non-cash amortization expense of $30,940. 19 Changes in Cash Flows from Investing Activities There were no investing activities during the three months ended October 31, 2026 and 2025. Changes in Cash Flows from Financing Activities During the three months ended October 31, 2026, cash provided by financing activities was $146,150, consisting entirely of proceeds from related party convertible notes. During the three months ended October 31, 2025, cash provided by financing activities was $210,000, consisting entirely of proceeds from related party convertible notes. Going Concern For the three months ended October 31, 2026, the Company incurred a net loss of $124,629, cash used in operating activities of $105,174, and $106 of revenue generated. As of October 31, 2026, the Company had a working capital deficiency of $586,350. As of October 31, 2026, substantial doubt existed as to the Company's ability to continue as a going concern as a result of these factors. The Company will require additional financing to continue operations either from management, existing shareholders, or new shareholders through equity financing and/or sources of debt financing. These factors raise substantial doubt regarding the Company's ability to continue as a going concern. The financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. Future Financings We will continue to rely on equity sales of our common shares in order to continue to fund business operations. Issuances of additional shares may result in dilution to existing stockholders. There is no assurance that we will achieve any additional sales of equity securities or arrange for debt or other financing in amounts sufficient to fund our operations and other development activities. Critical Accounting Policies Our discussion and analysis of our financial condition and results of operations is based on our consoli"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/exhibit31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/exhibit31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/exhibit32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/exhibit32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/hmmr-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/hmmr-20261031_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/hmmr-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/hmmr-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1539680/000106299326006551/hmmr-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

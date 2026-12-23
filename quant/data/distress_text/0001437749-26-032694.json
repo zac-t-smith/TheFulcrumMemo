@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001437749-26-032694",
+ "cik": "1088413",
+ "company": "GREYSTONE LOGISTICS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/glgi20260831_10q.htm",
+  "chars_total": 69454,
+  "going_concern": [
+   "assets. Certain depreciation expense previously included in cost of goods sold has been reclassified to operating expenses. These reclassifications had no effect on previously reported operating loss, net loss, loss per share, total assets, total liabilities, stockholders’ equity, or cash flows. Note 2. GOING CONCERN AND MANAGEMENT' S PLAN The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business for the twelve months following the date these consolidated financial statements are available. At August 31, 2026, the Company has an accumulated deficit of $( 38,427,630 ) and cash and cash equivalents of $ 360,533 . During fiscal year 2026, the Company lost a major customer that historically represented approximately $ 30 million, or 55 %, of annual sales. As a result of this customer loss, the Company has experienced a significant reduction in revenues and cash flows, which has adversely affected its liquidity position, operating results, and ability to generate cash from operations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. In addition, the Company was not in compliance with certain financial covenants under its debt agreements as of May 31, 2026. On July 5, 2026, the Company entered into a Fifth Amendment to its Amended and Restated Loan Agreement with International Bank of Commerce (“IBC”), pursuant to which IBC waived certain existing covenant violations through the amendment date and suspended testing of specified financial covenants through November 30, 2026. The amendment also provides for interest-only payments on certain debt obligations for a period of seven months through calendar year 2026. As of the date these consolidated financial statements were issued, IBC had not exercised its rights to accelerate the indebtedness and the Company was in compliance with the amended agreement. However, management’s forecasts indicate that compliance with certain financial covenants when testing resumes may require additional amendments, waivers, or other accommodations from the lender. There can be no assurance that such accommodations, if necessary, will be obtained. Due to the covenant violations existing at May 31, 2026, an",
+   "e to the covenant violations existing at May 31, 2026, and expected noncompliance within the next twelve months, all outstanding long-term debt has been classified as current in the accompanying balance sheets. Management has developed plans intended to improve liquidity and operating performance, including expanding its customer base, increasing sales to existing customers, pursuing new customer opportunities, implementing enhanced inventory and production management practices, controlling operating expenditures, adjusting product pricing where appropriate, and continuing discussions with lenders regarding future financing arrangements and covenant requirements. Management has evaluated these conditions and events and determined that, although its plans may improve liquidity and operating performance, the successful execution of those plans depends on replacing a substantial portion of the lost customer revenue and obtaining continued lender support. Because it is unclear whether the Company will be successful in accomplishing these objectives, management cannot conclude that it is probable that its plans will alleviate these conditions. Accordingly, management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern within one year after the date these consolidated financial statements are issued. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. 5 Table of Contents Note 3. LOSS PER SHARE Basic loss per share is based on the weighted-average effect of all common shares issued and outstanding and is calculated by dividing net loss attributable to common stockholders by the weighted-average shares outstanding during the period. Diluted loss per share is calculated by dividing net loss attributable to common stockholders by the weighted-average number of common shares used in the basic loss per share calculation plus the number of common shares that would be issued assuming exercise or conversion of all potentially dilutive common shares outstanding. Warrants exercisable into common stock totaling $ 500,000 were not included in the computation of diluted loss per share for the quarter ended August 31, 2026 as the effect would have been antidilutive. The following tables set forth the computation of basic and diluted loss per share for t",
+   "through November 30, 2026. As of the issuance date of these consolidated financial statements, IBC had not exercised its rights to accelerate the indebtedness and the Company remained in compliance with the terms of the amended agreement. The Company continues to work with IBC regarding its future financing arrangements and covenant requirements. Management’s forecasts indicate that compliance with certain financial covenants upon the resumption of covenant testing may require additional amendments, waivers, or other accommodations from the lender. While IBC has waived specified covenant violations through the amendment date and suspended covenant testing through November 30, 2026, there can be no assurance that additional waivers or amendments, if needed, will be obtained on acceptable terms. Additionally, as of August 31, 2026, the Company is also in default related to term loans with First Interstate Bank and no waiver has been obtained. Therefore, all of the long term debt has been classified as current. 16 Table of Contents Liquidity and Capital Resources (cont.) Management believes that the successful execution of its business plan and debt modifications would alleviate the substantial doubt about the Company’s ability to continue as a going concern. However, there can be no assurance that these plans will be successful. Because it is unclear whether the Company will be successful in accomplishing these objectives, there is uncertainty about the Company’s circumstances, which creates substantial doubt about its ability to continue as a going concern. The consolidated financial statements do not include any adjustments that might be necessary should the Company be unable to continue as a going concern. Off-Balance Sheet Arrangements As of August 31, 2026, the Company had an outstanding letter of credit for $230,000 for insurance purposes. Greystone does not have any additional off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that is material to investors. Critical Accounting Policies and Estimates Greystone believes that the following critical policies affect Greystone’s more significant judgments and estimates used in preparation of Greystone’s"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/ex_1021972.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/ex_1021973.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/glgi-20260831.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/glgi-20260831_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/glgi-20260831_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/glgi-20260831_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1088413/000143774926032694/glgi-20260831_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

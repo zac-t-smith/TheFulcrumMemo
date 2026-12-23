@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001829126-26-012882",
+ "cik": "2087450",
+ "company": "Legato Merger Corp. IV",
+ "form": "8-K",
+ "filed_date": "2026-11-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/legatomerger4_8k.htm",
+  "chars_total": 4359,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review. (a) On November 25, 2026, the Audit Committee of Legato Merger Corp. IV (the “Company”) concluded that the previously issued financial statements for the fiscal year ended August 31, 2026 should no longer be relied upon because of an error and should therefore be restated. The Company identified an error in the calculation of basic and diluted earnings per share, whereby net income (loss) reflected in the statement of operations was not accurately incorporated into the calculation of earnings per share in accordance with ASC 260, Earnings Per Share. The correction of this error impacts the reported basic and diluted earnings per share but has no impact on the Company’s balance sheet, net income (loss), statement of changes in shareholders’ equity or statement of cash flows. In connection with the restatement, management identified a material weakness in the Company’s internal control over financial reporting related to the preparation and review of the calculation of earnings per share. Management has begun and will continue to implement remediation measures to address this material weakness, including enhancing its financial reporting, reconciliation and review procedures. The Company intends to file an amendment to its Annual Report on Form 10-K for the fiscal year ended August 31, 2026 to reflect the restatement of its financial statements and the revised disclosures regarding its internal control over financial reporting and disclosure controls and procedures. The Audit Committee of the Board of Directors has discussed with the Company’s independent accountant the matters disclosed in the filing pursuant to this",
+    "chars_total": 1763,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/cik0002087450-20261125.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/cik0002087450-20261125_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/cik0002087450-20261125_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/cik0002087450-20261125_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

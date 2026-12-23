@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-057673",
+ "cik": "1378140",
+ "company": "Ocean Power Technologies, Inc.",
+ "form": "10-Q/A",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/form10-qa.htm",
+  "chars_total": 157236,
+  "going_concern": [
+   "26, have been retroactively adjusted for all periods presented to also reflect the 1-for-6.6 reverse stock split. The par value of the common stock was not changed, and the amount by which the par value of the pre-split shares exceeded the par value of the post-split shares has been reclassified from common stock to additional paid-in capital. (c) Going Concern During the three months ended July 31, 2026, the Company incurred a net loss of approximately $ 7.9 million and used cash in operations of approximately $ 10.2 million. The Company’s future results of operations involve significant risks and uncertainties. Factors that could affect the Company’s future operating results and could cause actual results to vary materially from expectations include, but are not limited to, performance of its products, its ability to market and commercialize its products and new products that it may develop, access to capital and credit, technology development, scalability of technology and production, ability to attract and retain key personnel, concentration of customers and suppliers, pending or threatened litigation and deployment risks and integration of acquisitions. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company’s operations in the future and/or obtaining the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they become due. The accompanying consolidated financial statements have been prepared on a basis which assumes the Company is a going concern and do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from any uncertainty related to the Company’s ability to continue as a going concern. Such adjustments could be material. (d) Restatement of Previously Issued Unaudited Consolidated Financial Statements Subsequent to the filing of the Company’s Quarterly Report on Form 10-Q for the three months ended July 31, 2026 (the “Original Filing”), the Company identified an error in its accounting for installation costs. At April 30, 2026, the Company had accrued approximately $ 2.7 million of installation costs payable to a vendor. When the related vendor",
+   "illion. The Company’s future results of operations involve significant risks and uncertainties. Factors that could affect the Company’s future operating results and could cause actual results to vary materially from expectations include, but are not limited to, performance of its products, its ability to market and commercialize its products and new products that it may develop, access to capital, technology development, scalability of technology and production, ability to attract and retain key personnel, concentration of customers and suppliers, pending or threatened litigation and deployment risks and integration of acquisitions. The Company has incurred recurring operating losses and negative cash flows from operations and expects to continue to incur losses and use cash in operations for the foreseeable future. Based on the Company’s current operating plan, existing cash resources and anticipated cash flows from operations are not expected to be sufficient to fund planned operations and satisfy the Company’s contractual obligations for at least twelve months from the date the accompanying unaudited condensed consolidated financial statements are issued. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The report of the Company’s independent registered public accounting firm on the Company’s consolidated financial statements for the fiscal year ended April 30, 2026 included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. The inclusion of this explanatory paragraph did not represent a modification of the auditor’s opinion on those consolidated financial statements. The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern and do not include any adjustments that might result from the outcome of this uncertainty. Subsequent to July 31, 2026, the Company did not file its Annual Report on Form 10-K for the fiscal year ended April 30, 2026 within the extension period provided by Rule 12b-25 under the Securities Exchange Act of 1934. The failure to timely file the Form 10-K constituted an event of default under the Notes (as defined below). As of the date of this Quarterly Report on Form 10-Q/A, the Company has not obtained a written waiver of the event of",
+   "here can be no assurance that they will not do so. Any enforcement action could have a material adverse effect on the Company’s liquidity, financial condition and ability to continue as a going concern. Management’s plans to address the Company’s liquidity requirements include seeking additional capital through public or private equity or debt financings, pursuing strategic or commercial arrangements, increasing revenue and collections, reducing or delaying expenditures, and seeking to restructure or otherwise modify the Company’s outstanding debt obligations. The Company’s ability to obtain additional financing is subject to numerous risks and uncertainties, including market conditions, the Company’s operating performance, the trading price of its common stock, limitations arising from its outstanding indebtedness, and its ability to satisfy applicable securities-law and stock-exchange requirements. Additional financing may not be available when required or may be available only on terms that are unfavorable to the Company and its stockholders, including financing arrangements that result in substantial dilution to existing stockholders. Management’s plans have not alleviated the substantial doubt about the Company’s ability to continue as a going concern because those plans are not currently considered probable of being effectively implemented within the applicable assessment period. There can be no assurance that the Company will be successful in implementing any of these plans. 28 Table of Contents Convertible Notes In April 2026, the Company entered into a Securities Purchase Agreement (the “Purchase Agreement”) with certain institutional investors pursuant to which the Company issued and sold senior convertible notes (the “Notes”) in an aggregate principal amount of $10.0 million, along with a 13% premium on the principal amount. The conversion rate related to this agreement is $79.20 per share. Proceeds from these Notes were used to pay off the remaining balances associated with the May and October 2025 convertible notes, respectively. Beginning on the closing date, the Notes are subject to quarterly cash amortization payments through maturity and monthly interest payment calculated on a 4.5% annual rate for the outstanding principal amount at the end of the previous month. Between the premium and annual interest rate, the effective interest rate on t"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/optt-20260731.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/optt-20260731_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/optt-20260731_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/optt-20260731_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057673/optt-20260731_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

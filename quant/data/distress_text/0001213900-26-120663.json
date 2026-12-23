@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120663",
+ "cik": "1834032",
+ "company": "Constellation Acquisition Corp I",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/ea0311900-10q_constell1.htm",
+  "chars_total": 164777,
+  "going_concern": [
+   "es. The significant provisions of OBBBA include the permanent extension and modification of certain provisions of the Tax Cuts and Jobs Act, including international tax provisions. The legislation has multiple effective dates, with certain provisions effective in 2025 and others implemented in later years. The Company is evaluating the provisions of OBBBA, but it is not expected to have a material impact on the Company’s unaudited condensed financial statements. Liquidity and Going Concern Consideration As of September 30, 2026, the Company had $ 394 in its operating bank account and a working capital deficit of $ 10,476,756 , net of the convertible promissory note – related party. Convertible promissory note - related party amounting to $ 3,181,000 is not expected to be settled out of the current assets. The Company is within 12 months of its mandatory liquidation as of the time of filing this Quarterly Report on Form 10-Q. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) Topic 205-40, “Presentation of Financial Statements—Going Concern,” the liquidity condition and mandatory liquidation raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the Termination Date, November 29, 2026 (or no later than January 29, 2027). 13 These unaudited condensed financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. As such, management plans to consummate a Business Combination prior to the mandatory liquidation date. If the Company’s estimates of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination are less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to an initial Business Combination. Moreover, the Company may need to obtain additional financing either to complete an initial Business Combination or because it becomes obligated to redeem a significant number of its Public Shares upon completion of an initial Business Combination, in which case the Company may issue additional securi",
+   "pon closing of the Business Combination. In the event that the Company does not consummate a Business Combination, the 2024 Note will be repaid only from funds held outside of the Trust Account or will be forfeited, eliminated or otherwise forgiven. Unless otherwise set forth in the Second Amendment, all other provisions of the 2024 Note remain in full force and effect. As of each of September 30, 2026 and December 31, 2025, $2,429,901 and $1,894,901 were outstanding under the 2024 Note, respectively. We cannot provide any assurance that new financing along the lines detailed above will be available to us on commercially acceptable terms, if at all. Further, we have until the Termination Date to consummate a Business Combination, but we cannot provide assurance that we will be able to consummate a Business Combination by that date. If a Business Combination is not consummated by the required date, there will be a mandatory liquidation and subsequent dissolution. In connection with the Company’s assessment of going concern considerations in accordance with ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” the liquidity condition and mandatory liquidation raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or November 29, 2026 (or no later than January 29, 2027), the date the Company is required to liquidate. These accompanying unaudited condensed financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. 31 We intend to complete our Business Combination before the mandatory liquidation date; however, there can be no assurance that we will be able to consummate any Business Combination by the Termination Date. If the Company’s estimates of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination are less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to a Business Combination. Moreover, the Company may need to obtain additional financing either to complete a Business Combination or because it becomes obligated to redeem a significant number of i"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/ea031190001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/ea031190001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/ea031190001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/ea031190001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/cstwf-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/cstwf-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/cstwf-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/cstwf-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026120663/cstwf-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

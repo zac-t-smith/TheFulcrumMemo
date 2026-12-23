@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-455458",
+ "cik": "1825079",
+ "company": "Velo3D, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-20260930.htm",
+  "chars_total": 186167,
+  "going_concern": [
+   "(deficit) balances presented herein have been retroactively adjusted to reflect the 2025 Reverse Stock Split. In addition, the exercise prices, conversion rates and other terms of the Company’s securities that adjusted pursuant to their terms as a result of the 2025 Reverse Stock Split have been presented after giving effect to such adjustments. Delisting from the New York Stock Exchange (\"NYSE\"), Trading on Over-the Counter (\"OTC\") and Listing on The Nasdaq Stock Market LLC (\"Nasdaq\") On September 10, 2024, the Company received written notice from the NYSE that the NYSE had determined to commence proceedings to delist the Company’s common stock and publicly traded warrants and that trading in such securities would be suspended immediately. On September 11, 2024, the Company commenced the trading of its common stock and warrants on the OTCQX Best Market. On August 19, 2025, the Company commenced trading of its common stock on Nasdaq under the ticker symbol \"VELO\". Financial Condition, Liquidity and Capital Resources In prior periods, including in the Company's Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, the Company disclosed that conditions and events raised substantial doubt about its ability to continue as a going concern, primarily as a result of historical operating losses, cash usage and the Company's anticipated funding requirements. The Company has incurred recurring operating losses and negative cash flows from operations since inception and expects to continue to incur operating losses in the near term. As of September 30, 2026, the Company had an accumulated deficit of $ 531.8 million and cash and cash equivalents on hand of approximately $ 75.7 million. Management evaluated whether conditions and events, considered in the aggregate, raise substantial doubt about the Company's ability to continue as a going concern for the twelve-month period following the issuance of these unaudited condensed consolidated interim financial statements in accordance with ASC 205-40, Presentation of Financial Statements—Going Concern . In performing this assessment, management considered the Company's current liquidity position, historical and forecasted operating cash flows, expected operating cash requirements, recurring working capital needs, non-cancellable purchase commitments, scheduled debt obligations and other contractual obligations a",
+   "iously raised substantial doubt reflects the financing activities completed during 2026 and the reduction in the Company's outstanding debt described above, together with the following changes since June 30, 2026: a reduction in cash used in operating activities during the third quarter of 2026 compared with the first half of 2026, and management's updated forecast for the assessment period, which excludes uncommitted expansion capital expenditures, including those for Phase 1 of the Livermore production facility, that the Company has the present ability not to incur and expects to undertake as financing becomes available, together with the operating cash flows associated with that expansion. The forecast retains the Company's contractual obligations, including its lease commitments and scheduled debt payments. Based on this assessment, management concluded that the Company's existing liquidity and expected cash flows are sufficient to meet its obligations as they become due for twelve months following the issuance of the financial statements included in this Quarterly Report. Accordingly, management concluded that the conditions and events considered in the aggregate do not raise substantial doubt about the Company's ability to continue as a going concern. See Note 1, Description of Business and Basis of Presentation, Financial Condition, Liquidity and Capital Resources, in the unaudited condensed consolidated interim financial statements included elsewhere in this Quarterly Report for additional information. We expect our capital expenditures to increase in 2026 compared to 2025 as we invest in printer capacity and related facilities for the RPS expansion project. Management's expectations for capital expenditures is in the range of $10 million to $20 million, reduced from its prior expectation of $40 million to $50 million, primarily reflecting the shift of a substantial portion of planned capital expenditures into 2027. This capital expenditure plan is subject to obtaining sufficient additional financing and may be adjusted based on our liquidity position and market conditions. The Company may continue to evaluate opportunities to raise additional capital through equity or debt financings, strategic transactions or other financing alternatives to support its strategic initiatives and longer-term growth plans. The availability and terms of any future fina"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825079/000119312526455458/velo-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

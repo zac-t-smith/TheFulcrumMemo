@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-127694",
+ "cik": "1676047",
+ "company": "NutriBand Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea0313821-10q_nutriband.htm",
+  "chars_total": 86194,
+  "going_concern": [
+   "om operations. The Company has used these proceeds to fund operations and will continue to use the funds as needed. In March 2023, the Company entered into a three-year $ 2,000,000 Credit Line Note facility with a related party, amended on July 13, 2023, to $ 5,000,000 , which will permit the Company to draw down on the credit line to fund the Company’s research and development of its Aversa product. On April 19, 2024, the Company received proceeds of $ 8,400,000 from equity financing with European investors. During the year ended January 31, 2026, the Company received proceeds of $ 5,425,709 from the exercise of warrants and employee stock options. During the nine months ended October 31, 2026, the Company received proceeds of $ 2,022,834 from the exercise of warrants and employee stock options. Management has prepared estimates for operations for the next twelve months and believes that sufficient funds will be generated from operations to fund its operations for one year from the date of the filing of these condensed consolidated financial statements, which indicates improved operations and the Company’s ability to continue operations as a going concern. Management believes the substantial doubt about the ability of the Company to continue as a going concern is alleviated by the above assessment Revenue Recognition In May 2014, the FASB issued ASU No. 2014-09, “Revenue from Contracts with Customers (Topic 606) (“ASU 2014-09”), which amends the accounting standards for revenue recognition. ASU 2014-09 is based on principles that govern the recognition of revenue at an amount an entity expects to be entitled when products are transferred to a customer. The Company recognizes revenue based on the five criteria for revenue recognition established under Topic 606: 1) identify the contract, 2) identify separate performance obligations, 3) determine the transaction price, 4) allocate the transaction price among the performance obligations, and 5) recognize revenue as the performance obligations are satisfied. 7 Revenue Types The following is a description of the Company’s revenue types, which include professional services and sales of goods: ● Contract development and manufacturing services for consumer health transdermal, topical and tape products with revenues listed under sales of goods. ● Product revenues derived from the sale of the Company’s consumer trans"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea031382101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea031382101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea031382101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ea031382101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ntrb-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ntrb-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ntrb-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ntrb-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1676047/000121390026127694/ntrb-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

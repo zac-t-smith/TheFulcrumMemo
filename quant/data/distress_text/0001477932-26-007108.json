@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001477932-26-007108",
+ "cik": "1721056",
+ "company": "HOOPS SCOUTING USA",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1721056/000147793226007108/hoops_nt10q.htm",
+  "chars_total": 3695,
+  "nt_narrative": {
+   "text": "The Registrant is unable to file the subject report in a timely manner because the Registrant was not able to complete timely its financial statements without unreasonable effort or expense.",
+   "chars_total": 190,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

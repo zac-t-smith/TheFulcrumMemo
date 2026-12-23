@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001437749-26-037229",
+ "cik": "1940177",
+ "company": "PodcastOne, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/podc20260930_10q.htm",
+  "chars_total": 187602,
+  "going_concern": [
+   "ounting principles generally accepted in the United States (“GAAP”) for interim financial information and in accordance with Article 10 of Regulation S- X. They do not include all the information and footnotes required by GAAP for complete audited financial statements. Therefore, these interim unaudited condensed consolidated financial statements should be read in conjunction with the Company’s audited consolidated financial statements and notes thereto included in the Annual Report. Going Concern and Liquidity The Company’s interim unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. F- 6 Table of Contents The Company’s principal sources of liquidity have historically been its debt issuances and its cash and cash equivalents (which cash and cash equivalents amounted to $ 7.2 million as of September 30, 2026 ). The Company has an accumulated deficit of $ 40.8 million and working capital deficit of $ 3.1 million as of September 30, 2026 . These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date that these financial statements are filed. The Company’s interim unaudited condensed consolidated financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. The Company is looking for additional financing sources to attempt to secure additional interim financing, which is needed to continue its current level of business operations and satisfy its current obligations, unless such financing is provided by LiveOne, if at all. In the absence of additional sources of liquidity, management anticipates that existing cash resources will not be sufficient to meet current operating and liquidity needs beyond November 2027. There is no assurance that management will be able to obtain additional liquidity or be successful in raising additional funds or that such required funds, if available, or that LiveOne will provide any financing to the Company, if at all, or that any such financing wil",
+   "onstraints, without additional funding we may not be able to continue our current level of business operations in the future. Subject to applicable limitations in the instruments governing LiveOne's outstanding indebtedness, and any of our future indebtness, if any, we may also use our current cash and cash equivalents to repurchase shares of our common stock, and pay down our debt, if any, and/or LiveOne's debt, in part or in full. We may do so in the open market, through tender offers, through exchanges for debt or equity securities, in privately negotiated transactions or otherwise. 15 Table of Contents In the future, we may utilize additional commercial financings, bonds, notes, debentures, lines of credit and term loans with a syndicate of commercial banks or other bank syndicates and/or issue equity securities (publicly or privately) for general corporate purposes, including acquisitions and investing in our intangible assets, content, platform and technologies. As reflected in our consolidated financial statements included elsewhere in this Annual Report, we have a history of losses which was $2.6 million for the year ended March 31, 2026. These factors, among others, raise substantial doubt about our ability to continue as a going concern within one year from the date that the financial statements are issued. In addition, our independent registered public accounting firm in their audit report to our financial statements for the fiscal year ended March 31, 2026 expressed substantial doubt about our ability to continue as a going concern. Our consolidated financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should we be unable to continue as a going concern. Our ability to continue as a going concern is dependent on our ability to execute our strategy and on our ability to raise additional funds through the sale of equity and/or debt securities via public and/or private offerings. Our long-term ability to continue as a going concern is dependent upon our ability to increase revenue, reduce costs, achieve a satisfactory level of profitable operations, and/or obtain additional sources of suitable and adequate financing. Our ability to continue as a going concern is also dependent its ability to further develop"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/ex_1046419.htm",
+   "description": "EXHIBIT 4.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/ex_1012176.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/ex_1012177.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/ex_1012178.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/ex_1012179.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/podc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/podc-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/podc-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/podc-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1940177/000143774926037229/podc-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

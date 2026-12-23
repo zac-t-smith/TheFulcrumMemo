@@ -1,0 +1,84 @@
+{
+ "accession_no": "0001104659-26-121675",
+ "cik": "1415404",
+ "company": "EchoStar CORP",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930x10q.htm",
+  "chars_total": 480535,
+  "going_concern": [
+   "rty. ​ ● If our products contain defects, we could be subject to significant costs to correct such defects and our product and network service contracts could be delayed or cancelled, which could adversely affect our revenue. ​ Risks Related to Cybersecurity and AI Technologies ​ ● We have experienced and may experience in the future consistent cyber-attacks and attempts to gain unauthorized access to our systems and a ny failure or inadequacy of our information technology infrastructure and communications systems or those of third parties that we use in our operations could disrupt or harm our business. ​ ● The confidentiality, integrity and availability of our services and products depends on the continuing operation of our information technology and other enabling systems. ​ ● We use AI Technologies (as hereafter defined) in our business, and the use of these technologies involves, among other things, certain technological and legal risks. ​ Acquisition and Capital Structure Risks ​ ● Certain of our subsidiaries currently do not have the necessary cash on hand, projected future cash flows or committed financing to fund their obligations over the next twelve months, which raises substantial doubt about certain of our subsidiaries’ ability to continue as a going concern. ● We have substantial debt outstanding and may incur additional debt, and covenants in our Indentures could limit our ability to undertake certain types of activities and adversely affect our liquidity. ● We have made substantial investments to acquire certain wireless spectrum licenses and other related assets, and may be unable to realize a return on these assets. ​ iii Table of Contents ​ ● We may pursue acquisitions, dispositions, capital expenditures, the development, acquisition and launch of new satellites and other strategic initiatives to complement or expand our business, which may not be successful and we may lose a portion or all of our investment in these acquisitions and transactions. ● We may need additional capital, which may not be available on favorable terms or at all, to fund current obligations, to continue investing in our business and to finance acquisitions and other strategic transactions. ● We are controlled by one principal stockholder who is our Chairman, President and Chief Executive Officer . Risks Related to the Regulation of Our Business ​ ● Our services depe"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex4d1.htm",
+   "description": "EX-4.1"
+  },
+  {
+   "type": "EX-4.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex4d2.htm",
+   "description": "EX-4.2"
+  },
+  {
+   "type": "EX-4.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex4d3.htm",
+   "description": "EX-4.3"
+  },
+  {
+   "type": "EX-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex22.htm",
+   "description": "EX-22"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1415404/000110465926121675/sats-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

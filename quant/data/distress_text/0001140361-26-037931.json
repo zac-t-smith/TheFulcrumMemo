@@ -1,0 +1,107 @@
+{
+ "accession_no": "0001140361-26-037931",
+ "cik": "1820872",
+ "company": "Global Business Travel Group, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-29",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/ef20082602_8k.htm",
+  "chars_total": 14238,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. On the Closing Date, concurrently with the closing of the Merger, Gaia MidCo Purchaser, Inc., a Delaware corporation and an indirect parent of the Company (“ Holdings ”), as holdings, and Parent, as the parent borrower, entered into that certain Credit Agreement with JPMorgan Chase Bank, N.A., as administrative agent and collateral agent, the lenders from time to time party thereto and the subsidiary borrowers from time to time party thereto (the “ Credit Agreement ”), which provides for (a) a senior secured first-lien term loan facility in an aggregate principal amount of $1,500,000,000 (which was fully drawn on the Closing Date) and (b) a senior secured first-lien revolving credit facility in an aggregate principal amount of $250,000,000 (which was not drawn on the Closing Date). The obligations under the Credit Agreement are guaranteed by Holdings and certain subsidiaries of Parent (including, on the Closing Date, the Company and certain of its subsidiaries) and are secured on a first-priority basis by substantially all assets of the borrowers and the guarantors, in each case, subject to certain exclusions and exceptions. The Credit Agreement includes representations and warranties, covenants, events of default and other provisions that are customary for facilities of their respective types.",
+    "chars_total": 1369,
+    "truncated": false
+   },
+   "1.02": {
+    "text": "Item 1.02. Concurrently with the closing of the Merger, the Company and its subsidiaries repaid all loans and terminated all credit commitments outstanding under the Amended and Restated Credit Agreement, dated as of July 26, 2024 (as amended by Amendment No. 1, dated as of February 4, 2025, and by Amendment No. 2, dated as of January 21, 2026), among the Company, GBT US III LLC, as initial borrower, the additional borrowers from time to time party thereto, the lenders and letter of credit issuers from time to time party thereto and Morgan Stanley Senior Funding, Inc., as the administrative agent and as the collateral agent.",
+    "chars_total": 632,
+    "truncated": false
+   },
+   "2.01": {
+    "text": "Item 2.01. Effect on Capital Stock Upon the terms and subject to the conditions set forth in the Merger Agreement, at the Effective Time, each share of the Company’s Class A common stock, par value $0.0001 per share (“ Company Common Stock ”) that was issued and outstanding as of immediately prior to the Effective Time (other than shares of Company Common Stock that were held by the Company as treasury stock, owned by Parent or Merger Sub, unvested pursuant to a side letter with the Company, pursuant to which appraisal rights had been properly exercised and perfected (and not withdrawn or lost) in accordance with Section 262 of the DGCL and, if applicable, any shares of Company Common Stock held by any direct or indirect wholly owned subsidiary of Parent (other than Merger Sub) or of the Company that are converted in the manner set forth in the Merger Agreement) were automatically canceled, extinguished and converted into the right to receive cash in an amount equal to $9.50 without interest thereon (the “ Per Share Price ”). Treatment of Company Equity Awards Company Options At the Effective Time, each option to purchase shares of Company Common Stock (a “ Company Option ”) with an exercise price per share of Company Common Stock that was less than the Per Share Price (each such Company Option, an “ In-the-Money Company Option ”) that was outstanding as of immediately prior to the Effective Time was automatically canceled and converted into the right to receive an amount in cash, without interest and subject to applicable withholding taxes, equal to the product of (a) the number of shares of Company Common Stock subject to such In-the-Money Company Option as of immediately prior to the Effective Time and (b) the excess of the Per Share Price over the exercise price per share of such In-the-Money Company Option. At the Effective Time, each Company Option that was not an In-the-Money Company Option that was outstanding as of immediately prior to the Effective Time was automatically canceled without any cash payment or other consideration being made in respect thereof. Company RSUs Each award of restricted stock units of the Company (a “ Company RSU ”) that was outstanding as of immediately prior to the Effective Time was, as of immediately prior to the Effective Time, automatically canceled and converted into the right to receive an amount in cash, without interest and subject to applicable withholding taxes, equal to the product of (a) the Per Share Price and (b) the total number of shares of Company Common Stock subject to such Company RSU as of immediately prior to the Effective Time. Company PSUs Each award of performance stock units of the Company (each, a “ Company PSU ”) that was outstanding as of immediately prior to the Effective Time was, as of immediately prior to the Effective Time, automatically canceled and converted into the right to receive an amount in cash, without interest and subject to applicable withholding taxes, equal to the product of (a) the Per Share Price and (b) the greater of (i) the target number of shares of Company Common Stock subject to such Company PSU as of immediately prior to the Effective Time and (ii) the number of shares of Company Common Stock to be earned based on actual achievement of the performance criteria set forth in the applicable award agreement as of immediately prior to the Effective Time. The foregoing description of the Merger and the Merger Agreement does not purport to be complete and is subject to and qualified in its entirety by reference to the full text of the Merger Agreement, which was filed with the SEC as Exhibit 2.1 to the Company’s Current Report on Form 8-K on May 4, 2026, and is incorporated by reference into this",
+    "chars_total": 3750,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information set forth under Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 240,
+    "truncated": false
+   },
+   "3.01": {
+    "text": "Item 3.01. Prior to the Effective Time, Company Common Stock was listed and traded on The New York Stock Exchange (“ NYSE ”) under the trading symbol “GBTG.” In connection with the completion of the Merger, the Company notified NYSE that the Merger had been consummated and requested that NYSE suspend trading of the Company Common Stock on NYSE prior to the opening of trading on the Closing Date. The Company also requested that NYSE file with the Securities and Exchange Commission (the “ SEC ”) a notification of the removal from listing on Form 25 with respect to the delisting of Company Common Stock and the deregistration of Company Common Stock under Section 12(b) of the Securities Exchange Act of 1934, as amended (the “ Exchange Act ”). In addition, the Company intends to file with the SEC a Form 15 requesting the termination of registration of the shares of Company Common Stock under Section 12(g) of the Exchange Act and the suspension of the Company’s reporting obligations under Sections 13 and 15(d) of the Exchange Act with respect to the shares of Company Common Stock.",
+    "chars_total": 1091,
+    "truncated": false
+   },
+   "3.03": {
+    "text": "Item 3.03 Material Modification to Rights of Security Holders. The information set forth under the Introductory Note and Items 2.01, 3.01 and 5.03 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 220,
+    "truncated": false
+   },
+   "5.01": {
+    "text": "Item 5.01 Changes in Control of Registrant. The information set forth under the Introductory Note and Items 2.01, 3.03 and 5.02 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 201,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02. Effective as of the Effective Time, in connection with the consummation of the Merger, each member of the Company’s board of directors resigned from and ceased serving on the Company’s board of directors and any committees thereof. No director resigned as a result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices.",
+    "chars_total": 387,
+    "truncated": false
+   },
+   "5.03": {
+    "text": "Item 5.03. Pursuant to the Merger Agreement, at the Effective Time, the certificate of incorporation of the Company as the surviving corporation in the Merger was amended and restated in its entirety to read as set forth in the form attached hereto as Exhibit 3.1, and the bylaws of the Company were amended and restated in their entirety to read as set forth in the form attached hereto as Exhibit 3.2. The amended and restated certificate of incorporation and amended and restated bylaws of the Company in each case, is incorporated by reference into this",
+    "chars_total": 557,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events. On the Closing Date, the Company and Long Lake Management issued a joint press release announcing the consummation of the Merger. A copy of the press release is filed as Exhibit 99.1 to this Current Report on Form 8-K and is incorporated by reference into this",
+    "chars_total": 284,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/ef20082602_ex3-1.htm",
+   "description": "EXHIBIT 3.1"
+  },
+  {
+   "type": "EX-3.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/ef20082602_ex3-2.htm",
+   "description": "EXHIBIT 3.2"
+  },
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/ef20082602_ex99-1.htm",
+   "description": "EXHIBIT 99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/gbtg-20260929.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/gbtg-20260929_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/gbtg-20260929_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820872/000114036126037931/ef20082602_ex99-1.htm",
+   "description": "EXHIBIT 99.1",
+   "text": "EX-99.1 4 ef20082602_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Long Lake, the World’s First AI Holding Company, Completes $6.3 Billion Acquisition of American Express Global Business Travel ▪ Amex GBT to delist from NYSE and operate as a private company under Long Lake ▪ Long Lake’s AI engineering will support Amex GBT’s world-class travel and service teams to drive more value to customers and redefine the managed travel experience New York – September 29, 2026 – Global Business Travel Group, Inc. (NYSE: GBTG) (“Amex GBT” or the “Company”) today announced the completion of its acquisition by Long Lake Management (“Long Lake”) in an all-cash transaction valuing the company at approximately $6.3 billion. The acquisition was previously announced on May 4, 2026, and approved by Amex GBT stockholders at the Special Meeting of Stockholders held on August 3, 2026. Under the terms of the merger agreement, Amex GBT stockholders received $9.50 per share in cash representing a 65.1% premium to the 30-day VWAP from the date of the merger agreement. In connection with the completion of the transaction, Amex GBT common stock has ceased trading and will be delisted from the New York Stock Exchange (NYSE). Amex GBT will now operate as a privately held company. Paul Abbott, Chief Executive Officer of Amex GBT, said: “Our customers are the center of everything we do. This milestone brings Long Lake’s leading AI engineering team into Amex GBT, accelerating the pace at which we shape the future of managed travel. From agentic customer tools to AI-empowered travel counselors, our customers can expect continuous innovation that will make the service they already trust faster, smarter, and more personalized.” Alex Taubman, Co-Founder and CEO of Long Lake, said: “For over a century, Amex GBT has earned the trust of the world’s most important companies, governments, and institutions, by showing up for millions of travelers in mission-critical moments. It is an honor for Long Lake to have the opportunity to partner with Amex GBT to double down on its world-class customer excellence, and to invest heavily to advance the frontier of AI deployment in the travel experience.” The transaction is being financed with a combination of equity provided by Long Lake’s existing investors and Koch Equity Development LLC, the principal investment and acquisition arm of Koch, Inc. and committed debt financing. Advisors Rothschild & Co acted as financial advisor to the Special Committee, and Kirkland & Ellis LLP acted as legal counsel to the Special Committee. Skadden, Arps, Slate, Meagher & Flom LLP acted as legal counsel to Amex GBT. Latham & Watkins LLP acted as legal counsel to Long Lake with Gibson Dunn as financing counsel. Moelis & Company LLC acted as financial advisor to Koch Equity Development and Jones Day acted as its legal counsel. 1 About Amex GBT American Express Global Business Travel (Amex GBT) is a leading software and services company for travel, expense, and meetings & events. We have built the most valuable marketplace in travel with the most comprehensive and competitive content. A choice of solutions brought to you through a strong combination of technology and people, delivering the best experiences. With travel professionals and business partners in more than 140 countries, our solutions deliver savings, flexibility, and service from a brand you can trust – Amex GBT. About Long Lake Long Lake pioneered the use of frontier technology to accelerate services industries. It has acquired and partnered with dozens of wide-ranging services businesses, improving growth and customer experience with its proprietary Nexus AI transformation platform. It was founded in 2023 and is backed by investors including General Catalyst, Alpha Wave, Elad Gil, D1, Thrive and other strategic partners. For Amex GBT – Investor Contact: Jennifer Thorington Vice President of Investor Relations investor@amexgbt.com For Amex GBT – Media Contact: Megan Kat Head of Global Communications and Public Affairs megan.kat@amexgbt.com 2",
+   "chars_total": 4048,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

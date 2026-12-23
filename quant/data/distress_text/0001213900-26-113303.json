@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-113303",
+ "cik": "1838162",
+ "company": "Slam Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-10-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/ea0308120-10q_slam.htm",
+  "chars_total": 149807,
+  "going_concern": [
+   "nt, if any. As of September 30, 2025 and December 31, 2024, there was $ 600,000 and $ 270,746 outstanding under the December 2024 Note, respectively. On May 15, 2025, the Company issued an unsecured promissory note in the total principal amount of up to $ 1,500,000 (the “May 2025 Note”) to the Sponsor. The May 2025 Note does not bear interest and matures upon closing of the Company’s initial business combination. As of September 30, 2025 and December 31, 2024, there was $ 993,982 and $ 0 outstanding balance under the May 2025 Note, respectively. As of September 30, 2025 and December 31, 2024, Antara Capital Master Fund LP (“Antara”) had funded $ 1,315,426 and $ 1,259,772 , respectively, on behalf of the Company, primarily to cover legal fees and D&O insurance premiums, amounts of which are recorded in advances from related party in the accompanying balance sheets. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40 “Presentation of Financial Statements - Going Concern,” management has determined that the liquidity condition, the date of mandatory liquidation and subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after December 25, 2026 . The financial statements do not include any adjustment that might be necessary if the Company is unable to continue as a going concern. Management plans to complete an initial business combination prior to the mandatory liquidation date. 12 SLAM CORP. NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS Note 2—Basis of Presentation and Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements are presented in U.S. dollars in conformity with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and with the instructions to Form 10-Q and Article 8 of Regulation S-X and pursuant to the rules and regulations of the SEC. Accordingly, they do not include all of the information and footnotes required by GAAP. In the opinion of Management, the unaudited condensed financial statements reflect all adjustments, which include only normal recurring a",
+   "rust Account, if any. As of September 30, 2025 and December 31, 2024, there was $600,000 and $270,746 outstanding balance under the December 2024 Note, respectively. On May 15, 2025, the Company issued an unsecured promissory note in the total principal amount of up to $1,500,000 (the “May 2025 Note”) to the Sponsor. The May 2025 Note does not bear interest and matures upon closing of the Company’s initial business combination. As of September 30, 2025 and December 31, 2024, there was $993,982 and $0 outstanding balance under the May 2025 Note, respectively. As of September 30, 2025 and December 31, 2024, Antara Capital Master Fund LP (“Antara”) had funded $1,315,426 and $1,259,772, respectively, on behalf of the Company, primarily to cover legal fees and D&O insurance premiums, amounts of which are recorded in advances from related party in the accompanying balance sheets. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40 “Presentation of Financial Statements - Going Concern,” management has determined that the liquidity condition, the date for mandatory liquidation and dissolution raise substantial doubt about our ability to continue as a going concern through December 25, 2026, our scheduled liquidation date if we do not complete the initial business combination prior to such date. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after December 25, 2026. 35 Off-balance Sheet Arrangements As of September 30, 2025 and December 31, 2024, we did not have any off-balance sheet arrangements as defined in Item 303(a)(4)(ii) of Regulation S-K. Critical Accounting Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of income and expenses during the reporting period. Making estimates requires management to exercise significant judgment. It is at least reasonably possible that the estimate of the effect of a condition, situation or set of circumstances that existed at the date of the financial statements, which management considered in formulating its es"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/ea030812001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/ea030812001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/ea030812001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/ea030812001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/slmuf-20250930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/slmuf-20250930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/slmuf-20250930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/slmuf-20250930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838162/000121390026113303/slmuf-20250930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

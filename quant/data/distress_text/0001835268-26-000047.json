@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001835268-26-000047",
+ "cik": "1835268",
+ "company": "Connect Biopharma Holdings Ltd",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930.htm",
+  "chars_total": 99158,
+  "going_concern": [
+   "as an exempted company with limited liability. The Company completed its initial public offering in March 2021, and its ordinary shares, par value $ 0.000174 per share (“ordinary shares”), are listed on the Nasdaq Global Market under the symbol “CNTB”. 2. Liquidity and Going Concern These unaudited condensed consolidated financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred significant net losses since its inception and expects to incur net losses for the foreseeable future. As of September 30, 2026, the Company had cash, cash equivalents and short-term investments of $ 19.5 million. Based on its current operating plan and projections, management believes that the Company’s cash, cash equivalents and short-term investments will be insufficient to meet the Company’s anticipated cash requirements for a period of at least one year from the date this Quarterly Report on Form 10-Q is filed with the U.S. Securities and Exchange Commission (the “SEC”). These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result should the Company be unable to continue as a going concern. In order to alleviate the conditions that raise substantial doubt, the Company will need, among other things, additional capital resources. The Company plans to finance its cash needs through equity offerings, debt financings, collaborations, monetization transactions, government contracts, or other strategic transactions, or any combination thereof. However, management cannot provide any assurance that the Company will be successful in accomplishing any of its plans. The ability of the Company to continue as a going concern is dependent upon its ability to successfully accomplish the plans described in the preceding paragraphs and eventually to secure other sources of financing and attain profitable operations. 3. Basis of Presentation and Significant Accounting Policies Basis of Presentation The accompanying unaudit",
+   "s of $3.0 million for the nine months ended September 30, 2026, compared to net purchases of short-term investments of $0.8 million for the nine months ended September 30, 2025. Our net cash provided by financing activities for the nine months ended September 30, 2026 was $18.9 million, compared to $0.4 million for the same period in 2025. The increase in net cash provided by financing activities was primarily due to the Private Placement which closed in March 2026. Liquidity and Material Cash Requirements We have incurred significant net losses since our inception and expect to incur net losses for the foreseeable future. For the nine months ended September 30, 2026, we recorded a net loss of $52.8 million and used $44.0 million of cash in operating activities. As of September 30, 2026, we had cash, cash equivalents and short-term investments of $19.5 million. Based on our current operating plan and projections, we believe that our cash, cash equivalents and short-term investments will be insufficient to meet our anticipated cash requirements for a period of at least one year from the date this Quarterly Report on Form 10-Q is filed with the SEC. These conditions and events raise substantial doubt about our ability to continue as a going concern. In order to alleviate the conditions that raise substantial doubt, we will need, among other things, additional capital resources. We plan to finance our cash needs through equity offerings, debt financings, collaborations, monetization transactions, government contracts, or other strategic transactions, or any combination thereof. However, we cannot provide any assurance that we will be successful in accomplishing any of our plans. Historically, we have financed our operations, including technology and product research and development, primarily through sales of our securities, including our IPO that we completed in March 2021 for total cash consideration of $219.9 million before underwriting discounts and commissions, and the Private Placement (as discussed below), and through up-front payments, research funding and milestone payments under collaborative arrangements. In March 2026, we entered into a securities purchase agreement with a select group of institutional accredited investors to sell 6,130,000 shares of our ordinary shares in a private placement (“Private Placement”). The net proceeds from the Private",
+   "thorization and related regulatory compliance for any products for which we obtain marketing approval; • the costs of preparing, filing, and prosecuting patent applications, maintaining and enforcing our intellectual property and proprietary rights, and defending intellectual property-related claims; • the costs of future activities, including product sales, medical affairs, marketing, manufacturing, and distribution, for any product candidates for which we receive marketing approval; • the terms of our current and any future license agreements and collaborations; • the extent to which we acquire or in-license other product candidates, technologies and intellectual property; • the success of our ongoing or future collaborations; • our ability to establish and maintain additional collaborations on favorable terms, if at all; and 25 TABLE OF CONTENTS • the costs of operating as a public company. Until such time, if ever, that we can generate product revenue sufficient to achieve profitability, we expect to finance our cash needs through a combination of equity offerings, debt financings, collaborations, monetization transactions, government contracts or other strategic transactions. Substantial doubt exists about our ability to continue as a going concern. If we are unable to raise additional capital when needed on reasonable terms, if at all, we could be forced to cease operations or substantially curtail our activities. To the extent that we raise additional capital through the sale of equity, ownership interests of existing holders of our ordinary shares will be diluted, and the terms of these securities may include liquidation or other preferences that adversely affect the rights of holders of our ordinary shares. If we raise additional funds through collaboration agreements, strategic alliances, licensing arrangements, monetization transactions, or marketing and distribution arrangements, we may have to relinquish valuable rights to our technologies, future revenue streams, research programs or product candidates or grant licenses on terms that may not be favorable to us or grant rights to develop and market products or product candidates that we would otherwise prefer to develop and market ourselves. Future debt financing, if available, may involve covenants restricting our operations or our ability to incur additional debt. Any debt or equity financing"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930ex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930ex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930ex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835268/000183526826000047/cntb-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

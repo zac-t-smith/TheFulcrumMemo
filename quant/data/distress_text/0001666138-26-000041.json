@@ -1,0 +1,78 @@
+{
+ "accession_no": "0001666138-26-000041",
+ "cik": "1666138",
+ "company": "Atkore Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-19",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019.htm",
+  "chars_total": 14074,
+  "items": {
+   "1.02": {
+    "text": "Item 1.02. Termination of Credit Facilities In connection with the consummation of the Merger on the Closing Date, the Company terminated all commitments outstanding under its credit facilities and repaid in full all obligations outstanding thereunder, including all amounts required to be paid in connection with such termination and repayment, and all liens and security interests securing such obligations and all guarantees of such obligations were released and terminated. The credit facilities consisted of (i) the Term Loan Credit Agreement, dated as of May 26, 2021, among the Company, Atkore International, Inc., JPMorgan Chase Bank, N.A., as administrative agent, and the other parties thereto, as amended from time to time, and (ii) the Amended and Restated Credit Agreement, dated as of August 28, 2020, among the Company, Atkore International, Inc., Wells Fargo Bank, National Association, as administrative agent and collateral agent, and the other parties thereto, as amended from time to time. Redemption of Senior Notes In connection with the consummation of the Merger on the Closing Date, the Company redeemed all of its outstanding 4.25% Senior Notes due 2031 (the “Senior Notes”) issued pursuant to that certain Indenture, dated as of May 26, 2021 (the “Indenture”), by and among the Company, the subsidiary guarantors from time to time party thereto and The Bank of New York Mellon Trust Company, N.A., as trustee. In accordance with the Indenture, the Company redeemed $400 million in aggregate principal amount of the Senior Notes at a redemption price equal to 102.125% of the principal amount of the Senior Notes redeemed (which is equal to $1,021.25 per $1,000 principal amount), plus accrued and unpaid interest thereon to, but excluding, the Closing Date.",
+    "chars_total": 1784,
+    "truncated": false
+   },
+   "2.01": {
+    "text": "Item 2.01. Pursuant to the Merger Agreement, each share of the Company's common stock, par value $0.01 per share (the “Company Stock”), issued and outstanding immediately prior to the effective time of the Merger (the “Effective Time”) (subject to certain customary exceptions specified in the Merger Agreement) was converted into the right to receive $95.00 in cash, without interest (the “Merger Consideration”). Also at the Effective Time: • Each option to purchase shares of Company Stock (a “Company Option”) that was outstanding immediately prior to the Effective Time, whether or not vested, was deemed fully vested and canceled and converted into the right to receive a cash payment from the Surviving Corporation equal (A) the excess, if any, of the Merger Consideration over the exercise price per share of such Company Option multiplied by (B) the total number of shares of Company Stock underlying such Company Option. Each Company Option with an exercise price per share that was equal to or greater than the Merger Consideration was canceled for no consideration; • Each award of restricted stock units corresponding to shares of Company Stock (a “Company RSU”) that was outstanding immediately prior to the Effective Time, whether or not vested, was deemed fully vested and canceled and converted into the right to receive a cash payment from the Surviving Corporation equal to the product of (A) the Merger Consideration and (B) the total number of shares of Company Stock underlying such Company RSU; • Each award of performance restricted stock units corresponding to shares of Company Stock (a “Company PSU”) that was outstanding immediately prior to the Effective Time, whether or not vested, was canceled and converted into the right to receive a cash payment from the Surviving Corporation equal to the product of (A) the Merger Consideration and (B) the total number of shares of Company Stock underlying such Company PSU. The number of shares of Company Stock underlying a Company PSU was determined in accordance with the applicable terms of such Company PSU; and • Each award of deferred stock units corresponding to shares of Company Stock (a “Company DSU”) that was outstanding immediately prior to the Effective Time, whether or not vested, was canceled and converted into the right to receive a cash payment from the Surviving Corporation equal to the product of (A) the Merger Consideration and (B) the total number of shares of Company Stock underlying such Company DSU. The foregoing description of the Merger and the Merger Agreement does not purport to be complete and is qualified in its entirety by reference to the full text of the Merger Agreement, which was filed as Exhibit 2.1 to the Company’s Current Report on Form 8-K filed with the U.S. Securities and Exchange Commission (the “SEC”) on August 3, 2026 and is incorporated herein by reference.",
+    "chars_total": 2888,
+    "truncated": false
+   },
+   "3.01": {
+    "text": "Item 3.01. On the Closing Date, the Company notified the New York Stock Exchange (the “NYSE”) of the consummation of the Merger and that each share of the Company Stock issued and outstanding immediately prior to the Effective Time (subject to certain customary exceptions specified in the Merger Agreement) had been converted into the right to receive the Merger Consideration. The Company requested that the NYSE (i) halt trading of the Company Stock on the NYSE prior to the opening of trading on the Closing Date, (ii) withdraw the Company Stock from listing on the NYSE and (iii) file with the SEC a Notification of Removal from Listing and/or Registration under Section 12(b) of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), on Form 25 (the “Form 25”) to effect the delisting of the Company Stock from the NYSE and the deregistration of the Company Stock under Section 12(b) of the Exchange Act. As a result, the Company Stock, which previously traded under the symbol “ATKR,” will no longer be listed on the NYSE. After the Form 25 becomes effective, the Company intends to file a certification on Form 15 with the SEC to terminate the registration of the Company Stock under the Exchange Act and to suspend the Company’s reporting obligations under Sections 13 and 15(d) of the Exchange Act.",
+    "chars_total": 1323,
+    "truncated": false
+   },
+   "3.03": {
+    "text": "Item 3.03. As a result of the consummation of the Merger, at the Effective Time, holders of Company Stock (subject to certain customary exceptions specified in the Merger Agreement) immediately prior to such time ceased to have any rights as stockholders of the Company, other than their right to receive the Merger Consideration pursuant to the terms of the Merger Agreement.",
+    "chars_total": 376,
+    "truncated": false
+   },
+   "5.01": {
+    "text": "Item 5.01. As a result of the consummation of the Merger, at the Effective Time, a change in control of the Company occurred and the Company became a wholly owned subsidiary of Buyer. The aggregate amount of cash payable as Merger Consideration by Buyer in connection with the Merger is approximately $3.3 billion, funded by a combination of equity financing and debt financing.",
+    "chars_total": 378,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02. Directors In accordance with the terms of the Merger Agreement, as a result of the Merger, each of Michael V. Schrock, Franklin S. Edmonds, Jr., B. Joanne Edwards, Jeri L. Isbell, Wilbert W. James, Jr., Justin A. Kershaw, Scott H. Muse, Betty R. Wynn, A. Mark Zeffiro and William E. Waltz, Jr. ceased to be a director of the Company as of the Effective Time. Effective as of the Effective Time, the sole stockholder of the Company following consummation of the Merger appointed the following individuals as the directors of the Company: Andrea Pirondini, Saskia Maria Veerkamp, and Paul Furtado. Officers In accordance with the terms of the Merger Agreement, as a result of the Merger, each of William E. Waltz, Jr., John M. Deitzer, Daniel S. Kelly, Mark F. Lamps, John W. Pregenzer and James W. Alvey ceased to be an officer of the Company as of the Effective Time. Effective as of the Effective Time, the board of directors of the Company following the consummation of the Merger appointed the following individuals as the officers of the Company: Andrea Pirondini (President and Chief Executive Officer), Saskia Maria Veerkamp (Vice President), Federico Urban (Vice President and Treasurer) and Matthew O. Wagner (Vice President and Corporate Secretary).",
+    "chars_total": 1269,
+    "truncated": false
+   },
+   "5.03": {
+    "text": "Item 5.03. Pursuant to the Merger Agreement, effective as of the Effective Time, the certificate of incorporation of the Surviving Corporation was amended and restated in its entirety to read as set forth in the form attached as Exhibit A to the Merger Agreement, and the by-laws of the Surviving Corporation were amended and restated in their entirety to read as set forth in the form attached as Exhibit B to the Merger Agreement. Copies of the Fifth Amended and Restated Certificate of Incorporation of Atkore Inc. and the Fifth Amended and Restated By-laws of Atkore Inc. are attached hereto as Exhibits 3.1 and 3.2, respectively, and are incorporated herein by reference.",
+    "chars_total": 676,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/ex31atkorecertificateofi.htm",
+   "description": "EX-3.1"
+  },
+  {
+   "type": "EX-3.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/ex32atkorebylaws.htm",
+   "description": "EX-3.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1666138/000166613826000041/atkr-20261019_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

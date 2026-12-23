@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""
+enrich_distress_filings.py: full text, false-alarm risk flags, issuer roll-up.
+=============================================================================
+
+Runs after fetch_distress_filings.py. No model calls.
+
+1. Full text. For every filing in quant/data/distress_filings.csv that has no
+   entry in quant/data/distress_text/, fetch and store the relevant text once:
+   every 8-K item section, the going-concern passages of a 10-K/10-Q, the
+   Form 12b-25 narrative, and the EX-10 / EX-4 / EX-99 exhibits of an 8-K.
+   Each piece is capped, and the cap is recorded where it cut.
+
+2. Risk flags. Deterministic rules that mark a row as a likely false alarm so
+   it is read more carefully later. A flag never removes a row.
+
+     spac_or_shell              SIC 6770, or the cover page ticks "shell company"
+     bid_price_only             Item 3.01 about the minimum bid price and nothing else
+     acquired_delisting         Item 3.01 filed with a change in control (Item 5.01)
+     impairment_only            Item 2.06 in an 8-K with no debt or liquidity language
+     early_stage_going_concern  going-concern language at a company reporting under
+                                $1M of funded debt in XBRL
+     routine_amendment          credit-agreement change with no waiver, forbearance,
+                                default, pricing step-up, maturity or collateral change
+     exhibit_only_mention       the signal's phrase is only in an exhibit
+
+3. Issuer roll-up. quant/data/distress_issuers.csv groups rows by company and
+   marks a cluster when an issuer has 2+ signals inside 90 days.
+
+Usage:
+    python quant/scripts/enrich_distress_filings.py [--limit N] [--max-minutes M] [--report out.json]
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import time
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fetch_distress_filings as feed  # noqa: E402
+from distress_text import (CAP_MATCH_WINDOW, FetchError, Http, build_entry, cache_path,  # noqa: E402
+                           entry_text, load_cache, save_cache, to_text)
+
+REPO = Path(__file__).resolve().parents[2]
+ISSUERS_CSV = REPO / "quant" / "data" / "distress_issuers.csv"
+DEBT_JSON = REPO / "quant" / "data" / "distress_debt_lookup.json"
+FRAMES = "https://data.sec.gov/api/xbrl/frames/us-gaap"
+
+FUNDED_DEBT_FLOOR = 1_000_000      # below this, a company is treated as having no funded debt
+DEBT_REFRESH_DAYS = 7
+CLUSTER_DAYS = 90
+TIER_WEIGHT = {"1": 6.0, "2": 3.0, "3": 1.0}
+
+# Balance-sheet tags that carry borrowed money. Related-party and lease tags are left out.
+DEBT_TAGS = [
+    "LongTermDebt", "LongTermDebtNoncurrent", "LongTermDebtCurrent", "DebtInstrumentCarryingAmount",
+    "DebtLongtermAndShorttermCombinedAmount", "NotesPayable", "NotesPayableCurrent", "LongTermNotesPayable",
+    "ConvertibleNotesPayable", "ConvertibleNotesPayableCurrent", "ConvertibleLongTermNotesPayable",
+    "LineOfCredit", "LongTermLineOfCredit", "SecuredDebt", "SeniorNotes", "LoansPayable",
+    "ShortTermBorrowings", "OtherLongTermDebt",
+]
+
+BID_RE = re.compile(r"bid price|5550\(a\)\(2\)|5450\(a\)\(1\)|5810\(c\)\(3\)\(A\)|802\.01C"
+                    r"|\$1\.00 per share|average closing price", re.I)
+OTHER_DEFICIENCY_RE = re.compile(
+    r"stockholders.{0,2} equity|shareholders.{0,2} equity|market value of (listed|publicly held)|MVLS|MVPHS"
+    r"|net income from continuing|5550\(b\)|5450\(b\)|periodic (financial )?reports?|delinquen|5250\(c\)"
+    r"|timely fil|annual meeting|audit committee|independent director|5605|going concern"
+    r"|bankrupt|chapter 11|1003\(a\)|802\.01B|public interest|5101|total assets", re.I)
+MERGER_CLOSE_RE = re.compile(
+    r"(consummation|completion|closing|effective time) of the (merger|acquisition|transaction|arrangement|offer)", re.I)
+DEBT_LIQUIDITY_RE = re.compile(
+    r"\bdebt\b|indebted|credit (agreement|facility)|\blenders?\b|covenant|liquidity|going concern|\bdefault"
+    r"|borrow|notes? due|refinanc|forbear|waiver|bankrupt|restructuring support|substantial doubt", re.I)
+NONROUTINE_RE = re.compile(
+    r"waiv|forbear|\bdefault|covenant (relief|holiday|suspension)|(suspend|relax|loosen)\w*.{0,60}covenant"
+    r"|(increas\w+|step-?up|higher).{0,80}(applicable margin|interest rate|\bmargin\b|\bspread\b)"
+    r"|(extend\w*|extension).{0,80}matur|matur\w+.{0,80}(extend|extension)|accelerat"
+    r"|(additional|new|grant\w*|pledg\w*|releas\w*).{0,80}(collateral|\bliens?\b|security interest)"
+    r"|minimum liquidity|going concern|paid[- ]in[- ]kind|\bPIK\b|restructuring|substantial doubt"
+    r"|(reduc\w+|decreas\w+).{0,60}(commitment|borrowing base)", re.I)
+
+
+# ----------------------------------------------------------------- funded debt lookup
+
+def recent_instants(today: date, n: int = 4) -> list[str]:
+    """The last n completed calendar quarter-ends as XBRL frame names, newest first."""
+    y, q = today.year, (today.month - 1) // 3      # q = number of completed quarters this year
+    out = []
+    while len(out) < n:
+        if q == 0:
+            y, q = y - 1, 4
+        out.append(f"CY{y}Q{q}I")
+        q -= 1
+    return out
+
+
+def load_debt(http: Http, today: date, force: bool = False) -> dict:
+    """{cik: {"debt": max value, "tag", "period"}} plus the set of CIKs that report in XBRL."""
+    if DEBT_JSON.exists() and not force:
+        d = json.loads(DEBT_JSON.read_text(encoding="utf-8"))
+        if (today - date.fromisoformat(d["generated"])).days < DEBT_REFRESH_DAYS:
+            return d
+    periods = recent_instants(today)
+    by_cik: dict[str, dict] = {}
+    has_xbrl: set[str] = set()
+    frames_read = 0
+    for period in periods:
+        j = http.json(f"{FRAMES}/Assets/USD/{period}.json", ok_missing=True)
+        if j:
+            frames_read += 1
+            has_xbrl.update(str(x["cik"]) for x in j.get("data", []))
+        for tag in DEBT_TAGS:
+            j = http.json(f"{FRAMES}/{tag}/USD/{period}.json", ok_missing=True)
+            if not j:
+                continue
+            frames_read += 1
+            for x in j.get("data", []):
+                cik, val = str(x["cik"]), float(x.get("val") or 0)
+                if val > by_cik.get(cik, {}).get("debt", 0):
+                    by_cik[cik] = {"debt": val, "tag": tag, "period": period}
+    d = {"generated": today.isoformat(), "periods": periods, "frames_read": frames_read,
+         "has_xbrl": sorted(has_xbrl), "by_cik": by_cik}
+    return d
+
+
+# ----------------------------------------------------------------- risk flags
+
+def row_flags(r: dict, entry: dict | None, shell_ciks: set, debt: dict, xbrl: set) -> list[str]:
+    flags = []
+    sig = r["signal"]
+    items = set(r["items"].split(",")) if r["items"] else set()
+    if r["sic"] == "6770" or r["cik"] in shell_ciks:
+        flags.append("spac_or_shell")
+    if r.get("match_in") and r["match_in"] != "filing":
+        flags.append("exhibit_only_mention")
+    if sig == "8k_3.01":
+        t = entry_text(entry, ("3.01",)) if entry else r["snippet"]
+        if "5.01" in items and "1.03" not in items:
+            flags.append("acquired_delisting")
+        elif entry and MERGER_CLOSE_RE.search(t) and "1.03" not in items and "2.01" in items:
+            flags.append("acquired_delisting")
+        if entry and BID_RE.search(t) and not OTHER_DEFICIENCY_RE.search(t):
+            flags.append("bid_price_only")
+    if sig == "8k_2.06" and entry:
+        if not DEBT_LIQUIDITY_RE.search(entry_text(entry)):
+            flags.append("impairment_only")
+    if sig == "going_concern" and r["cik"] in xbrl:
+        if debt.get(r["cik"], {}).get("debt", 0) < FUNDED_DEBT_FLOOR:
+            flags.append("early_stage_going_concern")
+    if sig == "8k_credit_amendment" and entry:
+        t = entry_text(entry, ("1.01", "2.03")) or entry_text(entry)
+        if not NONROUTINE_RE.search(t):
+            flags.append("routine_amendment")
+    return flags
+
+
+# ----------------------------------------------------------------- issuer roll-up
+
+def rollup(rows: list[dict], debt: dict, newest: str) -> list[dict]:
+    by_cik: dict[str, list[dict]] = defaultdict(list)
+    for r in rows:
+        by_cik[r["cik"]].append(r)
+    out = []
+    for cik, rs in by_cik.items():
+        rs.sort(key=lambda r: r["filed_date"])
+        best = None
+        for i, start in enumerate(rs):
+            end_date = (date.fromisoformat(start["filed_date"]) + timedelta(days=CLUSTER_DAYS)).isoformat()
+            win = [r for r in rs[i:] if r["filed_date"] <= end_date]
+            types: dict[str, list[dict]] = defaultdict(list)
+            for r in win:
+                types[r["signal"]].append(r)
+            strength = 0.0
+            for sig, trs in types.items():
+                w = TIER_WEIGHT[str(trs[0]["severity_tier"])]
+                # A signal type whose every row carries a risk flag counts half.
+                strength += w * (0.5 if all(r["risk_flags"] for r in trs) else 1.0)
+            n_filings = len({r["accession_no"] for r in win})
+            strength += min(3.0, 0.5 * (n_filings - 1))
+            cand = (strength, len(win), win, types, n_filings)
+            if best is None or cand[:2] > best[:2]:
+                best = cand
+        strength, n, win, types, n_filings = best
+        latest = rs[-1]
+        d = debt.get(cik, {})
+        out.append({
+            "cik": cik, "company": latest["company"], "ticker": latest["ticker"], "sic": latest["sic"],
+            "cluster": "yes" if n >= 2 else "no",
+            "cluster_strength": f"{strength:.1f}",
+            "signals_in_window": n, "filings_in_window": n_filings,
+            "signal_types": ";".join(sorted(types)),
+            "unflagged_signals": sum(1 for r in win if not r["risk_flags"]),
+            "risk_flags": ";".join(sorted({f for r in win for f in r["risk_flags"].split(";") if f})),
+            "window_start": win[0]["filed_date"], "window_end": win[-1]["filed_date"],
+            "active": "yes" if (date.fromisoformat(newest) - date.fromisoformat(win[-1]["filed_date"])).days <= CLUSTER_DAYS else "no",
+            "total_signals": len(rs), "last_filed": latest["filed_date"],
+            "funded_debt_usd": f"{d['debt']:.0f}" if d else "",
+        })
+    out.sort(key=lambda x: (x["cluster"] == "yes", float(x["cluster_strength"]), x["signals_in_window"]), reverse=True)
+    return out
+
+
+# ----------------------------------------------------------------- main
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--limit", type=int, help="fetch text for at most this many filings")
+    ap.add_argument("--max-minutes", type=float, default=40, help="stop fetching text after this long; rerun to resume")
+    ap.add_argument("--refresh-debt", action="store_true")
+    ap.add_argument("--recheck-shell", action="store_true", help=argparse.SUPPRESS)
+    ap.add_argument("--report", help="write a JSON run report to this path")
+    a = ap.parse_args()
+
+    ua = os.environ.get("SEC_USER_AGENT", "").strip()
+    if not ua:
+        print('ERROR: SEC_USER_AGENT is not set. Format: "Your Name your.email@example.com"', file=sys.stderr)
+        return 2
+    http = Http(ua)
+    t0 = time.monotonic()
+    today = datetime.now(timezone.utc).date()
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = feed.read_csv()
+    if not rows:
+        print("No feed rows. Nothing to do.")
+        return 0
+
+    # 1. Full text, once per accession.
+    by_acc: dict[str, list[dict]] = defaultdict(list)
+    for r in rows:
+        by_acc[r["accession_no"]].append(r)
+    todo = [acc for acc in by_acc if not cache_path(acc).exists()]
+    todo.sort(key=lambda acc: (min(int(r["severity_tier"]) for r in by_acc[acc]), by_acc[acc][0]["filed_date"]))
+    if a.limit:
+        todo = todo[:a.limit]
+    patterns = {c["signal"]: c["pattern"] for c in feed.TEXT_SIGNALS}
+    fetched, stopped_early = 0, False
+    try:
+        for acc in todo:
+            if (time.monotonic() - t0) / 60 > a.max_minutes:
+                stopped_early = True
+                break
+            entry = build_entry(http, by_acc[acc][0], now)
+            # A phrase matched deep inside an exhibit: keep the passage around it.
+            for r in by_acc[acc]:
+                if r.get("match_in") and r["match_in"] != "filing" and r["signal"] in patterns and r["doc_url"]:
+                    t = to_text(http.get(r["doc_url"], ok_missing=True))
+                    m = re.search("(?i)" + patterns[r["signal"]], t)
+                    if m:
+                        a0 = max(0, m.start() - CAP_MATCH_WINDOW // 2)
+                        entry.setdefault("matched", {})[r["signal"]] = {
+                            "type": r["match_in"], "url": r["doc_url"], "offset": m.start(),
+                            "chars_total": len(t), "text": t[a0:a0 + CAP_MATCH_WINDOW]}
+            save_cache(entry)
+            fetched += 1
+        if a.recheck_shell:
+            # One-off repair: re-read the cover page of filings whose stored shell answer is "true".
+            from distress_text import shell_company_flag
+            for acc in by_acc:
+                e = load_cache(acc)
+                if e and e.get("primary", {}).get("shell_company") == "true" and e["primary"].get("url"):
+                    e["primary"]["shell_company"] = shell_company_flag(http.get(e["primary"]["url"], ok_missing=True))
+                    save_cache(e)
+        debt_doc = load_debt(http, today, a.refresh_debt)
+    except FetchError as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        print(f"Stopped after {http.count} requests; {fetched} filings cached. Rerun to resume.", file=sys.stderr)
+        return 1
+    DEBT_JSON.write_text(json.dumps(debt_doc) + "\n", encoding="utf-8")
+    debt, xbrl = debt_doc["by_cik"], set(debt_doc["has_xbrl"])
+
+    # 2. Risk flags for every row, recomputed from the cache each run.
+    entries = {acc: load_cache(acc) for acc in by_acc}
+    shell_ciks = {e["cik"] for e in entries.values() if e and e.get("primary", {}).get("shell_company") == "true"}
+    counts: Counter = Counter()
+    for r in rows:
+        flags = row_flags(r, entries[r["accession_no"]], shell_ciks, debt, xbrl)
+        r["risk_flags"] = ";".join(flags)
+        counts.update(flags)
+    feed.write_csv(rows)
+    feed.write_ts(rows)
+
+    # 3. Issuer roll-up.
+    newest = max(r["filed_date"] for r in rows)
+    issuers = rollup(rows, debt, newest)
+    with ISSUERS_CSV.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(issuers[0].keys()), lineterminator="\n")
+        w.writeheader()
+        w.writerows(issuers)
+
+    truncated = Counter()
+    for e in entries.values():
+        if not e:
+            continue
+        for sec in (e["primary"].get("items") or {}).values():
+            truncated["8-K item sections cut"] += sec["truncated"]
+        truncated["exhibits cut"] += sum(1 for x in e.get("exhibits", []) if x["truncated"])
+        truncated["exhibits stored"] += len(e.get("exhibits", []))
+        truncated["exhibits over the per-filing limit, not fetched"] += e.get("exhibits_skipped", 0)
+    report = {
+        "rows": len(rows), "filings": len(by_acc),
+        "filings_with_text": sum(1 for e in entries.values() if e),
+        "text_fetched_this_run": fetched, "text_still_missing": sum(1 for e in entries.values() if not e),
+        "stopped_early": stopped_early,
+        "rows_by_signal": dict(Counter(r["signal"] for r in rows).most_common()),
+        "rows_by_tier": dict(sorted(Counter(str(r["severity_tier"]) for r in rows).items())),
+        "risk_flag_rows": dict(counts.most_common()),
+        "rows_with_any_flag": sum(1 for r in rows if r["risk_flags"]),
+        "issuers": len(issuers), "clusters": sum(1 for i in issuers if i["cluster"] == "yes"),
+        "shell_ciks_from_cover_page": len(shell_ciks),
+        "debt_lookup": {"generated": debt_doc["generated"], "periods": debt_doc["periods"],
+                        "frames_read": debt_doc["frames_read"], "ciks_with_debt": len(debt),
+                        "ciks_in_xbrl": len(xbrl)},
+        "truncation": dict(truncated),
+        "requests": http.count, "requests_by_host": dict(http.by_host), "retries": http.retries,
+        "raw_cache_hits": http.cache_hits, "runtime_seconds": round(time.monotonic() - t0, 1),
+    }
+    print(json.dumps(report, indent=2, ensure_ascii=False))
+    if a.report:
+        Path(a.report).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.report).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

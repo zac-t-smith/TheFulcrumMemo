@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-116367",
+ "cik": "2059033",
+ "company": "FIGX Capital Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/ea0310499-10q_figx.htm",
+  "chars_total": 129603,
+  "going_concern": [
+   "is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential Business Combination, and reducing overhead expenses. There is no assurance that the Company’s plans to raise additional capital will be successful. The Company has until June 30, 2027, to consummate a Business Combination. If a Business Combination is not consummated by then, the Company may, however, elect to seek to extend the Combination Period consistent with its governing documents, applicable laws, regulations and stock exchange rules. Such an extension will require the approval of the Company’s shareholders, who will be provided the opportunity at that time to redeem all or a portion of their Public Shares which would likely have a material adverse effect on the amount held in the Trust Account and other adverse effects on the Company. Should a Business Combination not occur, there may be a mandatory liquidation of the Trust Account and subsequent dissolution of the Company. Such potential liquidity shortfall and mandatory liquidation condition raise substantial doubt about the Company’s ability to continue as a going concern. These unaudited condensed financial statements do not include any adjustments that might result from the outcome of these uncertainties. 7 FIGX CAPITAL ACQUISITION CORP. NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of Management, the accompanying unaudited condensed financial statements include all adjustments,",
+   "ould be identical to the Private Placement Units (and underlying securities). Other than as set forth above, the terms of such Working Capital Loans, if any, have not been determined and no written agreements exist with respect to such Working Capital Loans. As of September 30, 2026 and December 31, 2025, we did not have any borrowings under any Working Capital Loans. 21 Going Concern In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern”, Management has determined that we currently lack the liquidity we need to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the unaudited condensed financial statements and the notes thereto included in this Report under Item 1. “Financial Statements” are issued, as we expect to continue to incur significant costs in pursuit of our acquisition plans. In addition, Management has determined that if we are unable to complete an initial Business Combination within the Combination Period, then we will cease all operations except for the purpose of liquidating. These conditions raise substantial doubt about our ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the end of the Combination Period. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after June 30, 2027. There can be no assurance that our plans to raise capital or to consummate an initial Business Combination will be successful. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: Administrative Services Agreement Commencing on June 27, 2025, and until the completion of our Business Combination or liquidation, we reimburse the Sponsor $10,000 per month for office space, utilities, and secretarial and administrative support pursuant to the Administrative Services Agreement. For the three and nine months ended September 30, 2026, we incurred $30,000 and $90,000 in fees for these services, respectively. For the three months ended September 30, 2025 and for the period from February 20, 2025 (inception) through September 30, 2025, the Company incurred $30,000 in fees for the"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/ea031049901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/ea031049901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/ea031049901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/ea031049901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/figxu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/figxu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/figxu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/figxu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059033/000121390026116367/figxu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

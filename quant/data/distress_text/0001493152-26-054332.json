@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-054332",
+ "cik": "1907425",
+ "company": "JOCOM HOLDINGS CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/form10-q.htm",
+  "chars_total": 61361,
+  "going_concern": [
+   "of presentation The accompanying condensed consolidated financial statements of the Company are prepared pursuant to the rules and regulations of the U.S. Securities and Exchanges Commission (“SEC”) and in conformity with generally accepted accounting principles in the U.S. (“US GAAP”). All material inter-company accounts and transactions have been eliminated in consolidation. The Company has adopted December 31 as its fiscal year end. Basis of consolidation The condensed consolidated financial statements include the accounts of the Company and its subsidiaries. All inter-company accounts and transactions have been eliminated upon consolidation. Goin g Concern The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying financial statements, as of March 31, 2026, the Company incurred net loss of $ 50,356 and suffered an accumulated losses of $ 1,532,496 . The company has a capital deficiency of $ 156,596 and has incurred a negative cash flow from operating activities of $ 10,708 . These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year of the date that the financial statements are issued. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon improving its profitability and the continuing financial support from its shareholders. Management believes the existing shareholders or external financing will provide the additional cash to meet the Company’s obligations as they become due. No assurance can be given that any future financing, if needed, will be available or, if available, that it will be on terms that are satisfactory to the Company. Even if the Company is able to obtain additional financing, if needed, it may contain undue restrictions on its operations, in the case of debt financing, or cause substantial dilution for its stockholders, in the case of equity financing. Use of estimates Management uses estimates and assumptions in preparing these financial statements in accordance with US GAAP. Those estimates and assumptions affect the reported amounts of assets an"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/jocm-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/jocm-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/jocm-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/jocm-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907425/000149315226054332/jocm-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

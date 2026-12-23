@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120721",
+ "cik": "2090441",
+ "company": "Iron Dome Acquisition I Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/ea0312203-10q_iron1.htm",
+  "chars_total": 109515,
+  "going_concern": [
+   ", claims by vendors and prospective target businesses. Going Concern Considerations As of September 30, 2026, the Company had cash of $ 649,173 and working capital of $ 913,842 . Subsequent to the consummation of the Initial Public Offering, the Company’s liquidity has been satisfied through the net proceeds from the consummation of the Initial Public Offering and the Private Placement held outside of the Trust Account. In addition, in order to finance transaction costs in connection with a Business Combination, the Sponsor or an affiliate of the Sponsor, or certain of the Company’s officers and directors may, but are not obligated to provide the Company Working Capital Loans (as defined in Note 5). In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements – Going Concern,” management has determined that if the Company is unable to complete a Business Combination by November 18, 2027, the end of the Combination Period, the Company will cease all operations except for the purpose of liquidating. The mandatory liquidation date and subsequent dissolution raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these unaudited condensed financial statements are issued. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after November 18, 2027. These unaudited condensed financial statements do not include any adjustments that might be necessary should the Company be unable to continue as a going concern. 7 NOTE 1 - DESCRIPTION OF ORGANIZATION AND BUSINESS OPERATIONS AND GOING CONCERN (cont.) Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including wars and other forms of conflict, including rising trade tensions between the United States and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries, terrorist acts, security operations and catastrophic events such as fires, floods, earthquakes, tornadoes, hurricanes and global health epidemics), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. Speci",
+   "ed September 30, 2026 cash provided by financing activities was $159,019,163, which consisted of the proceeds from the Initial Public Offering and private placement, partially offset by the payment of offering costs and the repayment of the promissory note. 21 In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Codification (“ASC”) 205-40, “Presentation of Financial Statements- Going Concern,” the Company does not believe it will need to raise additional funds in order to meet the expenditures required for operating its business. However, if the estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination are less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to the initial Business Combination. If the Company is unable to complete a Business Combination by November 18, 2027, the end of the Combination Period, the Company will cease all operations except for the purpose of liquidating. Management has determined that the mandatory liquidation and subsequent dissolution raises substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after November 18, 2027. Off-Balance Sheet Arrangements; Commitments and Contractual Obligations As of September 30, 2026, we did not have any off-balance sheet arrangements as defined in Item 303 of Regulation S-K. Our commitments and contractual obligations consist of the deferred underwriting commission and deferred advisory fee payable to the underwriter upon the consummation of a Business Combination (aggregating $9,420,000), fees and expenses of certain service providers that have agreed to defer payment until the consummation of a Business Combination ($690,136 as of September 30, 2026), and the administrative services agreement with the Sponsor, under which we pay $25,000 per month, each as described below and in Notes 5 and 6 to the unaudited condensed financial statements. The Company granted the underwriter a 45-day option from the date of the prospectus to purchase up to 2,250,000 additional Units to cover over-allotments, if any, at the Initial Public Offering price, less"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/ea031220301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/ea031220301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/ea031220301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/ea031220301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/idac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/idac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/idac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/idac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090441/000121390026120721/idac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

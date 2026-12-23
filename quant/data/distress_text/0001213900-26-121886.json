@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-121886",
+ "cik": "1827899",
+ "company": "Crown PropTech Acquisitions",
+ "form": "10-Q",
+ "filed_date": "2026-11-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/ea0312319-10q_crown.htm",
+  "chars_total": 140398,
+  "going_concern": [
+   "riod of time, which is considered to be one year from the date the unaudited condensed financial statements are issued. Although no formal agreement exists, the Sponsors or an affiliate of the Sponsors may, but are not obligated to, loan the Company funds as needed (see Note 5). Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but are not limited to, curtailing operations, suspending the pursuit of a potential merger target, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to the Company on commercially acceptable terms, if at all, or that its plans to consummate an initial Business Combination will be successful. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Presentation of Financial Statements-Going Concern,” management has determined that the above liquidity issues and the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination, raise substantial doubt about the Company’s ability to continue as a going concern. The Company has until March 11, 2027 (or the end of any extension of the Combination Period) to consummate a Business Combination. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited condensed financial statements are issued. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after March 11, 2027. Risks and Uncertainties The United States and global markets are experiencing volatility and disruption following the geopolitical instability resulting from the ongoing Russia-Ukraine conflict and the escalation of conflicts in the Middle East and Southwest Asia. The invasion of Ukraine by Russia and the escalation of conflict in the Middle East and Southwest Asia and the resulting measures that have been taken, and could be taken in the future, by NATO, the United States, the United Kingdom, the European Union, Israel an",
+   "reasonable period of time, which is considered to be one year from the date the unaudited condensed financial statements are issued. Although no formal agreement exists, the Sponsors or an affiliate of the Sponsors may, but are not obligated to, loan the Company funds as needed. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but are not limited to, curtailing operations, suspending the pursuit of a potential merger target, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to the Company on commercially acceptable terms, if at all, or that its plans to consummate an initial Business Combination will be successful. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Presentation of Financial Statements-Going Concern,” management has determined that the above liquidity issues and the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination, raise substantial doubt about the Company’s ability to continue as a going concern. The Company has until March 11, 2027 (or the end of any extension of the Combination Period) to consummate a Business Combination. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited condensed financial statements are issued. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after March 11, 2027. Commitments and Contingencies Registration Rights The holders of the Founder Shares, Private Placement Warrants and any warrants that may be issued upon conversion of working capital loans (and any ordinary shares issuable upon the exercise of the Private Placement Warrants or warrants issued upon conversion of the working capital loans and upon conversion of the Founder Shares) are entitled to registration rights pursuant to a registration rights agreement signed prior to the effective date of the IPO requiring the Compan"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/ea031231901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/ea031231901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/cptkw-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/cptkw-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/cptkw-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/cptkw-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026121886/cptkw-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

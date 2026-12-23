@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-120764",
+ "cik": "1782107",
+ "company": "Onconetix, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/ea0311093-10q_onconetix.htm",
+  "chars_total": 215172,
+  "going_concern": [
+   "risks inherent therein. Note 2 — Going Concern and Management’s Plans The Company’s operating activities to date have been devoted to seeking licenses, engaging in research and development activities, potential asset and business acquisitions, expenditures associated with the previously planned commercial launch of ENTADFI, and the commercialization of Proclarix. The Company has incurred substantial operating losses since inception and expects to continue to incur significant operating losses for the foreseeable future. As of September 30, 2026, the Company had cash of approximately $ 2.7 million, a working capital surplus of approximately $ 1.9 million and an accumulated deficit of approximately $ 169.9 million. During the nine months ended September 30, 2026, the Company used approximately $ 5.8 million in cash for operating activities. The Company continues to generate recurring net operating losses and has not yet established sustained positive cash flows to support its strategic growth initiatives, which includes the commercialization of Proclarix, and participation in strategic transactions and investments, including its proposed acquisition of Realbotix. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date of the issuance of these consolidated financial statements. 6 ONCONETIX, INC. Notes to Condensed Consolidated Financial Statements September 30, 2026 (Unaudited) Note 2 — Going Concern and Management’s Plans (cont.) Management’s plans for funding the Company’s operations include advancing its strategic initiatives, including commercialization efforts related to Proclarix, and execution of recent and potential strategic transactions, including the proposed transaction with Realbotix. Management also intends to pursue additional equity or debt financing to support operations and strategic initiatives. The Company has equity line of credit arrangements with two institutional investors, entered in October 2024 and July 2026 of up to $ 25 million and $ 750 million, respectively (see Note 9), under which it may sell shares of common stock to the respective investors thereunder. However, the Company’s ability to draw on these arrangements is subject to conditions and limitations, including effectiveness of a registration statement, beneficial ownership, exchange issuance limits, and",
+   "of the Series F Preferred Stock if the Company does not have sufficient authorized shares of common stock. The cash in lieu is calculated at the highest closing price of the common stock during the settlement period. By way of illustration of the conversion of Series F Preferred Stock and the amount of shares that the Company is required to issue, the conversion of all Series F Preferred Stock at the current floor price of $ 1.9534 would require approximately the issuance of 19.2 million shares. Alternatively, at the $ 9.767 conversion price of all Series F Preferred Stock, such conversion would require the issuance of 3.8 million shares; ● Registration delay payments equal to 1.0 % of the purchase price (approximately $ 0.3 million) upon a registration failure and every 30 days thereafter until cured; and ● Late-delivery and buy-in payments if conversion shares are not timely delivered. If any of these events occurs, the Company may not have sufficient resources to make the required payments, which would materially affect its liquidity and its ability to continue as a going concern. Because of historical and expected operating losses and net operating cash flow deficits, there is substantial doubt about the Company’s ability to continue as a going concern for one year from the issuance of the unaudited condensed consolidated financial statements, which is not alleviated by management’s plans. The unaudited condensed consolidated financial statements have been prepared under the going concern basis of accounting. These unaudited condensed consolidated financial statements do not include any adjustments that might be necessary from the outcome of this uncertainty. 7 ONCONETIX, INC. Notes to Condensed Consolidated Financial Statements September 30, 2026 (Unaudited) Note 3 — Summary of Significant Accounting Policies During the nine months ended September 30, 2026, there were no changes to the Company’s significant accounting policies described in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025. Selected significant accounting policies are discussed in further detail below: Fair Value Measurements Fair value is defined as the price that would be received for sale of an asset or paid for transfer of a liability, in an orderly transaction between market participants at the measurement date. U.S. GAAP establishes a three-tier fair val",
+   "Agreement, subject to certain restrictions and beneficial ownership constraints. However, based on the terms of the ELOC Agreements and their current maximum availability to be drawn upon, management determined that the funds readily available under the ELOC Agreements will not be sufficient to sustain operations. In addition, there are currently no other commitments in place for further financing nor is there any assurance that such financing will be available to sustain its operations and expand commercialization of Proclarix. If the Company is unable to secure additional capital, it may be required to curtail any future clinical trials, development and/or commercialization of Proclarix and any future product candidates, or it may be unable to close the Realbotix Transactions on a timely basis as contemplated in the Share Exchange Agreement. As such, the Company may take additional measures to reduce expenses in order to conserve its cash in amounts sufficient to sustain operations and meet its obligations, or, if it is required to, file for bankruptcy. Because of historical and expected operating losses, net operating cash flow deficits, and debts due within one year, there is substantial doubt about the Company’s ability to continue as a going concern for one year from the issuance of the consolidated financial statements, which is not alleviated by management’s plans. The consolidated financial statements have been prepared assuming the Company will continue as a going concern. These consolidated financial statements do not include any adjustments that might be necessary from the outcome of this uncertainty. Future Funding Requirements We anticipate that we will continue to incur significant expenses for the foreseeable future as we continue to commercialize Proclarix and to close the Realbotix Transactions as contemplated in the Share Exchange Agreement. We will require significant amounts of additional capital in the short-term, to continue to fund our continuing operations, to close the Realbotix Transactions, to satisfy existing and future obligations and liabilities under contracts entered into in support of the Company’s commercialization plans, in addition to funds needed to support our working capital needs and business activities, including the development and commercialization of Proclarix, and the development and commercialization of our fut"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/ea031109301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/ea031109301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/ea031109301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/ea031109301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/onco-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/onco-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/onco-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/onco-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1782107/000121390026120764/onco-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

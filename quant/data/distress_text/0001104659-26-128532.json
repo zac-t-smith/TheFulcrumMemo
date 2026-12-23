@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-128532",
+ "cik": "1379006",
+ "company": "NANOVIRICIDES, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-20260930x10q.htm",
+  "chars_total": 216042,
+  "going_concern": [
+   "r, as the Company is able to attain sales levels sufficient to support its operations. There can be no assurance that the Company will achieve or maintain profitability in the future. As of September 30, 2026, the end of the reporting period, the Company had approximately $ 2.6 million in cash and cash equivalents. The Company’s liabilities at September 30, 2026 were approximately $ 3.2 million, including accounts payable of approximately $ 528 thousand payable to third parties, accounts payable to related parties of approximately $ 704 thousand, accrued expenses of approximately $ 719 thousand, and accrued expenses – related party of approximately $ 1.2 million. Management believes that the Company’s cash and cash equivalents balance of approximately $ 2.6 million at September 30, 2026, and the Company’s availability, under its $ 3 million line of credit will be sufficient to fund the Phase II clinical trial for evaluation of NV-387 for the treatment of Ebola and also for the Phase II clinical trial for Mpox in DRC, but will not be sufficient to fund the Company’s planned operations and expenditures for at least 12 months from the date of the filing of this Form 10-Q. As a result substantial doubt exists about the Company’s ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent upon controlling its overall expenses and identifying and securing additional financing. The Company believes that it has several milestones including the anticipated successful completion of Phase II clinical trial of NV-387 as treatment for Mpox, and attendant top-line readout, and its recent commencement of Phase II Clinical Trials for treatment of Bundibugyo Ebola Virus. On or about August 4, 2026, the Company received regulatory approval to conduct this clinical trial from Autorité Congolaise de Réglementation Pharmaceutique (“ACOREP”), the pharmaceutical drug regulatory agency of the Democratic Republic of the Congo (“DRC”). The regulatory approval satisfied the conditions perfecting the Company’s financial commitment for the clinical trial. The Company has initiated the Phase IIA part of the trial. The trial is enrolling and is expected to continue to enroll persons exhibiting different disease severity levels. 8 Table of Contents ​ The Company submitted an application for, “Orphan Drug Designations” (“ODD”) from the US F",
+   "nues are anticipated in the foreseeable future. Since May 2005, the Company has been engaged exclusively in research and development activities focused on developing targeted antiviral drugs. The Company has not yet commenced any product commercialization. Such losses are expected to continue for the foreseeable future and until such time, if ever, as the Company is able to attain sales levels sufficient to support its operations. There can be no assurance that the Company will achieve or maintain profitability in the future. As of September 30, 2026, the Company had available cash and cash equivalents of approximately $2.6 million. The Company’s liabilities at September 30, 2026 were approximately $3.2 million. On July 27, 2026, we raised capital of approximately $3.4 million net of expenses in a Registered Direct Offering of common stock, and pre-funded warrant, and common stock warrants, exercisable into common stock at $1.75. The Company’s existing resources, including availability under its $3 million line of credit will not be sufficient to fund the Company’s planned operations and expenditures for at least 12 months from the date of the filing of this Form 10-Q. As a result substantial doubt exists about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. The ability of the Company to continue as a going concern is dependent upon controlling its overall expenses and identifying and securing additional financing. The Company believes that it has several milestones including the anticipated successful completion of Phase II clinical trial of NV-387 as treatment for MPox, and attendant top-line readout, and its recent initiation of Phase II Clinical Trials for treatment of Bundibugyo Ebola Virus. On or about August 4, 2026, the Company received regulatory approval to conduct this clinical trial from Autorité Congolaise de Réglementation Pharmaceutique (“ACOREP”), the pharmaceutical drug regulatory agency of the Democratic Republic of the Congo (“DRC”). The regulatory approval satisfied the conditions perfecting the Company’s financial commitment for the clinical trial. The Company has initiated the Phase IIA part of the trial. The trial is enrolling and is expected to continue to enroll persons exhibiting different disease severity levels. Ad"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1379006/000110465926128532/nnvc-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

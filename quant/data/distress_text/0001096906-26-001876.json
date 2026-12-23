@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001096906-26-001876",
+ "cik": "1404804",
+ "company": "Omnitek Engineering Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk-20260930_10q.htm",
+  "chars_total": 69804,
+  "going_concern": [
+   "tax examinations by tax authorities for years before 2012. Liquidity and Going Concern Historically, the Company has incurred net losses and negative cash flows from operations. As of September 30, 2026, the Company had an accumulated deficit of $ 22,343,104 and total stockholders’ deficit of $ 507,902 . At September 30, 2026, the Company had current assets of $ 1,066,854 including cash of $ 250,303 , and current liabilities of $ 1,691,895 , resulting in negative working capital of $ 625,041 . For the nine months ended September 30, 2026, the Company reported net loss of $ 589,260 and net cash used in operating activities of $ 491,032 . Management believes that based on its operating plan, the projected sales for 2026, combined with funds available from its working capital will be sufficient to fund operations for the next twelve months. However, there can be no assurance that operations and operating cash flows will continue at the current levels or improve in the near future. Whether, and when, the Company can attain profitability and positive cash flows from operations is uncertain. The Company is also uncertain whether it can raise additional capital. These uncertainties cast substantial doubt upon the Company’s ability to continue as a going concern for a period of one year from the issuance of these financial statements. Our financial statements have been prepared on a going concern basis, which assumes the realization of Page 10 OMNITEK ENGINEERING CORP. Notes to Financial Statements September 30, 2026 (unaudited) NOTE 3 – SIGNIFICANT ACCOUNTING POLICIES (Continued) assets and liquidation of liabilities in the normal course of operations. The financial statements do not include any adjustments relating to the recoverability or classification of recorded asset amounts or the amounts or classification of liabilities should we be unable to continue as a going concern. Recent Accounting Pronouncements The Company has evaluated recent accounting pronouncements and their adoption has not had or is not expected to have a material impact on the Company’s financial position, or statements. In November 2023, the FASB issued ASU 2023-07, \"Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures\", which amends the disclosure to improve reportable segment disclosure requirements, primarily through enhanced disclosures about significant segmen"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk_ex31z1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk_ex31z2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk_ex32z1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABELS LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404804/000109690626001876/omtk-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

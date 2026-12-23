@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-007966",
+ "cik": "2112585",
+ "company": "Lantics Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-10-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/lantics_10q-093026.htm",
+  "chars_total": 68041,
+  "going_concern": [
+   "or cash flows. Segment Reporting In accordance with ASC 280, “Segment Reporting,” the Company’s chief operating decision maker has been identified as the Chief Executive Officer, who reviews the Company’s operating results and makes decisions regarding the allocation of resources and assessment of performance. The Company operates as a single operating segment. Accordingly, all financial information required under ASC 280 is included in the accompanying financial statements and notes thereto. Note 3 – GOING CONCERN The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States (“GAAP”), which contemplate continuation of the Company as a going concern. The Company had $ 2,100 revenues for the nine months ended September 30, 2026. The Company currently has losses and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. On September 30, 2026, the Company had cash of $ 36,816 and an accumulated deficit of $ 38,551 . The Company incurred net loss of $ 26,612 for the nine months ended September 30, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses The Company intends to position itself so that it will be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. 10 Note 4 – INTANGIBLE ASSET In connection with the initial development of the platform, on November 22, 2025, we entered into a Software Development Agreement with Infora Limited, pursuant to which a fully functional web-based software application known as “Lantics” was developed for us. The total consideration paid under this agreement was $ 42,400 and it was fully paid. The software is currently operated as a web-based application. We intend to continue evaluating and implementing improvements to the functionality of our platform as part of our ongoing operations. Sche",
+   "ows provided from financing activities was $39,600. 26 Management’s Discussion and Analysis of Financial Condition or Plan of Operations You should read the following discussion and analysis of our financial condition and results of operations together with our consolidated financial statements and the related notes and other financial information included elsewhere in this prospectus. Some of the information contained in this discussion and analysis or set forth elsewhere in this prospectus, including the information with respect to our plans and strategy for our business and related financing, includes forward-looking statements that involve risks and uncertainties. You should review the “Risk Factors” section of this prospectus for a discussion of some important factors that could cause actual results to differ materially from the results described in or implied by the forward-looking statements contained in the following discussion and analysis. We qualify as an “emerging growth company” under the JOBS Act. We have limited operations and $2,100 revenues from our business operations. Our auditors have issued a going concern opinion. This means that our auditors believe there is substantial doubt that we can continue as an on-going business for the next twelve months. We do not anticipate that we will generate significant revenues until we have raised the funds necessary to conduct a marketing program. There is no assurance we will ever generate revenue even if we raised all necessary funds. In order to begin generating revenue, we expect to focus on the following initial activities: - Introducing subscription-based access for individual users Offering recurring access plans for individuals and small businesses to use the Lantics web-based platform. - Offering enhanced or premium functionality Making available additional features or usage options on a paid basis, such as expanded document capabilities, higher usage limits, or priority processing. - Pursuing business and enterprise licensing opportunities Engaging with business customers to offer licensing arrangements and, where appropriate, customized implementations of the platform, including private or tailored deployments. - Executing early-stage sales and marketing initiatives Conducting targeted outreach and digital marketing efforts to support user acquisition across both individual and business cus"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/lantics_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/lantics_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/lantics_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/none-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/none-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/none-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/none-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112585/000168316826007966/none-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,19 @@
+{
+ "accession_no": "0002107170-26-000002",
+ "cik": "2107170",
+ "company": "OXO, Inc",
+ "form": "NT 10-K",
+ "filed_date": "2026-11-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2107170/000210717026000002/oxo_nt10k_2026.htm",
+  "chars_total": 4038,
+  "nt_narrative": {
+   "text": "The registrant is unable to file its Annual Report on Form 10-K for the fiscal year ended August 31, 2026, within the prescribed time period without unreasonable effort or expense because the registrant requires additional time to complete its financial statements and prepare the Annual Report on Form 10-K. Pursuant to Rule 12b-25 under the Securities Exchange Act of 1934, as amended, the registrant will file its Annual Report on Form 10-K no later than the fifteenth calendar day following the prescribed due date.",
+   "chars_total": 519,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

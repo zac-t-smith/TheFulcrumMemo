@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-047254",
+ "cik": "1602409",
+ "company": "FingerMotion, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/form10-q.htm",
+  "chars_total": 188046,
+  "going_concern": [
+   "ng Concern The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates, among other things, the realization of assets and satisfaction of liabilities in the normal course of business. The Company had an accumulated deficit of $ 48,117,720 and $ 41,185,154 as at August 31, 2026 and February 28, 2026 respectively and had a net loss of $ 6,989,552 and $ 3,572,285 for the six months ended August 31, 2026 and 2025, respectively. The accompanying interim financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The interim financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of this uncertainty. The Company is at the development stage of its business plan. As such it is likely that additional financing will be needed by the Company to fund its operations and to develop and commercialize its technology. These factors raise substantial doubt about the Company’s ability to continue as a going concern. For the next twelve months from issuance of these interim financial statements, the Company plans to seek to obtain additional capital through the sale of debt or equity financings or other arrangements to fund operations; however, there can be no assurance that the Company will be able to raise needed capital under acceptable terms, if at all. The sale of additional equity may dilute existing shareholders and newly issued shares may contain senior rights and preferences compared to our currently outstanding common shares. If the Company is unable to obtain such additional financing, future operations would need to be scaled back or discontinued. Due to the uncertainty in the Company’s ability to raise capital, management believes that there is substantial doubt in the Company’s ability to continue as a going concern for twelve months from the issuance of these interim financial statements. Note 4 - Revenue We recorded $ 931,165 and $ 17,106,254 in revenue, respectively, for the six months ended August 31, 2026 and 2025. Schedule of Revenue For the six months ended August 31, 2026 August 31, 2025 (unaudit"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/fngr-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/fngr-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/fngr-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/fngr-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1602409/000149315226047254/fngr-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

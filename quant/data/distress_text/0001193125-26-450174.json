@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-450174",
+ "cik": "2078856",
+ "company": "Hyperliquid Strategies Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-20260930.htm",
+  "chars_total": 115977,
+  "going_concern": [
+   "any transferred $ 1.325 million in cash, various developmental assets and patents related to its tumor delivery platforms, certain employees and its Australian subsidiary to Guidant, and subsequently in accordance with the terms of the APA provided an additional $ 1.0 million upon execution of definitive investment agreements . In exchange, the Company received a 40 % common stock interest in Guidant. In connection with the APA, the Company engaged Guidant under a transaction services agreement (the \"TSA\") to provide services to the Company for fees of $ 0.175 million, paid at the closing of the APA. The Company’s primary strategy is building, managing, and optimizing its treasury with HYPE tokens, which are the native digital assets of the Hyperliquid Layer-1 blockchain. HSI’s Common Stock (as defined in Note 8) is listed on the Nasdaq stock exchange under the ticker symbol “PURR” and began trading on December 3, 2025; on the same day, Sonnet’s common stock ceased to trade. Liquidity and Going Concern Considerations Under ASC Subtopic 205-40, “Presentation of Financial Statements—Going Concern”, the Company has the responsibility to evaluate whether conditions and/or events raise substantial doubt about its ability to meet future financial obligations as they become due within one year after the date that these financial statements are issued. Based on the Company’s current financial condition and forecast of cash flow needs for the next twelve months, management expects that the Company’s existing resources will be sufficient to enable the Company to fund its anticipated level of operations through one year from the date these interim financial statements were issued. The Company plans to continue to pursue additional methods to obtain funding for working capital in the future, however, such funding may not be available to the Company. Although management believes that such capital sources will continue to be available, there can be no assurances that additional working capital will be available to the Company when needed, or if available, on terms acceptable to the Company. If the Company is unable to obtain capital on terms that are satisfactory to the Company, when the Company requires it, the Company’s ability to continue to grow or support the business and to respond to business challenges could be significantly limited, which may adversely affect the",
+   "eptember 30, 2026 totaled approximately $14.8 million. Other expense for the three months ended September 30, 2026 primarily resulted from an expense under the Equity Facility related to the increase in the price of our equity between the share issuance and settlement as well as a loss of $0.5 million related to our share of losses from our equity method investment in Guidant. These expenses 20 Table of Contents were partially offset by $1.0 million of interest income, which is derived from money market funds, treasury assets, and interest received on cash positions held with financial institutions. No other income (expense) was recognized for the three months ended September 30, 2025. Income tax expense (deferred) We recognized an income tax expense of $172.3 million for the three months ended September 30, 2026, primarily driven by the increase in value of our HYPE digital tokens during the period. No income tax expense (deferred) was recognized for the three months ended September 30, 2025. Liquidity and Capital Resources Under ASC Subtopic 205-40, “Presentation of Financial Statements—Going Concern”, we have the responsibility to evaluate whether conditions and/or events raise substantial doubt about our ability to meet future financial obligations as they become due within one year after the date that our financial statements are issued. Based on our current financial condition and forecast of cash flow needs for the next twelve months, we expect that our existing resources will be sufficient to enable us to fund our anticipated level of operations through one year from the date these interim financial statements were issued. We plan to continue to pursue additional methods to obtain funding for working capital in the future, however, such funding may not be available to us. Although we believe that such capital sources will continue to be available, there can be no assurances that additional working capital will be available to us when needed, or if available, on terms acceptable to us. If we are unable to obtain capital on terms that are satisfactory to us, when we require it, our ability to continue to grow or support the business and to respond to business challenges could be significantly limited, which may adversely affect our business plans. Cash Flows Since inception, our operations have primarily been funded by proceeds from equity financings."
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

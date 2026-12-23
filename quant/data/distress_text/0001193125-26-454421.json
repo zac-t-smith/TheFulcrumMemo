@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-454421",
+ "cik": "1750284",
+ "company": "Olema Pharmaceuticals, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.htm",
+  "chars_total": 489281,
+  "going_concern": [
+   "nt or OP-3136. The net losses we incur may fluctuate significantly from quarter to quarter such that a period-to-period comparison of our results of operations may not be a good indication of our future performance. The size of our future net losses will depend, in part, on the rate of future growth of our expenses and our ability to generate revenue. Our prior losses and expected future losses have had, and will continue to have, an adverse effect on our working capital. In any particular period, our operating results could be below the expectations of securities analysts or investors, which could cause our stock price to decline. In addition, our condensed consolidated financial statements for the three and nine months ended September 30, 2026 and 2025 included elsewhere in this Quarterly Report have been prepared assuming we will continue as a going concern. However, we have incurred losses and negative cash flows from operations. As a development stage company, we expect to incur significant and increasing losses until regulatory approval is granted for palazestrant or OP-3136. Regulatory approval is not guaranteed and may never be obtained. As a result, these conditions raise substantial doubt about our ability to continue as a going concern over the long term. We have never generated revenue from product sales and may never be profitable. Our ability to generate revenue from product sales and achieve profitability depends on our ability, alone or with our collaboration partners, to successfully complete the development of, and obtain the regulatory approvals necessary to commercialize, palazestrant, OP-3136, and any future product candidates we may develop. We do not anticipate generating revenue from product sales for the next several years, if ever. Our ability to generate revenue from product sales depends heavily on our and our current and potential future collaborators’ success in: • completing clinical and nonclinical development of our product candidates and programs and identifying and developing new product candidates; 49 Table of Contents • seeking and obtaining marketing approvals for any product candidates that we develop; • launching and commercializing product candidates for which we obtain marketing approval by establishing a sales force, marketing, medical affairs, and distribution infrastructure or, alternatively, collaborating with a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-ex10_3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750284/000119312526454421/olma-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

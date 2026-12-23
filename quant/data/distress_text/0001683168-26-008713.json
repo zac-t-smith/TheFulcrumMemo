@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-008713",
+ "cik": "1084267",
+ "company": "Mobiquity Technologies, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobiquity_i10q-093026.htm",
+  "chars_total": 141676,
+  "going_concern": [
+   "on of software subscriptions, platform licensing, managed services, customer acquisition programs, data intelligence and analytics services, media execution, implementation services, and strategic technology partnerships. As the GrowthOS platform expands, management expects recurring software and platform revenues to represent an increasing percentage of total revenue. The Company continues to invest in artificial intelligence, machine learning, customer intelligence, automation technologies, and strategic partnerships designed to expand the capabilities of GrowthOS and support long-term recurring revenue growth. Going Concern Since inception, the Company has generated recurring losses as well as negative operating cash flows in its annual consolidated financial statements. As of September 30, 2026, the Company had an accumulated deficit of approximately $ 244,672,539 . Management expects to continue to incur additional substantial losses in the foreseeable future. The Company has historically funded its operations primarily through equity or debt financings. Total unrestricted cash and cash equivalents on hand as of September 30, 2026 was $ 146,746 . Management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. Management plans include additional debt and equity financings, expense reductions, and expansion of revenue-generating operations; however, no assurance can be provided that such plans will be successful. The Company's unaudited condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates, among other things, the realization of assets and satisfaction of liabilities in the normal course of business. 8 NOTE 2 – BASIS OF PRESENTATION AND SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America for interim financial statements (U.S. GAAP) and with the instructions to Form 10-Q and Article 8 of Regulation S-X of the United States Securities and Exchange Commission (SEC). Accordingly, they do not contain all information and footnotes required by accounting principles generally accepted in th",
+   "echnology, business development, marketing initiatives, and infrastructure supporting the Company's strategic transformation. Management remains focused on balancing continued investment in GrowthOS™ with disciplined expense management. The loss from operations for the nine months ended September 30, 2026, was $7,354,341 as compared to $6,057,161 for the same nine months in 2025, representing an increase in loss of approximately $1,297,000, or 21%. The improvement reflects higher revenue, improved gross profit, offset by increased professional fees while the Company continued investing in its AI-powered customer acquisition platform. Management believes the operating results for the first nine months of 2026 reflect continued progress toward building a more scalable software business while maintaining disciplined cost controls. Future operating results will depend on the Company's ability to continue commercializing GrowthOS™, expand customer adoption, and increase recurring revenue, although there can be no assurance that these objectives will be achieved. 28 Liquidity and Capital Resources We have a history of operating losses, and our management has concluded that factors raise substantial doubt about our ability to continue as a going concern and our auditor has included an explanatory paragraph relating to our ability to continue as a going concern in its audit report for the fiscal year ended December 31, 2025. The Company had cash of $146,746 at September 30, 2026. Cash used in operating activities for the nine months ended September 30, 2026, was $3,897,155. This resulted primarily from a net loss of $8,604,729 offset by provision for credit losses of $22,325, amortization of capitalized software development costs of $540,348, amortization of debt discounts of $1,082,291, issuance of common stock and warrants for services rendered of $2,908,871, and an increase in accounts receivable of $44,909, a decrease in prepaid expenses and other assets of $2,329, and an increase in accounts payable and accrued expenses of $113,093. Cash used in investing activities was insignificant. Cash flows provided by financing activities consisted of $3,422,888 of net proceeds received from the sale of common stock and $1,623,247 related to issuance of long-term debt, offset by repayments on long-term debt of $1,633,996. The Company had cash of $361,894 at September 30,"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobiquity_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobiquity_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobiquity_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobiquity_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobq-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobq-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobq-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobq-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1084267/000168316826008713/mobq-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

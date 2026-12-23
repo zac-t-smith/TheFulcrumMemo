@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-006880",
+ "cik": "728385",
+ "company": "Birchtech Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec_10q.htm",
+  "chars_total": 128059,
+  "going_concern": [
+   "ant to a certificate of amendment to its certificate of incorporation filed with the State of Delaware. MES, Inc. is incorporated in the State of North Dakota. MES, Inc. is a wholly owned subsidiary of Birchtech Corp. The Company is a provider of specialty activated carbon technologies and primarily provides patented sorbent technologies for mercury emissions capture for the coal-fired utility sector and is developing water purification technologies with a specialization on forever chemicals such as PFAS and PFOS. ME2C Sponsor LLC and ME2C Acquisition Corp. ME2C Sponsor LLC is a limited liability company formed in the State of Delaware and is a wholly owned subsidiary of Birchtech Corp. and owns 85 % of ME2C Acquisition Corp. A decision was made in January 2023 to liquidate these entities which are inactive. Note 2 - Liquidity and Financial Condition Management has assessed the Company’s ability to continue as a going concern in accordance with the requirements of ASC 205-40, Presentation of Financial Statements—Going Concern . As disclosed in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025, the Company had previously identified conditions that raised substantial doubt about its ability to continue as a going concern. Subsequent to year end, on February 27, 2026 and March 17, 2026 (following the partial exercise of the underwriters’ overallotment option), the Company completed an underwritten public offering of its common stock and received aggregate gross proceeds of $ 16.4 million, before deducting underwriting discounts and commissions and offering expenses. As of September 30, 2026, the Company had cash of approximately $ 10.8 million. Based on the net proceeds from the offering, together with the Company’s existing cash, anticipated revenues and additional cash inflows from its current operations, management believes that the Company has sufficient liquidity to fund its operations and meet its obligations for at least twelve months from the date of issuance of these unaudited condensed consolidated financial statements. Note 3 - Basis of Presentation and Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to th",
+   "onth period was primarily attributable to lower gross profit and increased net other expenses and R&D expenses, partially offset by decreased SG&A expenses. 29 Table of Contents Liquidity and Capital Resources We had approximately $10,828,000 in cash at September 30, 2026, compared to approximately $2,245,000 at December 31, 2025. Total current assets were approximately $14,333,000 and total current liabilities were approximately $10,728,000 at September 30, 2026, resulting in working capital of approximately $3,605,000. This compares to total current assets of approximately $5,004,000 and total current liabilities of approximately $10,740,000 at December 31, 2025, resulting in a working capital deficiency of approximately $5,737,000. The increases in cash and working capital were primarily attributable to proceeds from the Company’s public offering completed in the first quarter of 2026, as described below. Our accumulated deficit was approximately $80,417,000 at September 30, 2026 compared to $75,779,000 at December 31, 2025. As disclosed in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025, the Company had previously identified conditions that raised substantial doubt about its ability to continue as a going concern. Subsequent to year end, on February 27, 2026 and March 17, 2026 (following the partial exercise of the underwriters’ overallotment option), the Company completed an underwritten public offering of its common stock and received aggregate gross proceeds of $16.4 million, before deducting underwriting discounts and commissions and offering expenses. Based on the net proceeds from the offering, together with the Company’s existing cash, anticipated revenues and additional cash inflows from its current operations, management believes that the Company has sufficient liquidity to fund its operations and meet its obligations for at least the next twelve months and that the conditions giving rise to the previously disclosed substantial doubt have been alleviated. Total Assets Total assets were approximately $18,602,000 at September 30, 2026 versus approximately $9,238,000 at December 31, 2025. The change in total assets is primarily attributable to an approximate $8,582,000 increase in cash primarily due to the proceeds from the Company’s public offering completed in the first quarter of 2026, offset by deferred offering co"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/728385/000147793226006880/meec-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

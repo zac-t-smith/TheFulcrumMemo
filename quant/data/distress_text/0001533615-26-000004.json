@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001533615-26-000004",
+ "cik": "1533615",
+ "company": "Chiron Real Estate Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-05",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/xrn-20261001.htm",
+  "chars_total": 5320,
+  "items": {
+   "2.01": {
+    "text": "Item 2.01 Completion of Acquisition or Disposition of Assets. The Pinnacle North Bethesda On October 1, 2026, Chiron Real Estate Inc. (the \" Company \"), through one or more subsidiaries, closed on the acquisition of The Pinnacle North Bethesda (the “ Pinnacle ”), a senior housing community located in North Bethesda, Maryland for a purchase price of $173.2 million. The Company previously reported on a Current Report on Form 8-K filed with the United States Securities and Exchange Commission on May 6, 2026 that it had entered into a purchase contract with affiliates of Silverstone Senior Living (“ Silverstone ”) to acquire the Pinnacle. The acquisition of the Pinnacle was funded using a combination of (a) cash on hand and (b) proceeds from the Company's Credit Facility, which is described further in Item 2.03 below. The Company will operate the Pinnacle as a senior housing operating property asset and, as of October 1, 2026, entered into a management agreement with an affiliate of Greystone Communities (“ Greystone ”), a third-party operator, pursuant to which Greystone will manage the day-to-day operations of the Pinnacle. Robert Zeiller, one of the Company’s executive officers, serves on the board of directors of Silverstone and holds a minority equity interest in Silverstone. Affiliates of Silverstone were the sellers under the Pinnacle Purchase Agreement and were also the sellers in the Company's previously announced acquisitions of The Landing and Riviera communities, which closed in June 2026. Except as disclosed above, there is no material relationship between the Company or any director or officer of the Company, or any associate of any director or officer of the Company, and Silverstone. The purchase price was determined through arm's-length negotiations between the parties and was based on customary real estate valuation and underwriting analyses.",
+    "chars_total": 1887,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. In connection with the closing of the acquisition of the Pinnacle, the Company, through Chiron Real Estate LP, the Company's operating partnership, incurred approximately $171 million of additional indebtedness under the Company’s Third Amended and Restated Credit Facility.",
+    "chars_total": 399,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/xrn-20261001.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/xrn-20261001_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/xrn-20261001_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000153361526000004/xrn-20261001_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

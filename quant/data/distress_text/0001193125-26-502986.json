@@ -1,0 +1,28 @@
+{
+ "accession_no": "0001193125-26-502986",
+ "cik": "1070680",
+ "company": "CF BANKSHARES INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/cfbk-20261216.htm",
+  "chars_total": 3063,
+  "items": {
+   "2.06": {
+    "text": "Item 2.06 Material Impairments. On December 16, 2026, the Board of Directors of CF Bankshares Inc. (the “Company”) determined that its $5 million of United Fidelity Bank, fsb (“United Fidelity”) subordinated debt is expected to result in an impairment charge during the fourth quarter of 2026. United Fidelity was closed by the Office of the Comptroller of the Currency, which appointed the Federal Deposit Insurance Corporation (“FDIC”) as receiver. The Company also owns $1.5 million of subordinated debt issued by Fidelity Federal Bancorp (“FFED”), United Fidelity’s parent company. The Company is currently assessing FFED and its other business activities to determine if the subordinated debt of FFED, which is paid current, is impaired.",
+    "chars_total": 742,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/cfbk-20261216.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

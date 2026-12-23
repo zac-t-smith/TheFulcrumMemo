@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119792",
+ "cik": "1514183",
+ "company": "Silo Pharma, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/ea0311501-10q_silo.htm",
+  "chars_total": 205939,
+  "going_concern": [
+   "s ended September 30, 2025, respectively, previously presented as cost of revenues to arrive at gross profit (loss), has been reclassified to operating expenses in the accompanying unaudited consolidated statements of operations and comprehensive loss, to conform to the current period presentation. The reclassification had no effect on previously reported loss from operations, net loss or net loss per share. 5 SILO PHARMA, INC. AND SUBSIDIARIES CONDENSED NOTES TO CONSOLIDATED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) Liquidity As reflected in the accompanying unaudited consolidated financial statements, the Company generated a net loss of $ 2,838,689 and used cash in operations of $ 2,208,018 during the nine months ended September 30, 2026. Additionally, the Company has an accumulated deficit of $ 22,331,078 on September 30, 2026. As of September 30, 2026, the Company had cash and cash equivalents of $ 6,088,184 , short-term investments of $ 1,962,811 , and working capital of $ 8,236,250 . The positive working capital and the July 2026 Private Placement (see Note 6) and November 2026 Private Placement (see Note 8) serve to mitigate the conditions that historically raised substantial doubt about the Company’s ability to continue as a going concern. The Company believes that it has sufficient cash and liquid short-term investments to meet its obligations for a minimum of twelve months from the date of this filing. Use of Estimates The preparation of unaudited consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenues and expenses during the reporting period. Making estimates requires management to exercise significant judgment. It is at least reasonably possible that the estimate of the effect of a condition, situation or set of circumstances that existed at the date of the financial statements, which management considered in formulating its estimate could change in the near term due to one or more future events. Accordingly, the actual results could differ significantly from estimates. Significant estimates during the nine months ended September 30, 2026 and 2025 include the percentage of completion of resea",
+   "mmitments for any capital expenditures. Liquidity As reflected in the accompanying unaudited consolidated financial statements, we generated a net loss of $2,838,689 and used cash in operations of $2,208,018 during the nine months ended September 30, 2026. Additionally, we have an accumulated deficit of $22,331,078 on September 30, 2026. As of September 30, 2026, we had working capital of $8,236,250, $1,962,811 in short-term investments, and $6,088,184 in cash and cash equivalents. On July 10, 2026, pursuant to the July 2026 Offering, we received net proceeds of $3,477,458, net of placement agent fees and offering costs of $415,001, legal fees of $50,000, escrow fees of $7,600 and other offering costs of $49,934. See “Note 6-Stockholders’ Equity – July 2026 Private Placement.” On November 6, 2026, pursuant to the November 2026 Private Placement, we received net proceeds of approximately $815,000, after deducting placement agent fees and expenses and estimated offering expenses payable by us. See “Note 8-Subsequent Events – November 2026 Private Placement.” The positive working capital and the November 2026 Private Placement serve to mitigate the conditions that historically raised substantial doubt about our ability to continue as a going concern. We believe that we have sufficient cash to meet our obligations for a minimum of twelve months from the date of this filing. Off-Balance Sheet Arrangements None. Critical Accounting Estimates Our consolidated financial statements are prepared in accordance with GAAP. These accounting principles require us to make certain estimates, judgments and assumptions that affect the reported amounts of assets and liabilities as of the date of the financial statements. We believe that the estimates, judgments and assumptions are reasonable based upon information available to us at the time that these estimates, judgments and assumptions are made. To the extent there are material differences between these estimates, judgments or assumptions and actual results, our financial statements will be affected. For a discussion of our critical accounting estimates, please read Part II, Item 7 — Management’s Discussion and Analysis of Financial Condition and Results of Operations in our Annual Report on Form 10-K for the year ended December 31, 2025 filed with the SEC on March 27, 2026. There have been no material changes to the critica"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/ea031150101ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/ea031150101ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/ea031150101ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/ea031150101ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/silo-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/silo-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/silo-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/silo-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/silo-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

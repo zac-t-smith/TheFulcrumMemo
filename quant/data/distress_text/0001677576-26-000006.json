@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001677576-26-000006",
+ "cik": "1677576",
+ "company": "INNOVATIVE INDUSTRIAL PROPERTIES INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr-20260930.htm",
+  "chars_total": 187890,
+  "going_concern": [
+   "ement believes that all adjustments of a normal, recurring nature considered necessary for a fair statement have been included. This interim financial information does not necessarily represent or indicate what the operating results will be for the year ending December 31, 2026. Use of Estimates. The preparation of the consolidated financial statements in conformity with GAAP requires management to make a number of estimates and assumptions that affect the reported amounts of assets and liabilities and disclosures of contingent assets and liabilities at the date of the consolidated financial statements and reported amounts of revenues and expenses during the reporting period. Actual results may differ materially from these estimates and assumptions. The most significant estimates and assumptions made include determination of lease accounting and fair value of acquisition of real estate properties. Reclassification . Certain prior period amounts have been reclassified to conform to the current period presentation. The reclassification had no impact on previously reported net income attributable to common stockholders. Going Concern. As of September 30, 2026, management believes the substantial doubt about the Company's ability to continue as a going concern has been resolved. The going concern conditions that caused substantial doubt no longer exist as the Company repaid in full the $ 291.2 million principal amount of its Notes due 2026 upon their maturity in May 2026. Significant Accounting Policies. The consolidated financial statements included in our Annual Report on Form 10-K for the year ended December 31, 2025, filed with the SEC on February 24, 2026, contain a discussion of significant accounting policies. There have been no material changes to our significant accounting policies other than as listed below. 8 Innovative Industrial Properties, Inc. Notes to the Consolidated Financial Statements (Unaudited) Exchangeable Notes . Our exchangeable notes are classified as convertible debt instruments recorded as liabilities in accordance with Accounting Standards Codification (\"ASC\") 470-20 and are initially recognized at their principal amount, net of issuance costs. Issuance costs are amortized to interest expense over the term of the instrument using the effective interest method. We evaluate each instrument to determine its classification as debt or equ"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr10-qexhibit31xq32026.htm",
+   "description": "EX-3.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr10-qexhibit311xq32026.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr10-qexhibit312xq32026.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr10-qexhibit321xq32026.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677576/000167757626000006/iipr-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

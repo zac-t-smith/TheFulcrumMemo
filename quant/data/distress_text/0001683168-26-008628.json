@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008628",
+ "cik": "1534525",
+ "company": "Xenetic Biosciences, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_i10q-093026.htm",
+  "chars_total": 99690,
+  "going_concern": [
+   "ystemic DNase program into the clinic as an adjunctive therapy for pancreatic carcinoma and locally advanced or metastatic solid tumors. As used in this Quarterly Report on Form 10-Q (“Quarterly Report”), unless otherwise indicated, all references herein to “Xenetic,” the “Company,” “we” or “us” refer to Xenetic Biosciences, Inc. and its wholly-owned subsidiaries. The Company, directly or indirectly, through its wholly-owned subsidiaries, Hesperix S.A. (“Hesperix”) and Xenetic Biosciences (U.K.) Limited (“Xenetic UK”), and the wholly-owned subsidiaries of Xenetic UK, Lipoxen Technologies Limited (“Lipoxen”), Xenetic Bioscience, Incorporated and SymbioTec, GmbH (“SymbioTec”), own various United States (“U.S.”) federal trademark registrations and applications along with unregistered trademarks and service marks, including but not limited to XCART, OncoHist, PolyXen, ErepoXen and ImuXen which may be used throughout this Quarterly Report. All other company and product names may be trademarks of the respective companies with which they are associated. Going Concern and Management’s Plan Management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company has incurred substantial losses since its inception and expects to continue to incur operating losses in the near-term. The Company believes that its existing resources will be adequate to fund the Company’s operations for a period of at least twelve months from the date of the issuance of these financial statements. In addition, the Company raised net proceeds of $ 4.0 million in an underwritten offering of common stock in October 2025. However, the Company anticipates it will need additional capital in the long-term to pursue its business initiatives. While the Company believes it will continue to have access to capital resources through possible public or private equity offerings, debt financings, corporate collaborations, related party funding, or other means to continue as a going concern, the terms, timing and extent of any future financing will depend upon several factors, including the achievement of progress in its product development programs, its ability to identify and enter into licensing or other strategic ar",
+   "ue to higher average invested funds during the nine months ended September 30, 2026 as compared to the same period in 2025. 24 Liquidity and Capital Resources We incurred a net loss of approximately $3.1 million for the nine months ended September 30, 2026. We had an accumulated deficit of approximately $203.0 million at September 30, 2026, as compared to an accumulated deficit of approximately $199.9 million at December 31, 2025. Working capital was approximately $4.1 million at September 30, 2026, and approximately $7.1 million at December 31, 2025. During the nine months ended September 30, 2026, our working capital decreased by approximately $3.0 million primarily due to our net loss for the nine months ended September 30, 2026. Our principal source of liquidity consists of cash. At September 30, 2026, we had approximately $5.8 million in cash and approximately $1.9 million in current liabilities. At December 31, 2025, we had approximately $7.9 million in cash and $1.0 million in current liabilities. We have historically relied upon sales of our equity securities to fund our operations. We evaluate whether there are conditions or events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern within one year after the date that the financial statements are issued. We have incurred substantial losses since our inception and expect to continue to incur operating losses in the near-term. We believe that our existing resources will be adequate to fund our operations for a period of at least twelve months from the date of the issuance of these financial statements. In addition, the Company raised net proceeds of approximately $4.0 million in an underwritten public offering of common stock in October 2025. However, we anticipate we will need additional capital in the long-term to pursue our business initiatives. While we believe that we will continue to have access to capital resources through possible public or private equity offerings, debt financings, corporate collaborations, related party funding, or other means to continue as a going concern, the terms, timing and extent of any future financing will depend upon several factors, including the achievement of progress in our product development programs, our ability to identify and enter into licensing or other strategic arrangements, our continued listing"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xenetic_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xbio-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xbio-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xbio-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xbio-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534525/000168316826008628/xbio-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001006837-26-000129",
+ "cik": "1006837",
+ "company": "INNOVATE Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930.htm",
+  "chars_total": 383339,
+  "going_concern": [
+   "2026. The results of operations for the three and nine months ended September 30, 2026, are not necessarily indicative of the results for any subsequent periods or the entire fiscal year ending December 31, 2026. Certain prior period amounts have been reclassified or combined to conform to the current period presentation. For example: (i) prior period assets and liabilities of the Spectrum and Infrastructure segments have been reclassified as held for sale; and (ii) Certain transaction costs previously reported in Selling, General and Administrative costs (\"SG&A\") have been reclassified during the three and nine months to the Gain on sale of controlling interest in subsidiary line item for the completed Spectrum transaction (refer to Note 3. Disposals and Assets and Liabilities Held for Sale); and (iii) the prior period Loss on debt extinguishment was reclassified from Other income, net, to a separate line item in the statement of operations. Liquidity and Going Concern The accompanying unaudited Condensed Consolidated Financial Statements have been prepared assuming that the Company will continue as a going concern. However, as of the date of these financial statements, there is substantial doubt about the Company's ability to continue as a going concern within one year after the date that the financial statements are issued. The principal conditions leading to this conclusion are the upcoming maturities and required redemptions of the Company's debt obligations. Based on these conditions, the Company may not be able to meet its obligations at maturity and upon required redemption. Refer to Note 3. Disposals and Assets and Liabilities Held for Sale for additional information regarding debt redemption obligations arising from the DBMG Sale and Note 7. Debt Obligations for additional information regarding the Company's debt obligations. 9 INNOVATE CORP. NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS – CONTINUED (Unaudited) Management has evaluated the significance of these conditions in relation to the Company's ability to meet its obligations. The potential inability to repay, refinance or extend the maturity or required redemption of the aforementioned current debt or to obtain additional financing, raises substantial doubt about the Company's ability to continue as a going concern. The Company plans to alleviate these conditions through various init",
+   "s received in the DBMG Sale to repay outstanding debt obligations, pursuing other asset sales, and potentially refinancing debt and raising additional capital. However, the amount of any proceeds from the sale of its IES shares will depend on the market price of the IES shares at the time of sale, and there can be no assurance that such proceeds will be sufficient to repay all or a substantial portion of those obligations. In addition, there can be no assurance that the Company will be successful in any asset sales, additional capital raises, or the refinancing of its existing debt, on attractive terms, or at all nor any assurances that lenders will provide additional extensions, waivers or amendments in the event of future non-compliance with the Company’s debt covenants or other possible events of default. Further, there can be no assurance that the Company will be able to execute a reduction, extension, or refinancing of the debt, or that the terms of any replacement financing would be as favorable as the terms of the debt prior to the maturity dates. There can be no assurance that these plans will be successfully implemented or that they will mitigate the conditions that raise substantial doubt about the Company's ability to continue as a going concern. Based on the September 30, 2026 market value of the IES common stock, received as partial consideration under the DBMG Sale, there would not be sufficient proceeds available for the Company to repay all of its debt instruments when required. If the Company is unable to obtain sufficient other available funds when required to repay all of the debt instruments, a shortfall could result in defaults or cross-defaults, accelerate other obligations and further impair the Company’s ability to continue as a going concern. If the Company fails to consummate sufficient cash proceeds from the sale of the IES common stock or otherwise fund required redemptions, the Company would be in violation of covenants under the remaining indebtedness (absent waivers or amendments), and would likely be unable to satisfy the Company's debt service obligations and may be unable to continue as a going concern. These unaudited Condensed Consolidated Financial Statements do not include any adjustments to the carrying amounts and classification of assets, liabilities, or expenses that may result if the Company is unable to continue as",
+   "ns, through proceeds from asset sales, public offerings and private placements of debt and equity securities, credit facilities, vendor financing, finance lease financing and other financing arrangements, as well as cash generated from the operations of our subsidiaries. Life Sciences As of September 30, 2026, our Life Sciences segment had principal indebtedness of $52.4 million, compared to $47.9 million as of December 31, 2025. The increase in debt at our Life Sciences segment was due to the capitalization of unpaid accrued interest of $4.5 million at R2 Technologies into the outstanding principal balance of their note with Lancer. The Lancer Note matures on the earlier of December 31, 2026, a Change of Control or the sale of all or substantially all of the assets of R2 Technologies. See “Indebtedness—Life Sciences” above, and refer to Note 7. Debt Obligations which is incorporated herein by reference, for additional information on our Life Sciences debt. Going Concern The accompanying unaudited Condensed Consolidated Financial Statements have been prepared assuming that the Company will continue as a going concern. However, as of the date of these financial statements, there is substantial doubt about the Company's ability to continue as a going concern within one year after the date that the financial statements are issued. The principal conditions leading to this conclusion are the upcoming maturities and required redemptions of the Company's debt obligations. Based on these conditions, we may not be able to meet our obligations at maturity and upon required redemption. Refer to Note 3. Disposals and Assets and Liabilities Held for Sale of this Quarterly Report on Form 10-Q, which is incorporated herein by reference, for additional information regarding debt redemption obligations arising from the DBMG Sale and Note 7. Debt Obligations to the Condensed Consolidated Financial Statements of this Quarterly Report on Form 10-Q, which is incorporated herein by reference, for additional information regarding the Company's debt obligations. Management has evaluated the significance of these conditions in relation to the Company's ability to meet its obligations. The potential inability to repay, refinance or extend the maturity or required redemption of the aforementioned current debt or to obtain additional financing, raises substantial doubt about the Compan"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/exhibit311-10xqq32026.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/exhibit312-10xqq32026.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/exhibit321-10xqq32026.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000129/vate-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

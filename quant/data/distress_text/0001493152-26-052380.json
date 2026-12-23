@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-052380",
+ "cik": "1014763",
+ "company": "Ainos, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/form10-q.htm",
+  "chars_total": 99050,
+  "going_concern": [
+   "26, the Company sold 1,171,071 shares of common stock under At-the-Market Offering Agreement, resulting in net proceeds of approximately $ 2,839,156 . For the nine months ended September 30, 2026, the Company generated a net loss of $ 8,940,605 . The Company expects to continue incurring development expenses for the next twelve months as the Company advances its product development plans. The financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred net operating losses since inception and has an accumulated deficit as of September 30, 2026 of $ 76,460,933 and expects to incur additional losses and negative operating cash flows for at least the next twelve months. The Company’s ability to meet its obligations is dependent upon its ability to generate sufficient cash flows from operations and future financing transactions. Although management expects the Company will continue as a going concern, there is no assurance that management’s plans will be successful since the availability and amount of such funding is not certain. Accordingly, substantial doubt exists about the Company’s ability to continue as a going concern for at least one year from the issuance of these financial statements. The accompanying financial statements do not include any adjustments to reflect the possible future effects on the recoverability of assets or the amounts and classifications of liabilities that may result from the possible inability of the Company to continue as a going concern. Segments Operating segments are defined as components of an entity for which separate financial information is available and that is regularly reviewed by the chief operating decision maker (the “CODM”) in deciding how to allocate resources to an individual segment and in assessing performance. The Company’s Chief Executive Officer is the Company’s CODM. The CODM reviews financial information prepared on the basis of accounting policy disclosed in its annual financial statement for purposes of making operating decisions, allocating resources, and evaluating financial performance of the Company. As such, the Company has determined that it operates as one operating segment. Impairment of Intangible Assets The Company reviews its definite-lived intangibles"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/aimd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/aimd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/aimd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/aimd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226052380/aimd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

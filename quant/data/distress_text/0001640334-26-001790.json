@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001640334-26-001790",
+ "cik": "1438461",
+ "company": "Yinfu Gold Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu_10q.htm",
+  "chars_total": 66467,
+  "going_concern": [
+   "ments. 14 Table of Contents NOTE 3 - GOING CONCERN The Company’s financial statements are prepared using accounting principles generally accepted in the United States applicable to a going concern which contemplates the realization of assets and liquidation of liabilities in the normal course of business. The Company has not established an on-going source of revenues sufficient to cover its operating cost, and requires additional capital to commence its operating plan. The ability of the Company to continue as a going concern is dependent on the Company obtaining adequate capital to fund operating losses until it becomes profitable. If the Company is unable to obtain adequate capital, it could be forced to cease operations. As of September 30, 2026, the Company had an accumulated deficit of $ 3,008,834 , and net loss of $ 69,202 for the six months ended September 30, 2026. As of March 31, 2026, the Company had an accumulated deficit of $ 2,939,632 and reported net loss of $ 52,319 for the six months ended September 30, 2025. Losses have principally occurred as a result of the substantial resources required for the operating of the two wholly owned subsidiaries. These factors raise substantial doubt about its ability to continue as a going concern. In order to continue as a going concern, the Company will need, among other things, additional capital resources. Management’s plan to obtain such resources for the Company include: sales of equity instruments; traditional financing, such as loans; and obtaining capital from management and significant stockholders sufficient to meet its minimal operating expenses. However, management cannot provide any assurance that the Company will be successful in accomplishing any of its plans. There is no assurance that the Company will be able to obtain sufficient additional funds when needed or that such funds, if available, will be obtainable on terms satisfactory to the Company. In addition, profitability will ultimately depend upon the level of revenues received from business operations. However, there is no assurance that the Company will attain profitability. The accompanying financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. NOTE 4 - OTHER PAYABLE The breakdown is presented as follows. September 30, 2026 March 31, 2026 Salary payable $ 16"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1438461/000164033426001790/yinfu-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

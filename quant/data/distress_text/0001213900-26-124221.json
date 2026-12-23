@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-124221",
+ "cik": "1606242",
+ "company": "Virtuix Holdings Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026124221/ea0313426-8k_virtuix.htm",
+  "chars_total": 6571,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 23, 2026, Virtuix Holdings Inc. (the “Company”) received a letter from the Listing Qualifications Staff of the Nasdaq Stock Market LLC (“Nasdaq”) indicating that the bid price of the Company’s Class A common stock, par value $0.001 per share (the “Common Stock”), had closed below $1.00 per share for 30 consecutive business days from October 12, 2026 to November 20, 2026 and, as a result, the Company is not in compliance with Nasdaq Listing Rule 5450(a)(1), which sets forth the minimum bid price requirement for continued listing on the Nasdaq Global Market (the “Minimum Bid Price Requirement”). Nasdaq’s notice has no immediate effect on the listing of the Company’s Common Stock on Nasdaq. Pursuant to Nasdaq Listing Rule 5810(c)(3)(A), the Company was afforded a 180-calendar day grace period, through May 24, 2027, to regain compliance with the Minimum Bid Price Requirement. Compliance can be achieved by evidencing a closing bid price of at least $1.00 per share for a minimum of ten consecutive business days during the 180-calendar day grace period. If the Company does not regain compliance with the Minimum Bid Price Requirement by May 24, 2027, the Company may be provided a second 180 calendar day period to regain compliance if it applies to transfer the listing of the Company’s Common Stock from the Nasdaq Global Market to the Nasdaq Capital Market. To qualify, the Company must meet the continued listing requirement for market value of publicly held shares and all other initial listing standards for the Nasdaq Capital Market (with the exception of the Minimum Bid Price Requirement), based on the Company’s most recent public filings and market information and notify Nasdaq of its intent to cure the deficiency. If the Company does not regain compliance within the allotted compliance periods, including any extensions that may be granted by Nasdaq, the Company’s Common Stock will be subject to delisting. The Company intends to closely monitor the closing bid price of the Common Stock and consider all available options to remedy the bid price deficiency to regain compliance with the Minimum Bid Price Requirement. As previously disclosed in the Company’s Current Report on Form 8-K filed with the SEC on October 6, 2026, on September 30, 2026, the Company received a separate notice from Nasdaq indicating that the Company did not comply with (i) the minimum market value of listed securities (“MVLS”) requirement set forth in Nasdaq Listing Rule 5450(b)(2)(A) and (ii) the requirements under Nasdaq Listing Rule 5450(b)(3)(A), the alternative total assets and total revenue standard for continued listing on the Nasdaq Global Market. The Company was given until March 29, 2027 to regain compliance with the MVLS requirement. The notice described above does not affect that separate compliance period. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the Company’s ability to regain compliance with Nasdaq’s continued listing requirements within the applicable compliance periods. These statements are subject to risks and uncertainties, and actual results may differ materially from those expressed or implied by such statements. Such risks and uncertainties include, among others, that the Company may not regain compliance with the Minimum Bid Price Requirement or the MVLS requirement within the applicable compliance periods, that the Company may not be eligible for, or may not obtain, an additional compliance period or a transfer to the Nasdaq Capital Market, and the other risks described under “Risk Factors” in the Company’s most recent Annual Report on Form 10-K and subsequent Quarterly Reports on Form 10-Q filed with the Securities and Exchange Commission. Except as required by applicable law, the Company undertakes no obligation to publicly update or revise any forward-looking statement, whether as a result of new information, future events, changed circumstances or otherwise. 1",
+    "chars_total": 4207,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026124221/vtix-20261123.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026124221/vtix-20261123_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026124221/vtix-20261123_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

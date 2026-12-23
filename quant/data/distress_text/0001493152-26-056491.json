@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001493152-26-056491",
+ "cik": "1838163",
+ "company": "Brand Engagement Network Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/form8-k.htm",
+  "chars_total": 9578,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On December 8, 2026, Brand Engagement Network Inc. (the “Company”) received a letter (the “Letter”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that Nasdaq Staff (the “Staff”) has determined the Company entered into two transactions which individually and separately violated Nasdaq’s shareholder approval requirements set forth in Listing Rule 5635(c) (“Rule 5635(c)”). Rule 5635(c) requires shareholder approval prior to the issuance of securities when a stock option or purchase plan is to be established or materially amended, or other equity compensation arrangement made or materially amended, pursuant to which stock may be acquired by officers, directors, employees or consultants, subject to certain exceptions. Basis for Nasdaq’s Determination As previously disclosed in the Company’s Current Report on Form 8-K filed with the Securities and Exchange Commission (the “SEC”) on November 17, 2026 (the “Original Form 8-K”), the Company notified Nasdaq of its non-compliance with certain Nasdaq listing rules and of its potential non-compliance with Rule 5635(c). The Letter cites the Company’s disclosure in the Original Form 8-K that, between August 22, 2024 and July 22, 2026, awards of stock options to purchase up to 295,187 shares of the Company’s common stock were issued to entities controlled by officers, directors, employees or consultants of the Company, rather than solely to natural persons as required by the Company’s 2024 Long-Term Incentive Plan (the “2024 Plan”), and identifies the issuance of those awards as the basis for the Staff’s determination that the Company violated Rule 5635(c). As set forth in the Company’s Current Report on Form 8-K/A filed with the SEC on or about the date hereof (the “Form 8-K/A”), the Company has corrected the disclosure in the Original Form 8-K to provide that the Equity Awards were stock awards covering an aggregate of 295,687 shares of the Company’s common stock (the “Entity Awards”) and not stock options. As described in the Original Form 8-K, as amended by the Form 8-K/A, such issuances may be deemed to constitute a material amendment of the 2024 Plan or the establishment of equity compensation arrangements outside the 2024 Plan, in either case for which shareholder approval was not obtained. The Letter also states that the Staff determined that the Company entered into two transactions that individually and separately violated Rule 5635(c). The Letter also notes the disclosure in the Original Form 8-K that the Company’s Board of Directors (the “Board”) has suspended further issuances of equity awards under the 2024 Plan to non-natural persons and is evaluating a remediation plan with respect to the Entity Awards. Nasdaq Compliance Process and the Company’s Response The Letter is a notice of deficiency for which the Company may submit a plan to regain compliance. The Letter is not a Staff Delisting Determination and does not result in the immediate suspension or delisting of the Company’s securities from Nasdaq. As specified in the Letter, the Company has 15 calendar days to submit a plan to regain compliance, and the Company must submit its plan to Staff no later than December 22, 2026. If Staff accepts the plan, Staff may grant the Company an extension of up to 180 calendar days from the date of the Letter to evidence compliance. If Staff does not accept the plan, the Company will have the opportunity to appeal that decision to a Nasdaq Hearings Panel. The Company is in the process of preparing its plan to regain compliance with Rule 5635(c) and intends to submit the plan to Nasdaq by the December 22, 2026 deadline. The Company intends to work closely with Nasdaq to resolve the matter. There can be no assurance that Staff will accept the Company’s plan or grant an extension, or that the Company will regain compliance with Rule 5635(c) or otherwise maintain the listing of its common stock on Nasdaq. Other Matters Reported in the Original Form 8-K The Letter addresses only Rule 5635(c). As of the date of this Current Report on Form 8-K, the Company has not received a notice from Nasdaq regarding the other matters reported in the Original Form 8-K. The information in the Original Form 8-K, as amended by the 8-K/A, regarding the Company’s notice to Nasdaq of its non-compliance with other Nasdaq Listing Rules is incorporated herein by reference, except for the statements regarding Nasdaq Listing Rule 5635(c), the Company’s expectations regarding any Nasdaq letter and the Company’s expectation of filing an amendment to the 2025 Annual Report (which was filed on November 19, 2026), which are superseded by this report.",
+    "chars_total": 4810,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events. As previously disclosed in the Company’s Current Report on Form 8-K filed with the SEC on September 22, 2026, the Company entered into a Securities Purchase Agreement, dated September 21, 2026, with BEN Capital Fund I, LLC and Joseph Bevash (the “Securities Purchase Agreement”). As of the date of this Current Report on Form 8-K, both purchasers have fully fulfilled their obligations under the Securities Purchase Agreement. The Company has received the full aggregate gross proceeds of $1,051,025.00 and has issued the corresponding shares of Common Stock and Common Warrants contemplated by the agreement. This Current Report on Form 8-K contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including statements regarding: the Company’s intention to submit a plan to regain compliance with Rule 5635(c) by December 22, 2026 and to work closely and expeditiously with Nasdaq to resolve this matter; the possibility that Staff may accept the Company’s plan and grant an extension of up to 180 calendar days from the date of the Letter to evidence compliance; and the Board’s development and implementation of a remediation plan with respect to the Entity Awards. Words such as “believes,” “intends,” “expects,” “plans,” “anticipates,” “may,” “will,” “should,” and similar expressions are intended to identify forward-looking statements. These statements are based on current expectations and assumptions and are subject to risks and uncertainties that could cause actual results to differ materially, including: whether Staff accepts the Company’s plan or grants an extension; any determination by Nasdaq to issue a Staff Delisting Determination, initiate delisting proceedings, or take other action in response to the matters described above; the timing and outcome of the Company’s remediation efforts; the outcome of any related regulatory, enforcement, or legal proceedings; and the other risks described under “Risk Factors” in the Company’s most recent Annual Report on Form 10-K and subsequent filings with the SEC. Forward-looking statements speak only as of the date of this Current Report on Form 8-K, and the Company undertakes no obligation to update them, except as required by law.",
+    "chars_total": 2349,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/bnai-20261208.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/bnai-20261208_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/bnai-20261208_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/bnai-20261208_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

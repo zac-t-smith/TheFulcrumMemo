@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001628280-26-072316",
+ "cik": "1760689",
+ "company": "Microvast Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.htm",
+  "chars_total": 212896,
+  "going_concern": [
+   "Consolidated Statements of Changes in Stockholders’ Equity 5 Consolidated Statements of Cash Flows 7 Notes to Consolidated Financial Statements 9 Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations 29 Item 3. Quantitative and Qualitative Disclosures About Market Risk 47 Item 4. Controls and Procedures 48 PART II. OTHER INFORMATION 49 Item 1. Legal Proceedings 49 Item 1A. Risk Factors 49 Item 2. Unregistered Sales of Equity Securities and Use of Proceeds from Registered Securities 55 Item 3. Defaults Upon Senior Securities 55 Item 4. Mine Safety Disclosures 55 Item 5. Other Information 55 Item 6. Exhibits 56 i Table of Contents CAUTIONARY STATEMENT REGARDING FORWARD-LOOKING STATEMENTS The discussions in this quarterly report on Form 10-Q (“Quarterly Report”) contain “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are based on assumptions with respect to the future and management's current expectations, involve certain risks and uncertainties and are not guarantees. These forward-looking statements include, but are not limited to, our ability to alleviate the substantial doubt regarding our ability to continue as a going concern, our ability to implement our plans to alleviate that substantial doubt, our ability to meet our current and near-term debt and liquidity requirements, our future results of operations and financial position and liquidity, our operational performance, our strategy, our exploration of potential refinancing or extensions of our debt obligations, including potential results thereof, our ability to regain compliance with and maintain the listing of our common stock on the Nasdaq stock exchange, the potential development and commercialization of Microvast’s KAF TM (Kids Are Future) electric powertrain platform, the projected costs, prospects, plans and objectives of management for continued operations, including regarding demand for our products and introduction of new products, the adoption of such offerings by customers, our expectations relating to backlog, current expectations relating to legal proceedings as well as potential impacts from any proposed or recently enacted legislation, including impacts from the newly-effective consumption tax on lithium products and forthcoming elimination of certain battery prod",
+   "ses, you may also identify forward-looking statements by words such as “anticipate,” “believe,” “can,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “might,” “objective,” “plan,” “project,” “predict,” “outlook,” “should,” “will,” “would,” or the negative of these terms, or other comparable terminology intended to identify statements about the future. Such forward-looking statements are based upon the current beliefs and expectations of management and are inherently subject to significant business, economic and competitive uncertainties and contingencies, many of which are difficult to predict and generally beyond our control. Actual results or outcomes, or the timing of results or outcomes, may differ materially from the results anticipated in these forward-looking statements. We do not assume any obligation to update any forward-looking statements. In addition to factors identified elsewhere in this Quarterly Report, the following factors, among others, could cause actual results and the timing of events to differ materially from the anticipated results or other expectations expressed in the forward-looking statements: • the risk that our plans intended to alleviate substantial doubt about our ability to continue as a going concern will not be effectively implemented within one year after the date these financial statements are issued or, when implemented, will not mitigate the conditions and events that raise substantial doubt; • the risk that we will not be able to timely service and pay off our existing debt obligations and otherwise satisfy our liquidity requirements, including our short-term bank borrowings and bonds payable prior to their maturity, as well as to successfully negotiate with our lenders to refinance, restructure or extend existing debt or incur additional debt on terms and at rates acceptable to us; • the risk that MPS, our principal operating subsidiary in the People’s Republic of China (“China” or “PRC”), becomes insolvent, and the effect of any such insolvency on our business financial condition and results of operations; • risks that we will continue to experience difficulties in generating and maintaining demand for our products, leading to a continued decline in our revenue, financial condition and results of operations; risks regarding our dependency on a small number of customers, the loss of any additional signifi",
+   "additional significant customers and any additional reductions in pricing or volume, deferrals or cancellations of existing or future orders from our current customers • risks related to our ability to attract new customers and retain existing customers; • risks that we will not be able to collect overdue accounts receivable; • risks related to the effects of existing and future litigation and how such litigation has affected and will continue to affect our cash position; • risk of additional product liability or regulatory lawsuits or proceedings relating to our products or services; • risks related to restrictions in our existing and any future credit facilities, our ability to comply with financial covenants and the risk of cross-default, the risk that waivers or amendments may not be obtained from our ii Table of Contents lenders, the risk that our indebtedness may be accelerated or classified as current, and the risk of any defaults diluting ownership in our subsidiaries; • risks related to the impact of our indebtedness, debt service obligations and debt covenants, and how they have affected and will continue to affect our cash position; • risks related to the effect of the substantial doubt about our ability to continue as a going concern on our relationship with customers and suppliers, our ability to maintain labor relations and attract and retain qualified key full-time and contract personnel, and our ability to raise capital; • risks related to fluctuations in availability and continued increases in the price of raw materials; • the risk that tariffs imposed on products of the PRC into the United States will continue to increase costs and impact our business, that pursuing refunds of such tariffs may not be successful and the risk that pursuit of such refunds may divert the time and attention of management; • risks regarding our ability to regain and maintain compliance with Nasdaq listing requirements, that our common stock may be delisted and there will no longer be a market for our common stock, and that stockholders may lose some or all of their investment in our common stock; • risks related to difficulties in controlling manufacturing costs, maintaining manufacturing capacity and establishing mass manufacturing capacity in the future, and the risk of issues, delays, disruptions or quality control problems; • the risk that the unavailability"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst20260930-ex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst20260930-ex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst20260930-ex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst20260930-ex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760689/000162828026072316/mvst-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001477932-26-006803",
+ "cik": "2102386",
+ "company": "Shefford Small Business, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford_10q.htm",
+  "chars_total": 33458,
+  "going_concern": [
+   "red a “shell company” as defined in Rule 12b‑2 promulgated under the Exchange Act. The Company has not entered into a definitive agreement with any Target Business and there can be no assurance that it will be successful in identifying or completing a business combination on favorable terms, or at all. The Company will not limit its search for a Target Business to any particular industry, sector or geographic region and may pursue a business combination opportunity in any line of business or location that management believes offers attractive risk‑adjusted returns for the Company’s stockholders. The Company expects that, until it completes a business combination, its activities will be limited to organizational matters, SEC reporting compliance, and evaluating potential Target Businesses. The Company has not established any source of revenues sufficient to fund its operating activities and is dependent upon the financial support of its Chairman and Chief Executive Officer, who has funded formation and professional costs and has committed to continue funding operating expenses until the completion of a business combination without any obligation of repayment. These conditions raise substantial doubt about the Company’s ability to continue as a going concern, as further discussed in Note 3. NOTE 2 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited interim financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and with the instructions to Form 10‑Q and Article 8 of Regulation S‑X of the Securities and Exchange Commission (the “SEC”). They do not include all of the information and footnotes required by U.S. GAAP for complete annual financial statements. In the opinion of management, all normal, recurring adjustments considered necessary for a fair presentation of the Company’s financial position as of September 30, 2026 and its results of operations and cash flows for the interim periods presented have been included. The results of operations for the nine months ended September 30, 2026 are not necessarily indicative of the results that may be expected for the full fiscal year ending December 31, 2026. These unaudited interim financial statements should be read in conjunction with the audited fina",
+   "balance sheet. Recent Accounting Pronouncements Management has evaluated recently issued accounting standards and concluded that none are expected to have a material impact on the Company's financial statements. NOTE 3 – GOING CONCERN The accompanying unaudited condensed financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business for the foreseeable future. Since its inception on November 13, 2025, the Company has not commenced principal operations and has not generated any revenues. The Company has incurred losses from operations and has funded its activities primarily through capital contributions from its Chairman and Chief Executive Officer, who has paid formation, regulatory and professional fees on behalf of the Company without any obligation of repayment. The Company expects to continue to incur operating losses and negative cash flows until such time, if ever, that it consummates a business combination with an operating company and that business generates sufficient revenues to cover ongoing costs. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for one year after the date the financial statements are issued. Management’s plans to address this uncertainty primarily include seeking to effect a merger, capital stock exchange, asset acquisition, stock purchase, reorganization or similar business combination with one or more operating businesses and continuing to rely on the financial support of its Chairman and Chief Executive Officer to fund operating costs until such a transaction is completed. There can be no assurance that the Company will be successful in identifying or completing a business combination on favorable terms, or at all, or that additional financing will be available on acceptable terms. The accompanying financial statements do not include any adjustments that might result from the outcome of these uncertainties. If the Company is unable to obtain additional financing as needed and/or complete a business combination, it may be required to curtail or cease its operations. NOTE 4 – STOCKHOLDER’S EQUITY Upon formation, the Board of Directors issued 1,000,000 shares of common stock for $ 100 to Mr. Cross. In addition, Mr. Cross contribu",
+   "2,448, and a working capital deficit of $2,208. The Company has not generated any revenues since inception and has relied on capital contributions from its Chairman and Chief Executive Officer to fund its operating expenses. For the nine months ended September 30, 2026, the Company incurred a net loss of $14,211. During this period, the Company's Chairman and Chief Executive Officer paid $11,763 of operating expenses on behalf of the Company, which were recorded as capital contributions. The Company expects to continue incurring expenses associated with maintaining its corporate existence, complying with SEC reporting requirements, and identifying potential business combination opportunities. The Company currently has no independent source of revenue or sufficient cash resources to fund its anticipated operating requirements. Management intends to continue relying on financial support from its Chairman and Chief Executive Officer while pursuing a potential business combination. However, such support is not contractually guaranteed, and there can be no assurance that the Company will obtain sufficient financing or successfully complete a business combination. These conditions raise substantial doubt about the Company's ability to continue as a going concern for one year following the issuance date of the financial statements. Off‑Balance Sheet Arrangements The Company does not have any off‑balance sheet arrangements, as defined in Item 303 of Regulation S‑K, that have or are reasonably likely to have a current or future material effect on the Company’s financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources. 3 Table of Contents Critical Accounting Policies and Estimates The Company’s significant accounting policies are described in “Note 2 – Summary of Significant Accounting Policies” to the financial statements included in this Quarterly Report and in the notes to the audited financial statements included in the Company’s Registration Statement on Form 10‑12G. Given the Company’s limited operations, management has determined that its most critical accounting estimates relate to the assessment of going concern and the evaluation of deferred tax assets and related valuation allowances. There have been no material changes in the Company’s critical accounting policies"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2102386/000147793226006803/shefford-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

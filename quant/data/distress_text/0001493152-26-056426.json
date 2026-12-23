@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-056426",
+ "cik": "1858685",
+ "company": "Biofrontera Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/form8-k.htm",
+  "chars_total": 4495,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 9, 2026, Biofrontera Inc., a Delaware corporation (the “Company”), received a letter (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, because the Company’s stockholders’ equity as reported in its Quarterly Report on Form 10-Q for the period ended September 30, 2026 was $(243,000), the Company is no longer in compliance with the continued listing requirement under Nasdaq Listing Rule 5550(b)(1), which requires that a listed company’s stockholders’ equity be at least $2,500,000. Additionally, as of the date of the Notice, the Company did not meet either of the alternative requirements of maintaining a market value of listed securities of $35 million or achieving a net income from continuing operations of $500,000 in the most recently completed fiscal year or in two of the last three most recently completed fiscal years. As a result, as of the date of this Report, the Company does not satisfy Nasdaq Listing Rule 5550(b). The Notice has no immediate effect on the listing or trading of the Company’s securities on the Nasdaq Capital Market. In accordance with Nasdaq rules, the Company has 45 calendar days from the date of the Notice to submit a plan to regain compliance with the Nasdaq Listing Rules. The Company intends to evaluate available options to regain compliance and timely submit a compliance plan to Nasdaq. If the Company’s compliance plan is accepted, the Company may be granted up to 180 calendar days from December 9, 2026 to evidence compliance. If the plan is not accepted, then the Company will have the opportunity to appeal that decision to a Nasdaq Hearings Panel. There can be no assurance that the Company’s compliance plan will be accepted by Nasdaq, that any extension will be granted, or that the Company will be able to regain compliance with Nasdaq Listing Rule 5550(b) or maintain compliance with the other Nasdaq continued listing requirements.",
+    "chars_total": 2090,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/bfri-20261209.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/bfri-20261209_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/bfri-20261209_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226056426/bfri-20261209_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

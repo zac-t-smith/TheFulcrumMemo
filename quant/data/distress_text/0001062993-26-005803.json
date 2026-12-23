@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001062993-26-005803",
+ "cik": "1997296",
+ "company": "Medicus Pharma Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/form10q.htm",
+  "chars_total": 129044,
+  "going_concern": [
+   "able to obtain financing on acceptable terms, or at all, and the Company may not be able to enter into strategic alliances or other arrangements on favorable terms, or at all. Further, the terms of any financing may adversely affect the holdings or the rights of the Company’s shareholders. If the Company is unable to secure additional capital, it may be required to take additional measures to reduce costs in order to conserve its cash in amounts sufficient to sustain operations and meet its obligations. These measures could cause significant delays or entirely prevent the Company’s continued efforts to progress its research and development program, pursue product portfolio expansion or commercialize its current or future products, each of which is critical to the realization of the Company’s business plan and its future operations. The Company has reprioritized certain development programs and reduced the pace of planned expenditures while it evaluates potential strategic partnerships and other funding opportunities to support the continued advancement of these programs. This uncertainty, together with the Company’s continued losses and outstanding debt obligations, indicates that substantial doubt exists about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The financial statements do not include any adjustments that may be necessary should the Company be unable to continue as a going concern. 13 The Company is subject to risks associated with any specialty biotechnology company that has substantial expenditures for research and development. There can be no assurance that the Company's research and development projects will be successful, that products developed will obtain necessary regulatory approval, or that any approved product will be commercially viable. 15. Loss per share Basic and diluted net loss per share attributable to common shareholders was calculated as follows: Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 2026 2025 Net loss attributable to shareholders $ ( 15,181,335 ) $ ( 20,935,753 ) $ ( 35,841,183 ) $ ( 32,214,245 ) Weighted average number of common shares outstanding 1,304,177 372,633 1,019,773 336,892 Basic and diluted net loss per share attributable to shareholders $ ( 11.64 ) $ ( 56.18 ) $ ( 35.15 ) $ ( 95.62 ) The Company's po",
+   "fferings, debt financings or other capital sources, including potential collaborations, licenses and other similar arrangements. However, it is possible that the Company may not be able to obtain financing on acceptable terms, or at all, and the Company may not be able to enter into strategic alliances or other arrangements on favorable terms, or at all. Further, the terms of any financing may adversely affect the holdings or the rights of the Company's shareholders. If the Company is unable to secure additional capital, it may be required to take additional measures to reduce costs in order to conserve its cash in amounts sufficient to sustain operations and meet its obligations. These measures could cause significant delays or entirely prevent the Company's continued efforts to progress its research and development program, pursue product portfolio expansion or commercialize its current or future products, each of which is critical to the realization of the Company's business plan and its future operations. This uncertainty, together with the Company's history of losses and its outstanding debt obligations, including debt that will become current by year-end 2026, indicates that substantial doubt exists about the Company's ability to continue as a going concern within one year after the date that the financial statements are issued. The financial statements and this MD&A do not include any adjustments that may be necessary should the Company be unable to continue as a going concern. The Company is subject to risks associated with any specialty biotechnology company that has substantial expenditures for research and development. In addition, the Company has made significant cash investments for certain of its products, most recently with its acquisition of the CD228V license. There can be no assurance that the Company's research and development projects will be successful, that products developed will obtain necessary regulatory approval, or that any approved product will be commercially viable, requiring the Company to be dependent on additional fundraising activities. As of September 30, 2026, the Company had cash and cash equivalents of $5,019,755 and restricted cash of $8,075,075 compared to cash and cash equivalents of $8,705,218 and restricted cash of $nil as of December 31, 2025. During the nine months ended September 30, 2026, the Company received $"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/exhibit31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/exhibit31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/exhibit32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/exhibit32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/mdcx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/mdcx-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/mdcx-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/mdcx-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326005803/mdcx-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

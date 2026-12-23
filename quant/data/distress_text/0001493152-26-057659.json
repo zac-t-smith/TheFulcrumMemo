@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-057659",
+ "cik": "1752828",
+ "company": "Celularity Inc",
+ "form": "10-Q",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/form10-q.htm",
+  "chars_total": 213738,
+  "going_concern": [
+   "lularity is a longevity-focused regenerative and cellular medicine company developing and manufacturing investigational cellular therapy candidates derived from the postpartum placenta. Celularity leverages the placenta’s unique biology, immunologic properties and scalable availability to develop therapeutic solutions targeting fundamental mechanisms of aging and age-related disease to address age-related diseases, tissue degeneration and declines in human function. Its business includes cellular therapy research and development, manufacturing and related services, biobanking services operated primarily under the Lifebank brand, and biomaterials activities conducted through applicable licensing, manufacturing, supply and distribution arrangements. The Company’s strategy is to concentrate resources on its cellular therapy platform and manufacturing capabilities while pursuing revenue-generating opportunities through third-party services, biobanking and retained biomaterials activities. Going Concern In accordance with ASC 205-40, Presentation of Financial Statements — Going Concern, management evaluates whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed consolidated financial statements are issued. Management has evaluated the Company’s current financial position, liquidity, capital resources, and projected cash flows and has determined that there is substantial doubt about the Company’s ability to continue as a going concern. The Company has generally not been profitable and since its inception, the Company has incurred significant operating losses and used net cash for operating activities. During the nine months ended September 30, 2026, the Company recorded a net loss of $ 2,488 . Net cash used in operating activities was $ 3,305 for the nine months ended September 30, 2026, which included $ 12,159 of proceeds from the sale of New Jersey net operating loss carryforwards. As of September 30, 2026, the Company had an accumulated deficit of $ 993,971 and had a working capital deficit of $ 45,800 . The Company needs to secure additional financing however there is no assurance that financing can be raised or at acceptable terms. These factors indicate the Company may be unable to meet its obligations as they b",
+   "sactions. However, these plans are not fully committed, are subject to market conditions, and remain outside of the Company’s control. Accordingly, management cannot conclude that it is probable these plans will be successfully implemented or that, if implemented, they will alleviate the substantial doubt. 6 If the Company is unable to secure sufficient additional capital or generate positive cash flows from operations to satisfy its obligations as they become due over the next 12 months, including the repayment or refinancing of outstanding indebtedness, management will be forced to pursue strategic alternatives. These alternatives may include, but are not limited to: ● Severely curtailing or ceasing commercial and research operations; ● Monetizing or selling core intellectual property and operating assets; ● Completing a merger or sale of the business to a strategic or financial partner; or ● Seeking relief under the U.S. Bankruptcy Code or entering into an out-of-court liquidation or assignment for the benefit of creditors. The combination of recurring operating losses, working capital deficits, insufficient cash reserves, debt maturities, and Nasdaq non-compliance status raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which assumes the realization of assets and the satisfaction of liabilities in the normal course of business. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. 2. Summary of Significant Accounting Policies Basis of Presentation The Company’s unaudited condensed consolidated financial statements are prepared in accordance with accounting principles generally accepted in the United States (“GAAP”) and in accordance with the U.S. Securities and Exchange Commission’s (“SEC”) rules for the presentation of interim financial statements, which permit certain disclosures to be condensed or omitted. These financial statements should be read in conjunction with the Company’s annual financial statements as of and for the year ended D",
+   "revenue and operating results depends on customer demand, capacity utilization, contractual terms and our ability to meet applicable specifications and delivery requirements. Our ability to advance our development programs, expand manufacturing services and realize the anticipated benefits of our business realignment remain dependent on access to capital, effective management of our operating expenses, regulatory developments and the performance of our commercial and strategic counterparties. Biobanking We continue to operate our biobanking business primarily under the LifebankUSA brand, providing collection, processing and storage services for umbilical cord and placental blood and tissue for potential future use. This business provides service revenue and supports our broader expertise in biological material processing, cryopreservation and long-term storage. We are also evaluating opportunities to expand cell banking services in support of our longevity-focused strategy. The potential future use of banked materials depends on their suitability and the availability of appropriate therapies and regulatory pathways. Going Concern We have determined there are conditions that raise substantial doubt about our ability to continue as a going concern within one year from the date these financial statements were issued. We have less than twelve-months cash on hand, do not generate sufficient cash from operations to operate the business for the next twelve months, and may not be able to continue as a going concern. We have historically funded operations through sales of products and services and equity and debt securities financings from both public and private investors. There is no assurance that such cash flows will continue in the future or that we will achieve cash positive operations. We have generally not been profitable and since our inception, we have incurred significant operating losses and used net cash for operating activities. During the nine months ended September 30, 2026, net loss was $2.5 million and net cash used in operating activities was $3.3 million which included proceeds of $12.2 million from the sale of New Jersey net operating loss carryforwards. As of September 30, 2026, we have an accumulated deficit of $994.0 million and have a working capital deficit of $45.8 million. We restructured operations in the first nine months of 2026 and be"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/celu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/celu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/celu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/celu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226057659/celu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

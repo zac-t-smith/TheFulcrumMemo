@@ -1,0 +1,38 @@
+{
+ "accession_no": "0000950103-26-017271",
+ "cik": "1468327",
+ "company": "Rent the Runway, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1468327/000095010326017271/dp256337_8k.htm",
+  "chars_total": 4654,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 4, 2026, Rent the Runway, Inc. (the “Company”) received a letter (the “Notice”) from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”). The Notice informed the Company that, based on Nasdaq’s review of the Company’s market value of publicly held shares (“MVPHS”) for the last 39 consecutive business days from September 10, 2026 to November 3, 2026, the Company no longer meets the minimum MVPHS requirement of $15,000,000 for continued listing on The Nasdaq Global Market (the “Global Market”) under Nasdaq Listing Rules 5450(b)(2)(C) and (b)(3)(C) (the “MVPHS Requirement”). The Notice has no immediate effect on the listing or trading of the Company’s Class A Common Stock, par value $0.001 per share (the “Class A Common Stock”) on the Global Market, and the Class A Common Stock will continue to trade on Nasdaq under the symbol “RENT.” In accordance with Nasdaq Listing Rule 5810(c)(3)(D), the Company has been provided a compliance period of 180 calendar days, or until May 3, 2027 (the “Compliance Date”), to regain compliance with the MVPHS Requirement. If, at any time before the Compliance Date, the Company’s MVPHS closes at or above $15,000,000 for a minimum of ten consecutive business days, the Staff will provide the Company with written confirmation of compliance. If the Company does not regain compliance with the MVPHS Requirement by the Compliance Date, Nasdaq will provide written notification that its securities will be subject to delisting. In the event of such notification, the Nasdaq rules permit the Company an opportunity to appeal the delisting determination to a Nasdaq Hearings Panel. The Company intends to actively monitor its MVPHS through the Compliance Date, and will evaluate available options to resolve the deficiency and regain compliance with the MVPHS Requirement, including, if appropriate, applying to transfer the listing of its Class A Common Stock to The Nasdaq Capital Market, subject to Nasdaq’s approval. There can be no assurance that the Company will be able to regain or maintain compliance with Nasdaq’s continued listing requirements.",
+    "chars_total": 2258,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468327/000095010326017271/rent-20261104.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468327/000095010326017271/rent-20261104_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1468327/000095010326017271/rent-20261104_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

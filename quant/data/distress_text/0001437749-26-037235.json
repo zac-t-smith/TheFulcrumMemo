@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001437749-26-037235",
+ "cik": "1842939",
+ "company": "Longevity Health Holdings, Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1842939/000143774926037235/xage20261113_nt10q.htm",
+  "chars_total": 7318,
+  "nt_narrative": {
+   "text": "Longevity Health Holdings, Inc. (the “Company”) is unable to file its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 (the “Form 10-Q”) within the prescribed time period without unreasonable effort or expense. The review by the Company's independent registered public accounting firm, as required by Rule 10-01(d) of Regulation S-X, was delayed because the Company received the final report of the third-party valuation expert for its convertible notes late in the quarterly close. That valuation drives the accounting for the notes and their related derivative liabilities, which involves complex accounting judgments that the Company’s auditors must evaluate. In addition, a widespread Microsoft 365 service disruption on November 12, 2026 interrupted email and document access for the Company and its outside advisors, further delaying coordination during the final days before the filing deadline. The Company expects to file the Form 10-Q within the five-calendar-day extension period provided by Rule 12b-25.",
+   "chars_total": 1037,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

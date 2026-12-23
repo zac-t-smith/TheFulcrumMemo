@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001929980-26-000599",
+ "cik": "2133239",
+ "company": "Southern Cross Acquisition II Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii_10q.htm",
+  "chars_total": 109009,
+  "going_concern": [
+   "under any Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” management believes that the funds held outside the Trust Account, together with the availability of Working Capital Loans, if necessary, will be sufficient to meet the Company’s working capital needs for at least one year from the date the financial statements are issued. However, the Company is required to complete an initial Business Combination within 12 months from the closing of the IPO, unless such period is extended pursuant to the Company’s amended and restated memorandum and articles of association. If the Company is unable to complete an initial Business Combination within the required period, the Company will cease all operations except for the purpose of winding up, redeem the Public Shares and thereafter liquidate and dissolve, subject to its obligations under applicable law. The mandatory liquidation date is less than one year after the date these financial statements are issued. Accordingly, management has determined that the mandatory liquidation provision raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. The financial statements do not include any adjustments that might result from the Company’s inability to continue as a going concern. Note 2 — Significant accounting policies Basis of Presentation The accompanying financial statements are presented in conformity with accounting principles generally accepted in the United States of America (“US GAAP”) and pursuant to the rules and regulations of the Securities and Exchange Commission (“SEC”). The interim financial information provided is unaudited but includes all adjustments which management considers necessary for the fair presentation of the results for the period. Operating results for the interim period ended September 30, 2026 are not necessarily indicative of the results that may be expected for the fiscal year ending December 31, 2026. Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended, (the “Securities Act”), as modified by the Jumpstart The Company’s Business Startups Act of 2012, (the “"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000599/scacii-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

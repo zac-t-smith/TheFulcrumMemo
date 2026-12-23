@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001746473-26-000130",
+ "cik": "1746473",
+ "company": "PLIANT THERAPEUTICS, INC.",
+ "form": "8-K",
+ "filed_date": "2026-11-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647326000130/plrx-20261123.htm",
+  "chars_total": 7095,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 23, 2026, Pliant Therapeutics, Inc. (the “Company”) received a written notification of deficiency (the “Notification”) from the Listing Qualifications Department (the “Nasdaq Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that, based on the closing bid price of the Company’s common stock (the “Common Stock”), for the 30 consecutive business days beginning October 12, 2026 and ending November 20, 2026, the Company no longer meets the requirement to maintain a minimum bid price of $1 per share for continued listing on The Nasdaq Global Select Market, as set forth in Nasdaq Listing Rule 5450(a)(1) (the “Minimum Bid Price Requirement”). The Notification has no immediate effect on the listing of the Common Stock, which continues to trade on The Nasdaq Global Select Market under the symbol “PLRX” at this time. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has been provided a compliance period of 180 calendar days, which expires on May 24, 2027, to regain compliance. In order to regain compliance with the Minimum Bid Price Requirement, the closing bid price of the Company’s Common Stock must be at least $1 per share for a minimum of ten consecutive business days during the 180-day period. If the Company does not regain compliance prior to the expiration of the 180-day period, under Nasdaq Listing Rule 5810(c)(3)(A)(i), it may transfer to The Nasdaq Capital Market if it meets the applicable market value of publicly held shares requirement for continued listing and all other applicable requirements for initial listing on The Nasdaq Capital Market (except for the bid price requirement) based on the Company’s most recent public filings and market information and notifies Nasdaq of its intent to cure this deficiency during the second compliance period, by effecting a reverse stock split, if necessary. Following this transfer, pursuant to Nasdaq Listing Rule 5810(c)(3)(A)(ii), the Company would be afforded the remainder of an additional compliance period of 180 calendar days, unless it does not appear to Nasdaq that it is possible for the Company to cure the deficiency. If it appears to the Nasdaq Staff that the Company will not be able to cure the deficiency, if the Company is otherwise not eligible for the additional compliance period, or if the Company does not regain compliance by the end of any additional compliance period, Nasdaq will provide notice to the Company that its Common Stock will be subject to delisting. In that event, the Company may request a hearing before a Nasdaq Hearings Panel (a “Panel”) to appeal the Nasdaq Staff’s delisting determination, which would ordinarily stay the suspension of the Common Stock from trading pending the Panel’s decision, except that, under Nasdaq Listing Rule 5815(a)(1)(B)(ii), a hearing request would not stay the suspension of the Common Stock if the Company fails to regain compliance during the second 180-day compliance period. However, there can be no assurance that, if the Company receives a delisting notice and appeals the delisting determination to a Panel, the appeal will be successful. Moreover, if at any time the Company’s Common Stock has a closing bid price of $0.10 or less for ten consecutive business days, Nasdaq will consider the Company to have failed to meet the Minimum Bid Price Requirement and the Nasdaq Staff will issue a Staff Delisting Determination under Nasdaq Listing Rule 5810. The Common Stock would be suspended from trading on Nasdaq (without a stay pending any appeal to a Panel), and the Company would be ineligible for the aforementioned compliance period(s). Compliance would then be achieved only by meeting the Minimum Bid Price Requirement for a minimum of ten consecutive business days unless the Nasdaq Staff exercises its discretion to extend this ten-day period. The Company intends to actively monitor the closing bid price for its Common Stock and, as appropriate, may consider implementing available options to resolve the deficiency and regain compliance with the Minimum Bid Price Requirement, which could include effecting a reverse stock split. However, there can be no assurance that the Company will be able to regain such compliance and maintain the listing of its Common Stock on The Nasdaq Global Select Market or, if transferred, on The Nasdaq Capital Market.",
+    "chars_total": 4462,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647326000130/plrx-20261123.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647326000130/plrx-20261123_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647326000130/plrx-20261123_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647326000130/plrx-20261123_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

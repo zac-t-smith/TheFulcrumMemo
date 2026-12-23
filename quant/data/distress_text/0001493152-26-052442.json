@@ -1,0 +1,85 @@
+{
+ "accession_no": "0001493152-26-052442",
+ "cik": "1906364",
+ "company": "BOXABL Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/form10-q.htm",
+  "chars_total": 208125,
+  "going_concern": [
+   "for the net assets of FGMC, accompanied by a recapitalization. Accordingly, all historical financial information presented in these condensed consolidated interim financial statements represents the accounts of Legacy Boxabl “as if” Legacy Boxabl is the predecessor to the Company. Prior to the Business Combination, all common stock share amounts and per-share amounts, including net income (loss) per share, were retrospectively adjusted to reflect the Common Exchange Ratio established in the Business Combination. In addition, all preferred stock share amounts were retrospectively adjusted to reflect the Preferred Exchange Ratio established in the Business Combination. Upon consummation of the Business Combination, the legal par values of the Company’s common stock and preferred stock changed, and the related equity balances were adjusted to reflect the new par values, with the offset recorded to additional paid-in capital (“APIC”), to conform to the Company’s post-Business Combination capital structure. NOTE 4 – GOING CONCERN These unaudited interim condensed consolidated financial statements have been prepared under the assumption that the Company will continue as a going concern. Substantial doubt about the Company’s ability to continue as a going concern exists. For the nine months ended September 30, 2026, the Company reported a net loss of $ 35.9 million and operating cash outflow of $ 24.9 million. At September 30, 2026, the Company had an accumulated deficit of $ 811.3 million, compared to $ 776.0 million at December 31, 2025. Absent additional action, the Company will require additional liquidity to continue operations over the next 12 months. Management’s plan to address this uncertainty includes: (a) continued management of operating costs; (b) accelerating Casita deliveries and sales; and (c) raising additional capital through equity financings. During the nine months ended September 30, 2026, the Company incurred approximately $ 1.5 million of legal and reorganization costs associated with the Business Combination. Management believes these costs were largely nonrecurring in nature and expects such expenses to decline significantly in future periods, which is expected to reduce future cash requirements. 20 Management has evaluated the Company’s ability to continue as a going concern through the date these financial statements are issued, taking in",
+   "e (Expense) During the three and nine months ended September 30, 2026, we recognized a $10.0 million non-cash loss from the increase in the FPA derivative liability, from $12.4 million at the closing of the Business Combination to $22.4 million, which accounted for the large majority of total other income (expense), net of $9.3 million and $9.2 million in the three months and nine months ended September 30, 2026, respectively. The change in fair value of the FPA derivative liability reflects changes in stock price, operative terms, recovery shares, prepayment reference and valuation assumptions. There was no corresponding FPA expense in the prior-year periods. Other adjustments to other income (expense) are due to a decline in the valuation of the Company’s holdings in Bitcoin as well as lower balances of interest-bearing investments. Liquidity and Capital Resources Going Concern The Company’s unaudited interim condensed consolidated financial statements were prepared under the assumption that the Company will be able to continue as a going concern. The going concern assumption contemplates the realization of assets and satisfaction of liabilities in the normal course of business. Substantial doubt about the Company’s ability to continue as a going concern exists. For the nine months ended September 30, 2026, the Company reported a net loss of $35.9 million and operating cash outflow of $24.9 million. At September 30, 2026, the Company had an accumulated deficit of $811.3 million, compared to $776.0 million at December 31, 2025. Absent additional action, the Company will require additional liquidity to continue operations over the next 12 months. Management’s plan to address this uncertainty includes: (a) continued management of operating costs; (b) accelerating Casita deliveries and sales; and (c) raising additional capital through equity financings. During the nine months ended September 30, 2026, the Company incurred approximately $1.5 million of legal and reorganization costs associated with the Business Combination. Management believes these costs were largely nonrecurring in nature and expects such expenses to decline significantly in future periods, which is expected to reduce future cash requirements. There can be no assurance that management’s plans will be successfully achieved or that additional financing will be available on acceptable terms, if"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex10-20.htm",
+   "description": "EX-10.20"
+  },
+  {
+   "type": "EX-10.24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex10-24.htm",
+   "description": "EX-10.24"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-31.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex31-3.htm",
+   "description": "EX-31.3"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-32.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/ex32-3.htm",
+   "description": "EX-32.3"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/bxbl-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/bxbl-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/bxbl-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/bxbl-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/bxbl-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,89 @@
+{
+ "accession_no": "0001919246-26-000135",
+ "cik": "1919246",
+ "company": "Pelthos Therapeutics Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930.htm",
+  "chars_total": 337566,
+  "going_concern": [
+   "Period, as applicable. 13 Principles of Consolidation The condensed consolidated financial statements include the accounts of Pelthos Therapeutics Inc. and its wholly owned subsidiaries, LNHC, Chromocell Therapeutics Australia Pty. Ltd, and Channel Pharmaceutical Corporation (“CPC”). All significant intercompany balances and transactions have been eliminated. See Note 3 — “Acquisition of LNHC, Inc.” for further information regarding the LNHC acquisition. Liquidity and Ability to Continue as a Going Concern The Company’s condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. The accompanying condensed consolidated financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classification of liabilities that may result from uncertainty related to the Company’s ability to continue as a going concern. The Company has evaluated principal conditions and events, in the aggregate, that may raise substantial doubt about its ability to continue as a going concern within one year from the date that these financial statements are issued. The Company identified the following conditions: • Net cash flows used in operating activities for the three months ended September 30, 2026, June 30, 2026, and March 31, 2026 were $ 5,164 , $ 7,664 , and $ 13,126 , respectively. Net cash flows used in operating activities for the nine months ended September 30, 2026 was $ 25,954 . • As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 17,690 and working capital of $ 24,631 . Working capital represents current assets less current liabilities as reported on the Company’s condensed consolidated balance sheets. • For the nine months ended September 30, 2026, the Company recorded net product revenues in the amount of $ 41,298 . • Since the commercial launch of Zelsuvmi in July of 2025, the Company has recorded net product revenues in its preceding five fiscal quarters ending September 30, 2025, December 31, 2025, March 31, 2026, June 30, 2026 and September 30, 2026 of $ 7,112 , $ 9,094 , $ 10,665 , $ 15,420 , and $ 15,213 , respectively. The quarter over quarter p"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx102.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx103.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx104.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx105.htm",
+   "description": "EX-10.5"
+  },
+  {
+   "type": "EX-10.15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xex1015.htm",
+   "description": "EX-10.15"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930xexx322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1919246/000191924626000135/pths-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

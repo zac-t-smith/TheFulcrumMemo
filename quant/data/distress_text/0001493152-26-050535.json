@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-050535",
+ "cik": "1532619",
+ "company": "Power REIT",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/form10-q.htm",
+  "chars_total": 140890,
+  "going_concern": [
+   "to have a significant effect on the Trust’s consolidated financial statements or related disclosures. In November 2024, the FASB issued ASU No. 2024-03, “Income Statement—Reporting Comprehensive Income—Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses,” to improve disclosures about the nature of expenses in commonly presented financial statement captions. ASU 2024-03 is effective for all public business entities for annual reporting periods beginning after December 15, 2026, on either a prospective or retrospective basis. Early adoption is permitted. The Trust is currently evaluating the impact of ASU 2024-03 on its consolidated financial statements and related disclosures. 15 3 – LIQUIDITY AND CAPITAL RESOURCES The Trust’s objectives when managing its capital are to seek to ensure that there are adequate capital resources to safeguard the Trust’s ability to continue operating and maintain adequate levels of funding to support its ongoing operations and development such that it can continue to provide returns to shareholders. The Trust’s management evaluates whether there are conditions or events, considered in aggregate, that raise substantial doubt about its ability to continue as a going concern within one year after the date that the financial statements are issued. As of September 30, 2026, the Trust had incurred recurring losses from operations. The Trust believes that based on its current forecasts, its cash on hand, together with cash flow from operations, it should be sufficient to fund the Trust’s capital requirements for at least the next twelve months from the issuance date of its consolidated financial statements. The Trust can make no assurance regarding its ability to achieve its forecasts, which are materially dependent on the Trust’s financial performance and the ever-changing market. Based on management’s assessment, substantial doubt about the Trust’s ability to continue as a going concern does not exist for the twelve-month period following the issuance of these consolidated financial statements. On a consolidated basis, the Trust’s cash and cash equivalents totaled $ 2,650,441 as of September 30, 2026, an increase of $ 415,135 from December 31, 2025. During the nine months ended September 30, 2026, the increase in cash was primarily due to receipt of payment for the PW SD mortgage loan and"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/pw-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/pw-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/pw-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/pw-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1532619/000149315226050535/pw-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

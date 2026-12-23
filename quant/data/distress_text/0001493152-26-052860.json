@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001493152-26-052860",
+ "cik": "1836295",
+ "company": "RetinalGenix Technologies Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/form10-q.htm",
+  "chars_total": 87482,
+  "going_concern": [
+   "ny sold 82,666 shares of common stock at $ 2.25 per share raising gross proceeds of $ 186,000 . The Company also collected $ 150,000 of stock subscribed for in 2024 and paid in 2025. During the nine months ended September 30, 2026, the Company sold 93,111 shares of common stock at $ 2.25 per share raising gross proceeds of $ 209,500 , less the $ 4,500 stock subscription receivable. In August 2026, the Company issued 442,670 shares of its common stock to Sanovas to offset amounts due to Sanovas for payment of expenses on behalf of the Company of $ 996,007 . As of the date of this filing, the Company does not have adequate resources to fund its operations through November 2026 without considering any future capital raising transactions. In fact, the cash held on September 30, 2026 is expected to fund operations only for a few days. The Company will need to raise additional funding to complete the development of its products and commence the market launch, assuming regulatory approval is obtained. The Company does not know whether additional financing will be available when needed, whether it will be available on favorable terms, or if it will be available at all. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE B – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES A summary of significant accounting policies consistently applied in the preparation of the accompanying condensed consolidated financial statements is as follows: 1. Basis of Presentation and Consolidation These unaudited condensed consolidated financial statements have been prepared in accordance with the rules and regulations of the United States Securities and Exchange Commission (the “SEC”) for interim financial information. Accordingly, they do not include all of the information and footnotes required by GAAP for complete financial statements. These condensed consolidated financial statements should be read in conjunction with the audited consolidated financial statements and the accompanying notes for the year ended December 31, 2025 contained in the Annual Report on Form 10-K filed by the Company with the SEC. The unaudited interim condensed consolidated financial statements have been prepared on the same basis as",
+   "r future profitability is uncertain. We were incorporated in November 2017 and have a limited operating history, and our business is subject to all of the risks inherent in the establishment of a new business enterprise. Our likelihood of success must be considered in light of the problems, expenses, difficulties, complications and delays frequently encountered in connection with development and expansion of a new business enterprise. Since inception, we have incurred losses and expect to continue to operate at a net loss for at least the next several years. Our net losses for the nine months ended September 30, 2026 and year ended December 31, 2025, were $1,330,911 and $2,428,595, respectively, and our accumulated deficit as of September 30, 2026 was $19,189,528. There can be no assurance that the products under development by us will be cleared for sale in the U.S. or elsewhere. Furthermore, there can be no assurance that if such products are cleared they will be successfully commercialized, and the extent of our future losses and the timing of our profitability are highly uncertain. If we are unable to achieve profitability, we may be unable to continue our operations. There is substantial doubt about our ability to continue as a going concern. As of September 30, 2026, we had cash of $5 and liabilities of $2,032,543. As of the date of this report, we do not have adequate resources to fund our operations beyond the next few days without considering any future capital raising transactions. We will need to raise additional funding to complete the development of its products and commence the market launch, assuming regulatory approval is obtained. We do not know whether additional financing will be available when needed, whether it will be available on favorable terms, or if it will be available at all. These factors raise substantial doubt about our ability to continue as a going concern. In the event that we are unable to obtain additional financing, we may be unable to continue as a going concern. There is no guarantee that we will be able to secure additional financing. Changes in our operating plans, our existing and anticipated working capital needs, costs related to legal proceedings we might become subject to in the future, the acceleration or modification of our development activities, any near-term or future expansion plans, increased expenses, pot",
+   "actions. We will need to raise additional funding to complete the development of its products and commence the market launch, assuming regulatory approval is obtained. We do not know whether additional financing will be available when needed, whether it will be available on favorable terms, or if it will be available at all. These factors raise substantial doubt about our ability to continue as a going concern. In the event that we are unable to obtain additional financing, we may be unable to continue as a going concern. There is no guarantee that we will be able to secure additional financing. Changes in our operating plans, our existing and anticipated working capital needs, costs related to legal proceedings we might become subject to in the future, the acceleration or modification of our development activities, any near-term or future expansion plans, increased expenses, potential acquisitions or other events may further affect our ability to continue as a going concern. Similarly, the report of our independent registered public accounting firm on our financial statements as of and for the year ended December 31, 2025 includes an explanatory paragraph indicating that there is substantial doubt about our ability to continue as a going concern. If we cannot continue as a viable entity, our stockholders may lose some or all of their investment in us. Failure to maintain effective internal control over our financial reporting in accordance with Section 404 of Sarbanes-Oxley could cause our financial reports to be inaccurate. We are required pursuant to Section 404 of the Sarbanes-Oxley Act, or Section 404, to maintain internal control over financial reporting and to assess and report on the effectiveness of those controls. This assessment includes disclosure of any material weaknesses identified by our management in our internal control over financial reporting. Although we prepare our financial statements in accordance with US GAAP, our internal accounting controls may not meet all standards applicable to companies with publicly traded securities. If we fail to implement any required improvements to our disclosure controls and procedures, we may be obligated to report control deficiencies, in which case we could become subject to regulatory sanction or investigation. Further, such an outcome could damage investor confidence in the accuracy and reliability"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/rtgn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/rtgn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/rtgn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/rtgn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1836295/000149315226052860/rtgn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

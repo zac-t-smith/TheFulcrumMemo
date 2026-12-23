@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001493152-26-051013",
+ "cik": "1947244",
+ "company": "U.S. GoldMining Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/form10-q.htm",
+  "chars_total": 102910,
+  "going_concern": [
+   "rim condensed consolidated financial statements for the three and nine months ended September 30, 2026 and 2025 have been prepared on a going concern basis, which assumes that the Company will be able to continue in operation for the foreseeable future and will be able to realize its assets and discharge its liabilities and commitments in the normal course of business. The Company is a resource exploration stage company, which does not generate any revenue and has been relying mainly on equity-based financing to fund its operations. For the nine months ended September 30, 2026, the Company incurred a net loss of $ 14,330,492 (September 30, 2025: $ 5,011,239 ). The Company will require additional financing through the issuance of shares of Common Stock pursuant to private placements, public offerings, including under the At The Market Offering (the “ATM Program”), and short-term or long-term loans or a combination thereof to meet its administrative costs and to continue to explore and develop the Whistler Project. There is no assurance that sufficient future funding will be available on a timely basis or on terms acceptable to the Company. As such, these events and conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management has a plan to pursue additional external financing, including, but not limited to, funding through its ATM Program, to alleviate the substantial doubt regarding the Company’s ability to continue as a going concern. These unaudited interim condensed consolidated financial statements do not include any adjustments to the amounts and classification of assets and liabilities that may be necessary should the Company be unable to continue as a going concern, and any such adjustments may be material. Note 2: Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited interim condensed consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“U.S. GAAP”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with U.S. GAAP have been condensed or omitted. The accompanying condensed consolidated financial statements should be read in conjunction with the Company’s audited consolidated financial statements and the notes thereto as o",
+   "exercise of share purchase warrants, our ATM Program and registered direct offerings. For the nine months ended September 30, 2026, we incurred a net loss of $14.33 million, and our ability to continue in operation for the foreseeable future and to realize our assets and discharge our liabilities in the normal course of business, including to meet our obligations and finance exploration activities, is dependent on our ability to obtain additional financing. There is no assurance that sufficient future funding will be available on a timely basis or on terms acceptable to us. Among other things, capital markets may not be receptive to offerings of new equity from treasury or debt, whether by way of private placements or public offerings. This may be further complicated by the limited liquidity for our shares of Common Stock, restricting access to some institutional investors. Our growth and success is dependent on external sources of financing, which may not be available on acceptable terms, or at all. If we are unable to obtain sufficient financing, we may be required to delay, reduce the scope of or suspend planned exploration activities. As such, these events and conditions raise substantial doubt about our ability to continue as a going concern. Management has a plan, to pursue additional external financing, including, but not limited to, funding through its ATM Program, to alleviate the substantial doubt regarding the Company’s ability to continue as a going concern; however, there can be no assurance that such plan will be successful. Our unaudited interim condensed consolidated financial statements have been prepared on a going concern basis and do not include any adjustments to the amounts and classification of assets and liabilities that may be necessary should we be unable to continue as a going concern, and any such adjustments may be material. As of September 30, 2026, we did not have any off-balance sheet arrangements. Summary of Cash Flows Operating Activities Net cash used in operating activities during the nine months ended September 30, 2026, was $12.76 million, compared to $4.70 million during the same period of 2025. The increase in cash used was primarily due to an increase in operating expenses primarily related to the 2026 Exploration Program for the Whistler Project. Net cash used in operating activities was primarily offset by non-cash",
+   "which should be read together with the risk factors below. Our business, financial condition and operating results can be affected by a number of factors, whether currently known or unknown, including but not limited to those described in our Annual Report and below, any one or more of which could, directly or indirectly, cause our actual financial condition and operating results to vary materially from past, or from anticipated future, financial condition and operating results. Any of these factors, in whole or in part, could materially and adversely affect our business, financial condition, operating results and stock price. The following discussion of risk factors contains forward-looking statements. These risk factors may be important to understanding other statements in this Quarterly Report. The following information should be read in conjunction with the unaudited condensed consolidated financial statements and related notes in Part I, Item 1, “Financial Statements” and Part I, Item 2, “Management’s Discussion and Analysis of Financial Condition and Results of Operations” of this Quarterly Report. We will need substantial additional financing in the near term, and there is substantial doubt about our ability to continue as a going concern. We are a resource exploration stage company that does not generate any revenue, and we have relied principally on equity-based financing to fund our operations. Our ability to continue in operation for the foreseeable future, to meet our obligations, including the payments required to keep the Whistler Project in good standing, and to finance our planned exploration activities is dependent on our ability to obtain additional financing. For the nine months ended September 30, 2026, we incurred a net loss of $14.33 million. As of September 30, 2026, we had cash and cash equivalents of $1.06 million and working capital of $0.59 million, compared to cash and cash equivalents of $7.38 million and working capital of $7.03 million as of December 31, 2025. These events and conditions raise substantial doubt about our ability to continue as a going concern. Although we intend to pursue additional external financing, including, but not limited to, sales of our Common Stock under the ATM Program, other equity or debt financings, or a combination thereof, there is no assurance that sufficient funding will be available on a tim"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/usgo-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/usgo-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/usgo-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/usgo-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1947244/000149315226051013/usgo-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

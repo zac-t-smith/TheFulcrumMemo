@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001898795-26-000125",
+ "cik": "1898795",
+ "company": "LiveWire Group, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000125/lvwr-20261111.htm",
+  "chars_total": 5507,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 11, 2026, LiveWire Group, Inc. (the “Company”) received notice (the “Notice”) from the New York Stock Exchange (the “NYSE”) that the NYSE had suspended trading in the Company’s warrants originally issued by AEA-Bridges Impact Corp. (“ABIC”), a special purpose acquisition company, as part of its initial public offering of units and assumed by the Company in connection with its business combination with ABIC (the “Warrants”). Each Warrant is presently exercisable for one share of the Company’s common stock at an exercise price per share of $11.50, ticker symbol LVWR WS. The trading suspension of the Warrants on the NYSE was due to the low trading price of the Warrants. On November 12, 2026, the NYSE also publicly announced that NYSE Regulation has determined to commence proceedings to delist the Warrants and that the Warrants are no longer suitable for listing based on “abnormally low” selling price levels, pursuant to Section 802.01D of the NYSE Listed Company Manual. To effect the delisting, the NYSE will apply to the Securities and Exchange Commission to delist the Warrants upon completion of all applicable procedures. The Company does not intend to appeal the NYSE’s determination and, accordingly, the Company expects the Warrants will be delisted. Trading in the Company’s common stock, ticker symbol LVWR, will continue on the NYSE and is unaffected by this action. Cautionary Note Regarding Forward-Looking Statements This Current Report on Form 8-K includes statements that may constitute “forward-looking statements” within the meaning of the “safe harbor” provisions of the Private Securities Litigation Reform Act of 1995. These statements include, but are not limited to, express or implied forward-looking statements relating to future events, such as the delisting of the Warrants and the continued listing of the Company’s common stock on the NYSE. These statements are neither promises nor guarantees, but are subject to a variety of risks and uncertainties, many of which are beyond the Company’s control, which could cause actual results to differ materially from those contemplated in these forward-looking statements. Existing and prospective investors are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date hereof. Factors that could cause actual results to differ materially from those expressed or implied include the Company’s ability to remain in compliance with and not in default under its term loan, the ability to timely procure additional financing or other strategic options on favorable terms, or at all, and the risks and uncertainties described in the “Risk Factors” section of the Company’s Annual Report on Form 10-K and other filings with the Securities and Exchange Commission. The Company undertakes no obligation to update or revise any forward-looking statements, whether as a result of new information, future developments or otherwise, except as may be required under applicable securities laws.",
+    "chars_total": 3134,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000125/lvwr-20261111.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000125/lvwr-20261111_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000125/lvwr-20261111_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000125/lvwr-20261111_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

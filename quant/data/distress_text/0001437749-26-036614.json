@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001437749-26-036614",
+ "cik": "948708",
+ "company": "SMITH MICRO SOFTWARE, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/smsi20260930_10q.htm",
+  "chars_total": 121015,
+  "going_concern": [
+   "currently evaluating the impact of this ASU on the consolidated financial statements and related disclosures. In September 2025, the FASB issued ASU 2025 - 06, Intangibles — Goodwill and Other — Internal-Use Software (Subtopic 350 - 40 ): Targeted Improvements to the Accounting for Internal-Use Software . The amendments in this update make targeted improvements to increase the operability of the recognition guidance considering different software development methods. The amendments in this update will be effective for annual and interim reporting periods beginning after December 15, 2027, with early adoption permitted. The Company is evaluating the impact of this ASU on the consolidated financial statements and related disclosures. 8 Table of Contents 3. Going Concern The Company's financial statements have been presented on the basis that it is a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. In connection with preparing consolidated financial statements for the three and nine months ended September 30, 2026 , certain conditions in the Company's evaluation, considered in the aggregate, have raised substantial doubt about the Company's ability to continue as a going concern within one year from the date that the financial statements are issued, which has not been alleviated. The evaluation considered the Company's financial condition, including its liquidity sources, funds necessary to maintain the Company's operations considering the current financial condition, obligations, and other expected cash flows, and negative financial trends of recurring operating losses and negative cash flows. The Company has continuing operations and is generating revenues in the normal course, however the Company is dependent, to an extent, on the timing of subscriber and revenue growth for its products and the related cash generation from that growth and/or the ability to obtain the necessary capital to meet its obligations and fund its working capital requirements to maintain normal business operations. Management believes that the actions presently being taken to implement the Company's business plan to expand subscriber growth, to acquire new customers, and to expand its offerings to existing customers to generate increased revenues, and, if necessary, to raise additional capital, will supp",
+   "quidity and Capital Resources” section do not contain any material financial covenants. The availability of sufficient funds will depend to an extent on the existence and timing of revenue and subscriber growth and the related cash generation thereof, and/or the ability to obtain the necessary capital to meet our obligations and fund our working capital requirements to maintain normal business operations. To meet future cash needs, the Company may determine to take additional actions, as noted in the Risk Factor appearing in our 2025 Form 10-K under the heading, \"If we are unable to meet our obligations as they become due over the next twelve months, the Company may not be able to continue as a going concern.\" There can be no assurance that any such potential actions will be available or will be available on satisfactory terms. Our ability to obtain additional financing in the debt and equity capital markets is subject to several factors, including market and economic conditions, our performance and investor sentiment with respect to us and our industry. As a result of these uncertainties, and notwithstanding management's plans and efforts to date, we have been unable to alleviate substantial doubt about our ability to continue as a going concern within one year from the date that the financial statements are issued. Cash Flows Changes in cash and cash equivalents are as follows: For the Nine Months Ended September 30, (in thousands) 2026 2025 Net cash used in operating activities $ (4,827 ) $ (5,007 ) Net cash (used in) provided by investing activities (22) 1,235 Net cash provided by financing activities 5,724 2,358 Net increase (decrease) in cash and cash equivalents $ 875 $ (1,414 ) Operating activities Net cash used in operating activities was $4.8 million for the nine months ended September 30, 2026. The primary uses of operating cash were a net loss of $8.2 million less non-cash expenses totaling $5.2 million, including depreciation and amortization of $3.7 million, amortization of debt discount and financing issuance costs of $0.6 million, and stock compensation expense of $0.9 million, coupled with an increase in accounts receivable of $1.2 million and a decrease in accounts payable and accrued liabilities of $1.4 million. Net cash used in operating activities was $5.0 million for the nine months ended September 30, 2025. The primary uses of operatin"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/ex_1011056.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/ex_1011057.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/ex_1011058.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/smsi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/smsi-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/smsi-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/smsi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/948708/000143774926036614/smsi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

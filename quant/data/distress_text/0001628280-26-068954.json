@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001628280-26-068954",
+ "cik": "1853962",
+ "company": "i-80 Gold Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/iaux-20260930.htm",
+  "chars_total": 178194,
+  "going_concern": [
+   "aterial. The carrying value of the Company's property, plant and equipment net, inventories, and certain derivative instruments are particularly sensitive to the outlook for commodity prices. A decline in the Company's price outlook from current levels could result in material impairment charges related to these assets. In addition to changes in commodity prices, other factors such as changes in mine plans, increases in costs, geotechnical failures, changes in social, environmental or regulatory requirements and impacts of global events could result in material impairment charges related to these assets. These interim unaudited Condensed Consolidated Financial Statements (\"Financial Statements\") have been prepared by management on a going concern basis. The going concern basis of presentation assumes the Company will continue in operation for the foreseeable future and will be able to realize its assets and discharge its liabilities and commitments in the normal course of business. As disclosed in the Company's Annual Report on Form 10-K for the year ended December 31, 2025, conditions including a working capital deficit, operating losses and an expectation of future losses raised substantial doubt about the Company's ability to continue as a going concern. During the three months ended March 31, 2026, the Company completed the recapitalization of its capital structure through the completion of a gold prepay agreement and net smelter return royalty agreement, and the issuance of convertible debentures, the proceeds of which were used to repay its outstanding indebtedness, with the exception of the Silver Purchase Agreement which remains outstanding. As of March 31, 2026, the Company believed it had sufficient liquidity to meet its obligations as they became due within one year after the issuance of these Financial Statements. The Company reassesses the relevant conditions and events each reporting period and accordingly, the Company continues to conclude that substantial doubt about its ability to continue as a going concern does not exist. (b) Basis of presentation The Financial Statements included herein have been prepared by the Company pursuant to the rules and regulations of the Securities and Exchange Commission (“SEC”) and are unaudited. While information and note disclosures normally included in annual financial statements and prepared in accordance"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/ex311certificateofchiefexe.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/ex312certificateofchieffin.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/ex321certofceopursuantto18.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/ex322certofcfopursuantto18.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-95.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/ex951minesafetydisclosureq.htm",
+   "description": "EX-95.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/iaux-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/iaux-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/iaux-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/iaux-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068954/iaux-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

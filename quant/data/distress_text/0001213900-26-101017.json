@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001213900-26-101017",
+ "cik": "1956648",
+ "company": "CO2 Energy Transition Corp.",
+ "form": "8-K",
+ "filed_date": "2026-09-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026101017/ea0305664-8k_co2energy.htm",
+  "chars_total": 3589,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. (c) On September 14, 2026, the Staff of The Nasdaq Stock Market LLC approved the application of CO2 Energy Transition Corp. (the “Company”) to move the listing of the Company’s units, warrants, rights and common stock from The Nasdaq Global Market to the Nasdaq Capital Market. The Company’s securities will be transferred to The Nasdaq Capital Market as of the opening of business on September 16, 2026. The trading symbols will remain the same.",
+    "chars_total": 557,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events On July 17, 2026, the Company issued a press release announcing that it had entered into a non-binding letter of intent with respect to an initial business combination. The letter of intent had provided for a deadline of September 14, 2026 for completion of a definitive agreement. The parties have decided not to extend the deadline and the letter of intent expired. The Company continues to have discussions with the other party as well as evaluate other potential opportunities for an initial business combination. 1",
+    "chars_total": 542,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026101017/noemw-20260914.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026101017/noemw-20260914_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026101017/noemw-20260914_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026101017/noemw-20260914_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

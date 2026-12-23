@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001185185-26-005594",
+ "cik": "802257",
+ "company": "Mitesco, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/miti10q093026.htm",
+  "chars_total": 131441,
+  "going_concern": [
+   "ce sales productivity and workflow automation, with its initial market focus on the residential real estate sector and future expansion planned into financial services and related industries. The Robo Agent initial prototype is in testing with a small group of agents with varying levels of experience and technical skills. In addition, VTV has developed Sportzfolio, a digital marketplace platform for the listing, marketing, and sale of sports-related properties and facilities. The platform supports a wide range of assets, including pickleball, golf, tennis, youth activity, and other specialized recreational properties. Sportzfolio is currently operational and features a user experience and property search functionality similar to leading online real estate marketplaces. Note 2: Going Concern As of September 30, 2026, the Company had cash and cash equivalents of $ 500 , current liabilities of approximately $ 22.8 million, and has incurred significant losses from the previous clinic operations. The Company’s activities are subject to significant risks and uncertainties, including failing to secure additional funding to execute its business plan. As a result of these factors, there is substantial doubt about the ability of the Company to continue as a going concern for one year from the date the financial statements are issued. The Company’s continuance is dependent on raising capital and generating revenues sufficient to sustain operations. However, as of the date of these consolidated financial statements, no formal agreement exists. The accompanying consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts classified as liabilities that might be necessary should the Company be forced to take any such actions. Note 3: Summary of Significant Accounting Policies Basis of Presentation – The consolidated financial statements are prepared in conformity with accounting principles accepted in the United States of America (“GAAP”). 5 Table of Contents The consolidated financial statements and related disclosures as of September 30, 2026, are unaudited, pursuant to the rules and regulations of the United States Securities and Exchange Commission (“ SEC ”). Certain information and footnote disclosures normally included in financial statements prepared in accordance with US GAAP",
+   "During the nine months ended September 30, 2026, we recorded a loss on legal settlement of $0. During the nine months ended September 30, 2025, we recorded a loss on legal settlement of $500,000. During the nine months ended September 30, 2026, we recorded a loss on revaluation of derivative liabilities of $8,707. During the nine months ended September 30, 2025, we recorded a gain on revaluation of derivative liabilities of $3,513,655. During the nine months ended September 30, 2026, we recorded a loss on settlement of Series A preferred shares of $121,589. During the nine months ended September 30, 2025, we recorded a loss on revaluation of Series A preferred shares of $646,653. 22 Table of Contents Liquidity and Capital Resources To date, we have not generated sufficient revenue from operations to support our operations. We have financed our operations through the sale of equity securities and short-term borrowings. As of November 16, 2026, we had cash of approximately $100 compared to cash of $500 as of September 30, 2026. Our Company’s recurring losses from operations, negative cash flows from operations and our need to raise additional funding to finance our operations raise substantial doubt about our ability to continue as a going concern. Net cash used in operating activities was $718,802 for the nine months ended September 30, 2026. This is the result of the development of its new software platforms and other administrative activities. Cash used in operations for the nine months ended September 30, 2025, was $308,963. Net cash used in investing activities was the result of the Company advancing $55,500 in unsecured funds to an unrelated third party for the nine months ended September 30, 2026, compared to no investing activities for the nine months ended September 30, 2025. Net cash provided by financing activities for the nine months ended September 30, 2026, was $673,945, compared to $305,882 for the nine months ended September 30, 2025. Cash provided by financing activities for the nine months ended September 30, 2026, was the result of cash proceeds from convertible promissory notes of $471,000, cash proceeds from notes payable of $180,000 and cash proceeds from advances from related parties of $43,300, offset by the repayment of principal on the SBA loan in the amount of $20,385. Cash provided by financing activities for the nine months ended"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/mitiex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/mitiex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/miti-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/miti-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/miti-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/miti-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/802257/000118518526005594/miti-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

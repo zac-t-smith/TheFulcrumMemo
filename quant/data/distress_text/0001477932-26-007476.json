@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001477932-26-007476",
+ "cik": "1490873",
+ "company": "ECO SCIENCE SOLUTIONS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-12-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi_10q.htm",
+  "chars_total": 81093,
+  "going_concern": [
+   "split were rounded in accordance with the terms of the corporate action. The reverse stock split did not affect the number of authorized shares of common stock or the par value per share. In accordance with ASC 260, Earnings Per Share, all share and per-share amounts presented in the accompanying consolidated financial statements, including shares issued and outstanding, earnings (loss) per share, weighted average shares outstanding, exercise prices, conversion prices, and all other per-share data for all periods presented, have been retroactively adjusted to reflect the reverse stock split, unless otherwise indicated. Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company has not generated significant revenues to date and has never paid any dividends and is unlikely to pay dividends or generate significant earnings in the immediate or foreseeable future. As reflected in the accompanying consolidated financial statements, the Company had an accumulated deficit of $ 70,008,090 and working capital deficit of $ 1,870,779 as of October 31, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued. Management intends to fund operations through additional debt and equity financings, strategic transactions, improved operating performance and other capital raising initiatives. However, there can be no assurance that the Company will be successful in obtaining additional financing or achieving profitable operations. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. F-5 Table of Contents ECO SCIENCE SOLUTIONS, INC. NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES The summary of significant accounting policies is presented to assist in understanding the Company’s financial statements. The accounting policies conform to U.S. GAAP. Other than the revenue recognition policies for transaction and processing revenue, hosting fees, and website design and testing fees, and the customer deposit and restricted cash policies, each applied from the commencement of revenue-generating operations and describ",
+   "nd contingent liabilities, which could materially adversely affect the Company's business, results of operations and financial condition. Any future funding might require the Company to obtain additional equity or debt financing, which might not be available on terms favorable to the Company, or at all, and such financing, if available, might be dilutive. Going Concern These unaudited condensed consolidated financial statements have been prepared on a going concern basis, which implies that the Company will continue to realize its assets and discharge its liabilities in the normal course of business. The Company has not generated significant revenues to date and has never paid any dividends and is unlikely to pay dividends or generate significant earnings in the immediate or foreseeable future. As of October 31, 2026, the Company had a working capital deficit of $1,870,779 and an accumulated deficit of $70,008,090. The continuation of the Company as a going concern is dependent upon the continued financial support from its shareholders, the ability to raise equity or debt financing, and the attainment of profitable operations from the Company's future business. These factors raise substantial doubt regarding the Company's ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded assets, or the amounts and classification of liabilities that might be necessary in the event the Company cannot continue in existence. Liquidity and Capital Resources As of October 31, 2026 and January 31, 2026, the Company had $8,451 and $32,699 in cash, respectively, restricted cash of $454 and $nil, respectively, and total current assets of $17,242 and $70,824, respectively. As of October 31, 2026 and January 31, 2026, the Company had an intangible asset, net, of $77,778 and $100,000, respectively, and total assets of $95,020 and $170,824, respectively. Total liabilities at October 31, 2026 and January 31, 2026 were $1,888,021 and $1,239,788, respectively. The Company has insufficient funds to meet its ongoing operations and has historically been funded through loans and advances from its sole officer, Mr. Michael Rountree. The Company has limited financial resources available outside loans and advances from its officers and directors. There can be",
+   "March 1, 2026, the date the asset was placed in service. No impairment was recognized during the nine months ended October 31, 2026. Revenue Recognition The Company recognizes revenue in accordance with ASC 606. Transaction and processing revenue generated through the HerboPay platform is recognized on a net basis, as the Company acts as an agent in arranging payment processing services that are controlled by third-party sponsor banks and card networks. Revenue is recognized at the point in time a transaction is authorized and executed. Hosting fees are recognized over the period in which the hosting services are provided, and website design and testing fees are recognized when the related services are completed. Amounts received from customers in advance of the related services being provided are recorded as customer deposits, a current liability, until the related performance obligations are satisfied. Going Concern The preparation of the Company's financial statements requires management to assess the Company's ability to continue as a going concern within one year after the date the financial statements are issued. As described above and in Note 1 to the financial statements, substantial doubt exists regarding the Company's ability to continue as a going concern. 8 Table of Contents Recently Issued Accounting Pronouncements The Company has adopted ASU 2023-07 (Segment Reporting), ASU 2023-09 (Income Taxes), ASU 2025-05 (Credit Losses), and ASU 2020-06 (Convertible Instruments), none of which had a material impact on its condensed consolidated financial statements. The Company is evaluating the impact of recently issued standards that are not yet effective, including ASU 2024-03 (Disaggregation of Income Statement Expenses), ASU 2025-06 (Internal-Use Software), and ASU 2025-11 (Interim Reporting). See Note 2 to the unaudited condensed consolidated financial statements for additional information. ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK The Company is a smaller reporting company as defined by Rule 12b-2 of the Securities Exchange Act of 1934 and is not required to provide the information under this item. ITEM 4. CONTROLS AND PROCEDURES Disclosure Controls and Procedures Our management is responsible for establishing and maintaining a system of disclosure controls and procedures (as defined in Rule 13a-15(e) and 15d-15(e) under th"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi_ex31.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi_ex32.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi-20261031_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1490873/000147793226007476/essi-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

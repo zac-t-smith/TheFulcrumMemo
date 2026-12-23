@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119728",
+ "cik": "1956648",
+ "company": "CO2 Energy Transition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/ea0311189-10q_co2energy.htm",
+  "chars_total": 126899,
+  "going_concern": [
+   "in operations for a reasonable period of time, which is considered to be one (1) year from the date of the issuance of the accompanying unaudited condensed financial statements. The Company has until June 22, 2027 (using all available monthly extensions) to consummate a Business Combination. If a Business Combination is not consummated by then, the Company may, however, elect to seek to extend the Combination Period consistent with its governing documents, applicable laws, regulations and stock exchange rules. Such an extension will require the approval of the Company’s stockholders, and the Public Stockholders will be provided the opportunity at that time to redeem all or a portion of their Public Shares, which may have a material adverse effect on the amount held in the Trust Account and other adverse effects on the Company. Should a Business Combination not occur, there may be a mandatory liquidation of the Trust Account and subsequent dissolution of the Company. The Company cannot provide any assurance that its plans to raise capital or to consummate an initial Business Combination will be successful. Such potential liquidity shortfall and mandatory liquidation condition raise substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2. SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in the unaudited condensed financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited condensed financial statements include all adjustments, consisting of a normal recurring nature, which are necessary for a fai",
+   "Topic 205-40, “Presentation of Financial Statements - Going Concern,” we have determined that we have incurred and expect to continue to incur significant costs in pursuit of our acquisition plans. As of September 30, 2026, we had $13,095 of cash held outside the Trust Account and a working capital deficit of $1,387,723. We are dependent on loans from our Sponsor, which is under no obligation to advance funds to us, to fund our working capital requirements and the monthly extension payments of $30,921 required to extend the Combination Period. We have until June 22, 2027 (if all available monthly extensions are exercised) to consummate a Business Combination. Management plans to address these conditions through continued borrowings from the Sponsor under the Working Capital Note and the consummation of a Business Combination; however, there is no assurance that such funding will be available or that we will consummate a Business Combination by June 22, 2027. If a Business Combination is not consummated by then, there will be a mandatory liquidation of the Trust Account and subsequent dissolution of the Company. The potential liquidity shortfall and the mandatory liquidation raise substantial doubt about the Company’s ability to continue as a going concern for one year from the date the unaudited condensed financial statements are issued. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than an agreement to pay the Sponsor $10,000 per month for office space, utilities, secretarial support and other adm"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/ea031118901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/ea031118901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/ea031118901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/ea031118901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/noem-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/noem-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/noem-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/noem-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956648/000121390026119728/noem-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

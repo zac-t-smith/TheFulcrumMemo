@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001437749-26-036163",
+ "cik": "1847874",
+ "company": "Mobile Infrastructure Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/minf20260930_10q.htm",
+  "chars_total": 101058,
+  "going_concern": [
+   "GAAP applicable to a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The going concern basis assumes that we will be able to meet our obligations and continue our operation one year from the date of the filing of this quarterly report on Form 10 -Q (this “Quarterly Report”), which is dependent upon our ability to effectively implement plans related to the Line of Credit and notes payable that mature within one year after the date of the filing of the Quarterly Report. We have incurred net losses since our inception and anticipate net losses for the near future. We have $ 28.9 million of debt due within twelve months of the date of the filing of the Quarterly Report which is comprised of $ 22.9 million related to the Line of Credit (as defined herein) and $ 6.0 million of notes payable. Additionally, as of the date of this filing, the Line of Credit has $ 6.5 million of accrued interest that is due upon maturity. We do not currently have sufficient cash on hand, liquidity or projected cash flows to repay the outstanding amounts and related interest due upon maturity. These conditions and events raise substantial doubt about the Company’s ability to continue as a going concern. Management has approved a plan to extend the Line of Credit and to sell real estate assets to satisfy the debt maturities, allowing the Company to sell the properties on an orderly basis. Additionally, management is actively exploring alternative financing, which would have a maturity date beyond one year. Consistent with our past practice and our working relationship with our related party lender, we will request further extensions, if necessary, in order to allow us to sell properties on an orderly basis and/or obtain alternative financing. Management has determined that it is probable the plan will be successfully implemented. Accordingly, we have concluded that this plan alleviates substantial doubt about the Company’s ability to continue as a going concern. Use of Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenues and expenses during the re",
+   "rall capital structure. Key activities included refinancing existing notes payable into longer-term obligations, establishing a $40.4 million Line of Credit to support preferred stock redemptions and share repurchases, securing a $75.5 million 10-year CMBS financing collateralized by a seven-property pool, and completing an $84.4 million asset-backed securitization across 19 properties with an anticipated repayment date in 2030. Collectively, these transactions have meaningfully extended our weighted average debt maturity, diversified our sources of secured financing, and positioned us to manage obligations with greater flexibility going forward. We have $28.9 million of debt due within twelve months of the date of the filing of the Quarterly Report which is comprised of $22.9 million related to the Line of Credit (as defined herein) and $6.0 million of notes payable. Additionally, as of the date of this filing, the Line of Credit has $6.5 million of accrued interest that is due upon maturity. We do not currently have sufficient cash on hand, liquidity or projected cash flows to repay the outstanding amounts and related interest due upon maturity. These conditions and events raise substantial doubt about the Company’s ability to continue as a going concern. Management has approved a plan to extend the Line of Credit and to sell real estate assets to satisfy the debt maturities, allowing the Company to sell the properties on an orderly basis. Additionally, management is actively exploring alternative financing, which would have a maturity date beyond one year. Consistent with our past practice and our working relationship with our related party lender, we will request further extensions, if necessary, in order to allow us to sell properties on an orderly basis and/or obtain alternative financing. Management has determined that it is probable the plan will be successfully implemented. Accordingly, we have concluded that this plan alleviates substantial doubt about the Company’s ability to continue as a going concern. Asset Acquisitions Our future acquisitions or development of properties cannot be accurately projected because such acquisitions or development activities depend upon available opportunities that come to our attention and upon our ability to successfully acquire, develop, finance and lease such properties. However, we have identified a pipeline of"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/ex_1011185.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/ex_1011186.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/ex_1011187.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/beep-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/beep-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/beep-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/beep-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847874/000143774926036163/beep-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

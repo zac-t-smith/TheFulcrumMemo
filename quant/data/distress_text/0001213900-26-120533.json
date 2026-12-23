@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-120533",
+ "cik": "1424657",
+ "company": "Cuentas Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1424657/000121390026120533/ea0312475-nt10q_cuentas.htm",
+  "chars_total": 3879,
+  "nt_narrative": {
+   "text": "The Company could not complete the filing of its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, due to a delay in obtaining and compiling information required to be included in the Company’s Form 10-Q, which delay could not be eliminated by the Company without unreasonable effort and expense. In accordance with Rule 12b-25 of the Securities Exchange Act of 1934, as amended, the Company will file its Form 10-Q no later than the fifth calendar day following the prescribed due date.",
+   "chars_total": 509,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

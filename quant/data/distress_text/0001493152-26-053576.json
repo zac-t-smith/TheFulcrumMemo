@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-053576",
+ "cik": "1437517",
+ "company": "CYBERLOQ TECHNOLOGIES, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/form10-q.htm",
+  "chars_total": 67970,
+  "going_concern": [
+   "in the weighted average shares outstanding as they were anti-dilutive. The computation of earnings per share of common stock is based on the weighted average number of shares outstanding at the date of the financial statements. NOTE 2 – INTANGIBLE ASSETS Software, website and patents, recorded at cost, consisted of the following: SCHEDULE OF SOFTWARE AND COMPUTER EQUIPMENT September 30, 2026 December 31, 2025 CyberloQ platform $ 2,609,205 $ 2,186,904 Digital wallet 200,000 - Website 14,195 14,195 Patent 28,857 28,857 Fixed assets, gross 28,857 28,857 Less: accumulated amortization ( 3,635 ) ( 1,454 ) Fixed assets, net $ 2,848,622 $ 2,228,502 Amortization expense was $ 2,181 and $ 1,454 at September 30, 2026 and December 31, 2025. F- 8 CyberloQ Technologies, Inc. NOTES TO CONSOLIDATED CONDENSED FINANCIAL STATEMENTS (unaudited) For the Nine months Ended September 30, 2026 NOTE 3 – GOING CONCERN The Company has incurred losses since Inception resulting in an accumulated deficit of $ 10,505,766 as of September 30, 2026 that includes a loss of $ 745,990 for the nine months ended September 30, 2026. Further losses are anticipated in the development of its business. Accordingly, there is substantial doubt about the entity’s ability to continue as a going concern within one year after the financial statements are issued. The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America, which contemplate continuation of the Company as a going concern. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that could result from the outcome of this uncertainty. The ability to continue as a going concern is dependent upon the Company generating profitable operations in the future and, or, obtaining the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses. The Company intends to position itself so that it may be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will b"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.5(I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/ex3-5i.htm",
+   "description": "EX-3.5(I)"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/cloq-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/cloq-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/cloq-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/cloq-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1437517/000149315226053576/cloq-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001494413-26-000050",
+ "cik": "1494413",
+ "company": "Quantum X Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/qutx10q32026.htm",
+  "chars_total": 115292,
+  "going_concern": [
+   "tatements of operations, stockholders’ deficit and cash flows of Quantum X, Inc. The financial statements have been prepared in accordance with accounting principles generally accepted in the United States. The interim financial information is unaudited. In the opinion of management, all adjustments necessary to present fairly the financial position as of September 30, 2026 and the results of operations and cash flows presented herein have been included in the financial statements. All such adjustments are of a normal and recurring nature. Interim results are not necessarily indicative of results of operations for the full year. GOING CONCERN The Company's financial statements are prepared in accordance with generally accepted accounting principles applicable to a going concern. This contemplates the realization of assets and the liquidation of liabilities in the normal course of business. During the nine months ended September 30, 2026, the Company incurred a net loss of $ 2,927,672 and used cash in operating activities of $ 868,710 , and on September 30, 2026, had stockholders’ deficit of $ 2,631,455 and an accumulated deficit of $ 97,932,674 . These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date that the financial statements are issued. The Company will be dependent upon the raising of additional capital through placement of its common stock in order to implement its business plan. There can be no assurance that the Company will be successful in this situation. These financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or amounts and classifications of liabilities that might result from this uncertainty. We are currently funding our operations by way of cash advances from our Chief Executive Officer, note holders, shareholders and others; however, we do not have any oral or written agreements with them or others to loan or advance funds to us. There can be no assurances that we will be able to receive loans or advances from them or other persons in the future. 9 PRINCIPLES OF CONSOLIDATION The consolidated financial statements include the accounts of the Company and its wholly owned subsidiaries, Two Hands Canada Corporation and Meridian Capital Management Inc. All intercompany transac",
+   "pectively. These cash advances earns interest at 8% per annum, is unsecured and is due on demand. As of September 30, 2026, we had cash of $79,508, working capital (deficiency) of $(3,065,331) and total liabilities of $3,317,475. Our working capital as of September 30, 2026 and December 31, 2025 is as follows: September 30, 2026 December 31, 2025 Current assets $ 246,160 $ 254,236 Current liabilities 3,311,491 2,264,701 Working capital (Deficiency) $ (3,065,331 ) $ (2,010,465 ) 26 The Company is continuing to focus improving cash flows from operations reducing expenses, managing accounts payable balances and by paying our officers, directors, consultants and staff with our stock. The Company’s financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. During the nine months ended September 30, 2026, the Company incurred a net loss of $2,927,672 and used cash in operating activities of $868,710, and on September 30, 2026, had stockholders’ deficit of $2,631,455 and an accumulated deficit of $97,932,674. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern within one year of the date that the financial statements are issued. The Company’s independent registered public accounting firm, in their report on the Company’s financial statements for the year ended December 31, 2025, contains an explanatory paragraph regarding the Company’s ability to continue as a going concern. The Company’s financial statements do not include any adjustments that might result from the outcome of this uncertainty should we be unable to continue as a going concern. Over the next 12 months we expect to spend approximately $1,070,000 in cash for operations, legal, accounting, and related services and to implement our business plan. We hope to be able to compensate our independent contractors with stock-based compensation, which will not require us to use our cash, although there can be no assurances that we will be successful in these efforts. Cash Required to Implement of Business Plan General and Administration $ 300,000 Scalova/EntangleX buildout and monthly operating costs (Note 8) 520,000 DailyLove agreement (Note 10) 250,000 Total Estimated Cash Expenditures $ 1,070,000 We expec"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/ex311.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/ex312.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/ex321.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/ex322.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/qutx-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/qutx-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/qutx-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/qutx-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1494413/000149441326000050/qutx-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

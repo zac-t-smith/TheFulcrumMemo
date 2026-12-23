@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001718939-26-000070",
+ "cik": "1718939",
+ "company": "T Stamp Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930.htm",
+  "chars_total": 241806,
+  "going_concern": [
+   "30, 2026 of $ 7.29 million, net operating cash outflows of $ 6.68 million for the same period, positive working capital of $ 2.50 million, and an accumulated deficit of $ 77.07 million as of September 30, 2026. The Company’s ability to continue as a going concern in the next twelve months, following the date the unaudited condensed consolidated financial statements were available to be issued, is dependent upon its ability to produce revenues and/or obtain financing sufficient to meet current and future obligations and deploy such to produce profitable operating results. Management has evaluated these conditions and plans to generate revenue and raise capital as needed to satisfy its capital needs. While the negotiation of significant additional revenue is well advanced, it has not reached a stage that allows it to be factored into a going concern evaluation. In addition, although the Company has previously been successful in raising capital as needed and has already made plans to do so as well as restructuring expenses to meet the Company’s cash needs, no assurance can be given that the Company will be successful in its capital raising efforts. These factors, among others, raise substantial doubt about the ability of the Company to continue as a going concern for twelve months since the issuance date. Basis of Presentation — The accompanying unaudited condensed consolidated financial statements have been prepared in conformity with U.S. Generally Accepted Accounting Principles (“U.S. GAAP”) and pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (the “SEC”). The accompanying unaudited condensed consolidated financial statements have been prepared on a basis which assumes that the Company will continue as a going concern, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. Basis of Consolidation — The accompanying unaudited condensed consolidated financial statements reflect the activity of the Company and its active subsidiaries, Trust Stamp Malta Limited (“Trust Stamp Malta”), Biometric Innovations Limited (“Biometrics”), Trust Stamp Rwanda Limited, Trust Stamp Denmark ApS, Lexverify Ltd., Trust Stamp Nigeria Limited, Sovereign Technology Centre Limited (\"STC\") as well as dormant subsidiaries including Quantum Foundation, Trusted Mail Inc. (“Tru",
+   "erated profits, with a Net loss for the nine months ended September 30, 2026 of $7.29 million, net operating cash outflows of $6.68 million for the same period, and an accumulated deficit of $77.07 million as of September 30, 2026. The Company’s ability to continue as a going concern in the next twelve months, following the date the consolidated financial statements were available to be issued, is dependent upon its ability to produce revenues and/or obtain financing sufficient to meet current and future obligations and deploy such to produce profitable operating results. Management has evaluated these conditions and plans to generate revenue and raise capital as needed to satisfy its capital needs. While the negotiation of significant additional revenue is well advanced, it has not reached a stage that allows it to be factored into a going concern evaluation. In addition, although the Company has previously been successful in raising capital as needed and has already made plans to do so as well as restructuring expenses to meet the Company’s cash needs, no assurance can be given that the Company will be successful in its capital raising efforts. These factors, among others, raise substantial doubt about the ability of the Company to continue as a going concern for 12 months since issuance date. 57 Cash Flows The following table summarizes our cash flows for the nine months ended September 30, 2026 and 2025: For the nine months ended September 30, 2026 2025 Net cash flows from operating activities $ (6,680,983) $ (4,014,699) Net cash flows from investing activities $ (738,854) $ (664,521) Net cash flows from financing activities $ 4,563,298 $ 7,323,082 Operating Activities Net cash flows used in operating activities increased by 66.41% from $4.01 million during the nine months ended September 30, 2025, to $6.68 million during the nine months ended September 30, 2026. Of the $7.29 million Net loss for the nine months ended September 30, 2026, there were various cash and non-cash adjustments that were added back to the Net loss to arrive at $6.68 million cash used for operating activities for the nine months ended September 30, 2026. Those adjustments included the add back of $938 thousand related to stock-based compensation. There was a $338 thousand increase in stock-based compensation during the nine months ended September 30, 2026 compared to the nine mont"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930xex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930xex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930xex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1718939/000171893926000070/idai-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

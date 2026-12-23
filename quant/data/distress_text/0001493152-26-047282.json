@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-047282",
+ "cik": "2100704",
+ "company": "East West Ave Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/form10-q.htm",
+  "chars_total": 94932,
+  "going_concern": [
+   "uidating distributions, if any), and (iii) as promptly as reasonably possible following such redemption, subject to the approval of the Company’s remaining shareholders and its board of directors, liquidate and dissolve, subject in each case to its obligations under Nevada law to provide for claims of creditors and the requirements of other applicable law. There will be no redemption rights or liquidating distributions with respect to the Company’s Public Rights (as defined below), which will expire worthless if the Company fails to complete its initial Business Combination within the Combination Period. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that the mandatory liquidation and subsequent dissolution that would be required if the Company is unable to complete an initial Business Combination by the end of the Combination Period, together with the redemption features of the Public Shares that are classified as temporary equity, raise substantial doubt about the Company’s ability to continue as a going concern for a period of at least one year from the date these unaudited condensed financial statements are issued. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. The financial statement does not include any adjustments that might result from the outcome of this uncertainty. Basis of Presentation These accompanying unaudited condensed financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America (“U.S. GAAP”) and pursuant to the rules and regulations of the Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in unaudited condensed financial statements prepared in accordance with US GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ewav-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ewav-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ewav-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ewav-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226047282/ewav-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

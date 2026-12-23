@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-055703",
+ "cik": "793524",
+ "company": "RESEARCH FRONTIERS INC",
+ "form": "8-K",
+ "filed_date": "2026-12-07",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226055703/form8-k.htm",
+  "chars_total": 9072,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously reported in the Current Report on Form 8-K filed by Research Frontiers Incorporated (the “Company”) on June 5, 2026, on June 2, 2026 the Company received two deficiency notification letters from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”). The letters advised the Company that it did not satisfy the $1.00 minimum bid price requirement for continued listing on The Nasdaq Capital Market set forth in Nasdaq Listing Rule 5550(a)(2) (the “Bid Price Rule”) or the $35,000,000 minimum market value of listed securities requirement set forth in Nasdaq Listing Rule 5550(b)(2) (the “MVLS Rule”). In accordance with Nasdaq Listing Rules 5810(c)(3)(A) and 5810(c)(3)(C), the Company was provided 180 calendar days, or until November 30, 2026, to regain compliance with each rule. On December 2, 2026, the Company received a letter from the Staff (the “Staff Determination”) indicating that the Company had not regained compliance with either the Bid Price Rule or the MVLS Rule by November 30, 2026. The Staff Determination also stated that the Company does not meet the continued listing requirements under the equity standard or the total assets/total revenue standard. As a result, the Staff determined that, unless the Company requests an appeal by December 9, 2026, the Company’s common stock will be scheduled for delisting from The Nasdaq Capital Market, trading in the common stock on the Nasdaq Capital Market will be suspended at the opening of business on December 11, 2026, and Nasdaq will file a Form 25-NSE with the Securities and Exchange Commission (the “SEC”) to remove the common stock from listing and registration on The Nasdaq Stock Market. Under the Nasdaq Listing Rule 5800, the Company may appeal the Staff Determination to a Nasdaq Hearings Panel (the “Panel”) by submitting a hearing request and a non-refundable $20,000 hearing fee by 4:00 p.m. Eastern Time on December 9, 2026. A timely hearing request would stay the suspension and the filing of the Form 25-NSE pending the Panel’s decision. The Staff Determination noted that the Panel would ask the Company to present a plan to regain compliance, which may include a commitment to effect a reverse stock split if necessary. The Company is evaluating the Staff Determination and its options, including whether to request a hearing. In the meantime, the Company has applied to have its common stock quoted on the OTCQB Venture Market operated by OTC Markets Group Inc. If the Company does not request a hearing by December 9, 2026, trading in the common stock on The Nasdaq Capital Market will be suspended at the opening of business on December 11, 2026, Nasdaq will thereafter file a Form 25-NSE with the SEC, and the Company expects that its common stock would be quoted on the OTCQB under its current trading symbol, “REFR”, beginning on or about December 11, 2026. The Company expects that if there is a move from the Nasdaq Capital Market to the OTC, there will be no interruption in the trading of the Company’s common stock on the public markets. The Company will discuss these matters on an investor conference call scheduled for December 10, 2026, described in Item 7.01 below. There can be no assurance that the common stock will be quoted on the OTCQB or any other market, or that an active trading market for the common stock will continue. A transition to over-the-counter quotation could reduce the liquidity of the common stock, widen bid-ask spreads, reduce analyst and institutional interest. In addition, because the common stock of the Company trades below $5.00 per share, once it is no longer listed on a national securities exchange, in some circumstances broker-dealers may be required to provide additional disclosure to their customers and to follow additional sales practice requirements before effecting certain trades in the common stock. The Company intends to remain subject to the reporting requirements of the Securities Exchange Act of 1934, as amended, and to continue filing annual, quarterly and current reports with the SEC. If the Company moves from the Nasdaq Capital Market to the OTC, the Company may later seek to relist its common stock on Nasdaq or another national securities exchange if and when it satisfies the applicable initial listing requirements, although there can be no assurance that it will do so. A change in listing from the Nasdaq Capital Market to the OTC market would not change shareholders’ ownership of their shares, and shareholders would not need to take any action. The Company’s business operations, patents and license agreements would not be affected by a move from the Nasdaq Capital Market to the OTC market.",
+    "chars_total": 4829,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01. Regulation FD Disclosure. The Company is scheduled to host a conference call for investors at 4:30 p.m. Eastern Time on Thursday, December 10, 2026 to discuss the matters described in Item 3.01 of this Current Report on Form 8-K and to provide a business update. Who: Joseph M. Harary, President and Chief Executive Officer Date/Time: Thursday, December 10, 2026, 4:30 p.m. Eastern Time Dial-in Information: 1-888-334-5785 Conference Link: https://join.broaddata.com/?id=research-frontiers Questions: Email to Questions@SmartGlass.com Replay: Available on Friday, December 11, 2026 for 90 days at https://smartglass-ir.com/ Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements, including statements regarding the possible suspension and delisting of the Company’s common stock from The Nasdaq Capital Market, the expected quotation of the common stock on the OTCQB Venture Market, the Company’s continued SEC reporting, and any future application to relist on a national securities exchange. These statements are based on current expectations and involve risks and uncertainties, many of which depend on third parties, including Nasdaq, OTC Markets Group Inc., FINRA and market makers. Actual results may differ materially. Factors that could cause such differences include a delay in or denial of OTCQB quotation, reduced liquidity and market price volatility following a delisting, and the other risks described in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025 and its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026. The Company undertakes no obligation to update any forward-looking statement, except as required by law.",
+    "chars_total": 1732,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226055703/refr-20261202.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226055703/refr-20261202_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226055703/refr-20261202_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

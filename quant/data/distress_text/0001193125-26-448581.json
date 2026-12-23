@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-448581",
+ "cik": "1590877",
+ "company": "REGENXBIO Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm",
+  "chars_total": 184940,
+  "going_concern": [
+   "nsing and collaboration arrangements, or other non-dilutive financings. There is no assurance that the Company will be able to raise sufficient capital or obtain financing on favorable terms, or at all. As of September 30, 2026, the Company had cash, cash equivalents and marketable securities of $ 251.0 million. In October 2026, the Company received a payment of $ 39.0 million pursuant to a settlement agreement with Sarepta Therapeutics, Inc. (Sarepta). Please refer to Note 8 for further information regarding the settlement agreement with Sarepta. Management believes the Company's cash, cash equivalents and marketable securities as of September 30, 2026, along with the settlement proceeds received in October 2026, are sufficient to fund operations into the late fourth quarter of 2027. This estimate is based on the Company's current operating plan and excludes the potential effects of any future financings or material milestone payments that may be received under the Company's licensing and collaboration arrangements. The Company has based this estimate on assumptions that may prove to be wrong, and it could exhaust its capital resources sooner than expected. These conditions raise substantial doubt about the Company's ability to continue as a going concern within 12 months from the date these consolidated financial statements were issued. The Company’s ability to continue as a going concern will depend heavily on the successful development, approval and commercialization of its product candidates and its ability to raise additional capital to fund its operations. If the Company is unable to raise capital sufficient to meet its working capital needs in the future, it may be forced to delay expenditures, reduce the scope of its development activities or make other changes to its operating plans. 2. Summary of Significant Accounting Policies Basis of Presentation and Principles of Consolidation The accompanying consolidated financial statements are unaudited and have been prepared in conformity with accounting principles generally accepted in the United States of America (GAAP). The interim unaudited consolidated financial statements have been prepared on the same basis as the annual audited consolidated financial statements as of and for the year ended December 31, 2025 included in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025,",
+   "ved, commercialization of our product candidates, as well as additional capital expenditures needed to support these activities. Because of the numerous risks and uncertainties associated with the development and commercialization of gene therapy product candidates, we are unable to estimate the total amount of operating expenditures and capital outlays necessary to complete the development and commercialization of our product candidates. We expect that our cash, cash equivalents and marketable securities of $251.0 million as of September 30, 2026, along with the $39.0 million in settlement proceeds received from Sarepta in October 2026, are sufficient to fund our operating expenses and capital expenditure requirements, and to meet our financial commitments and obligations, into the late fourth quarter of 2027. This estimate is based on our current operating plan, and excludes the potential effects of any future financings or material milestone payments that may be received under our licensing and collaboration arrangements. We have based this estimate on assumptions that may prove to be wrong, and we could exhaust our capital resources sooner than expected. These conditions raise substantial doubt about our ability to continue as a going concern within 12 months from the issuance date of our consolidated financial statements for the three and nine months ended September 30, 2026 included in this Quarterly Report on Form 10-Q. Our ability to continue as a going concern will depend heavily on the successful development, approval and commercialization of our product candidates and our ability to raise additional capital to fund operations. If we are unable to raise capital sufficient to meet our working capital needs in the future, we may be forced to delay expenditures, reduce the scope of our development activities or make other changes to our operating plans. 40 Table of Contents Cash Flows Our consolidated cash flows were as follows (in thousands): Nine Months Ended September 30, 2026 2025 Net cash used in operating activities $ (99,815 ) $ (71,673 ) Net cash provided by (used in) investing activities 50,360 (53,406 ) Net cash provided by financing activities 110,784 126,355 Net increase in cash and cash equivalents and restricted cash $ 61,329 $ 1,276 Cash Flows from Operating Activities Our net cash used in operating activities for the nine months ended"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-ex10_1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

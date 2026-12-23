@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-053509",
+ "cik": "1080657",
+ "company": "Presidio Property Trust, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1080657/000149315226053509/form8-k.htm",
+  "chars_total": 6100,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 18, 2026, Presidio Property Trust, Inc. (the “Company”) received a letter from the Listing Qualifications Department of thee Nasdaq Stock Market LLC (“Nasdaq”) indicating that, based upon the closing bid price of the Company’s Series A common stock (the “common stock”) for the 30 consecutive business day period from October 7, 2026 through November 17, 2026, the Company did not meet the minimum bid price of $1.00 per share required for continued listing on The Nasdaq Capital Market pursuant to Nasdaq Listing Rule 5550(a)(2). The letter also indicated that the Company will be provided with a compliance period of 180 calendar days, or until May 17, 2027 (the “Compliance Period”), in which to regain compliance pursuant to Nasdaq Listing Rule 5810(c)(3)(A). In order to regain compliance with Nasdaq’s minimum bid price requirement, the Company’s common stock must maintain a minimum closing bid price of $1.00 for at least ten consecutive business days during the Compliance Period, although Nasdaq may, in its discretion, require the Company to satisfy this requirement for a longer period, generally no more than 20 consecutive business days. If the Company chooses to effect a reverse stock split to regain compliance, it must complete the reverse stock split no later than ten business days prior to the expiration of the Compliance Period. In the event the Company does not regain compliance by the end of the Compliance Period, the Company may be eligible for additional time to regain compliance. To qualify, the Company will be required to meet the continued listing requirement for the market value of its publicly held shares and all other initial listing standards for The Nasdaq Capital Market, with the exception of the bid price requirement, and will need to provide written notice of its intention to cure the deficiency during the second compliance period, by effecting a reverse stock split if necessary. If the Company meets these requirements, the Company may be granted an additional 180 calendar days to regain compliance. However, if it appears to Nasdaq that the Company will be unable to cure the deficiency, or if the Company is not otherwise eligible for the additional cure period, Nasdaq will provide notice that the Company’s common stock will be subject to delisting, at which time the Company may appeal the delisting determination to a Nasdaq Hearings Panel. If during any compliance period the common stock has a closing bid price of $0.10 or less for ten consecutive trading days, the Listing Qualifications Department shall issue a Staff Delisting Determination under Nasdaq Listing Rule 5810 with respect to that security. The letter has no immediate impact on the listing of the Company’s common stock, which will continue to be listed and traded on The Nasdaq Capital Market, subject to the Company’s compliance with the other listing requirements of The Nasdaq Capital Market. Although the Company will use all reasonable efforts to achieve compliance with Rule 5550(a)(2), there can be no assurance that the Company will be able to regain compliance with that rule or will otherwise be in compliance with other listing criteria of The Nasdaq Capital Market.",
+    "chars_total": 3327,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080657/000149315226053509/sqft-20261118.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080657/000149315226053509/sqft-20261118_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080657/000149315226053509/sqft-20261118_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1080657/000149315226053509/sqft-20261118_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

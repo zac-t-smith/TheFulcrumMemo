@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001104659-26-127076",
+ "cik": "1823000",
+ "company": "CONX Corp.",
+ "form": "8-K",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1823000/000110465926127076/tm2629424d1_8k.htm",
+  "chars_total": 7735,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02. Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review. In the course of preparing CONX Corp.’s (the “Company”) Annual Report on Form 10-K for the year ended December 31, 2025, the Company’s management identified an error in the presentation of the consolidated statement of cash flows for the year ended December 31, 2024. Specifically, the Company had incorrectly presented interest income earned on investments classified as cash and cash equivalents as a reconciling adjustment to net income within cash flows from operating activities under the indirect method, and presented a corresponding amount as “sales of marketable securities” within cash flows from investing activities. Because the underlying investments qualify as cash and cash equivalents under U.S. generally accepted accounting principles (“GAAP”), movements between those investments and cash do not constitute investing activities under Accounting Standards Codification (“ASC”) 230, Statement of Cash Flows, and, because the related interest income is already reflected in net income, no separate reconciling adjustment within cash flows from operating activities is appropriate. Correction of this error and a $25,391 error in the reconciling adjustment for gain (loss) on available-for-sale securities, which was not material individually, is expected to increase net cash provided by operating activities for the year ended December 31, 2024 by approximately $5.9 million, changing net cash used in operating activities of approximately $4.9 million, as previously reported, to net cash provided by operating activities of approximately $1.0 million, and to increase net cash used in investing activities by approximately $5.9 million, from approximately $55.1 million, as previously reported, to approximately $61.0 million (the “Restatement”). The Restatement has no impact on the Company’s net income, earnings per share, total assets, total liabilities, stockholders’ equity, cash and cash equivalents or net change in cash and cash equivalents. Based on both quantitative and qualitative considerations under Staff Accounting Bulletin No. 99 and ASC 250, Accounting Changes and Error Corrections, the Company’s management determined that the error was material to the Company’s previously issued consolidated statement of cash flows for the year ended December 31, 2024, and that the Restatement is required. On November 13, 2026, the audit committee of the Company’s board of directors (the “Audit Committee”), based on management’s recommendation and after consulting with management and the Company’s independent registered public accounting firm, concluded that the Company’s previously issued consolidated statement of cash flows for the year ended December 31, 2024 included in the Company’s Annual Report on Form 10-K filed with the Securities and Exchange Commission (the “SEC”) on November 28, 2025 (the “2024 Form 10-K”), should be restated and should no longer be relied upon due to the error described above. Similarly, the related Report of Independent Registered Public Accounting Firm on the Company’s consolidated financial statements as of and for the year ended December 31, 2024 included in the 2024 Form 10-K should no longer be relied upon. As a result, the Company determined that it will restate its consolidated statement of cash flows for the year ended December 31, 2024 in the comparative financial statements included in its Annual Report on Form 10-K for the year ended December 31, 2025, and will include a restatement footnote describing the nature of the correction and its effect on the affected line items. The Audit Committee and management have discussed the matters disclosed pursuant to this",
+    "chars_total": 3775,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823000/000110465926127076/conxu-20261113.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823000/000110465926127076/conxu-20261113_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823000/000110465926127076/conxu-20261113_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

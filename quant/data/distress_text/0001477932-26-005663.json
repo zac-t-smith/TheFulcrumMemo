@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001477932-26-005663",
+ "cik": "1035422",
+ "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-09-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth_10q.htm",
+  "chars_total": 26867,
+  "going_concern": [
+   "porting of income taxes. Deferred income taxes reflect the impact of temporary differences between the amount of assets and liabilities for financial reporting purposes and such amounts as measured by tax laws and regulations. Deferred tax assets, if any, include tax loss and credit carryforwards and are reduced by a valuation allowance if, based on available evidence, it is more likely than not that some portion or all of the deferred tax assets will not be realized. Intangible assets The Company’s intangible assets consist of trademarks and patents held across multiple countries. The patents are amortized over their useful lives, typically up to 20 years, which is the standard patent expiration period. The trademarks are amortized over their useful lives, typically up to 15 years. Costs associated with patents that have not yet received a grant number are typically recorded as deferred patent costs, and upon receipt of a grant number, are amortized. NOTE 3 - GOING CONCERN Historically, the Company has experienced, and the Company continues to experience, net losses from operations, negative cash flow from operating activities, and working capital deficits. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date of issuance of the audited financial statements. The Company has not yet begun principal operations, and therefore, net losses are expected. The financial statements do not reflect any adjustments that might result if the Company was unable to continue as a going concern. The Company anticipates that operating losses will continue in the near term as management continues efforts to acquire income producing assets. 9 CTT PHARMACEUTICAL HOLDINGS, INC. NOTES TO THE FINANCIAL STATEMENTS JUNE 30, 2026 NOTE 4 - COMPARATIVE FINANCIAL STATEMENTS The financial statements include certain prior-year summarized comparative information. Such information does not include all of the information required for financial statements presented in conformity with accounting principles generally accepted in the United States of America. Accordingly, such information should be read in conjunction with the Company’s financial statements for the year ended December 31, 2025, for the six months ended June 30, 2025, and for the six months ending June 30, 2026, from which the summarized information was d"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth-20260630.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth-20260630_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth-20260630_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth-20260630_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226005663/ctth-20260630_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

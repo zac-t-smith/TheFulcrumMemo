@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-128441",
+ "cik": "1094038",
+ "company": "Marker Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-20260930x10q.htm",
+  "chars_total": 98670,
+  "going_concern": [
+   "ock was $ 3.20 , and the purchase price per Pre-Funded Warrant and accompanying Private Placement Warrant to purchase a share of common stock was $ 3.199 . The transaction closed on December 23, 2024, with net proceeds from the sale of securities in the Private Placement of approximately $ 14.9 million, which does not include any proceeds that may be received upon exercise of any warrants issued in the Private Placement. Both the Pre-Funded Warrants and the Private Placement Warrants were not exercisable until the Company obtained shareholder approval, which was received on March 21, 2025. The Company expects to continue to incur substantial losses over the next several years during its development phase. Based on the Company’s lack of recurring revenues, anticipated uses of cash and historical recurring cash losses from operating activities, and cash, cash equivalents, and restricted cash as of September 30, 2026, the Company anticipates that it will be able to fund its operating expenses and capital expenditure requirements into the second quarter of 2027, assuming no additional grant funds are received, either from new grants or from existing awarded grants. These factors raise substantial doubt regarding the Company’s ability to continue as a going concern. Management is considering raising additional capital through the issuance of securities and intends to apply for additional grant funds, which could enable the Company to fund its operating expenses and capital expenditure requirements beyond the fourth quarter of 2027, although no assurance can be given that such capital or existing awarded grants will be earned or future grants will be awarded. The Company’s future cash requirements are based on the Company’s clinical and research and development plans, timing expectations related to the progress of its programs, and are subject to the Company’s ability to effectively manage its costs, raise additional capital, and receive additional grant funds, of which there can be no assurances. The Company’s assumptions may prove to be wrong, and the Company could utilize its available capital resources sooner than it currently expects. Furthermore, the Company’s operating plan may change, and it may need additional funds sooner than planned in order to meet operational needs and capital requirements for product development and commercialization. Because of the",
+   ",031,250 shares of common stock. The purchase price per share of common stock and accompanying Private Placement Warrant to purchase a share of common stock was $3.20, and the purchase price per Pre-Funded Warrant and accompanying Private Placement Warrant to purchase a share of common stock was $3.199. Total gross proceeds from the sale of securities in the Private Placement, before deducting commissions to the placement agent and estimated offering expenses, were approximately $16.1 million, which did not include any proceeds that may be received upon exercise of any warrants issued in the Private Placement. The transaction closed on December 23, 2024. Both the Pre-Funded Warrants and the Private Placement Warrants were not exercisable until the Company obtained shareholder approval. On March 21, 2025, the Company obtained shareholder approval for the exercise of such warrants. Going Concern We have no sources of income, other than grant income, to provide incoming cash flows to sustain our future operations. As outlined above, our ability to pursue our long-term planned business activities is dependent upon our successful efforts to raise additional capital. These factors raise substantial doubt regarding our ability to continue as a going concern. Our condensed consolidated financial statements have been prepared on a going concern basis, which implies that we will continue to realize our assets and discharge our liabilities in the normal course of business. Our financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should we be unable to continue as a going concern. Critical Accounting Estimates The condensed consolidated financial statements are prepared in conformity with U.S. GAAP, which require the use of estimates, judgments and assumptions that affect the reported amounts of assets and liabilities, the disclosure of contingent liabilities at the date of the financial statements, and the reported amounts of expenses in the periods presented. The Company’s critical accounting policies include grant income. The Company does not have any critical accounting estimates. With respect to grant income, the Company recognizes grant income when qualifying costs are incurred for the amount the Company is entitled to under the provisions of"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1094038/000110465926128441/mrkr-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

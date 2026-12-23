@@ -1,0 +1,65 @@
+{
+ "accession_no": "0002058359-26-000011",
+ "cik": "2058359",
+ "company": "Cal Redwood Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/cra-20260930.htm",
+  "chars_total": 96124,
+  "going_concern": [
+   "price of $ 10.00 per Unit. The Units would be identical to the Private Placement Units. As of September 30, 2026 and December 31, 2025, the Company had no borrowings under the Working Capital Loans. 7 CAL REDWOOD ACQUISITION CORP. NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (Unaudited) In connection with the Company’s assessment of going concern considerations in accordance with ASC Topic 205-40, “Presentation of Financial Statements-Going Concern,” the Company does not believe it will need to raise additional funds in order to meet the expenditures required for operating its business. However, if the estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination is less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to the initial Business Combination. The Company has the Completion Window (until May 27, 2027) to complete the initial Business Combination. Management has determined that the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination by May 27, 2027, raises substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty through the search for and completion of a Business Combination. There are no assurances that the Company’s plans to consummate a Business Combination will be successful by May 27, 2027. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2. SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of fi",
+   "half of the Company which may be in the form of non-interest bearing loans that are due on demand. At September 30, 2026 and December 31, 2025, we owed $3,668 and $29,694, respectively, to affiliates of the Company. We report this amount as due to affiliates on the Company’s condensed balance sheets. In connection with the Company’s assessment of going concern considerations in accordance with ASC Topic 205-40, “Presentation of Financial Statements-Going Concern,” the Company does not believe it will need to raise additional funds in order to meet the expenditures required for operating its business. However, if the estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination is less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to the initial Business Combination. The Company has the Completion Window (until May 27, 2027) to complete the initial Business Combination. Management has determined that the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination by May 27, 2027, raises substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty through the search for and completion of a Business Combination. There are no assurances that the Company’s plans to consummate a Business Combination will be successful by May 27, 2027. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 18 Contractual Obligations We do not have any long-term debt or capital lease obligations. The underwriters were entitled to an underwriting dis"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/ex31-1.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/ex31-2.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/ex32-1.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/ex32-2.htm",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/cra-20260930.xsd",
+   "description": ""
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/cra-20260930_cal.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/cra-20260930_def.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/cra-20260930_lab.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2058359/000205835926000011/cra-20260930_pre.xml",
+   "description": ""
+  }
+ ],
+ "exhibits": []
+}

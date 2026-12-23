@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001104659-26-127113",
+ "cik": "2064658",
+ "company": "Yorkville Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-20260930x10q.htm",
+  "chars_total": 118916,
+  "going_concern": [
+   "d in Note 6). On July 2, 2025, the Promissory Note was repaid in full. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205 - 40, “Presentation of Financial Statements — Going Concern”, subsequent to the consummation of the Initial Public Offering, the Company’s liquidity has been satisfied through the net proceeds from the consummation of the Initial Public Offering and the Private Placement Units held outside of the Trust Account. The Company has until June 30, 2027 to consummate a Business Combination. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. Further, the Company has incurred and expects to continue to incur significant costs in pursuit of a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete a Business Combination within the Completion Window, the Board would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Completion Window. As a result, management has determined that such an additional condition also raises substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. ​ Note 2 — Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the U.S. Securities and Exchange Commission (“SEC”). Certain information or footnote disclosures normally included in financ",
+   "is used, in whole or in part, as consideration to complete our initial business combination, the remaining proceeds held in the Trust Account will be used as working capital to finance the operations of the target business or businesses, make other acquisitions and pursue our growth strategies. 21 Table of Contents ​ As of September 30, 2026, we had cash of $44,834 held outside the Trust Account. We intend to use the funds held outside the Trust Account primarily to identify and evaluate target businesses, perform business due diligence on prospective target businesses, travel to and from the offices, plants or similar locations of prospective target businesses or their representatives or owners, review corporate documents and material agreements of prospective target businesses, and structure, negotiate and complete an initial business combination. We may need to raise additional funds in order to meet the expenditures required for operating our business prior to our initial business combination. We expect to incur significant costs related to identifying a target business, undertaking in-depth due diligence and negotiating an initial business combination. These conditions raise substantial doubt about our ability to continue as a going concern for a period of time within one year from the date that the financial statements accompanying this Quarterly Report are issued. In order to fund working capital deficiencies or finance transaction costs in connection with an initial Business Combination, our Sponsor or an affiliate of our Sponsor or certain of our officers and directors may, but are not obligated to, loan us funds as may be required. If we complete an initial Business Combination, we may repay such loaned amounts out of the proceeds of the Trust Account released to us. In the event that an initial Business Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts, but no proceeds from our Trust Account would be used for such repayment. Up to $1,500,000 of such Working Capital Notes may be convertible into units of the post-business combination entity at a price of $10.00 per unit, at the option of the lender. As of September 30, 2026, there is $500,000 outstanding under the Working Capital Note. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabili"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-ex31.htm",
+   "description": "EX-31"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-ex32.htm",
+   "description": "EX-32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2064658/000110465926127113/mcga-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

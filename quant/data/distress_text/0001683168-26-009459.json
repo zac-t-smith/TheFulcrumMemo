@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-009459",
+ "cik": "1626644",
+ "company": "Odyssey Health, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyssey_i10q-103126.htm",
+  "chars_total": 57112,
+  "going_concern": [
+   "ecialize in the creation of our products to assist us in the development of our own products, and we will apply for trademarks and patents once we have developed proprietary products. We are not currently selling or marketing any products, as our products are in development, and FDA clearance or approval to market our products will be required to sell in the United States. In addition, we would require additional European Union or country specific clearance or approvals to sell internationally. Going Concern We did no t recognize any revenues for the year ended July 31, 2026, or the three months ended October 31, 2026, and we had an accumulated deficit of $ 66,801,004 as of October 31, 2026. For the foreseeable future, we expect to experience continuing operating losses and negative cash flows from operations. As of October 31, 2026, we had current liabilities of $ 10,561,238 , current assets of $ 135,627 , and a working capital deficit of $ 10,425,611 . At October 31, 2026, we did not have sufficient working capital to meet our operating expenses through the end of the second quarter of fiscal 2027. 7 The operating deficit and negative working capital at October 31, 2026 indicate substantial doubt about our ability to continue as a going concern. Our continued existence depends on the success of our efforts to raise additional capital necessary to meet our obligations as they come due and to obtain sufficient capital to execute our business plan. We may obtain capital primarily through issuances of debt or equity or entering into collaborative arrangements with corporate partners. There can be no assurance that we will be successful in completing additional financing or collaboration transactions or, if financing is available, that it can be obtained on commercially reasonable terms. If we are not able to obtain the additional financing on a timely basis, we may be required to scale down or perhaps even cease operations. The issuance of additional equity securities could result in a significant dilution in the equity interests of our current stockholders. Obtaining commercial loans, assuming those loans would be available, would increase our liabilities and future cash commitments. Our financial statements do not include adjustments that might result from the outcome of this uncertainty. We are continually adjusting our business plan to reflect our current",
+   "g into collaborative arrangements with corporate partners. There can be no assurance that we will be successful in completing additional financing or collaboration transactions or, if financing is available, that it can be obtained on commercially reasonable terms. If we are not able to obtain the additional financing on a timely basis, we may be required to scale down or perhaps even cease operations. The issuance of additional equity securities could result in a significant dilution in the equity interests of our current stockholders. Obtaining commercial loans, assuming those loans would be available, would increase our liabilities and future cash commitments. Our financial statements do not include adjustments that might result from the outcome of this uncertainty. We are continually adjusting our business plan to reflect our current liquidity expectations. If we are unable to raise additional capital, secure additional debt financing, secure additional equity financing, secure a strategic partner, reduce our operating expenditures, or seek bankruptcy protection, we will adjust our business plan. Given our recurring losses, negative cash flow, and accumulated deficit, there is substantial doubt about our ability to continue as a going concern. Note 2. New Accounting Pronouncements ASU 2024-03 In November 2024, the FASB issued ASU 2024-03, Comprehensive Income (Topic 220): Disaggregation of Income Statement Expense , related to the disaggregation of certain income statement expenses. The amendments in this update require public entities to disclose incremental information related to purchases of inventory, team member compensation and depreciation, which will provide investors the ability to better understand entity expenses and make their own judgements about entity performance. The amendments in this update are effective for fiscal years beginning after December 15, 2026. We plan to adopt this pronouncement and make the necessary updates to our disclosures for the year ending July 31, 2027, and, aside from these disclosure changes, we do not expect the amendments to have a material effect on our financial statements. ASU 2025-11 In December 2025, the FASB issued ASU 2025-11, Interim Reporting (Topic 270): Narrow-Scope Improvements , that included amendments to improve the organization of required interim disclosures and clarified the scope of their appl"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyssey_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyssey_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyssey_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyssey_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyy-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyy-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyy-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyy-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626644/000168316826009459/odyy-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

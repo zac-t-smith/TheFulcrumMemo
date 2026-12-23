@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008144",
+ "cik": "790273",
+ "company": "CONECTISYS CORP",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conectisys_i10q-093026.htm",
+  "chars_total": 22094,
+  "going_concern": [
+   "be made. The Company may consider many factors in making these assessments including historical and specific facts and circumstances of each matter. Loss per share Basic loss per share is computed by dividing net loss by the weighted average number of common stock outstanding during the period. Recently issued accounting pronouncements The Company does not believe that the implementation of recently issued accounting standards would have a material effect on its financial position, statements of operations, and cash flows. Subsequent events The Company evaluated subsequent events and transactions after September 30, 2026, through the date that these unaudited financial statements are available to be issued. There are no material subsequent events that required recognition or additional disclosure in the financial statements. Going concern The accompanying financial statements have been prepared in conformity with generally accepted accounting principles, which contemplate continuation of the Company as a going concern. Additional capital infusion is necessary in order to fund current expenditures, acquire business opportunities and achieve profitable operations. This factor raises substantial doubt about the Company’s ability to continue as a going concern. Segment Reporting The Company has one operating and reportable segment at this time. Quasi-reorganization On March 31, 2025, the Company implemented a quasi-reorganization to eliminate its accumulated deficits and reflect fresh-start accounting, in accordance with ASC 852-20. The Board of directors and a majority of the shareholders approved the readjustment. The conditions that gave rise to nearly all of the Company’s accumulated deficits have not existed for more than fifteen years. As indicated in the accompanying statement of shareholders’ equity, the quasi-reorganization was implemented with the following steps: a) the issuance of common shares to the Company’s former legal consultant and its sole officer, in satisfaction of amounts owed to them; b) the revaluation of balance sheet liabilities; c) the issuance of common shares to the Company’s officer for cash at the same share value evidenced by the issuances at a) above; d) the above steps resulted in a positive shareholders’ equity after the elimination of the entire balance of historical deficits. 8 Item 2. Management’s Discussion and Analysis of",
+   "ny will not restrict our potential candidate target companies to any specific business, industry or geographical location and, thus, may acquire any type of business. To the extent that the Company’s capital resources are insufficient to meet current or planned operating requirements, the Company will seek additional funds through equity or debt financing, collaborative or other arrangements with corporate partners, licensees or others, and from other sources, which may have the effect of diluting the holdings of existing shareholders. The Company has no current arrangements with respect to, or sources of, such additional financing and the Company does not anticipate that existing shareholders will provide any portion of the Company’s future financing requirements. No assurance can be given that additional financing will be available when needed or that such financing will be available on terms acceptable to the Company. If adequate funds are not available, the Company may be required to delay or terminate expenditures for certain of its programs that it would otherwise seek to develop and commercialize. This would have a material adverse effect on the Company. These factors raise substantial doubt about the ability of the Company to continue as a going concern. Off-Balance Sheet Arrangements We have no off-balance sheet arrangements. Item 3. Quantitative and Qualitative Disclosures About Market Risk This Item does not apply to smaller reporting companies. Item 4. Controls and Procedures Evaluation of Disclosure Controls and Procedures Our Chief Executive Officer, who is our principal executive, financial, and accounting officer, conducted an evaluation of the effectiveness of our disclosure controls and procedures as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended, as of the end of the period covered by this report. Based on that evaluation, we concluded that because of the material weakness and significant deficiencies in our internal control over financial reporting, our disclosure controls and procedures are not sufficient. All such weaknesses and deficiencies are principally due to our lack of employees and financial resources. 10 PART II - OTHER INFORMATION Item 1. Legal Proceedings Neither we nor any of our officers, directors, or holders of five percent or more of our Common Stock is a party to any pendi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conectisys_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conectisys_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conectisys_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/790273/000168316826008144/conc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

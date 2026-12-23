@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-052848",
+ "cik": "1763950",
+ "company": "Lantern Pharma Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/form10-q.htm",
+  "chars_total": 136169,
+  "going_concern": [
+   "tigation Reform Act, Section 21E of the Securities Exchange Act of 1934, as amended, and other federal securities laws. All statements, other than statements of historical fact, contained in this Quarterly Report on Form 10-Q, including statements regarding our strategy, future preclinical study activities, future clinical trial activities, future research activities, future financial position, projected costs, prospects, plans and objectives of management, are forward-looking statements. The words “anticipate,” “believe,” “contemplate,” “could,” “estimate,” “expect,” “intend,” “seek,” “may,” “might,” “plan,” “potential,” “predict,” “project,” “target,” “model”, “objective”, “aim,” “upcoming”, “should,” ‘will” “would,” or the negative of these words or other similar expressions are intended to identify forward-looking statements, although not all forward-looking statements contain these words. Forward-looking statements reflect our current views with respect to future events and are based on assumptions and subject to risks and uncertainties. The forward-looking statements in this Quarterly Report on Form 10-Q include, among other things, statements relating to: ● the existence of substantial doubt regarding our ability to continue as a going concern in the absence of obtaining substantial additional funding; ● our ability to secure sufficient funding and alternative sources of funding to support our existing and proposed preclinical studies and clinical trials; ● the potential advantages of our RADR ® platform in identifying drug candidates and patient populations that are likely to respond to a drug candidate; ● our strategic plans to advance the development of any of our drug candidates; ● our strategic plans to expand the number of data points that our RADR ® platform can access and analyze; ● our strategic plans to advance our Open-Medicine AI platform; ● our research and development efforts of our internal drug discovery and development programs and antibody drug conjugate (ADC) development program and the utilization of our RADR ® platform to streamline the drug development process; ● the initiation, timing, progress, and results of our preclinical studies or clinical trials for any of our drug candidates; ● our intention to leverage artificial intelligence, machine learning and biomarker data to streamline the drug development process and to identify",
+   "d warrants to purchase common stock. The Company received gross proceeds of approximately $ 4,000,000 from the offering, before deducting offering expenses payable by the Company of approximately $ 393,000 . In a concurrent private placement, the Company issued warrants to purchase shares of common stock to the investors in the offering. In July 2025, the Company entered into an ATM Sales Agreement (“ATM”), with ThinkEquity LLC (“ThinkEquity”), as sales agent, pursuant to which the Company may offer and sell shares of its common stock from time to time, in “at-the-market” offerings to or through its sales agent. In addition to its existing capital resources, the Company intends to pursue periodic capital raises, including additional potential sales under the ATM, and also pursue collaborations, grant funding and other opportunities to extend the Company’s operating runway. However, the Company’s cash, cash equivalents, and marketable securities on hand as of the date of this report will not allow the Company to fund its operating expenses and capital expenditure requirements under its current level of operations for 12 months from the date of this report. For this reason, there is substantial doubt about the Company’s ability to continue as a going concern in the absence of obtaining substantial additional funding. The Company’s ability to continue as a going concern is highly contingent on the ability to raise additional capital for ongoing research and development and clinical trials as the Company expects to continue incurring losses for the foreseeable future. If the Company is not able to raise sufficient additional capital when needed, the Company may be required to delay, reduce or eliminate drug development programs and other activities to support extension of its operating runway. The financial statements in this report have been prepared assuming that the Company will continue as a going concern, and do not include any adjustments that may be necessary should the Company be unable to continue as a going concern. The Company has incurred, and it anticipates it will continue to incur, operating losses and generate negative operating cash flows and as such will require substantial additional funding in the near future to continue its research and development activities. These factors raise substantial doubt about the Company’s ability to continue as a",
+   "ny, at an offering price of $1.09 per share, and (ii) pre-funded warrants to purchase up to 2,200,000 shares of common stock in lieu of the common shares, at an offering price of $1.0899 per share (such registered direct offering, the “September 2026 Offering”). The September 2026 Offering closed on September 30, 2026, and the Company received gross proceeds of approximately $4,000,000, before deducting offering expenses payable by the Company of approximately $393,000. In a concurrent private placement, the Company agreed to issue, to such investor, warrants to purchase up to 3,669,725 shares of common stock, at an exercise price of $1.09 per share. In addition to our existing capital resources, we intend to pursue periodic capital raises, including additional potential sales under the ATM, and also pursue collaborations, grant funding and other opportunities to extend our operating runway. However, our cash, cash equivalents, and marketable securities on hand as of the date of this report will not allow us to fund our operating expenses and capital expenditure requirements under our current level of operations for 12 months from the date of this report. For this reason, there is substantial doubt about our ability to continue as a going concern in the absence of obtaining substantial additional funding. 28 Our ability to continue as a going concern is highly contingent on the ability to raise additional capital for ongoing research and development and clinical trials as we expect to continue incurring losses for the foreseeable future. If we are not able to raise sufficient additional capital when needed, we may be required to delay, reduce or eliminate drug development programs and other activities to support extension of our operating runway. The financial statements in this report have been prepared assuming that we will continue as a going concern, and do not include any adjustments that may be necessary should we be unable to continue as a going concern. We have incurred, and anticipate that we will continue to incur, operating losses and generate negative operating cash flows and as such will require substantial additional funding in the near future to continue our research and development activities. These factors raise substantial doubt about our ability to continue as a going concern in the absence of obtaining substantial additional funding. Whil"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ltrn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ltrn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ltrn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ltrn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1763950/000149315226052848/ltrn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

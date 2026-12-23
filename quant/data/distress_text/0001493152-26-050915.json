@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-050915",
+ "cik": "1083522",
+ "company": "JONES SODA CO.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/form10-q.htm",
+  "chars_total": 92280,
+  "going_concern": [
+   "ct improvements in operating performance, although the Company continues to experience operating cash outflows and has an accumulated deficit of approximately $ 94.8 million. The Company continues to execute initiatives designed to improve operating performance, strengthen liquidity and support its long-term growth objectives. These initiatives include expanding distribution of its core beverage products, pursuing opportunities in consumer lifestyle products and functional health, managing operating expenditures, improving working capital efficiency and utilizing available financing arrangements, including its existing revolving credit facility. 10 Table of Contents Notwithstanding the improvements in financial performance and liquidity during 2026, the Company has historically incurred operating losses and negative cash flows from operating activities. The Company’s ability to meet its obligations as they become due will depend upon its ability to sustain improvements in operating performance, generate sufficient cash flows from operations and maintain access to adequate sources of liquidity. After consideration of management’s plans and the Company’s current financial condition, substantial doubt remains regarding the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern and do not include any adjustments that might result from the outcome of this uncertainty. Revenue recognition The Company’s contracts have a single performance obligation which is satisfied at the point in time when the customer has title and the significant risks and rewards of ownership of the product. Title and the significant risk and rewards of ownership are deemed to transfer when products are loaded onto a truck for shipment or Free on Board (“FOB”) shipping point. The Company primarily receives fixed consideration for sales of product, subject to adjustment as described below. Shipping and handling costs paid by customers, primarily related to online orders, are included in revenue and totaled approximately $ 0.33 million and $ 0.06 million for the three months ended September 30, 2026, and 2025, respectively and approximately $ 0.45 million and $ 0.1 million for the nine months ended",
+   "llion repayments under the Company’s insurance financing agreement. 24 Table of Contents Although the Company generated net income during the third quarter of 2026 and improved its cash balance and working capital position, it has a history of operating losses and negative cash flows from operating activities. Management continues to pursue initiatives to improve operating performance and liquidity, including strengthening core beverage distribution, pursuing consumer lifestyle and functional health opportunities, controlling operating costs, and managing working capital. The Company also maintains a $10.0 million credit facility with Two Shores Capital Corp. (the “Credit Facility”), under which advances bear interest at 13.75% per annum. All present and future obligations of the Loan Subsidiary under the 2Shores Loan Credit Facility are secured by a first-priority security interest in all assets of the Company, the Loan Subsidiary, and the Company’s other U.S. subsidiaries. The amount of additional borrowing capacity, if any, is subject to the Credit Facility’s terms and applicable borrowing conditions. Notwithstanding improvements in financial performance and management’s plans, substantial doubt remains regarding the Company’s ability to continue as a going concern within one year after the issuance date of the financial statements, as further discussed in Note 1 to the condensed consolidated financial statements. Critical Accounting Policies and Estimates See the information concerning our critical accounting policies and estimates included under “Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operation – Critical Accounting Policies and Estimates” in our Annual Report on Form 10-K for the fiscal year ended December 31, 2025, filed with the SEC on March 31, 2026. There have been no material changes in our critical accounting policies during the nine months ended September 30, 2026. ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK Not applicable. ITEM 4. CONTROLS AND PROCEDURES. (a) Evaluation of disclosure controls and procedures We maintain disclosure controls and procedures (as such terms are defined under Rules 13a-15(e) and 15d-15(e) of the Securities Exchange Act of 1934, as amended (the “Exchange Act”)) that are designed to ensure that the information required to be disclosed in the reports that"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/jsda-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/jsda-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/jsda-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/jsda-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083522/000149315226050915/jsda-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

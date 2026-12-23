@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001929980-26-000585",
+ "cik": "2049248",
+ "company": "Lakeshore Acquisition III Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc_10q.htm",
+  "chars_total": 101718,
+  "going_concern": [
+   "ion into additional private units at a price of $ 10.00 per unit. If the Company does not complete a business combination, the working capital loan will only be repaid with funds not held in the trust account and only to the extent available (see Note 5). To date, there were no amounts outstanding under any working capital loans. Based on the foregoing, management believes that the Company will have sufficient working capital and borrowing capacity to meet its needs through the earlier of the consummation of a business combination or one year from this filing. Over this time period, the Company will be using these funds for paying existing accounts payable, staying as a public company and consummating the business combination. Going Concern The Company performed an assessment on its ability to continue as a going concern in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern”. As of September 30, 2026, the company had $ 176,425 cash, working capital of $ 197,675 , and will continue to incur significant costs in pursuit of an acquisition. That raises substantial doubt about its ability to continue as a going concern. In addition, there is no assurance that the Company will be able to consummate the initial business combination within 27 months from the consummation of the IPO (if the Company extends the period of time to consummate a Business Combination by the full amount of time) or obtain an extension for time allowed to consummate a business combination. In the event that the Company fails to consummate a business combination within the required period, the Company will face mandatory liquidation and dissolution subject to certain obligations under applicable laws or regulations. No adjustments have been made to the carrying amounts of assets or liabilities regarding the possibility of the Company not continuing as a going concern, as a result of cash shortage or failing to consummate a business combination within 27 months from the consummation of the IPO. Management plans to continue its efforts to consummate a business combination within 27 months from the consummation of the IPO. Note 2 — Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statemen",
+   "lable to operate our business prior to our initial business combination. Moreover, we may need to obtain additional financing either to consummate our initial business combination or because we become obligated to convert a significant number of our public shares upon consummation of our initial business combination, in which case we may issue additional securities or incur debt in connection with such business combination. Subject to compliance with applicable securities laws, we would only consummate such financing simultaneously with the consummation of our initial business combination. Following our initial business combination, if cash on hand is insufficient, we may need to obtain additional financing in order to meet our obligations. 23 Table of Contents We performed an assessment on our ability to continue as a going concern in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern”. As of September 30, 2026, we had $176,425 cash, working capital of $197,675, and will continue to incur significant costs in pursuit of an acquisition. That raises substantial doubt about our ability to continue as a going concern. In addition, there is no assurance that we will be able to consummate the initial business combination within 27 months from the consummation of the IPO (if we extend the period of time to consummate an initial business combination by the full amount of time) or obtain an extension for time allowed to consummate a business combination. In the event that we fail to consummate a business combination within the required period, we will face mandatory liquidation and dissolution subject to certain obligations under applicable laws or regulations. No adjustments have been made to the carrying amounts of assets or liabilities regarding the possibility of us not continuing as a going concern, as a result of cash shortage or failing to consummate a business combination within 27 months from the consummation of the IPO. Management plans to continue its efforts to consummate a business combination within 27 months from the consummation of the IPO. Critical Accounting Policies Management’s discussion and analysis of our results of operations and liquidity and capital resources are based on our unaudited financial information."
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000585/lccc-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

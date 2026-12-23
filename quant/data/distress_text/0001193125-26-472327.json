@@ -1,0 +1,72 @@
+{
+ "accession_no": "0001193125-26-472327",
+ "cik": "1504619",
+ "company": "PennantPark Floating Rate Capital Ltd.",
+ "form": "10-K",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-20260930.htm",
+  "chars_total": 0,
+  "going_concern": [],
+  "shell_company": ""
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex21_1.htm",
+   "description": "EX-21.1"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex23_1.htm",
+   "description": "EX-23.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex99_2.htm",
+   "description": "EX-99.2"
+  },
+  {
+   "type": "EX-99.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex99_3.htm",
+   "description": "EX-99.3"
+  },
+  {
+   "type": "EX-99.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex99_4.htm",
+   "description": "EX-99.4"
+  },
+  {
+   "type": "EX-99.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-ex99_5.htm",
+   "description": "EX-99.5"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526472327/pflt-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

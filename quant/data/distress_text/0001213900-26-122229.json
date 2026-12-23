@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001213900-26-122229",
+ "cik": "1825452",
+ "company": "Onfolio Holdings, Inc",
+ "form": "8-K",
+ "filed_date": "2026-11-19",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026122229/ea0312936-8k_onfolio.htm",
+  "chars_total": 5471,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 13, 2026, Onfolio Holdings Inc. (the “Company”) received a staff determination letter (the “Notice”) from the Listing Qualifications Staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that the Staff had determined to delist the Company’s securities from The Nasdaq Capital Market, subject to the Company’s right to appeal. The Notice states that the closing bid price of the Company’s common stock was below $1.00 per share for 30 consecutive business days, from September 30, 2026 through November 12, 2026, and that the Company therefore did not comply with Nasdaq Listing Rule 5550(a)(2). Because the Company effected a 1-for-50 reverse stock split on August 10, 2026, within the prior one-year period, the Company is not eligible for a compliance period under Nasdaq Listing Rule 5810(c)(3)(A)(iv). The Notice also identifies the Company’s previously disclosed noncompliance with the $2.5 million minimum stockholders’ equity requirement under Nasdaq Listing Rule 5550(b)(1), of which Nasdaq notified the Company on May 26, 2026, as an additional and separate basis for delisting. As reported in the Company’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2026, filed on November 16, 2026, stockholders’ equity attributable to the Company at September 30, 2026 was approximately $2.90 million. This reported amount exceeds the $2.5 million threshold under Nasdaq Listing Rule 5550(b)(1); however, the Company has not received confirmation from Nasdaq that it has regained compliance with that requirement. The Company has requested a hearing before a Nasdaq Hearings Panel (the “Panel”) to appeal the Staff’s determination. Under the Notice, the hearing request and confirmation of payment of the hearing fee must be received by Nasdaq’s Hearings Department no later than 4:00 p.m. Eastern Time on November 20, 2026. The Notice states that a timely hearing request will stay the suspension of the Company’s securities and the filing of a Form 25-NSE pending the Panel’s decision. If the Company does not timely request a hearing, the Notice provides that trading in the Company’s securities will be suspended at the opening of business on November 24, 2026, and Nasdaq will file a Form 25-NSE with the Securities and Exchange Commission to remove the Company’s securities from listing and registration on Nasdaq. Under Nasdaq Listing Rule 5815(c)(1)(A), the Panel has discretion to grant the Company an exception to Nasdaq’s continued listing requirements for a period not to exceed 180 days from the date of the Notice. The Company intends to present a plan to regain compliance with Nasdaq Listing Rules 5550(a)(2) and 5550(b)(1) at the hearing. There can be no assurance that the appeal will be successful or that the Company will be able to regain compliance with Nasdaq’s continued listing requirements.",
+    "chars_total": 2989,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026122229/onfo-20261113.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026122229/onfo-20261113_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026122229/onfo-20261113_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026122229/onfo-20261113_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

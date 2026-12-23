@@ -1,0 +1,85 @@
+{
+ "accession_no": "0001213900-26-103571",
+ "cik": "1996192",
+ "company": "Quanome Technologies, Inc.",
+ "form": "10-K",
+ "filed_date": "2026-09-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea0305524-10k_quanome.htm",
+  "chars_total": 367383,
+  "going_concern": [
+   "30, 2026 and 2025 F-5 Consolidated Statements of Cash Flows for the years ended June 30, 2026 and 2025 F-6 Notes to Consolidated Financial Statements F-7 – F-48 F- 1 REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM To the Shareholders and Board of Directors of Quanome Technologies, Inc. Opinion on the Consolidated Financial Statements We have audited the accompanying consolidated balance sheets of Quanome Technologies, Inc. (formerly known as Lakeside Holding Ltd.) and its subsidiaries (the Company) as of June 30, 2026 and 2025, and the related consolidated statements of operation and comprehensive loss, changes in shareholders’ equity, and cash flows for each of the years in the two-year period ended June 30, 2026, and the related notes (collectively referred to as the consolidated financial statements). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of June 30, 2026 and 2025, and the results of its operations and its cash flows for each of the years in the two-year period ended June 30, 2026, in conformity with accounting principles generally accepted in the United States of America. Substantial Doubt About the Company's Ability to Continue as a Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the consolidated financial statements, the Company’s recurring net losses, negative cash flows from operations and accumulated deficit raised substantial doubt about its ability to continue as a going concern. Management’s evaluation of the events and conditions and management’s plans regarding these matters are also described in Note 2 to the consolidated financial statements. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audits. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and",
+   "continue as a going concern, which contemplates the realization of assets and the discharge of liabilities in the normal course of business for the foreseeable future. As of June 30, 2026, the Company had an accumulated deficit of approximately $ 14.8 million. For the year ended June 30, 2026, the Company incurred a net loss from continuing operations of approximately $ 10.1 million, and the net cash used in operating activities from continuing operations was approximately $ 3.2 million. Losses have principally occurred as a result of the substantial resources required for general and administrative expenses associated with our operations. The continuation of the Company as a going concern is dependent upon the continued financial support from its external financing. The Company currently plans to fund its operations and support its ongoing acquisition projects mainly through cash flow from loans, issuance of notes and additional equity financing from outside investors, if necessary, to ensure sufficient working capital. However, there is no assurance that the Company will be successful in securing sufficient funds to sustain the operations. These factors, among others, raise the substantial doubt regarding the Company’s ability to continue as a going concern. These consolidated financial statements do not include any adjustments to reflect the possible future effect on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from the outcome of these uncertainties. Management believes that the actions presently being taken to obtain additional funding and implement its strategic plan provide the opportunity for the Company to continue as a going concern. Discontinued Operations On May 15, 2026, the Company entered into a Share Purchase Agreement with an unrelated third party for the disposition of ABL Chicago (the “Transaction”) and the transaction was legally finalized on May 16, 2026. Effective February 12, 2026, the buyer assumed substantive decision-making authority and operational control over the transferred business and obtained the rights to substantially all economic benefits and obligations associated with the ownership of the business. In addition, the Company no longer retained substantive continuing involvement in the operations of ABL Chicago. F- 8 QUANOME TECHNOLOGIES, INC. (FORMERLY K"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex4-3.htm",
+   "description": "DESCRIPTION OF REGISTRANT'S SECURITIES"
+  },
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex10-1.htm",
+   "description": "FORM OF INDEMNIFICATION AGREEMENT"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex10-2.htm",
+   "description": "FORM OF EMPLOYMENT AGREEMENT BETWEEN THE REGISTRANT AND EXECUTIVE OFFICERS"
+  },
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex21-1.htm",
+   "description": "LIST OF SUBSIDIARIES OF THE REGISTRANT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/ea030552401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/qnme-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/qnme-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/qnme-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/qnme-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026103571/qnme-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

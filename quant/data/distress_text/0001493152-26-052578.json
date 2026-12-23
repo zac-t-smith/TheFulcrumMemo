@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-052578",
+ "cik": "1862463",
+ "company": "ALPHA MODUS HOLDINGS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/form10-q.htm",
+  "chars_total": 171191,
+  "going_concern": [
+   "transactions are recorded in the proper period in a timely manner to produce financial statements which present fairly the financial condition, results of operations and cash flows of the Company for the respective periods being presented. These interim financial statements should be read in conjunction with the financial statements and notes thereto included in this filing and the Form 10-K for the year ended December 31, 2025 filed with the SEC on March 31, 2026. Principles of Consolidation The accompanying consolidated financial statements include the accounts of the Company and its three wholly owned subsidiaries. All significant intercompany balances and transactions have been eliminated in consolidation. 6 Liquidity and Going Concern We have incurred recurring losses since inception and expect to continue to incur losses since the Company does not have any revenue stream. On September 30, 2026, we had $ 355,742 in cash. Our net loss incurred for nine months ended September 30, 2026 was $ 8,828,481 , which was a result of interest expense and stock-based compensation for consulting fees. The working capital deficit was $ 6,913,384 on September 30, 2026. As a result, there is substantial doubt about our ability to continue as a going concern. In the event that we are unable to generate sufficient cash from our operating activities or raise additional funds, we may be required to delay, reduce or severely curtail our operations or otherwise impede our on-going business efforts, which could have a material adverse effect on our business, operating results, financial condition and long-term prospects. The Company expects to seek to obtain additional funding through increased revenues and future financings. There can be no assurance as to the availability or terms upon which such financing and capital might be available. The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. Cash and Cash Equivalent Cash is comprised of cash balances. The Company considers all short-term investments with an original maturity of three months or less when purchased to be cash equivalents. Cash is held at major financial institutions and is subject to credit risk to the extent that those balances exceed applicable Federal Deposit Insurance Corporation (“FDIC”) insurance amounts of $ 250,000 . From time to time, the",
+   "driven systems designed to enhance consumer engagement and decision-making within physical retail environments. The Company was founded in 2014 and is headquartered in Cornelius, North Carolina. Alpha Modus’ core strategy centers on the creation, licensing and enforcement of a proprietary patent portfolio covering systems and methods for real-time monitoring, analysis, and response to consumer behavior at or near the point of purchase. The Company’s technology is designed to convert previously unstructured consumer interaction data into actionable insights using advanced analytics and artificial intelligence. These insights may be used to support personalized marketing, dynamic digital engagement, smart planograms, inventory management, and enhanced in-store customer assistance. Although Alpha Modus’ audited financial statements for the years ended December 31, 2025 and 2024, were prepared under the assumption that it would continue operations as a going concern, the report of its independent registered public accounting firm that accompanies its financial statements for the years ended December 31, 2025 and 2024, contains a going concern qualification in which such firm expressed substantial doubt about Alpha Modus’ ability to continue as a going concern, based on its financial statements and results at that time, including its recurring losses from operations and net capital deficiency. The mailing address of Alpha Modus’ principal executive office is 20311 Chartwell Center Dr., #1469, Cornelius, North Carolina, 28031, and its telephone number is (704) 252-5050. Recent BTC PIPE Financing On August 26, 2026, the Company entered into a securities purchase agreement (the “BTC SPA”) with the non-U.S. investors named therein (the “Investors”), pursuant to which the Company agreed to issue and sell to the Investors, and the Investors agreed to purchase from the Company, an aggregate of (i) 51,621,560 shares of Class A Common Stock (the “BTC Shares”), and (ii) warrants to purchase an additional 51,621,560 shares for a $4.36/share exercise price (the “BTC Warrants”), for an aggregate purchase price consisting of 3,170 bitcoin (such transaction the “BTC Transaction”). On September 30, 2026, the Company closed the BTC Transaction, issuing the BTC Shares and the BTC Warrants to the Investors, and the Investors delivered 3,170 Bitcoin to the custody and control of a n",
+   "uding overhead, legal and accounting fees. To maintain our plan of growth, we believe we will need to have a minimum of $2,500,000 in working capital. As of September 30, 2026, the working capital deficit was $6,913,384. All of the related party debts are in default. The remaining debt is all due by the end of October 2026. During October 2026, the Streeterville note was fully converted into Class A common stock. Also, during October 2026, the Company issued 6,304,348 shares of Class A common stock and received $6,651,550 in cash. These funds would not be sufficient to both retire the Company’s debts and execute the Company’s operational plans. During the nine months ended September 30, 2026, the Company had received $2,874,151 in funds from the at-the-market offering, $2,000,000 from the Streeterville note and $310,000 in refund from a shareholder of stock-based compensation for a total of $5,184,151 in funds, which were used to paydown the financing payable and in operations of the Company. The Bitcoin-backed Private Placement transaction is not a source of liquidity because of the restrictions on the Bitcoin. These factors, along with the lack of current Company revenues, raise substantial doubt about Alpha Modus’ ability to continue as a going concern. 31 Net cash used in operating activities was $4,219,057 for the nine months ended September 30, 2026, compared to $2,055,673 for the nine months ended September 30, 2025. We had net cash used in investing activities for the nine months ended September 30, 2026, of $119,797, compared to $8,050 for the nine months ended September 30, 2025. We had net cash provided by financing activities for the nine months ended September 30, 2026, of $4,626,596, compared to $1,403,614 for the nine months ended September 30, 2025. We will have to raise funds to pay for our expenses. We may have to borrow money from shareholders or issue debt or equity or enter into a strategic arrangement with a third party. There can be no assurance that additional capital will be available to us. We currently have no arrangements or understandings with any person to obtain funds through bank loans, lines of credit or any other sources. Our inability to raise funds for our operations in the future will have a severe negative impact on our ability to remain a viable company. Emerging Growth Company Status Section 102(b)(1) of the JOBS Act e"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/amod-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/amod-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/amod-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/amod-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1862463/000149315226052578/amod-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

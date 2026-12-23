@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-051636",
+ "cik": "1854463",
+ "company": "WinVest Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/form10-q.htm",
+  "chars_total": 154716,
+  "going_concern": [
+   "n. The Company will not generate any operating revenues until after the completion of the Initial Business Combination, at the earliest. The Company generates non-operating income in the form of interest income on cash and cash equivalents from the proceeds derived from the Initial Public Offering. The Company’s ability to commence operations is contingent upon consummating a business combination. Management has broad discretion with respect to the specific application of the net proceeds of the Initial Public Offering, although substantially all of the net proceeds are intended to be applied generally toward consummating a business combination. Although management has been successful to date in raising necessary funding, there can be no assurance that any required future financing can be successfully completed. Additionally, the Company does not currently have sufficient working capital. Furthermore, the Company’s ability to consummate an Initial Business Combination within the contractual time period is uncertain. The Company currently has until November 17, 2026 to consummate the Initial Business Combination. Based on these circumstances, management has determined that there is substantial doubt about the Company’s ability to continue as a going concern due to the uncertainty of liquidity requirements and the mandatory liquidation date within one year. 12 NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND NEW ACCOUNTING STANDARDS Basis of Presentation The accompanying unaudited condensed financial statements have been prepared and presented in accordance with U.S. GAAP and pursuant to the rules and regulations of the SEC. In the opinion of management, these unaudited condensed financial statements include all adjustments necessary for a fair statement of the financial position, results of operations and cash flows of the Company, and the adjustments are of a normal and recurring nature. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended (the “Securities Act”), as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply",
+   "of the money market funds held in the Trust Account in January 2025, we generated dividend income on such money market funds. Our ability to commence operations is contingent upon consummating an Initial Business Combination. We currently have until September 17, 2026 to consummate our Initial Business Combination. Our plan to address the September 17, 2026 liquidation is to extend as needed to provide sufficient time to consummate our Initial Business Combination. To the extent we are unable to consummate an Initial Business Combination, we will need to pay the costs of liquidation from our current available funds outside the Trust Account, including the approximate amount of $786,844 still available to us under the January 2025 Promissory Note as of September 30, 2026, and from up to $100,000 of interest income on the balance of the Trust Account (net of income and other tax obligations) that may be released to us to pay for dissolution expenses. If such funds are insufficient, our Sponsor has agreed to pay the funds necessary to complete such liquidation and has agreed not to seek repayment of such expenses. Based on these circumstances, management has determined that there is substantial doubt about our ability to continue as a going concern due to insufficient liquidity, the uncertainty of liquidity requirements and the mandatory liquidation date within one year. Accordingly, the accompanying financial statements have been prepared in conformity with U.S. GAAP, which contemplates continuation of the Company as a going concern and the realization of assets and the satisfaction of liabilities in the normal course of business. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities as of September 30, 2026, other than an agreement to pay our Sponsor a monthly fee of $10,000 for office space, secretarial, and administrative support services provided to the Company. We began incurring these fees on September 14, 2021 and will continue to incur these fees monthly until the earlier of the completion of an Initial Business Combination or the Company’s liquidation. Deferred underwriting discounts and commissions in an amount equal to 3.5% of the gross proceeds raised in the Initial Public Offe"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/winv-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/winv-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/winv-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/winv-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854463/000149315226051636/winv-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

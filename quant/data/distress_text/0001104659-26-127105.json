@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001104659-26-127105",
+ "cik": "1477845",
+ "company": "Annovis Bio, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930x10q.htm",
+  "chars_total": 115527,
+  "going_concern": [
+   "cally been the issuance of common stock and warrants to purchase common stock. Since the Company’s inception, the Company has incurred losses and negative cash flows from operations. At September 30, 2026, the Company had cash and cash equivalents of $ 2.8 million and an accumulated deficit of $ 205.6 million. The Company’s net loss was $ 41.9 million and $ 19.0 million for the nine months ended September 30, 2026 and 2025, respectively. In addition, the Company’s operating loss was $ 49.4 million and $ 20.0 million for the nine months ended September 30, 2026 and 2025, respectively. The Company follows the provisions of Financial Accounting Standards Board, or FASB, Accounting Standards Codification, or ASC, Topic 205-40, Presentation of Financial Statements-Going Concern, or ASC 205-40, which requires Management to assess the Company’s ability to continue as a going concern for one year after the date its financial statements are issued. The Company expects that its existing balance of cash and cash equivalents, as of September 30, 2026, is not sufficient to fund operations for the period through one year after the date of this filing and therefore, Management has concluded that substantial doubt exists about the Company’s ability to continue as a going concern. Management’s plans to mitigate this risk include raising additional capital through equity financings, debt, or other potential alternatives. Management’s plans may also include the deferral of certain operating expenses unless and until additional capital is received. However, there can be no assurance that the Company will be successful in raising additional capital or that such capital, if available, will be on terms that are acceptable to the Company, or that the Company will be successful in deferring certain operating expenses. As such, Management has concluded that such plans do not alleviate the aforementioned substantial doubt. If the Company is unable to raise sufficient additional capital or defer sufficient operating expenses, the Company may be compelled to reduce the scope of, or cease, its operations. 7 Table of Contents The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business, and do not include any adjustments relating to recoverability and classif",
+   "DMD is developed and approved. 26 Table of Contents Future Capital Requirements We have never been profitable and have incurred net losses since inception. Our accumulated deficit at September 30, 2026 was $205.6 million. We do not have sufficient capital on hand to fund our operations for the next 12 months and will need to raise additional capital to meet our obligations as they become due. We believe that our cash and cash equivalents will be sufficient to fund our operating expenses and capital expenditure requirements until the first quarter of 2027. We will need to raise substantial additional capital to complete the development and commercialization of our product candidates through public or private equity offerings, debt financings, collaboration and licensing arrangements or other financing alternatives. However, there can be no assurance that we will be successful in raising additional capital or that such capital, if available, will be on terms that are acceptable to us. If we are unable to raise sufficient additional capital or defer sufficient operating expenses, we may be compelled to reduce the scope of, or cease, our operations. Accordingly, we have concluded that substantial doubt exists with respect to our ability to continue as a going concern within one year after the date that these financial statements are issued. ​ We expect to incur losses for the foreseeable future. We also expect these losses to further increase, as we ramp up our clinical development programs and begin activities for commercial launch readiness. We may also encounter unforeseen expenses, difficulties, complications, delays and other currently unknown factors that could adversely affect our business. ​ Our future funding requirements, both near and long-term, will depend on many factors, including, but not limited to: ● the initiation, progress, timing, costs and results of preclinical studies and clinical trials, including patient enrollment in such trials, for buntanetap or any other future product candidates; ​ ● the clinical development plans we establish for buntanetap and any other future product candidates, including any modifications to clinical development plans based on feedback that we may receive from regulatory authorities; ​ ● the number and characteristics of product candidates that we discover or in-license and develop; ​ ● the outcome, timing and c"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926127105/anvs-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

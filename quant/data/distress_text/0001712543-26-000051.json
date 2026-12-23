@@ -1,0 +1,42 @@
+{
+ "accession_no": "0001712543-26-000051",
+ "cik": "878932",
+ "company": "EQUUS TOTAL RETURN, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000051/f8k_equus10092026.htm",
+  "chars_total": 5136,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 6, 2026, Equus Total Return, Inc. (the “Company”) was notified by the New York Stock Exchange (the “NYSE”) that it is not in compliance with Section 802.01C of the NYSE Listed Company Manual because the average closing price of the Company’s Common Stock (the “Common Stock”) was less than $1.00 over a consecutive 30 trading-day period. The notice does not result in the immediate delisting of the Company’s Common Stock from the NYSE. The Company plans to notify the NYSE by October 20, 2026 that it intends to cure the average closing stock price deficiency and to return to compliance with the NYSE's continued listing standards. The Company can regain compliance at any time within the six-month period following receipt of the NYSE's notice if on the last trading day of any calendar month during the cure period, the Company has (i) a closing share price of at least $1.00 and (ii) an average closing share price of at least $1.00 over the 30 trading-day period ending on the last trading day of that month. The Company intends to consider available alternatives to cure the stock price non-compliance including, but not limited to, a reverse stock split. Under the NYSE’s rules, if the Company determines that it will cure the stock price deficiency by taking an action that will require stockholder approval at a special meeting of stockholders, the price condition will be deemed cured if the price promptly exceeds $1.00 per share, and the price remains above that level for at least the following 30 trading days. The Company’s Common Stock will continue to be listed and trade on the NYSE during this period, subject to the Company’s ongoing compliance with the NYSE's other continued listing standards. Furthermore, the notice is not anticipated to impact the ongoing business operations of the Company or its reporting requirements with the U.S. Securities and Exchange Commission.",
+    "chars_total": 2018,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure . As required by Section 802.01C of the NYSE Listed Company Manual, the Company issued a press release on October 13, 2026, announcing that it had received the notice of noncompliance with the NYSE’s continued listing standard. A copy of the press release is furnished herewith as Exhibit 99.1. The information in this Item 7.01, including the information contained in Exhibit 99.1 of this Current Report on Form 8-K, is being furnished herewith and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities under that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended (the “Securities Act”), or the Exchange Act, regardless of any general incorporation language in such filing.",
+    "chars_total": 890,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000051/ex991_pressrelease100926.htm",
+   "description": "PRESS RELEASE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/878932/000171254326000051/ex991_pressrelease100926.htm",
+   "description": "PRESS RELEASE",
+   "text": "EX-99.1 2 ex991_pressrelease100926.htm PRESS RELEASE EXHIBIT 99.1 Contact: Equus Total Return, Inc. 1-888-323-4533 EQUUS RECEIVES NOTICE OF NON-COMPLIANCE WITH NEW YORK STOCK EXCHANGE SHARE PRICE RULE Company Intends to Regain Compliance with NYSE Rule Notice Has No Immediate Impact on the Listing or Trading of Equus Common Stock HOUSTON, TX – October 13, 2026 – Equus Total Return, Inc. (NYSE: EQS) (“Equus” or the “Company”) announced today that it was notified by the New York Stock Exchange (the “NYSE”) on October 6, 2026, that it is not in compliance with Section 802.01C of the NYSE Listed Company Manual because the average closing price of the Company’s Common Stock (“Common Stock”) was less than $1.00 over a consecutive 30 trading-day period, which is the minimum average closing price required to maintain continued listing on the NYSE. The notice is a notice of deficiency, not delisting, and does not currently affect the listing or trading of the Company’s Common Stock on the NYSE. The Company plans to notify the NYSE by October 20, 2026 that it intends to cure the average closing stock price deficiency and to return to compliance with the NYSE's continued listing standards. The Company can regain compliance at any time within the six-month period following receipt of the NYSE's notice if on the last trading day of any calendar month during the cure period, the Company has (i) a closing share price of at least $1.00 and (ii) an average closing share price of at least $1.00 over the 30 trading-day period ending on the last trading day of that month. The Company intends to consider available alternatives to cure the stock price noncompliance including, but not limited to, a reverse stock split. Under the NYSE’s rules, if the Company determines that it will cure the stock price deficiency by taking an action that will require stockholder approval at a special meeting of stockholders, the price condition will be deemed cured if the price promptly exceeds $1.00 per share, and the price remains above that level for at least the following 30 trading days. The Company’s Common Stock will continue to be listed and trade on the NYSE during this period, subject to the Company’s ongoing compliance with the NYSE's other continued listing standards. Furthermore, the notice is not anticipated to impact the ongoing business operations of the Company or its reporting requirements with the U.S. Securities and Exchange Commission. About Equus The Company is a business development company that trades as a closed-end fund on the New York Stock Exchange under the symbol \"EQS\". Additional information on the Company may be obtained from the Company’s website at www.equuscap.com . This press release may contain certain forward-looking statements regarding future circumstances. These forward-looking statements are based upon the Company’s current expectations and assumptions and are subject to various risks and uncertainties that could cause actual results to differ materially from those contemplated in such forward-looking statements including, in particular, the performance of the Company, including our ability to achieve our expected financial and business objectives, and the other risks and uncertainties described in the Company’s filings with the SEC. Actual results, events, and performance may differ. Readers are cautioned not to place undue reliance on these forward-looking statements, which speak only as to the date hereof. Except as required by law, the Company undertakes no obligation to release publicly any revisions to these forward-looking statements that may be made to reflect events or circumstances after the date hereof or to reflect the occurrence of unanticipated events. The inclusion of any statement in this release does not constitute an admission by the Company or any other person that the events or circumstances described in such statements are material.",
+   "chars_total": 3926,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

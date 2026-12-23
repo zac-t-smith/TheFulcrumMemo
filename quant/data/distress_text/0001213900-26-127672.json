@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-127672",
+ "cik": "1358190",
+ "company": "IT TECH PACKAGING, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea0314420-10q_ittech.htm",
+  "chars_total": 142750,
+  "going_concern": [
+   "sition and results of operations. Such adjustments are of a normal recurring nature, unless otherwise noted. The balance sheet as of March 31, 2026 and the results of operations for the three months ended March 31, 2026 are not necessarily indicative of the results to be expected for any future period. Our unaudited condensed consolidated financial statements are prepared in accordance with GAAP. These accounting principles require us to make certain estimates, judgments and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of revenues and expenses during the reporting period. We believe that the estimates, judgments and assumptions are reasonable, based on information available at the time they are made. Actual results could differ materially from those estimates. Going Concern For the financial year ended December 31, 2025, the Company incurred a net loss of $ 24,292,921 and net cash outflows from operating activities of $ 5,350,692 . For three months ended March 31, 2026, the Company incurred a net loss of $ 4,353,187 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The management of the Company is of the view that the use of the going concern basis in preparation of the consolidated financial statements is appropriate, after taking into consideration the following factors which will alleviate the substantial doubt about the Company’s ability to continue as a going concern. ● The director of the Company has undertaken to provide continuing financial support to enable the Company to meet its liabilities as and when they fall due. Management of the Company is satisfied that the financial support will be available when required for at least next twelve months from the date these financial statements are issued. ● The director of the Company has secured a $ 150 million credit facility from the financial institution will be made available, if required, to fund the Company’s operations, working capital, business development initiatives, and financial obligations. Accordingly, the Company’s consolidated financial statements are prepared on a going concern basis, which assumes that the Company will continue in operation for the foreseeable future at least the next twelve mon"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea031442001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea031442001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea031442001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/ea031442001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/itp-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/itp-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/itp-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/itp-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026127672/itp-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

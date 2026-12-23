@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-050921",
+ "cik": "1465470",
+ "company": "NaturalShrimp Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/form10-q.htm",
+  "chars_total": 49452,
+  "going_concern": [
+   "ny will i) recognize other items that it previously had not recognized but it expects to sell in liquidation or use to settle liabilities ii) accrue costs and income that it expects to incur or earn through the end of its liquidation if and when it has a reasonable basis for estimation iii) measure its assets to reflect the estimated amount of cash or other consideration that it expects to collect in settling or disposing of those assets in carrying out its plan for liquidation and iv) measure its liabilities in accordance with the measurement provision of other topics that it would otherwise apply to those liabilities. Transactions under Common Control The Company recognizes transactions under common control in accordance with ASC 805-50. Specifically, when accounting for a transfer of assets or exchange of shares between entities under common control, the Company will initially measure the recognized assets and liabilities transferred at their carrying amounts in the accounts of the transferring entity at the date of transfer. Going Concern Due to its limited operations, limited cash and significant net liabilities as of September 30, 2026 the Company has concluded that there is substantial doubt about its ability to continue as a going concern within one year after its financial statements were issued. The Company hopes to i) raise funds in the private markets and ii) generate operating revenue to fund its business operations going forward. However, no plans were finalized as of the time of the filing and were not considered probable of occurring within 12 months of the date the financial statements were issued. Preferred Share Issuances Upon the issuance of preferred shares, the Company will determine if the shares should be classified as a liability in accordance with ASC 480, Distinguishing Liabilities from Equity . If the Company determines that the preferred shares should not be classified as a liability, it will then assess whether the shares should be classified as permanent or temporary equity. If classified as temporary equity, the Company will re-measure the shares at the end of each reporting period (if required) in accordance with 480-10-S99. If classified as permanent equity, the shares will not be re-measured at the end of each reporting period. Recently Issued Accounting Standards In November 2024, the FASB issued ASU 2024-03, Income Statem"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/shmp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/shmp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/shmp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/shmp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1465470/000149315226050921/shmp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

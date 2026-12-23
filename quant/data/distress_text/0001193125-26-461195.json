@@ -1,0 +1,39 @@
+{
+ "accession_no": "0001193125-26-461195",
+ "cik": "1111741",
+ "company": "DYNARESOURCE, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1111741/000119312526461195/dynr-20260930.htm",
+  "chars_total": 157536,
+  "going_concern": [
+   "and cash flows of the Company for the periods presented. Basis of Presentation These unaudited condensed interim consolidated financial statements reflect the accounts of the Company and have been prepared in accordance with GAAP and the rules and regulations of the U.S. Securities and Exchange Commission (the “SEC”) for interim financial reporting. Certain information and footnote disclosures normally included in audited annual consolidated financial statements prepared in accordance with GAAP have been condensed or omitted. Going concern These interim financial statements have been prepared on a going concern basis, which contemplates the realization of assets and discharge of liabilities in the normal course of business for the foreseeable future. The information should be read in conjunction with the Company’s audited consolidated financial statements and accompanying notes included in its Annual Report on Form 10-K for the year ended December 31, 2025. As of September 30, 2026, the Company had negative working capital of $ 33,331,701 , an accumulated deficit of $ 66,628,307 , and for the nine months ended September 30, 2026, had a net loss of $ 1,274,341 . These matters raise substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent on the Company’s ability to further implement its business plan and raise additional capital as needed through the sale of stock, additional debt financing, or debt 7 Table of Contents refinancing. The financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Use of Estimates The preparation of unaudited condensed interim consolidated financial statements in conformity with GAAP requires management to make estimates, judgments, and assumptions that affect the amounts reported in the financial statements and disclosures of contingent assets and liabilities. Actual results could differ materially from those estimates. Production Stage Issuer The definitions of Measured Mineral Resource, Mineral Reserve and Mineral Resource are set forth in SEC Regulation S-K, Item 1300 (“S-K 1300”). Measured mineral resource is that part of a mineral resource for which quantity and grade or quality are estimated on the basis of conclusive geological evidence and sampling. The leve"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111741/000119312526461195/dynr-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111741/000119312526461195/dynr-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111741/000119312526461195/dynr-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1111741/000119312526461195/dynr-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

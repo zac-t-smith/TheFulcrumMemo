@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119801",
+ "cik": "2074973",
+ "company": "Agility Robotics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/ea0311936-10q_agility.htm",
+  "chars_total": 144163,
+  "going_concern": [
+   "rice of $10.00 per unit at the option of the lender. Such units and the underlying securities would be identical to the Private Placement Units. As of September 30, 2026, the Company had $ 2,250,000 of borrowings outstanding under the Working Capital Loans. As of December 31, 2025, the Company had no borrowings under the Working Capital Loans. Additionally, to fund working capital, the Company has Permitted Withdrawals from the Trust Account available up to an annual limit of $ 1,000,000 . These Permitted Withdrawals are limited to only the interest available that has been earned in excess of the initial deposit at the Initial Public Offering. For the three and nine months ended September 30, 2026, the Company withdrew $ 0 and $ 1,000,000 , respectively, from the Trust Account for working capital purposes. As of September 30, 2026, the Company had $ 0 available for Permitted Withdrawals for the period from December 18, 2025 until December 18, 2026, which is the 1-year anniversary of the Initial Public Offering. On November 4, 2026, the Company announced the closing of its previously announced Agility Robotics Business Combination between CCXI and Legacy Agility. As of this filing, substantial doubt about the Company’s ability to continue as a going concern was alleviated due to the closing of the Agility Robotics Business Combination. 7 Note 2 — Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited condensed consolidated financial statements include all adjustments, consisting of a normal recurring nature, which are necessary for a fair presentation of the financial position, operatin",
+   "e Placement Units (and underlying securities). Other than the July 2026 Note and the August 2026 Note, the terms of any additional Working Capital Loans have not been determined and no written agreements exist with respect to any such additional Working Capital Loans. As of September 30, 2026, we had $2,250,000 of borrowings outstanding under the Working Capital Loans. Additionally, to fund working capital, the Company has Permitted Withdrawals available up to an annual limit of $1,000,000. These Permitted Withdrawals are limited to only the interest available in the Trust Account that has been earned in excess of the initial deposit at the Initial Public Offering. For the nine months ended September 30, 2026, the Company withdrew $1,000,000 from the Trust Account for working capital purposes. As of September 30, 2026, the Company had $0 available for Permitted Withdrawals for the period from December 18, 2025 until December 18, 2026, which is the 1-year anniversary of the Initial Public Offering. Going Concern On November 4, 2026, the Company announced the closing of its previously announced Agility Robotics Business Combination between CCXI and Legacy Agility. As of this filing, substantial doubt about the Company’s ability to continue as a going concern was alleviated due to the closing of the Agility Robotics Business Combination. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 22 Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: Administrative Support Agreement Commencing on December 18, 2025, and until the completion of our Business Combination or liquidation, we reimburse an affiliate of the Sponsor $30,000 per month for office space, utilities, and secretarial and"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/ea031193601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/ea031193601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/ea031193601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/ea031193601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/aglt-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/aglt-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/aglt-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/aglt-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/aglt-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

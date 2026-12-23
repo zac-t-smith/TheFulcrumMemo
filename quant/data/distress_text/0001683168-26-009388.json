@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001683168-26-009388",
+ "cik": "1910975",
+ "company": "Rapid Line Inc.",
+ "form": "10-K/A",
+ "filed_date": "2026-12-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rapidline_i10ka1-013126.htm",
+  "chars_total": 85200,
+  "going_concern": [
+   "As of January 31, 2026, amounts due to related parties totaled $109,192. These advances are unsecured, and repayment terms have not been formally established. We have relied on these advances as our primary source of capital since inception. Total Liabilities and Stockholders’ Equity (Deficit) As of January 31, 2026, total liabilities were $111,886, compared to $100,370 as of January 31, 2025. The increase was primarily driven by additional amounts due to a related party, partially offset by the forgiveness of the Director Loan, Promissory Note, and accrued interest payable during the year. Total stockholders’ deficit was $(68,498) as of January 31, 2026, compared to a deficit of $(67,828) as of January 31, 2025. Going Concern Our financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities in the normal course of business. As reflected in our financial statements, we have not generated any revenues since inception, have an accumulated deficit of $235,830 as of January 31, 2026, and continue to be dependent upon financing from related and third parties to sustain our operations. These factors raise substantial doubt about our ability to continue as a going concern. Management’s plans to address this uncertainty include seeking to generate revenues from our mobile application and website platform, pursuing additional equity or debt financing, and managing operating costs. However, there can be no assurance that we will be successful in executing these plans. Our financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements As of January 31, 2026, we did not have any off-balance sheet arrangements, as defined under applicable SEC regulations, that have or are reasonably likely to have a current or future effect on our financial condition, revenues or expenses, results of operations, liquidity, capital expenditures, or capital resources that is material to investors. Critical Accounting Policies and Estimates Use of Estimates The preparation of financial statements in conformity with accounting principles generally accepted in the United States of America requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities, disclosure of contingent assets and",
+   "on on the Financial Statements We have audited the accompanying balance sheet of Rapid Line Inc. (the \"Company\") as of January 31, 2026 and 2025, the related statements of operations, changes in stockholders' deficit, for each of the two years in the period ended January 31, 2026 and the related notes (collectively referred to as the \"financial statements\"). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of January 31, 2026 and 2025 and the results of its operations and its cash flows for each of the two years ended January 31, 2026, in conformity with accounting principles generally accepted in the United States of America. Going Concern Uncertainty The Company's financial statements are prepared using the generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and liquidation of liabilities in the normal course of business. The Company has an accumulated deficit of $235,830 and a negative cash flow from operations amounting to $145,097 for the period ended January 31, 2026. These factors as discussed in Note 2 of the financial statements raise substantial doubt about the Company's ability to continue as a going concern. Management's plans in regard to these matters are also described in Note 2. The financial statements do not include any adjustments that might result from the outcome of these uncertainties. Basis for Opinion These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (\"PCAOB\") and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As p",
+   "er, Chief Financial Officer, and sole director since March 18, 2025, transferred his 2,500,000 shares of the Company’s common stock to Nova Aura Limited, a company incorporated in the Republic of the Marshall Islands. Concurrent with this share transfer, Richard Chiang was appointed as President, Chief Executive Officer, Chief Financial Officer, Secretary, Treasurer, and Chairman of the Board in August 2025. As of January 31, 2026, the Company had an accumulated deficit of $ 235,830 and has not generated revenues from operations. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with generally accepted accounting principles in the United States of America (“GAAP”), which contemplate continuation of the Company as a going concern. The Company has an accumulated deficit of $ 235,830 as of January 31, 2026. The Company incurred a net loss of $ 145,097 for the year and this is not indicative of operating profitability. The Company has not generated any revenues from operations and has not completed its efforts to establish a stabilized source of revenues sufficient to cover operating costs over an extended period of time. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses. The Company intends to position itself so that it may be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America. The Company’s fiscal year-end is January 31. F- 8 Revenue In accordance with ASC 606, revenue is measured based on consideration specified with a customer and recognized when the Company satisfies the performance obligation specified with the customer. During the years ended January 31, 2026 and January 31, 2025, the Company did not generate any revenue. Use of Estimates The preparation of financial statements in conformity with U.S. GAAP requires"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rapidline_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rapidline_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rpdl-20260131.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rpdl-20260131_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rpdl-20260131_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rpdl-20260131_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009388/rpdl-20260131_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

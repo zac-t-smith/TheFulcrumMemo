@@ -1,0 +1,71 @@
+{
+ "accession_no": "0001213900-26-104157",
+ "cik": "1956741",
+ "company": "Zone Frontier Inc.",
+ "form": "10-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/ea0306318-10k_zone.htm",
+  "chars_total": 323666,
+  "going_concern": [
+   "eds from our initial public offering, external bank lines of credit, and issuance of third-party and related party debt to support our operations. For the year ended June 30, 2026, we generated an operating loss of $57,978,720 and a net loss of $174,160,864. The revenue and income potential of our business and market are unproven. This makes an evaluation of our company and its prospects difficult and highly speculative. There can be no assurances that we will be able to construct our data centers on a timely and cost effective basis, that we will be able to generate any increase in revenues, that we will have adequate financing or resources to continue operating our business and to provide services to customers, that we will earn a profit, that we can raise sufficient capital to support operations by attaining profitability, or that we can satisfy future liabilities. Our auditors have issued a going concern opinion on our audited consolidated financial statements. The report of our independent registered public accounting firm that accompanies our consolidated financial statements for the year ended June 30, 2026 contains a going concern qualification in which such firm expressed substantial doubt about our ability to continue as a going concern, based on the financial statements at that time. We have generated losses since inception and have relied on cash on-hand, sales of securities, proceeds from our initial public offering, external bank lines of credit, and issuance of third-party and related party debt to support cashflow from operations. As of June 30, 2026, we had cash of $15,435,213, a net loss of $174,160,864, working capital of $17,828,233, and cash used in operating activities of $18,157,390. Management believes that currently available resources may not be sufficient to fund our planned expenditures over the next 12 months. These factors, individually and collectively, indicate that a material uncertainty exists that raises substantial doubt about our company’s ability to continue as a going concern for 12 months from the balance sheet date as of June 30, 2026. 7 We will be dependent upon the raising of additional capital through equity and/or debt financing in order to implement our business plan and generate sufficient revenue in excess of costs. If we raise additional capital through the issuance of equity securities or securities convertib",
+   "our digital asset treasury and a decrease in fair value of Dogecoin, and the increase in interest income is driven by cash from pre-funded warrants and issuance of ATM in the bank earning interest. 31 Net loss . As a result of the cumulative effect of the factors described above, we had a net loss of $174,160,864 for the year ended June 30, 2026, as compared to $6,742,275 for the year ended June 30, 2025, an increase in loss of $167,418,589, or 2,483.12%. Liquidity and Capital Resources Our company has incurred losses and negative cash flows from operations. From October 17, 2022 (the date of the acquisition) through June 30, 2026, we have financed our operations primarily through private investor funding. As of June 30, 2026, we had cash and cash equivalents of $15,435,213. For the year ended June 30, 2026, we had a net loss of $174,160,864 and cash used in operating activities of $18,157,390. Despite our recent offerings described below, management believes that currently available resources will not be sufficient to fund our planned capital expenditures over the next 12 months. These factors, individually and collectively, indicate that a material uncertainty exists that raises substantial doubt about our company’s ability to continue as a going concern for 12 months from the date of issuance of the accompanying consolidated financial statements. We will be dependent upon the raising of additional capital through equity and/or debt financing in order to implement our business plan and generate sufficient revenue in excess of costs. If we raise additional capital through the issuance of equity securities or securities convertible into equity, stockholders will experience dilution, and such securities may have rights, preferences or privileges senior to those of the holders of our common stock. If we raise additional funds by issuing debt, we may be subject to limitations on its operations, through debt covenants or other restrictions. There is no assurance that we will be successful with future financing ventures, and the inability to secure such financing may have a material adverse effect on our financial condition. The accompanying consolidated financial statements do not include any adjustments to the amounts and classifications of assets and liabilities that might be necessary should we be unable to continue as a going concern. The accompanying consol",
+   "its Subsidiaries, Opinion on the Consolidated Financial Statements We have audited the accompanying consolidated balance sheets of Zone Frontier, formerly known as CleanCore Solutions, Inc. and its Subsidiaries (the Company) as of June 30, 2026, and 2025, and the related consolidated statements of operations, comprehensive loss, stockholders’ equity, and cash flows for the two-year ended June 30, 2026, and 2025, and the related notes (collectively referred to as the consolidated “financial statements”). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of June 30, 2026, and 2025, and the results of its operations and its cash flows for the two-year periods ended June 30, 2026, and 2025, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the Company has an accumulated deficit and negative cash flows from operations. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 1. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits, we are required to obtain an understanding of internal control over financial reporting, but not for the purpose of expressing an opinion on the effectiveness of the Company’s internal control over financial repor"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/ea030631801ex4-1.htm",
+   "description": "DESCRIPTION OF SECURITIES OF CLEANCORE SOLUTIONS, INC"
+  },
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/ea030631801ex21-1.htm",
+   "description": "LIST OF SUBSIDIARIES"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/ea030631801ex23-1.htm",
+   "description": "CONSENT OF TAAD, LLP"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/ea030631801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/ea030631801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/zone-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/zone-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/zone-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/zone-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/zone-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-120097",
+ "cik": "1661779",
+ "company": "StartEngine Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-20260930x10q.htm",
+  "chars_total": 169228,
+  "going_concern": [
+   "venture capital backed, late-stage private companies via its StartEngine Private product offering. The SE Funds are managed by StartEngine Private Manager LLC and advised by StartEngine Adviser LLC, an exempt reporting adviser. S.A. StartEngine was formed in 2026 to facilitate issuances in Europe, specifically France. The Company’s mission is to empower thousands of companies to raise capital and create significant amounts of jobs over the coming years. On March 17, 2026, the Company acquired Vinovest, Inc. a premium wine and whiskey investment platform, and was paid for by issuing 8,750,000 shares of StartEngine common stock at $ 1.60 per share valuation for a total value of $ 14 million. Management Plans The Company’s revenue producing activities commenced in 2015 with the approved start of Title IV of the JOBS Act, which created new rules for Regulation A, and increased since then with the start of Regulation Crowdfunding under Title III of the JOBS Act. The Company has unrestricted cash and cash equivalents of approximately $ 22.6 million, which its management believes will cover operating expenses for the foreseeable future. The Company's management believes that there is no substantial doubt about the Company's ability to continue as a going concern at this time. ​ The Company’s 2025 Equity Incentive Plan became effective on June 4, 2025, authorizing up to 80,000,000 additional shares of Common Stock for issuance. ​ 7 Table of Contents NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with generally accepted accounting principles in the United States (GAAP) and applicable rules and regulations of the Securities and Exchange Commission regarding interim financial reporting. Certain information and note disclosures normally included in the financial statements prepared in accordance with GAAP have been condensed or omitted pursuant to such rules and regulations. As such, the information included in this quarterly report on Form 10-Q should be read in conjunction with the consolidated financial statements and accompanying notes included in the Annual Report on Form 10-K for the year ended December 31, 2025. The condensed consolidated balance sheet as of December 31, 2025 included herein was derived from the audited financial sta",
+   "l statements, stock and warrants require significant unobservable inputs, primarily related to the underlying stock price of the security received which may include marketability discounts. Warrants have further unobservable inputs related to the estimated life. In all cases, there were sales of stock to the public through Regulation Crowdfunding or Regulation A funding mechanism, but such sales are often not to the level that an active market existed or exists. Once the funding round is concluded it is difficult to ascertain the fair value of the issuer shares or the status of the issuer’s financial health, unless additional rounds of financing are undertaken in a public setting, or the issuer reports reliable and regular information publicly. Any change in the underlying shares would impact on the valuation of the related investments. Shares held are generally illiquid. Valuations require significant management judgment related to these unobservable inputs. As many of the companies that undertaking Regulation Crowdfunding and Regulation A are considered emerging growth companies, require significant capital to maintain or commence operations, and often contain warnings regarding substantial doubt about the Company’s ability to continue as a going concern, it is reasonable to conclude that through the passage of time, a significant portion of the stock and warrants held by the Company will ultimately be deemed worthless, decline in value, or in the case of warrants, expire without exercise. Similar to traditional venture capital results, it is reasonable to conclude that only a small portion of each investment may ever increase in value. ​ Investments - Stock In connection with negotiated platform fee agreements, the Company obtains shares of stock in its customers. Our accounting for investment in our customers’ stock depends on several factors, including the level of ownership, and power to control. We base our accounting for such securities on: (i) fair value accounting, (ii) equity method accounting, and (iii) cost method accounting. As the stock received from customers have no readily determinable fair values and generally represent small amounts of ownership in our customers, the Company accounts for this stock received using the cost method, less adjustments for impairment in accordance with ASC 321-10-35-2. During the year ended December 31, 2025 an"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661779/000110465926120097/stgc-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

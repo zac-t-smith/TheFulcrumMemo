@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001171843-26-007801",
+ "cik": "1071840",
+ "company": "SolarWindow Technologies, Inc.",
+ "form": "NT 10-K",
+ "filed_date": "2026-12-01",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1071840/000117184326007801/nt10k_113026.htm",
+  "chars_total": 4435,
+  "nt_narrative": {
+   "text": "SolarWindow Technologies, Inc. (the \" Registrant \") was unable, without unreasonable effort or expense, to file its Annual Report on Form 10-K for the fiscal year ended August 31, 2026 (the \" Form 10-K \") by the 5:30 p.m. Eastern Time filing deadline on November 30, 2026. Final revisions to the income tax footnote and related disclosures in the Registrant's consolidated financial statements were completed during the afternoon of November 30, 2026, leaving insufficient time to complete the preparation, review, and approval of the final EDGAR and Inline XBRL files prior to the deadline. The Registrant's consolidated financial statements for the fiscal year ended August 31, 2026, and the audit thereof are complete. The Registrant is filing the Form 10-K on December 1, 2026, well within the fifteen-calendar day period provided by Rule 12b-25(b).",
+   "chars_total": 853,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

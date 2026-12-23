@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-051482",
+ "cik": "1534708",
+ "company": "Beeline Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051482/form8-k.htm",
+  "chars_total": 4422,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 6, 2026, Beeline Holdings, Inc. (the “Company”) received a letter from the Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company of its noncompliance with Nasdaq Listing Rule 5550(a)(2) (the “Rule”) by failing to maintain a minimum bid price for its common stock of at least $1.00 per share for 30 consecutive business days. According to the letter, the Company has a 180 calendar day grace period to regain compliance with the Rule (the “Grace Period”), subject to a potential 180 calendar day extension, as described below. To regain compliance, the Company’s common stock must have a minimum closing bid price of at least $1.00 per share for at least 10 consecutive business days within the Grace Period. In the event the Company does not regain compliance by May 5, 2027, the end of the Grace Period, the Company may be eligible for an additional 180 calendar day grace period to regain compliance. To qualify for the additional grace period, the Company will be required to meet the continued listing requirement for the market value of its publicly held shares and all other initial listing standards for The Nasdaq Capital Market, with the exception of the bid price requirement, and will need to provide written notice of its intention to cure the deficiency during the second grace period, by effecting a reverse stock split if necessary. However, if it appears to Nasdaq at the end of the Grace Period that the Company will be unable to cure the deficiency, or if the Company is not otherwise eligible for the additional cure period, Nasdaq will provide notice that the Company’s common stock will be subject to delisting. The letter has no immediate impact on the listing of the Company’s common stock, which will continue to be listed and traded on The Nasdaq Capital Market, subject to the Company’s compliance with the other continued listing requirements of The Nasdaq Capital Market. The Company intends to monitor the bid price of its common stock and assess its options for maintaining the listing of its common stock on The Nasdaq Capital Market.",
+    "chars_total": 2191,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051482/blne-20261106.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051482/blne-20261106_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534708/000149315226051482/blne-20261106_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

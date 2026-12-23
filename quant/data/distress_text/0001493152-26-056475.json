@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-056475",
+ "cik": "1752828",
+ "company": "Celularity Inc",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226056475/form8-k.htm",
+  "chars_total": 5522,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 7, 2026, Celularity Inc. (the “Company”) received two written notices from the Listing Qualifications Staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) regarding the Company’s continued listing on the Nasdaq Capital Market. The Staff determined that, for 30 consecutive business days from October 23, 2026 through December 4, 2026, the closing bid price of the Company’s Class A common stock was below the $1.00 per share minimum required by Nasdaq Listing Rule 5550(a)(2), and the Company’s market value of listed securities (“MVLS”) was below the $35 million minimum required by Nasdaq Listing Rule 5550(b)(2). The Staff also noted that the Company did not meet the alternative continued listing standards for stockholders’ equity under Nasdaq Listing Rule 5550(b)(1) or net income from continuing operations under Nasdaq Listing Rule 5550(b)(3). The Company’s Class A common stock continues to trade on the Nasdaq Capital Market under the symbol “CELU.” Under Nasdaq Listing Rules 5810(c)(3)(A) and 5810(c)(3)(C), the Company has 180 calendar days, through June 7, 2027, to regain compliance with each requirement. To cure the bid price deficiency, the closing bid price of the Company’s Class A common stock must be at least $1.00 per share for a minimum of 10 consecutive business days during the compliance period. To cure the MVLS deficiency under Rule 5550(b)(2), the Company’s MVLS must close at $35 million or more for a minimum of 10 consecutive business days during the compliance period. Under Nasdaq Listing Rule 5810(c)(3)(H), the Staff may require a longer period for either requirement, generally up to 20 consecutive business days. If the Company does not regain compliance with the minimum bid price requirement by June 7, 2027, it may qualify for an additional 180 calendar days to cure that deficiency. To qualify, the Company must meet the continued listing requirement for market value of publicly held shares and all other applicable initial listing standards for the Nasdaq Capital Market, except the minimum bid price requirement. The Company must also notify Nasdaq in writing of its intent to cure the deficiency during the additional period, including by effecting a reverse stock split if necessary. Nasdaq advised that any reverse stock split to cure the bid price deficiency during the initial compliance period must be completed at least 10 business days before June 7, 2027. If the Company remains out of compliance with Nasdaq Listing Rule 5550(b) at the end of the initial compliance period or fails to cure the bid price deficiency within the time Nasdaq allows, the Staff will issue a delisting determination. The Company may appeal any such determination to a Nasdaq Hearings Panel. The Company intends to monitor the closing bid price of its Class A common stock and its MVLS and to evaluate its options to regain compliance. There can be no assurance that the Company will regain compliance within the applicable periods, qualify for an additional bid price compliance period or maintain its Nasdaq listing.",
+    "chars_total": 3183,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226056475/celu-20261207.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226056475/celu-20261207_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226056475/celu-20261207_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

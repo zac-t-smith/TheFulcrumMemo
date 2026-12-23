@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-053104",
+ "cik": "2082526",
+ "company": "Aeon Acquisition I Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-18",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/form10-q.htm",
+  "chars_total": 107323,
+  "going_concern": [
+   "or a full year. The year-end balance sheet data for comparative purposes was derived from audited financial statements. Going Concern Consideration The Company expects to continue to incur significant costs in pursuit of its financing and acquisition plans. The Initial Public Offering closed on June 4, 2026. The Company has until June 4, 2027 (12 months from the closing of the Initial Public Offering), with two (2) three-month extensions at the option of the Sponsor (which would extend the deadline to December 4, 2027), or as may be further extended by shareholder approval to amend the Company’s amended and restated memorandum and articles of association, or until such earlier liquidation date as the board of directors may approve, to consummate a Business Combination (the “Combination Period”). In connection with the Company’s assessment of going concern considerations in accordance with ASC Subtopic 205-40, Presentation of Financial Statements — Going Concern, the Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the financial statements. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty through working capital loans from the Sponsor. As of September 30, 2026, the Company had $ 293,887 in cash outside the Trust Account. The Sponsor may, but not obligated to, provide working capital loans of up to $ 1,500,000 to fund the Company’s working capital needs.. On July 17, 2026, the Company issued an unsecured promissory note to the Sponsor, under which the Sponsor agreed to loan the Company up to $ 250,000 to fund costs reasonably related to the Company’s initial business combination. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The financial statements do not include any adjustments that might result from the outcome of this risk and uncertainty. Liquidity and Capital Resources As of September 30, 2026 and December 31, 2025, the Company had $ 293,887 and $ 0 in cash and a working capital of $ 386,166 and working capital deficit of $ 342,760 , respectively. The Company’s liquidity needs prior to the consummation of the Initial Public Offering w",
+   "due diligence on prospective target businesses, traveling to and from the offices, plants or similar locations of prospective target businesses, reviewing corporate documents and material agreements of prospective target businesses, selecting the target business to acquire and structuring, negotiating and consummating the Business Combination. The interest income earned on the investments in the Trust Account is unavailable to fund operating expenses. As of September 30, 2026 and December 31, 2025, we had $293,887 and $0, respectively in cash held outside the Trust Account and working capital surplus (deficit) of $386,166 and $(342,760), respectively. Our liquidity needs prior to the consummation of the Initial Public Offering had been satisfied through the loans under an unsecured promissory note from the Sponsor of $550,000, which was cancelled and exchanged for Private Placement Units at the closing of the Initial Public Offering. On July 17, 2026, we issued an unsecured promissory note to the Sponsor under which the Sponsor agreed to loan us up to $250,000. In connection with our assessment of going concern considerations, management has determined that these conditions raise substantial doubt about our ability to continue as a going concern. In order to finance transaction costs in connection with a Business Combination, our Sponsor or an affiliate of the Sponsor, or our officers and directors may, but are not obligated to, loan us funds as may be required (“Working Capital Loans”). Up to $1,500,000 in working capital loans may be convertible into Class A ordinary shares of the post-combination entity at $10.00 per share; following the Initial Public Offering, the board may approve working capital loans that may be convertible into shares or warrants. In the event that a Business Combination does not close, we may use a portion of proceeds held outside the Trust Account to repay the Working Capital Loans, but no proceeds held in the Trust Account would be used to repay the Working Capital Loans. As of September 30, 2026, no amounts under such loans have been drawn. 20 Settlement Agreement As described under Part II, Item 1, “Legal Proceedings,” we entered into a Settlement Agreement to resolve a pending arbitration and related proceedings. The Settlement Agreement became effective upon the closing of the Initial Public Offering on June 4, 2026 (the “Ef"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/aesp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/aesp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/aesp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/aesp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2082526/000149315226053104/aesp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

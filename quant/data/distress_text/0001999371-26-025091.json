@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001999371-26-025091",
+ "cik": "883107",
+ "company": "SOLESENCE, INC.",
+ "form": "10-K/A",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/solesence-10ka_123124.htm",
+  "chars_total": 134812,
+  "going_concern": [
+   "markets, in addition to the ingredients we have traditionally sold in the personal care area. Although our primary strategic focus has been the North American market, we currently sell materials to customers overseas and have been working to expand our reach within foreign markets. Our common stock trades on the OTCQB marketplace under the symbol NANX. While product sales comprise the majority of our revenue, we also recognize revenue from other sources from time to time. These activities are not expected to drive the long-term growth of the business. For this reason, we classify such revenue as “other revenue” in our Consolidated Statements of Operations, as it does not represent revenue directly from the sale of our products. The Company recorded net income, as restated, of $ 1,099 and positive cash flow from operations in 2024. At December 31, 2024, current liabilities exceeded current assets, as restated, by $ 1,076 . In addition, the company reduced outstanding debt. As explained in Note 4, the Company’s debt has been refinanced to extend maturity to May 31, 2028. Management believes that current liquidity and expected borrowing capacity are sufficient to fund operations and substantial doubt is not raised regarding the Company's ability to continue as a going concern. See Note 4 for additional information. (2) Summary of Significant Accounting Policies Use of Estimates and Risks and Uncertainties The preparation of financial statements requires us to make estimates and assumptions that affect the amounts reported in the financial statements and accompanying notes. Actual results could differ from those estimates. Certain assumptions are also necessary to assess the impact of risks and uncertainties on the financial statements, such as cash flow projections, availability of capital if needed to support the ongoing operations of the business, and our expected compliance with contractual commitments. These risks and uncertainties are further discussed in Note 13. Any changes in these assumptions or business plans could have a material impact on the financial statements. F- 8 Cash The Cash balance on December 31, 2024 consists of funds borrowed from our Revolving Line of Credit, which is facilitated by Beachcorp, LLC. Our ability to access cash from our credit facilities depends on carrying an Accounts Receivable or Inventory balance greater than the outs"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/ex23-1.htm",
+   "description": "CONSENT OF RSM US LLP"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/ex31-1.htm",
+   "description": "CERTIFICATION OF THE CHIEF EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/ex31-2.htm",
+   "description": "CERTIFICATION OF THE CHIEF FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/ex32-1.htm",
+   "description": "CERTIFICATION OF THE CHIEF EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/ex32-2.htm",
+   "description": "CERTIFICATION OF THE CHIEF FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/slsn-20241231.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/slsn-20241231_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/slsn-20241231_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/slsn-20241231_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025091/slsn-20241231_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

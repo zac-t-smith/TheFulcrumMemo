@@ -1,0 +1,45 @@
+{
+ "accession_no": "0001193125-26-460950",
+ "cik": "1095981",
+ "company": "CERENOME, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526460950/cnsy-20260930.htm",
+  "chars_total": 237561,
+  "going_concern": [
+   "SU 2025-05, Financial Instruments—Credit Losses (Topic 326): Measurement of Credit Losses for Accounts Receivable and Contract Assets, which provides a practical expedient that permits an entity, when estimating expected credit losses on current accounts receivable and current contract assets arising from transactions accounted for under ASC 606, to assume that current conditions as of the balance sheet date do not change for the remaining life of the asset. The Company adopted ASU 2025-05 prospectively on January 1, 2026 and elected the practical expedient. The adoption did not have a material impact on the Company's condensed consolidated financial statements. 3. Liquidity and Going Concern The Company has had, and will continue to have, an ongoing need to raise additional cash from outside sources to fund its future clinical development programs, continue the growth and expansion of the platform for the CNSide Test, and fund other operations. There can be no assurance that the Company will be able to continue to raise additional capital in the future. The Company’s inability to raise additional cash would have a material and adverse impact on its operations. These factors raise substantial doubt about the Company’s ability to continue as a going concern. 11 Table of Contents As disclosed in more detail in Note 13 Stockholders' Equity , the Company has entered into various financing agreements to raise capital. The Company continues to seek additional capital from financing alternatives and other sources in order to ensure adequate funding is available to allow the Company to continue research and development activities. If sufficient capital is not raised, the Company will at a minimum need to significantly reduce or curtail its research and development and other operations, and this would have a material adverse impact on its operations. The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue to operate as a going concern, which contemplates the realization of assets and settlement of liabilities in the normal course of business, and do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from uncertainty related to its ability to continue as a going concern. Nasdaq L",
+   "uments for the three and nine months ended September 30, 2025 was primarily due to the March 2025 Private Placement (specifically the liability classified March 2025 Series B Warrants, which were remeasured immediately prior to exercise, before being reclassified as equity). Warrant issuance costs for the nine months ended September 30, 2025 were related to the March 2025 Private Placement. Other expense of $0.2 million for the three and nine months ended September 30, 2026 related to a loss on investments. Liquidity and Capital Resources Short-term and long-term liquidity The following is a summary of our key liquidity measures at September 30, 2026 and December 31, 2025 (in thousands): September 30, 2026 December 31, 2025 Cash, cash equivalents and restricted cash $ 879 $ 8,758 Current assets $ 8,067 $ 14,848 Current liabilities 13,123 12,314 Working capital $ (5,056 ) $ 2,534 We incurred net losses of $24.6 million for the nine months ended September 30, 2026. We have an accumulated deficit of $540.5 million as of September 30, 2026. Additionally, we used net cash of $21.0 million to fund our operating activities for the nine months ended September 30, 2026. These factors raise substantial doubt about our ability to continue as a going concern. To date, our operating losses have been funded primarily from outside sources of invested capital from issuance of our common and preferred equity, warrants, convertible loan, term loan, our line of credit facility with Pershing and grant funding. We have had, and will continue to have, an ongoing need to raise additional cash from outside sources to fund our future clinical development programs and other operations. There can be no assurance that we will be able to continue to raise additional capital in the future. Our inability to raise additional cash would have a material and adverse impact on our operations and ability to satisfy our obligations. Senior Secured Convertible Note and Royalty Obligation On September 4, 2026, we entered into a Securities Purchase Agreement (the “Purchase Agreement”) with 3i, LP (the “Investor”), providing for the issuance of senior secured convertible notes (the “Notes”) in an aggregate original principal amount of up to $21.3 million for aggregate cash purchase prices of up to $20.0 million. The Notes are issuable in three stages: (i) a note in the original principal amount of $"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526460950/cnsy-ex10_5.htm",
+   "description": "EX-10.5"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526460950/cnsy-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526460950/cnsy-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526460950/cnsy-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1095981/000119312526460950/cnsy-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

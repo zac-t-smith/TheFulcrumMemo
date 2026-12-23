@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001683168-26-008710",
+ "cik": "1652958",
+ "company": "Edgemode, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgemode_i10q-093026.htm",
+  "chars_total": 138864,
+  "going_concern": [
+   "ated information disclosures about certain income statement expense line items. The amendments, as clarified by ASU 2025-01, are effective for fiscal years beginning after December 15, 2026 and interim periods within fiscal years beginning after December 15, 2027. Early adoption is permitted. The Company is currently evaluating the effect of this pronouncement on its disclosures. NOTE 3 – Going Concern These financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which assumes that the Company will be able to meet its obligations and continue its operations for its next fiscal year. Realization values may be substantially different from carrying values as shown and these financial statements do not give effect to adjustments that would be necessary to the carrying values and classification of assets and liabilities should the Company be unable to continue as a going concern. At September 30, 2026, the Company had not yet achieved profitable operations and expects to incur further losses as it has suspended its operations until such time, if any, that the Company receives adequate funding, all of which raise substantial doubt about the Company’s ability to continue as a going concern. See Note 11 “Subsequent Events.” The Company’s ability to continue as a going concern is dependent upon its ability to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management has no formal plan in place to address this concern. NOTE 4 – Related Party Transactions On February 10, 2026, the board of directors of the Company (the “Board”) approved grants to each of Charles Faulkner and Simon Wajcenberg, the Chief Executive Officer and Chief Financial Officer of the Company, respectively, of options to purchase up to 350,000,000 shares of the Company’s common stock at an exercise price $ 0.006 exercisable for a term of five years (the “Stock Options”) . 50% of the shares underlying each Stock Option shall become vested and exercisable upon the closing of a purchase agreement between the Company, or the Company’s subsidiaries, and a solid oxide fuel cell supplier for a minimum power capacity of 100 MW, and the remaining 50 % shall become vested and exercisable upon the"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1B",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgemode_ex0301b.htm",
+   "description": "CERTIFICATE OF AMENDMENT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgemode_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgemode_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgemode_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgemode_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgm-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgm-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgm-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgm-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/edgm-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

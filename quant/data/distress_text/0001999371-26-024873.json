@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001999371-26-024873",
+ "cik": "1430306",
+ "company": "Tonix Pharmaceuticals Holding Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-10q_093026.htm",
+  "chars_total": 154825,
+  "going_concern": [
+   "ty of their respective owners. Tonix is led by a management team with significant industry experience in drug development and commercialization. Going Concern The accompanying financial statements have been prepared on a basis which assumes that the Company will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the normal course of business. The Company has suffered recurring losses from operations and negative cash flows from operating activities. At September 30, 2026, the Company had working capital of approximately $ 150.1 million. At September 30, 2026, the Company had an accumulated deficit of approximately $ 988.8 million. The Company held cash and cash equivalents of approximately $ 162.8 million as of September 30, 2026. The Company believes that its cash resources at September 30, 2026, and the net proceeds of $ 1.5 million that it raised from equity offerings subsequent to September 30, 2026, will meet its planned operating and capital expenditure requirements into early third quarter of 2027, but will not extend to 12 months from the issuance of these financial statements. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The Company continues to face significant challenges and uncertainties and must obtain additional funding through public and private financing and collaborative arrangements with strategic partners to increase the funds available to fund operations. However, the Company may not be able to raise capital on terms acceptable to the Company, or at all. Without additional funds, it may be forced to delay, scale back, or eliminate some of its research and development activities, or other operations and potentially delay product development in an effort to maintain sufficient funds to continue operations. If any of these events occurs, its ability to achieve development and commercialization goals would be adversely affected and the Company may be forced to cease operations. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2 – SIGNIFICANT ACCOUNTING POLICIES Interim financial statements The unaudited condensed consolidated interim financial statements of the Company have been prepared in accordance with accounting principles generally accepted i",
+   "ted from an increase in research and development and selling, general and administrative expenses. Cash used in investing activities for the nine months ended September 30, 2026, was $2.9 million related to the purchase of property and equipment. Cash used in investing activities for the nine months ended September 30, 2025, was $3.5 million related to the issuance of a note and purchase of property and equipment. For the nine months ended September 30, 2026 and 2025, net cash provided from financing activities was $82.0 million and $155.4 million, respectively, predominantly from the issuance of common stock. We believe that our cash resources at September 30, 2026, and the proceeds that we raised from equity offerings subsequent to September 30, 2026, will meet our operating and capital expenditure requirements into early third quarter of 2027, but will not extend to 12 months from the issuance of these financial statements. We continue to face significant challenges and uncertainties and, as a result, our available capital resources may be consumed more rapidly than currently expected due to changes we may make in our research and development spending plans. These factors raise substantial doubt about our ability to continue as a going concern for the one-year period from the date of filing of this Form 10-Q. We must obtain additional funding through public or private financing or collaborative arrangements with strategic partners to increase the funds available to fund operations. Without additional funds, we may be forced to delay, scale back or eliminate some of our research and development activities, or other operations and potentially delay product development to provide sufficient funds to continue our operations. If any of these events occur, our ability to achieve our development and commercialization goals would be adversely affected and we may be forced to cease operations. Future Liquidity Requirements We expect to continue to incur operating losses and substantial research and development expenses as we advance our prioritized clinical programs. The level and timing of these expenses will depend on program progress, portfolio prioritization and the implementation of planned cost reductions. We do not expect our existing resources to be sufficient to meet our operating requirements for the one-year period from the filing date of this report. O"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/ex10-1.htm",
+   "description": "EMPLOYMENT AGREEMENT"
+  },
+  {
+   "type": "EX-31.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/ex31-01.htm",
+   "description": "CERTIFICATION OF CHIEF EXECUTIVE OFFICER PURSUANT TO SECTION 302"
+  },
+  {
+   "type": "EX-31.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/ex31-02.htm",
+   "description": "CERTIFICATION OF CHIEF FINANCIAL OFFICER PURSUANT TO SECTION 302"
+  },
+  {
+   "type": "EX-32.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/ex32-01.htm",
+   "description": "CERTIFICATIONS OF CHIEF EXECUTIVE OFFICER AND CHIEF FINANCIAL OFFICERPURSUANT TO"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

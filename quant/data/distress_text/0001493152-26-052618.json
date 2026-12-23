@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052618",
+ "cik": "1896212",
+ "company": "CDT Equity Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/form10-q.htm",
+  "chars_total": 176403,
+  "going_concern": [
+   "). Each split reduced the number of issued and outstanding shares without affecting the number of authorized shares or the par value of the Common Stock. No fractional shares were issued; instead, stockholders received cash in lieu of fractional shares based on the respective post-split closing share prices. All share and per-share information has been retroactively adjusted to reflect the Reverse Stock Splits for all periods presented. All historical share and per-share amounts reflected throughout the accompanying unaudited consolidated financial statements and related disclosures as of and for the nine months ended September 30, 2026 and 2025 have been retroactively adjusted to reflect the January 2025 Reverse Stock Split, May 2025 Reverse Stock Split, October 2025 Reverse Stock Split, March 2026 Reverse Stock Split, July 2026 Reverse Stock Split, September 2026 Reverse Stock Split, and November 2026 Reverse Stock Split as if the Reverse Stock Splits occurred as of the earliest period presented. 6 2. Liquidity and Going Concern In accordance with ASC 205-40, Going Concern, the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the unaudited condensed consolidated financial statements are issued. Since its inception, the Company has generated significant losses and as of September 30, 2026, the Company had an accumulated deficit of $ 81.6 million. As of September 30, 2026, the Company had cash and cash equivalents of $ 1.7 million. For the nine months ended September 30, 2026, the Company had a net loss of $ 13.3 million, and cash used in operating activities of $ 5.3 million. Management has determined that it does not currently have sufficient cash and other sources of liquidity to fund its current business plan. These factors raise substantial doubt regarding the Company’s ability to continue as a going concern for at least the next 12 months from the financial statement filing date. The Company’s expectation is to generate operating losses and negative operating cash flows in the future and will need additional funding to support its current business plan in addition to the funds available from the at the market offering program (the “Sales Agreement”). The Company currently has approximately $ 6",
+   "y or debt financing when needed, we may be required to delay, limit, or substantially reduce research and development efforts all of which could have a material adverse effect on the Company and its financial results. While the Company believes in the viability of its ability to raise additional funds, there can be no assurances to that effect. We have based our estimates on assumptions of operating costs that may prove to be wrong. As a result, we could deplete our capital resources sooner than we currently expect. If, for any reason, our expenses differ materially from our assumptions or we utilize our cash more quickly than anticipated, or if we are unable to obtain funding on a timely basis we may be required to revise our business plan and strategy, which may result in significantly curtailing, delaying or discontinuing one or more of our research or development programs or the commercialization of any product candidates or may result in our being unable to expand our operations or otherwise capitalize on our business opportunities. As a result, our business, financial condition, and results of operations could be materially affected. 38 Management has concluded that there is substantial doubt regarding our ability to continue as a going concern for a period of at least 12 months from the date of the filing of this Quarterly Report. This is based on our analysis under applicable accounting principles. These unaudited condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern and do not include adjustments to reflect the possible effects on the recoverability and classification of assets or the amounts and classification of liabilities that may result from the outcome of this uncertainty. Cash Requirements Our material cash requirements include the following contractual and other obligations. Investment in Sarborg On February 19, 2026, the Company entered into a Securities Purchase Agreement with all of the stockholders of Sarborg. The investors of Sarborg agreed to sell to the Company, and the Company agreed to acquire from the investors, an aggregate of 1,020 shares of Sarborg, representing approximately 20% of the outstanding common stock of Sarborg. As consideration for the purchase, the Company agreed to issue to the investors 4 shares of the Company’s Common Stock, and warrants that were exe"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/cdt-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/cdt-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/cdt-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/cdt-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226052618/cdt-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

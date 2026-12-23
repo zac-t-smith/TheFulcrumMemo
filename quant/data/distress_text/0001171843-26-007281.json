@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001171843-26-007281",
+ "cik": "1840416",
+ "company": "Sono Group N.V.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/sev20260930_10q.htm",
+  "chars_total": 147654,
+  "going_concern": [
+   "the Company did not hold material crypto assets at the adoption date. The guidance is applicable to the Company’s Bitcoin holdings acquired in connection with the Company’s digital asset treasury strategy (the “Treasury Strategy”). In November 2024, the FASB issued ASU 2024-03, Income Statement, Reporting Comprehensive Income, Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses. In January 2025, the FASB issued ASU 2025-01 to clarify the effective date of ASU 2024-03. The guidance requires additional note disclosures about specified categories of expenses included in certain expense captions. The guidance is effective for annual reporting periods beginning after December 15, 2026 and interim reporting periods beginning after December 15, 2027, with early adoption permitted. The Company is evaluating the effect of the guidance on its disclosures. The Company has evaluated other recently issued accounting pronouncements and does not expect them to have a material effect on its condensed consolidated financial statements or related disclosures. 8 3. Liquidity and Going Concern Analysis The Company is required to evaluate whether there is substantial doubt about its ability to continue as a going concern each reporting period, including interim periods. In evaluating the Company’s ability to continue as a going concern, management considered the conditions and events that could raise substantial doubt about the Company’s ability to continue as a going concern within twelve months after the date these unaudited condensed consolidated financial statements are issued, in accordance with ASC 205-40. Management considered the Company’s current financial condition and liquidity sources, including current funds available, forecasted future cash flows, and the Company’s obligations due within twelve months after the issuance date of these unaudited condensed consolidated financial statements. As of September 30, 2026, the Company had cash of $ 467 thousand, an accumulated deficit of $ 338.5 million, $ 4,442 thousand of Bitcoin measured at fair value, $ 5,050 thousand of convertible debenture principal outstanding and $ 4,376 thousand of convertible notes payable, net, including bifurcated embedded conversion derivative liabilities. For the nine months ended September 30, 2026, the Company recognized a loss from continuing o",
+   "antial doubt about the Company’s ability to continue as a going concern within twelve months after the date these unaudited condensed consolidated financial statements are issued, in accordance with ASC 205-40. Management considered the Company’s current financial condition and liquidity sources, including current funds available, forecasted future cash flows, and the Company’s obligations due within twelve months after the issuance date of these unaudited condensed consolidated financial statements. As of September 30, 2026, the Company had cash of $ 467 thousand, an accumulated deficit of $ 338.5 million, $ 4,442 thousand of Bitcoin measured at fair value, $ 5,050 thousand of convertible debenture principal outstanding and $ 4,376 thousand of convertible notes payable, net, including bifurcated embedded conversion derivative liabilities. For the nine months ended September 30, 2026, the Company recognized a loss from continuing operations of $ 2,688 thousand and a net loss of $ 5,145 thousand. The Company has incurred recurring operating losses and historically negative cash flows from operations since inception, primarily attributable to Sono Motors GmbH. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. During the nine months ended September 30, 2026, management completed financing transactions and strategic actions related to the Company’s transition to the Treasury Strategy and its exit from legacy solar operations. The Company raised aggregate gross proceeds of approximately $ 7.1 million through the issuance of three secured convertible debentures to Yorkville on January 26, 2026, February 19, 2026 and March 10, 2026, respectively, in the aggregate principal amount of $ 4.35 million (the “Q1 2026 Debentures”), the issuance to Yorkville on March 10, 2026 of a pre-funded warrant for aggregate proceeds of $ 2.0 million, and the issuance to Yorkville on April 28, 2026 of an additional secured convertible debenture in the aggregate principal amount of $ 700 thousand (the “April 2026 Debenture”). On September 2, 2026, the Company completed a registered direct offering of 283,500 Ordinary Shares at a purchase price of $ 2.67 per share for gross proceeds of approximately $ 757 thousand, before offering expenses of approximately $ 200 thousand (the “Registered Direct Offering”). A substantial portion of these",
+   "al amount of $ 700 thousand (the “April 2026 Debenture”). On September 2, 2026, the Company completed a registered direct offering of 283,500 Ordinary Shares at a purchase price of $ 2.67 per share for gross proceeds of approximately $ 757 thousand, before offering expenses of approximately $ 200 thousand (the “Registered Direct Offering”). A substantial portion of these proceeds was used to implement the Treasury Strategy, including the acquisition of Bitcoin and the establishment of the Company’s institutional framework with Blockchain.com under the ISDA Master Agreement and the related Schedule and Credit Support Annex. During the three months ended September 30, 2026, the Company redeemed 6.31136656 BTC for cash proceeds of $ 400 thousand. Management also terminated all current and future funding commitments to Sono Motors GmbH and completed the Company’s exit from the legacy solar operations through the execution and consummation of the SPA pursuant to which Sono Motors GmbH was sold on May 4, 2026, as further described in Note 4 (Discontinued Operations and Assets and Liabilities Held for Sale). These actions are relevant to management’s liquidity plans but did not alleviate substantial doubt about the Company’s ability to continue as a going concern. Management considered the financing transactions, including the Registered Direct Offering, implementation of the Treasury Strategy and exit from legacy solar operations in its liquidity analysis. Although these actions may reduce certain cash outflows and provide additional potential liquidity sources, the Company continues to depend on monetization of digital asset holdings, performance of the Treasury Strategy and availability of external financing, and management did not conclude that substantial doubt was alleviated. Management’s plans to address these conditions include obtaining additional financing through further issuances of debt and equity securities, including pursuant to the Company’s effective shelf registration statement, sales of a portion of the Company’s Bitcoin holdings, and premium income generated from writing covered call options pursuant to the Treasury Strategy. The Company’s Bitcoin holdings, consisting of 53.40286810 BTC with a fair value of $ 4,442 thousand at September 30, 2026, serve as collateral for outstanding written covered call options, which are written on a weekly basi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/ex_1033215.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/ex_1033216.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/ex_1033217.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/ex_1033218.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/sev-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/sev-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/sev-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/sev-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/sev-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

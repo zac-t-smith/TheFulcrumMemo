@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-051890",
+ "cik": "1771995",
+ "company": "American Picture House Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/form10-q.htm",
+  "chars_total": 69101,
+  "going_concern": [
+   "s common stock at the time of conversion, the number of shares issuable upon conversion is not determinable as of the reporting date and has therefore not been included in the table. The Company has reserved an initial 12,000,000 shares of common stock for potential issuance upon conversion of the notes, subject to adjustment in accordance with their terms. See Note 4. Segment Information The Company operates as one reportable segment. The Company’s Chief Executive Officer serves as the chief operating decision maker. Recently Issued Accounting Pronouncements Management has evaluated recently issued accounting pronouncements through the filing date of this Quarterly Report and determined that none are expected to have a material impact on the Company’s condensed consolidated financial statements. NOTE 3 – Liquidity and Going Concern The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern. As of September 30, 2026, the Company had a working capital deficit of approximately $ 1.5 million, an accumulated deficit of $ 8.2 million, and had no cash on hand and a book overdraft of $ 737 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. Management’s current plan to address these conditions includes continued project monetization efforts, borrowings from related parties or third parties, equity issuances or equity-linked financings, and disciplined management of operating expenditures. There can be no assurance that these efforts will be successful. F- 9 NOTE 4 – Notes Payable Economic Injury Disaster Loan The Company’s EIDL obligation had a carrying value of $ 149,900 at September 30, 2026, with accrued interest of $ 3,735 . The Company’s EIDL obligation had a carrying value of $ 149,900 at December 31, 2025, with accrued interest of $ 6,086 . The loan bears interest at 3.75 % per annum and is secured by substantially all of the Company’s tangible and intangible assets. Commercial Line of Credit The American Express line of credit balance was $ 97,905 at September 30, 2026 and $ 97,905 at December 31, 2025. Borrowings bear interest at rates ranging from approximately 16.09 % to 34.3 % and are personally guaranteed by Mr. MacGregor. Convertible note financing (Labrys Fund",
+   "0 of stock-based compensation expense to a consultant, the write-off of $196,200 of loans receivable that management determined were uncollectible, and the expiration of rights to a screenplay carried on the books at $150,834. The 2025 period also included $379,065 of stock option expense compared to $0 in the 2026 period. These one-time expenses were offset by lower operational expenses including a $141,000 reduction in legal and professional fees and a $191,000 reduction in consulting fees Sales and Marketing Expenses. Sales and marketing expenses for the nine months ended September 30, 2026 were $4,150, compared with $8,857 for the nine months ended September 30, 2025. Interest Expense. Interest expense for the nine months ended September 30, 2026 was $139,114, compared with $52,603 for the prior-year period, with the change primarily attributable to the Labrys and Quick Capital financings. Liquidity and Capital Resources As of September 30, 2026, we had no cash and cash equivalents, a book overdraft of $737 included in accounts payable and accrued expenses, a working capital deficit of $1,548,881, and an accumulated deficit of approximately $8.2 million. These conditions raise substantial doubt about our ability to continue as a going concern. Operating Activities. During the nine months ended September 30, 2026, net cash used in operating activities was $84,124, compared with net cash used in operating activities of $325,877 for the same 2025 period. The 2026 period reflects $1,028,184 of collections on amounts due under the Company’s BARRON’S COVE revenue collection rights and $875,000 applied toward funding obligations under the Multi-Film Investment and Compensation Agreement. Investing Activities. The Company had no investing activities during the nine months ended September 30, 2026 and 2025. 4 Financing Activities. During the nine months ended September 30, 2026, net cash provided by financing activities was $84,000. The 2026 period reflects net proceeds and repayments from promissory notes of $215,250 and $35,542, respectively, and $60,000 of proceeds from the sale of 600,000 shares of common stock. Additionally, during the first nine months of 2026, the Company borrowed and repaid $9,095 and $164,803 under related party notes payable. During the nine months ended September 30, 2025, net cash provided by financing activities was $427,752. The 202"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/aphp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/aphp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/aphp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/aphp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1771995/000149315226051890/aphp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

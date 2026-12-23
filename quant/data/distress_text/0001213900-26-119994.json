@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-119994",
+ "cik": "2014982",
+ "company": "SIM Acquisition Corp. I",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/ea0311414-10q_simacq1.htm",
+  "chars_total": 132551,
+  "going_concern": [
+   "nsumer confidence and spending, public health considerations, and geopolitical instability, such as the military conflicts in Ukraine, between the United States, Israel and Iran and others in the Middle East, and Southwest Asia or other armed hostilities. The Company cannot at this time predict the likelihood of one or more of the above events, their duration or magnitude or the extent to which they may negatively impact the Company’s ability to complete an initial Business Combination. Liquidity and Capital Sources and Going Concern As of September 30, 2026 and December 31, 2025, the Company had a cash balance of $ 280,224 and $ 65,427 , respectively, and a working capital deficit of $ 1,262,744 and $ 34,165 , respectively. Further, the Company has incurred and expects to continue to incur significant costs in pursuit of a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards Codification (“ASC”) Topic 205-40, “Presentation of Financial Statements—Going Concern,” Management has determined that the mandatory liquidation and subsequent dissolution raises substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited condensed financial statements do not include any adjustments that may be necessary if the Company is unable to continue as a going concern. It is uncertain that the company will be able to consummate a Business Combination by July 12, 2027. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of the Company. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after July 12, 2027. In addition, the Company’s cash balance does not exceed its current budgeted operating requirements, and Management has concluded that this indicates the Company will not have sufficient liquidity to meet its obligations as they become due within one year after the date the accompanying unaudited condensed financial statements are issued. Management plans to address these conditions by consummating the proposed Business Combination with AIT (see Note 10) and, if needed, by drawing the $ 500,001 of principal available under the WCL Promissory Note, as amended on N",
+   "18, 2026, the Company issued the WCL Promissory Note in the aggregate principal amount of up to $1,500,000 to the Sponsor. On August 27, 2026, the Sponsor funded $763,158 under the WCL Promissory Note, and as of September 30, 2026, $1,499,999 of the $1,500,000 principal amount had been drawn. As of September 30, 2026 and December 31, 2025, the Company borrowed a total of $1,499,999 and $0, respectively, under Working Capital Loans pursuant to the WCL Promissory Note. On November 13, 2026, the WCL Promissory Note was amended to increase its maximum principal amount to $2,000,000, leaving $500,001 of principal available. We have until July 12, 2027 to consummate a Business Combination. It is uncertain that we will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution of our Company. In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” as of September 30, 2026, Management has determined that the mandatory liquidation and subsequent dissolution raises substantial doubt about our ability to continue as a going concern. The unaudited condensed financial statements included in this Report under “Item 1. Financial Statements” do not include any adjustments that may be necessary if we are unable to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after July 12, 2027. In addition, our cash balance does not exceed our current budgeted operating requirements, and Management has concluded that this indicates we will not have sufficient liquidity to meet its obligations as they become due within one year after the date the unaudited condensed financial statements included in this Report under “Item 1. Financial Statements” are issued. Management plans to address these conditions by consummating the proposed Business Combination with AIT and, if needed, by drawing the $500,001 of principal available under the WCL Promissory Note, as amended on November 13, 2026, and by obtaining additional Working Capital Loans from our Sponsor or its affiliates, which are under no obligation to provide them. These plans are not within our control and are not cons"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/ea031141401ex10-1.htm",
+   "description": "FIRST AMENDMENT TO MASTER PROMISSORY NOTE, DATED NOVEMBER 13, 2026, BETWEEN THE"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/ea031141401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/ea031141401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/ea031141401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/ea031141401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/sima-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/sima-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/sima-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/sima-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2014982/000121390026119994/sima-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

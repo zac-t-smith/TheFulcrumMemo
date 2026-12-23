@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001680132-26-000012",
+ "cik": "1680132",
+ "company": "CANNABIS SUISSE CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui-20260831_10q.htm",
+  "chars_total": 59378,
+  "going_concern": [
+   "provide additional disclosures regarding certain expenses included in relevant expense captions. In January 2025, the FASB issued ASU 2025-01, which clarified the interim effective date for entities with non-calendar fiscal year-ends. The amendments are effective for annual reporting periods beginning after December 15, 2026 and interim reporting periods within annual reporting periods beginning after December 15, 2027. The Company is evaluating the effect of adoption on its disclosures and does not expect the amendments to affect its financial position, results of operations, or cash flows. NOTE 3 - GOING CONCERN The accompanying financial statements have been prepared in conformity with GAAP, which contemplate continuation of the Company as a going concern. As of August 31, 2026, the Company had cash of $ 256 , a working capital deficit of $ 535,137 and an accumulated deficit of $ 2,879,180 . Although the Company reported net income for the three months ended August 31, 2026, it continues to generate limited revenues and has not established a stable source of revenues sufficient to fund its operating expenses and satisfy its obligations as they become due. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that, for the foreseeable future, the Company will depend on additional capital contributions, borrowings and advances from related parties to fund operating expenses and other cash requirements. The Company intends to seek additional financing through the capital markets and other available sources and expects to continue relying on related-party funding in the interim. There can be no assurance that the Company will be successful in obtaining sufficient financing, increasing its revenues or achieving sustained profitable operations. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 4 - PROPERTY AND EQUIPMENT Property and Equipment: August 31, 2026 May 31, 2026 Office equipment $ 1,400 $ 1,400 Furniture 31,700 31,700 Accumulated depreciation ( 18,037 ) ( 16,976 ) Net property and equipment $ 15,063 $ 16,124 For each of the three months ended August 31, 2026 and 2025, the Company recognized depreciation expense of $ 1,061 . NOTE 5 - COMMITMENTS AND CONTINGENCIES From time to time, the Company may become involved in l",
+   "mpany used $11,545 of cash in operating activities due to amortization of debt premium of $114,739, offset by net income of $13,907, depreciation of $1,061, lease cost (net) of $46,328, decrease in prepaid expense of $15,876, increase in accounts payable of $9,725, and an increase in accrued interest – related parties of $16,297. The Company had no cash flows from investing activities during the three months ended August 31, 2026 and 2025. During the three months ended August 31, 2026, the Company used cash in financing activities of $13,000, which was due to advances from related parties of $8,000 offset by repayments of related party advances of $21,000. During the three months ended August 31, 2025, the Company generated $9,000 of cash from financing activities from advances from related parties. As a result of these activities, cash decreased by $220 during the three months ended August 31, 2026, from $476 as of May 31, 2026 to $256 as of August 31, 2026. The Company has generated limited revenue, has a significant working capital deficit and has not established a stable source of revenue sufficient to fund its ongoing operating expenses and obligations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company expects to remain dependent on additional investment capital, borrowings and advances from its CEO and other related parties to fund its operations for the foreseeable future. Management intends to seek additional financing through the capital markets and other available sources and to continue relying on related-party funding in the interim. There can be no assurance that the Company will be able to obtain sufficient financing, increase its revenue or achieve sustained profitable operations. Off-Balance Sheet Arrangements The Company does not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on the Company’s financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources. 16 Critical Accounting Policies Use of Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui_ex311.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui_ex312.htm",
+   "description": "CERTIFICATION OF PRINCIPAL FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui_ex321.htm",
+   "description": "CERTIFICATION OF PRINCIPAL EXECUTIVE OFFICER"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui_ex322.htm",
+   "description": "CERTIFICATION OF PRINCIPAL FINANCIAL OFFICER"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui-20260831_cal.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui-20260831_def.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui-20260831_lab.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui-20260831_pre.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680132/000168013226000012/csui-20260831.xsd",
+   "description": ""
+  }
+ ],
+ "exhibits": []
+}

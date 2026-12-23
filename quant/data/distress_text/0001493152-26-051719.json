@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-051719",
+ "cik": "2071607",
+ "company": "BM Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/form10-q.htm",
+  "chars_total": 88564,
+  "going_concern": [
+   "t, the funds available for our initial business combination and redemptions could be reduced to less than $ 10.00 per public share. In such event, the Company may not be able to complete our initial business combination, and you would receive such lesser amount per share in connection with any redemption of your public shares. None of our officers or directors will indemnify us for claims by third parties including, without limitation, claims by vendors and prospective target businesses. Going Concern Consideration As of September 30, 2026, the Company had $ 25,000 in cash, a working capital deficit of $ 731,902 and accumulated deficit of $ 121,269 . The Sponsor has agreed to loan the Company up to $ 1,200,000 to be used for a portion of the expenses of the Proposed Public Offering. The loan is non-interest bearing, unsecured and is payable on the earlier of: (i) March 31, 2028 and (ii) the consummation of the Proposed Offering. As of September 30, 2026, the Company borrowed $ 756,272 under the promissory note as discussed in Note 5. The Company has incurred and expects to continue to incur significant costs in pursuit of its financing and acquisition plans. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Management plans to address this uncertainty through a Proposed Public Offering as discussed in Note 3. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Combination Period. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements are presented in U.S. Dollars and in conformity with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to the rules and regulations of the SEC. Emerging growth company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including,"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/bmok-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/bmok-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/bmok-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/bmok-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2071607/000149315226051719/bmok-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001171843-26-007312",
+ "cik": "799850",
+ "company": "AMERICAS CARMART INC",
+ "form": "8-K",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007312/f8k_111026.htm",
+  "chars_total": 3766,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. As disclosed in its Current Report on Form 8-K filed on June 25, 2026 (the “June 25th Current Report”), and other recent Current Reports on Form 8-K, America's Car-Mart, Inc. (the \"Company\") entered into the First Amendment and Limited Waiver to Credit and Guaranty Agreement (the \"First Amendment\") with Silver Point Finance, LLC, as Administrative Agent and Collateral Agent (the \"Agent\"), and the lenders party thereto (collectively, the \"Lenders\"), amending and providing certain limited waivers under the Credit and Guaranty Agreement dated as of October 30, 2025 (the \"Credit Agreement\"). Pursuant to the First Amendment, the Lenders agreed to waive, for the period from the effective date of the First Amendment to September 7, 2026 (the \"Scheduled Termination Date\"), certain anticipated or existing events of default under the Credit Agreement. As previously disclosed, since September 4, 2026, the Agent and Lenders have agreed to a series of extensions of the Scheduled Termination Date through November 9, 2026, and have provided temporary relief through November 9, 2026, with respect to the Company’s obligations to maintain certain minimum liquidity thresholds and a minimum Collateral Coverage Ratio (as defined in the Credit Agreement), each as described in the June 25th Current Report. On November 9, 2026, the Agent and Lenders agreed to further extend the Scheduled Termination Date and the temporary relief with respect to the minimum liquidity thresholds and minimum Collateral Coverage Ratio through November 12, 2026.",
+    "chars_total": 1596,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007312/crmt-20261109_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007312/crmt-20261109_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007312/crmt-20261109.xsd",
+   "description": "XBRL SCHEMA FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

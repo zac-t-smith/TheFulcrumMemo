@@ -1,0 +1,28 @@
+{
+ "accession_no": "0001193125-26-419154",
+ "cik": "1107421",
+ "company": "Alaunos Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1107421/000119312526419154/tcrt-20261005.htm",
+  "chars_total": 4987,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on April 9, 2026, Alaunos Therapeutics, Inc. (the “Company”) received notice from the Listing Qualifications Staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) stating that the Company was not in compliance with Nasdaq Listing Rule 5550(b)(1), which requires listed companies to maintain a minimum of $2,500,000 in stockholders’ equity for continued listing on the Nasdaq Capital Market (the “Rule”). In accordance with Nasdaq’s rules, the Company timely submitted a plan to regain compliance with the stockholders’ equity requirement. On October 5, 2026, the Company received a written notice from the Staff informing that its securities were subject to delisting from Nasdaq due to the Company with the Rule, unless the Company timely requests a hearing before the Nasdaq Hearings Panel (the “Panel”). The Company plans to timely request a hearing before the Panel, which request will stay any further suspension or delisting action by Nasdaq at least until the hearing is held and any extension that may be granted by the Panel expires. The Company is exploring and evaluating strategic alternatives intended to strengthen its financial position and support its efforts to regain compliance with Nasdaq’s applicable listing requirements. The Company is working with a financial advisor to complete one or more potential transactions that it believes would result in regaining compliance with all applicable criteria for continued listing on Nasdaq. There can be no assurance that the Panel will grant the Company’s request for continued listing, that the Company will be able to evidence compliance with the applicable listing criteria within any extension period that may be granted by the Panel following the hearing or that the Company’s evaluation of strategic alternatives will result in the identification of a suitable strategic alternative, the execution of a definitive agreement or the consummation of any such transaction. Any potential transaction would be subject to, as applicable, satisfactory negotiations, completion of due diligence, execution of definitive agreements, receipt of required approvals and satisfaction of applicable closing conditions. Further, there can be no assurance as to the timing, terms or benefits of any potential transaction, or that any transaction, if completed, would enable the Company to regain or maintain compliance with Nasdaq’s applicable listing requirements or prevent the suspension of trading in, or delisting of, the Company’s securities.",
+    "chars_total": 2646,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1107421/000119312526419154/tcrt-20261005.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

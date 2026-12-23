@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001171843-26-007621",
+ "cik": "1738021",
+ "company": "Compass Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/f8k_111926.htm",
+  "chars_total": 5212,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing On November 19, 2026, Compass Therapeutics, Inc. (the “Company”) received a deficiency letter from the Nasdaq Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, for the last 30 consecutive business days, the closing bid price for the Company’s common stock has been below the minimum $1.00 per share required for continued listing on The Nasdaq Capital Market pursuant to Nasdaq Listing Rule 5550(a)(2) (the “Minimum Bid Price Requirement”). The Nasdaq deficiency letter has no immediate effect on the listing of the Company’s common stock, and its common stock will continue to trade on The Nasdaq Capital Market under the symbol “CMPX” at this time. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has been given 180 calendar days, or until May 18, 2027, to regain compliance with the Minimum Bid Price Requirement. If at any time before May 18, 2027, the bid price of the Company’s common stock closes at $1.00 per share or more for a minimum of 10 consecutive business days, the Staff will provide written confirmation that the Company has achieved compliance. If the Company does not regain compliance with the Minimum Bid Price Requirement by May 18, 2027, the Company may be afforded a second 180 calendar day period to regain compliance. To qualify, the Company would be required to meet the continued listing requirement for market value of publicly held shares and all other initial listing standards for The Nasdaq Capital Market, except for the Minimum Bid Price Requirement. In addition, the Company would be required to notify Nasdaq of its intent to cure the deficiency during the second compliance period, by effecting a reverse stock split, if necessary. If the Company does not qualify for the second compliance period or fails to regain compliance with the Minimum Bid Price Requirement by the end of the second compliance period, the Company’s common stock will become subject to delisting. In the event that the Company receives notice that its common stock is being delisted, the Nasdaq listing rules permit the Company to appeal a delisting determination by the Staff to a Nasdaq Hearings Panel (the “Panel”). However, there can be no assurance that, if the Company receives a delisting notice and appeals the delisting determination by the Staff to the Panel, such appeal would be successful. The Company intends to monitor the closing bid price of its common stock and may, if appropriate, consider available options to regain compliance with the Minimum Bid Price Requirement, including effecting a reverse stock split. However, there can be no assurance that the Company will be able to regain compliance with the Minimum Bid Price Requirement or will otherwise be in compliance with other Nasdaq Listing Rules.",
+    "chars_total": 2933,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/cmpx-20261119.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/cmpx-20261119_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007621/cmpx-20261119_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

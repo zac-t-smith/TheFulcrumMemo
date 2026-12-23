@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001683168-26-009717",
+ "cik": "1910975",
+ "company": "Rapid Line Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rapidline_i10q-103126.htm",
+  "chars_total": 39422,
+  "going_concern": [
+   "rest $ – $ – Taxes $ – $ – The accompanying notes are an integral part of these financial statements. 6 RAPID LINE INC. NOTES TO THE UNAUDITED FINANCIAL STATEMENTS FOR THE PERIOD OF THREE MONTHS ENDED OCTOBER 31, 2026 NOTE 1 – ORGANIZATION Rapid Line Inc. (the “Company”) is a development-stage company incorporated under the laws of the State of Wyoming on January 10, 2022. The Company was initially formed to engage in the development, marketing and provision of business process analysis, problem-solving and general business services. The Company has not generated revenues since inception and is currently evaluating opportunities to commence operations and develop its business plan. Our executive and business office is located at 1111 South Roop Street, Unit 1915, Carson City, NV 89702. NOTE 2 – GOING CONCERN As reflected in the financial statements, the Company had stockholders’ deficit of $( 185,970 ) at October 31, 2026. The Company had no revenues during the three months ended October 31, 2026. Since its inception, the Company has never generated any revenues and, unless it obtains capital, is not expected to generate any revenues for the foreseeable future. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The Company is attempting to commence operations and generate sufficient revenue; however, the Company’s cash position may not be sufficient to support the Company’s daily operations. Management intends to raise additional funds by way of a private or public offering. While the Company believes in the viability of its strategy to commence operations and generate sufficient revenue and in its ability to raise additional funds, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate sufficient revenue and its ability to raise additional funds by way of a public or private offering. The financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in",
+   "es – – Increase in accounts payable 449 – Decrease in interest payable – – CASH FLOWS USED IN OPERATING ACTIVITIES $ (110,873 ) $ (98,494 ) Cash Flows from Investing Activities We have not generated any cash flows from investing activities as of October 31, 2026. Cash Flows from Financing Activities We have generated positive cash flows from financing activities. For nine months ended October 31, 2026, we generated $97,057 consisting of: CASH FLOWS FROM FINANCING ACTIVITIES Proceeds from related parties $ 97,057 $ 99,555 Related parties’ loans – – CASH FLOWS PROVIDED BY FINANCING ACTIVITIES $ 97,057 $ 99,555 13 Plan of Operation and Funding We expect that working capital requirements will continue to be funded through a combination of our existing funds and further issuances of securities. Our working capital requirements are expected to increase in line with the growth of our business. Liquidity and Capital Resources As of October 31, 2026, we had cash of $5,265 and total assets of $23,422, and we had an accumulated deficit of $353,300 and a stockholders' deficit of $185,970. We have not generated any revenue since inception and have incurred operating losses. These factors raise substantial doubt about our ability to continue as a going concern. We have no lines of credit or other bank financing arrangements. We have historically financed operations through advances from Nova Aura Limited, our controlling shareholder. As of October 31, 2026, we owed Nova Aura $206,249, which is recorded as a long-term liability. The amount is unsecured, non-interest-bearing, and has no fixed repayment terms. On December 11, 2026, we entered into a Share Purchase Agreement with Nova Aura and Enron Corporation, pursuant to which Nova Aura agreed to sell its 2,500,000 shares of our common stock to Enron and our indebtedness to Nova Aura, including amounts advanced after October 31, 2026, will be settled in Enron shares at Closing. The transaction will result in a change in control of the Company. See Note 10 to the financial statements. Following the Closing, we expect that Enron, as the controlling shareholder, will fund our operations. We have no commitments or arrangements for additional financing, and there can be no assurance that additional financing will be available on acceptable terms or at all. If we are unable to obtain additional financing when needed, we may be u"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rapidline_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rapidline_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rpdl-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rpdl-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rpdl-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rpdl-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1910975/000168316826009717/rpdl-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

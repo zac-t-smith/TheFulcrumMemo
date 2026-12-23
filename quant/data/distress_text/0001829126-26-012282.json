@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001829126-26-012282",
+ "cik": "2012807",
+ "company": "RF Acquisition Corp II",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfacq2_10q.htm",
+  "chars_total": 107562,
+  "going_concern": [
+   "it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” the Company does not currently have adequate liquidity to sustain operations, which consist solely of pursuing a Business Combination. In addition, if the Company is unable to complete a Business Combination within the Combination Period, the Company’s board of directors would proceed to commence voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. As a result, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited financial statements are issued. The unaudited financial statements do not include any adjustments that might result from the outcome of this uncertainty. 9 NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“US GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in unaudited financial statements prepared in accordance with US GAAP have been omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of management, the accompanying unaudited financial statements include all adjustments, consisting of a normal recurring natur",
+   "and our Sponsor may, but are not obligated to, loan us funds as may be required. Accordingly, we may not be able to obtain additional financing. If we are unable to raise additional capital, we may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing will be available to us on commercially acceptable terms, if at all. In addition, if we are unable to complete a Business Combination within the Combination Period, our board of directors would proceed to commence voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that our plans to consummate a Business Combination will be successful within the Combination Period. In connection with our assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” our management has determined that these conditions raise substantial doubt about our ability to continue as a going concern for a reasonable period of time which is considered to be one year from the date of the issuance of the financial statements. The financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should we be unable to continue as a going concern. 22 Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfacq2_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfacq2_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfacq2_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfacq2_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfaiu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfaiu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfaiu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfaiu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2012807/000182912626012282/rfaiu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

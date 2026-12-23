@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001520138-26-000597",
+ "cik": "1681769",
+ "company": "ORIGIN TEA INC.",
+ "form": "10-Q",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/bnev-20261031_10q.htm",
+  "chars_total": 44254,
+  "going_concern": [
+   "1,301,432 5,748 Cash at end of period $ 595,043 $ 5,547 SUPPLEMENTAL CASH FLOW DISCLOSURES Cash paid for interest $ — $ — Cash paid for corporate income taxes $ — $ — See accompanying notes to the condensed consolidated financial statements. 6 ORIGIN TEA INC. NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) NOTE 1 — ORGANIZATION AND NATURE OF BUSINESS Origin Tea Inc. (formerly Brilliant N.E.V. Corp.) was incorporated in Nevada on March 22, 2016 and changed its name on June 7, 2026. The Company directly owns Origin Tea Industry Limited (Hong Kong), which owns Hainan Yuanwu Enterprise Management Co., Ltd. (PRC), which in turn owns Hainan Baisha Yuanwu Yayun Tea Co., Ltd. ( “ Yayun”). Each entity is wholly owned. The Company develops, markets and sells premium tea and related products in the PRC through Yayun, using outsourced production and processing. NOTE 2 — GOING CONCERN For the three months ended October 31, 2026, the Company incurred a net loss of $ 28,856 and used $ 718,880 in operating activities. As of October 31, 2026, the Company had cash of $ 595,043 , an accumulated deficit of $ 393,732 and a working capital deficit of $ 129,400 . These conditions raise substantial doubt about the Company's ability to continue as a going concern within one year after the issuance of these financial statements. Management plans to fund operations through available cash, collections from tea sales and customer advances, expected collection of the loan described in Note 7 and related-party support if necessary. Management does not currently anticipate additional external financing, but these sources are not assured and the Company may need to reduce expenditures or raise additional capital. These plans do not alleviate the substantial doubt. The accompanying condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. NOTE 3 — BASIS OF PRESENTATION AND SIGNIFICANT ACCOUNTING POLICIES The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with U.S. GAAP for interim financial information and Article 8 of Regulation S-X. They should be read with the audited consolidated financial statements and notes for the year ended July 31, 2026 included in the Annual Report on Form 10-K filed November 16, 2026, as amended on Form 10-K/A filed Novem",
+   "8. The loan bears interest at 6% per annum and matures April 15, 2027. The borrower may repay earlier. This loan represents approximately 13.9% of total assets and its collection is important to liquidity. The Company cannot assure timely collection or repayment. The November 4 subscription closing and subsequent transfer-agent processing did not generate additional cash receipts. Previously collected subscription funds were classified as liabilities at October 31, 2026. The Company expects the closing and issuance to result in settlement or reclassification of the associated subscription liabilities in the subsequent quarter. Cash at PRC subsidiaries is subject to local remittance and currency requirements and may not be freely available to meet U.S. parent obligations. The Company’s previously disclosed working capital plan of approximately $1.2 million for the period from November 2026 through October 2027 remains unchanged, although its implementation remains subject to the availability of funds. Going Concern Notwithstanding management's expectations regarding future liquidity, the Company has incurred operating losses and has a working capital deficit. These conditions raise substantial doubt about the Company's ability to continue as a going concern, as further discussed in Note 2 to the unaudited condensed consolidated financial statements. The Company will continue to manage expenditures and monitor collections and liquidity. The plans described above do not alleviate substantial doubt about its ability to continue as a going concern. Critical Accounting Estimates The preparation of the Company's consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenues and expenses. Significant accounting estimates include inventory valuation and recoverability, recoverability of advances to suppliers, allowance for expected credit losses, realizability of deferred tax assets and estimates associated with revenue recognition. Actual results may differ from these estimates. There were no material changes to the Company's critical accounting estimates or the methodologies and assumptions used in developing such estimates during the three months ended October 31, 2026, from those disclosed in the Company's Annual Report on Form 10-K, as amended,"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/bnev-20261031_10qex31z1.htm",
+   "description": "CERTIFICATION PURSUANT TO EXCHANGE ACT RULE 15D-14(A)"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/bnev-20261031_10qex32z1.htm",
+   "description": "CERTIFICATION PURSUANT TO 18 U.S.C.1350"
+  },
+  {
+   "type": "EX-10.5",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/bnev-20261031_10qex10z5.htm",
+   "description": "LOAN AGREEMENT DATED SEPTEMBER 16, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/cik0001681769-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/cik0001681769-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/cik0001681769-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/cik0001681769-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000597/cik0001681769-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  }
+ ],
+ "exhibits": []
+}

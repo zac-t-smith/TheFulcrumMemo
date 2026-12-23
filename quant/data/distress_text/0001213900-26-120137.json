@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120137",
+ "cik": "2061379",
+ "company": "LightWave Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/ea0311908-10q_lightwave.htm",
+  "chars_total": 102576,
+  "going_concern": [
+   "to, loan the Company funds as may be required (the “Working Capital Loans”). If the Company completes a Business Combination, the Company would repay the Working Capital Loans. In the event that a Business Combination does not close, the Company may use a portion of the working capital held outside the Trust Account to repay the Working Capital Loans but no proceeds from the Trust Account would be used to repay the Working Capital Loans. Up to $ 1,500,000 of such Working Capital Loans may be convertible into Private Placement Units of the post-Business Combination entity at a price of $ 10.00 per Unit at the option of the lender. As of September 30, 2026, no such Working Capital Loans were outstanding. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40 “Presentation of Financial Statements - Going Concern,” the Company has incurred and expects to continue to incur significant costs in pursuit of financing and acquisition plans. Additionally, the Company has until June 26, 2027, the Completion Window, to complete a Business Combination. The projected working capital deficit and the expectation of significant future costs raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Additionally, management has determined that the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination by the end of the Completion Window, raises substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty through debt or equity financing and the completion of an initial Business Combination. There are no assurances that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Completion Window. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth",
+   "iencies or finance transaction costs in connection with a Business Combination, the Sponsor, or certain of our officers and directors or their affiliates may, but are not obligated to, loan us funds as may be required. If we complete a Business Combination, we would repay such loaned amounts. In the event that a Business Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts but no proceeds from our Trust Account would be used for such repayment. Up to $1,500,000 of such working capital loans may be convertible into Private Placement Units of the post Business Combination entity at a price of $10.00 per Unit at the option of the lender. In connection with our assessment of going concern considerations in accordance with ASC 205-40 “Presentation of Financial Statements - Going Concern,” the Company has incurred and expects to continue to incur significant costs in pursuit of financing and acquisition plans. Additionally, the Company has until June 26, 2027, the Completion Window, to complete a Business Combination. The projected working capital deficit and the expectation of significant future costs raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. Additionally, management has determined that the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination by the end of the Completion Window, raises substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty through debt or equity financing and the completion of an initial Business Combination. There are no assurances that the Company’s plans to raise capital or to consummate a Business Combination will be successful within the Completion Window. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established f"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/ea031190801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/ea031190801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/ea031190801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/ea031190801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/lwac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/lwac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/lwac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/lwac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026120137/lwac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

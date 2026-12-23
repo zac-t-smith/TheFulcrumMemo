@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001213900-26-118954",
+ "cik": "1534154",
+ "company": "authID Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/ea0308929-10q_authid.htm",
+  "chars_total": 135176,
+  "going_concern": [
+   "amount of senior secured convertible debentures will become due unless previously converted into common stock, which conversion is subject to stockholder approval under Nasdaq Listing Rule 5635. The Company has also announced that it is evaluating strategic and financing alternatives. Going forward, the Company plans to raise additional funds as needed to support its operations and investments as it seeks to create a sustainable organization. Our growth-oriented business plan to offer products to our customers will require continued capital investment and there is no guarantee that such financing will be available, or available on acceptable terms. There is no assurance that the Company will ever be profitable. These condensed consolidated financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result should the Company be unable to continue as a going concern. As there can be no assurance that the Company will be able to achieve positive cash flows (become cash flow positive) and raise sufficient capital to maintain operations, there is substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the date these consolidated financial statements were issued. 6 Net Loss per Common Share The Company computes net loss per share in accordance with FASB ASC 260, “Earnings per Share”. ASC 260 requires presentation of both basic and diluted earnings per share (“EPS”) on the face of the statement of operations. Basic EPS is computed by dividing net loss available to common shareholders by the weighted average number of common shares outstanding during the period. Diluted EPS gives effect to all dilutive potential common shares outstanding during the period including stock options, using the treasury stock method, and convertible notes and stock warrants, using the if-converted method. In computing diluted EPS, the average stock price for the period is used in determining the number of shares assumed to be purchased from the exercise of stock options, warrants and conversion of convertible notes. Diluted EPS excludes all potential dilutive common shares if their effect is anti-dilutive. The following potentially dilutive securities were excluded from the calculation of dilu",
+   "00 principal amount of senior secured debentures will become due unless previously converted into common stock, which conversion is subject to stockholder approval under Nasdaq Listing Rule 5635. The Company has also announced that it is evaluating strategic and financing alternatives. Going forward, the Company plans to raise additional funds as needed to support its operations and investments as it seeks to create a sustainable organization. Our growth-oriented business plan to offer products to our customers will require continued capital investment and there is no guarantee that such financing will be available, or available on acceptable terms. There is no assurance that the Company will ever be profitable. These condensed consolidated financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result should the Company be unable to continue as a going concern. As there can be no assurance that the Company will be able to achieve positive cash flows (become cash flow positive) and raise sufficient capital to maintain operations, there is substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the date these consolidated financial statements were issued. Adjusted EBITDA This discussion includes information about Adjusted EBITDA that is not prepared in accordance with GAAP. Adjusted EBITDA is not based on any standardized methodology prescribed by GAAP and is not necessarily comparable to similar measures presented by other companies. A reconciliation of this non-GAAP measure is included below. Adjusted EBITDA is a non-GAAP financial measure that represents GAAP net income (loss) adjusted to exclude (1) interest expense, expenses related to warrants issued in connection with financing arrangements, debt issuance costs and changes in fair value, (2) interest income, (3) severance cost, (4) amortization, (5) stock-based compensation expense and certain other items management believes affect the comparability of operating results. Management believes that Adjusted EBITDA, when viewed with our results under GAAP and the accompanying reconciliations, provides useful information about our period-over-period results. Adjusted EBITDA is presented because management beli",
+   "on pending the issuance of the Panel’s decision. The Company intends to monitor the closing bid price of its common stock and to consider the options available to it to regain compliance with the Bid Price Rule, which may include effecting a reverse stock split, subject to obtaining any required stockholder approval. There can be no assurance that the Company will regain and maintain compliance with the stockholders’ equity requirement and the Bid Price Rule during the respective compliance periods, that the Company will be eligible for a second compliance period, that any action taken by the Company will result in compliance, or that the Company will otherwise satisfy the other continued listing requirements of the Nasdaq Capital Market, including the stockholders’ equity requirement of Nasdaq Listing Rule 5550(b)(1). These matters are subject to known and unknown risks and uncertainties, including the trading price of the Company’s common stock, the Company’s ability to obtain any required stockholder approval for, and to effect, a reverse stock split, the Company’s ability to cure its stockholders’ equity deficiency and to raise additional capital on acceptable terms or at all, substantial doubt regarding the Company’s ability to continue as a going concern, and the other factors described under “Risk Factors” in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025. If the Nasdaq Capital Market takes steps to de-list our Common Stock, such a de-listing would likely have a negative effect on the price of our Common Stock and would impair our stockholders’ ability to sell or purchase our Common Stock when they wish to do so. In the event of a de-listing, we would likely take actions to attempt restore our compliance with the Nasdaq Capital Market’s listing requirements, but we can provide no assurance that any action taken by us would result in our Common Stock becoming listed again, or that any such action would stabilize the market price or improve the liquidity of our Common Stock. We have substantial senior secured indebtedness maturing on February 28, 2027 that is secured by substantially all of our assets, and we do not currently have sufficient cash to repay it. As of the date of this report, we have outstanding $4,465,000 aggregate principal amount of April 2026 Debentures (including the September 2026 Debentures) and $1,350"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/ea030892901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/ea030892901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/ea030892901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/auid-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/auid-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/auid-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/auid-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026118954/auid-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

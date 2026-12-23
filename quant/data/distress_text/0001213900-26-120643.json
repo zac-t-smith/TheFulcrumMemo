@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120643",
+ "cik": "2015502",
+ "company": "Launch One Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/ea0311778-10q_launchone.htm",
+  "chars_total": 151403,
+  "going_concern": [
+   "cers, directors, or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company Working Capital Loans (as defined in Note 5), from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. Management plans to address this uncertainty through a Business Combination. If a Business Combination is not consummated by the end of the Combination Period, currently January 15, 2027, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition, the date of mandatory liquidation and subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. If the Company is unable to complete the Business Combination because it does not have sufficient funds available, the Company will be forced to cease operations and liquidate the Trust Account. NOTE 2 — SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements are presented in U.S. dollars and have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP",
+   "nsor and Cantor, also entered into a waiver letter, pursuant to which the restrictions on transfers contained in the Letter Agreement were waived solely to permit the pledge of the Pledged Collateral and any transfer thereof upon enforcement of the related security interest, but with the Lenders taking such Pledged Collateral subject to the terms of the Letter Agreement. Going Concern In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern”, Management has determined that we currently lack the liquidity we need to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the unaudited condensed financial statements and the notes thereto included in this Report under Item 1. “Financial Statements” are issued, as we expect to continue to incur significant costs in pursuit of our acquisition plans. In addition, Management has determined that if we are unable to complete an initial Business Combination within the Combination Period, then we will cease all operations except for the purpose of liquidating. These conditions raise substantial doubt about our ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the end of the Combination Period. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after January 15, 2027. There can be no assurance that our plans to raise capital or to consummate an initial Business Combination will be successful. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than as follows: Administrative Services Agreement Commencing on July 11, 2024, and until the completion of our Business Combination or liquidation, we reimburse an affiliate of the Sponsor $12,500 per month for office space, utilities, and secretarial and administrative support pursuant to the Administrative Services Agreement. For the three and nine months ended September 30, 2026, we incurred $37,500 and $112,500, respectively, in fees for these services. As of September 30, 2026 and December 31, 2025, $175,000 and $62,500, respectively, are included in accrued expenses in the accompanying condensed bala"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/ea031177801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/ea031177801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/ea031177801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/ea031177801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/lpaa-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/lpaa-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/lpaa-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/lpaa-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2015502/000121390026120643/lpaa-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  }
+ ],
+ "exhibits": []
+}

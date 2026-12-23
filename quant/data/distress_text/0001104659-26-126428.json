@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001104659-26-126428",
+ "cik": "1682639",
+ "company": "HYPERION DEFI, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930x10q.htm",
+  "chars_total": 210646,
+  "going_concern": [
+   "ortionally increased. No fractional shares were issued as a result of the Reverse Split. Stockholders who would otherwise have been entitled to receive a fractional share received a cash payment in lieu of such fractional share. Share and per share amounts for all periods presented in these condensed financial statements and notes thereto have been adjusted retroactively, where applicable, to reflect the Reverse Split and adjustment of the conversion price or exercise price of each outstanding equity award, convertible security and warrant as if the transaction had occurred as of the beginning of the earliest period presented. ​ 8 Table of Contents ​ HYPERION DEFI, INC. NOTES TO CONDENSED FINANCIAL STATEMENTS (UNAUDITED) Note 2 – Management’s Liquidity Plans The Company’s primary source of liquidity has historically been cash generated from equity offerings and borrowings, along with additional income sources recently generated from the Company’s digital assets business strategies. Under Accounting Standards Codification (“ASC”) Subtopic 205-40, Presentation of Financial Statements—Going Concern, the Company has the responsibility to evaluate whether conditions and/or events raise substantial doubt about its ability to meet future financial obligations as they become due within one year after the date that these financial statements are issued. Since the Company’s inception, it has had a history of recurring net losses from operations, recurring use of cash in operating activities and working capital deficits. As of September 30, 2026, the Company had unrestricted cash and cash equivalents of approximately $ 6.6 million and working capital of $ 11.4 million. For the nine months ended September 30, 2026, the Company earned net income of approximately $ 79.4 million. For the nine months ended September 30, 2026, the Company used cash in operating activities of approximately $ 8.8 million. Based on the Company’s current financial condition and forecast of cash flow needs for the next twelve months, management expects that the Company’s existing resources will be sufficient to enable the Company to fund its anticipated level of operations through one year from the date of this report. The Company’s financial condition is substantially dependent on the market price and liquidity of HYPE tokens, which are subject to extreme volatility and limited trading venues. S"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-ex31d1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-ex31d2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-ex32d1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-ex32d2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/hypd-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

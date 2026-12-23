@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001104659-26-127129",
+ "cik": "1072379",
+ "company": "NORTHWEST BIOTHERAPEUTICS INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-20260930x10q.htm",
+  "chars_total": 111948,
+  "going_concern": [
+   "in the near future from the sale of products and is subject to all of the risks and uncertainties that are typically faced by biotechnology companies that devote substantially all of their efforts to research and development (“R&D”) and clinical trials and do not yet have commercial products. The Company expects to continue incurring annual losses for the foreseeable future. The Company’s existing liquidity is not sufficient to fund its operations, anticipated capital expenditures, working capital and other financing requirements until the Company reaches significant revenues. Until that time, the Company will need to obtain additional equity and/or debt financing, especially if the Company experiences downturns in its business that are more severe or longer than anticipated, or if the Company experiences significant increases in expense levels resulting from being a publicly-traded company or from expansion of operations. If the Company attempts to obtain additional equity or debt financing, the Company cannot assume that such financing will be available to the Company on favorable terms, or at all. Because of recurring operating losses and operating cash flow deficits, there is substantial doubt about the Company’s ability to continue as a going concern for at least one year from the date of this filing. The consolidated financial statements have been prepared assuming that the Company will continue as a going concern, however, they do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets, or the amounts and classification of liabilities that may result from the outcome of this uncertainty. ​ 3. Summary of Significant Accounting Policies Basis of Presentation The accompanying unaudited condensed consolidated interim financial statements include the accounts of the Company and its subsidiaries. All intercompany balances and transactions have been eliminated. Certain immaterial reclassifications have been made to prior period amounts to conform to the current period presentation. 9 Table of Contents ​ NORTHWEST BIOTHERAPEUTICS, INC. NOTES TO CONDENSED CONSOLIDATED STATEMENTS The accompanying unaudited condensed consolidated financial statements of the Company have been prepared in accordance with the accounting principles generally accepted in the United States of America (“U.S. GAAP”) for inte",
+   "n March 2026, which we elected to account for under the FVO. Foreign currency transaction gain (loss) During the nine months ended September 30, 2026 and 2025, we recognized foreign currency transaction loss of $1.6 million and a gain of $4.7 million, respectively. The loss was due to the strengthening of British pound sterling relative to the U.S. dollar and vice versa for the gain. Liquidity and Capital Resources We have experienced recurring losses from operations since inception. We have not yet established an ongoing source of revenues and must cover our operating expenses through debt and equity financings to allow us to continue as a going concern. Our ability to continue as a going concern depends on the ability to obtain adequate capital to fund operating losses until we generate adequate cash flows from operations to fund our operating costs and obligations. If we are unable to obtain adequate capital, we could be forced to cease operations. We depend upon our ability, and will continue to attempt, to secure equity and/or debt financing. We cannot be certain that additional funding will be available on acceptable terms, or at all. Our management determined that there was substantial doubt about our ability to continue as a going concern for at least one year after the annual consolidated financial statements were issued, and management’s concerns about our ability to continue as a going concern within the year following this report persist. 28 Table of Contents ​ Cash Flows Operating Activities During the nine months ended September 30, 2026 and 2025, total operating costs and expenses were approximately $34.6 million and $47.1 million, respectively. Net cash outflows from operations were approximately $28.4 million (including payments for prior periods’ accounts payable) and $30.0 million, respectively. The decrease in cash used in operating activities was primarily attributable to the lower payments for clinical program expenditures, insurance costs and certain consulting expenditures. Investing Activities During the nine months ended September 30, 2026 and 2025, cash spent for the purchase of additional equipment and design, engineering and preparations for our build-out in Sawston, UK were approximately $0.4 million and $0.6 million, respectively. We also provided a short-term loan of approximately $0.3 million to an unrelated third party in th"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1072379/000110465926127129/nwbo-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

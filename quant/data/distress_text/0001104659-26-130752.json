@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001104659-26-130752",
+ "cik": "1960355",
+ "company": "Exyn Technologies, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926130752/tm2630408d1_8k.htm",
+  "chars_total": 10592,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review. On November 22, 2026, the Audit Committee (the “Audit Committee”) of the Board of Directors of Exyn Technologies, Inc. (the “Company”) concluded that the following previously issued financial statements of the Company (collectively, the “Non-Reliance Financial Statements”) should no longer be relied upon because of the errors described below, and that the Non-Reliance Financial Statements should be restated. The Audit Committee reached this conclusion after discussion with the Company’s management, including the Company’s Interim Chief Executive Officer, who also serves as the Company’s principal financial officer and principal accounting officer, and with the assistance of the Company’s outside accounting consultants: (1) the unaudited condensed consolidated financial statements as of and for the three months ended March 31, 2026, included in the Company’s Quarterly Report on Form 10-Q for the quarter ended March 31, 2026, filed with the Securities and Exchange Commission (the “SEC”) on July 6, 2026, and in the Company’s Registration Statement on Form S-1 (File No. 333-297134), which was declared effective by the SEC on July 2, 2026 (the “Registration Statement”), and the related prospectus dated July 6, 2026; and (2) the unaudited condensed consolidated financial statements as of and for the three and six months ended June 30, 2026, included in the Company’s Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, filed with the SEC on August 19, 2026, as amended by Amendment No. 1 thereto on Form 10-Q/A, filed with the SEC on August 20, 2026, and in the prospectus supplement dated August 20, 2026 to the prospectus included in the Registration Statement. In addition, any previously filed or furnished reports, press releases, earnings releases, investor presentations or other communications describing the Non-Reliance Financial Statements, or financial information derived from them, should no longer be relied upon. In connection with the preparation of the Company’s financial statements for the quarter ended September 30, 2026, the Company identified errors in its accounting for certain convertible notes issued by the Company in 2025 and 2026. Specifically, the Company determined that, under Accounting Standards Codification 815-15, Derivatives and Hedging—Embedded Derivatives, certain conversion and other features embedded in the convertible notes should have been bifurcated and accounted for as derivative assets, measured at fair value at issuance and at each reporting date, with changes in fair value recognized in earnings. The Company expects that correcting these errors will affect, among other items, the carrying value of the convertible notes, derivative assets, interest expense, change in fair value of derivative assets, gain or loss on conversion or extinguishment of debt, net loss and net loss per share for the affected periods. The Company does not expect the corrections to affect its cash or cash equivalents, revenue, operating expenses, loss from operations or net cash used in operating activities for any of the affected periods. The Company has concluded that the effect of the errors on its audited consolidated financial statements as of and for the year ended December 31, 2025 was not material, and the Company will correct such effect, including in the December 31, 2025 condensed consolidated balance sheet presented in the restated interim financial statements. The Company’s review is ongoing and has not yet determined the full effect of the errors on the Non-Reliance Financial Statements. The Company’s identification of the errors and their expected effects is preliminary and unaudited and is subject to change, and the review may identify additional errors or adjustments, which could be material. The Company intends to restate the Non-Reliance Financial Statements by filing amendments to its Quarterly Reports on Form 10-Q for the quarters ended March 31, 2026 and June 30, 2026 as soon as practicable. The Company also expects to reflect the restatement in its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026. Because the Registration Statement includes and the related prospectus has been supplemented to include certain of the Non-Reliance Financial Statements, substantially concurrently with the filing of this Current Report on Form 8-K, the Company is providing notice to the selling stockholders named in the Registration Statement that the use of the Registration Statement and the related prospectus is suspended, and that no sales may be made under the Registration Statement, until the Company has filed a prospectus supplement that includes the restated financial statements. In light of the errors described above, the Company’s management expects to conclude that one or more material weaknesses existed in the Company’s internal control over financial reporting for the periods covered by the Non-Reliance Financial Statements, and that the Company’s disclosure controls and procedures were not effective as of March 31, 2026 and June 30, 2026, respectively. The Company will describe any material weakness, and its plans to remediate it, in the amended Quarterly Reports on Form 10-Q. The Audit Committee and the Company’s management have discussed the matters disclosed in this",
+    "chars_total": 5436,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926130752/exyn-20261122.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926130752/exyn-20261122_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926130752/exyn-20261122_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960355/000110465926130752/exyn-20261122_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

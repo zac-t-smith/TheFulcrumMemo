@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001493152-26-052406",
+ "cik": "2011208",
+ "company": "Safe Pro Group Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/form10-q.htm",
+  "chars_total": 149659,
+  "going_concern": [
+   "gate gross proceeds of $ 1.05 million, and (ii) 3 three-year warrants to purchase the number of shares of Company’s common stock equal to the number of Conversion Shares (defined below) underlying the Preferred Stock on the date of issuance at an exercise price of $ 2.93 per share (the “May Warrants”). Each share of Preferred Stock had a stated value (the “Stated Value”) of $ 1,100 per share. Each holder of Preferred Stock was able to convert all, or any part, of the Stated Value of the outstanding Preferred Stock, at any time at such holder’s option, into shares of the Common Stock (which converted shares of Common Stock are referred to as “Conversion Shares”) at an initial fixed “Conversion Price” of $ 2.25 , which was subject to proportional adjustment upon the occurrence of any stock split, stock dividend, stock combination and/or similar transactions. As of the date of this report, all shares of Preferred Stock have been converted into Company common stock. The aggregate gross proceeds of $ 22,000,000 pursuant to the August 21, 2025 and October 21, 2025 private placements of $ 8,000,000 and $ 14,000,000 , respectively, serve to mitigate the conditions that historically raised substantial doubt about the Company’s ability to continue as a going concern. The Company believes that the Company has sufficient cash to meet its obligations for a minimum of twelve months from the date of this filing. 6 SAFE PRO GROUP INC. AND SUBSIDIARIES NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS FOR THE NINE MONTHS ENDED SEPTEMBER 30, 2026 AND 2025 (unaudited) Basis of presentation and principles of consolidation The unaudited condensed consolidated financial statements of the Company include the accounts of the Company and its wholly owned subsidiaries, Safe-Pro USA, Airborne Response, and Safe Pro AI. All intercompany accounts and transactions have been eliminated in consolidation. Management acknowledges its responsibility for the preparation of the accompanying unaudited condensed consolidated financial statements which reflect all adjustments, consisting of normal recurring adjustments, considered necessary in its opinion for a fair statement of its financial position and the results of its operations for the periods presented. The accompanying unaudited condensed consolidated financial statements of the Company have been prepared in accordance with accounting"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/spai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/spai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/spai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/spai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/spai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

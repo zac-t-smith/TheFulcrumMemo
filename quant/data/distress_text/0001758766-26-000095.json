@@ -1,0 +1,81 @@
+{
+ "accession_no": "0001758766-26-000095",
+ "cik": "1758766",
+ "company": "STEM, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930.htm",
+  "chars_total": 196462,
+  "going_concern": [
+   "nd PowerTrack Optimizer. The PowerTrack Software for solar monitoring and analytics enables the standardization of energy portfolios on one hardware agnostic application. Our commercial- and utility-scale edge hardware solutions are original equipment manufacturer (“OEM”)-agnostic devices that are used to connect customers’ solar and storage assets to our software applications in a unified view. Our Managed Services are full lifecycle, storage services covering the design, procurement, commissioning, operation and optimization of energy storage and hybrid systems, enabled by our PowerTrack Optimizer software. Our comprehensive suite of Professional Services supports solar and storage projects through every stage of the project lifecycle, offering the expertise needed to navigate complexity and scale clean energy portfolios. Stem, Inc. was incorporated on March 16, 2009 in the State of Delaware and is headquartered in Houston, Texas. Liquidity and Going Concern In accordance with Accounting Standards Codification (“ASC”) 205-40, Presentation of Financial Statements – Going Concern, management evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these unaudited condensed consolidated financial statements are issued. As of September 30, 2026, we had cash and cash equivalents of $ 36.9 million, an accumulated deficit of $ 1,536.7 million, and negative working capital, which we define as current assets less current liabilities, of $ 22.3 million. As of September 30, 2026, we had outstanding indebtedness with an aggregate principal amount of $ 346.9 million, consisting primarily of $ 68.2 million of Convertible Notes due 2028 (the “ 2028 Convertible Notes ”), $ 118.7 million of Convertible Notes due 2030 (the “2030 Convertible Notes”), and $ 160.0 million of Senior Secured Notes due 2030 (the “ 2030 Senior Secured Notes”). See Note 8 — Debt for additional information. Our scheduled cash interest obligations on this indebtedness total approximately $ 23.0 million over the 12 months following the issuance of these unaudited condensed consolidated financial statements. The indenture governing the 2030 Senior Secured Notes contains a monthly liquidity covenant requiring us to maintain minimum Liquidity (as defined in th",
+   "thly liquidity covenant requiring us to maintain minimum Liquidity (as defined in the indenture) of $ 15.0 million as of the last day of each month. A failure to comply would constitute an event of default, upon which the trustee or the holders of at least 25 % in principal amount of the 2030 Senior Secured Notes could declare the notes immediately due and payable. During the nine months ended September 30, 2026, we incurred a net loss of $ 47.9 million and had negative cash flows from operating activities of $ 6.5 million. As of September 30, 2026, our principal sources of liquidity were cash and cash equivalents totaling $ 36.9 million, which were held for working capital and operating expenses and to service our outstanding indebtedness. Based on our current operating forecast, management expects that our existing cash and cash equivalents, together with cash expected to be generated from operations, will not be sufficient to fund its operating requirements and to satisfy its scheduled debt service obligations for at least the next 12 months from the date these unaudited condensed consolidated financial statements are issued. These conditions, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern. On October 26, 2026, we announced that its Board of Directors approved a formal review of strategic alternatives to maximize stockholder value and that it will consider a full range of strategic, financial, and operational alternatives, including, but not limited to, continuing to execute on the Company’s standalone strategic plan, a recapitalization, or sale of the Company. The Company cannot assure that the review will result in any transaction or that any transaction will be successful or will alleviate the substantial doubt. Because the completion of any transaction is not within the Company’s control, management has concluded that its plans do not alleviate the substantial doubt about the Company’s ability to continue as a going concern. The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset a",
+   "ggregate principal amount of $346.9 million, consisting primarily of $68.2 million of Convertible Notes due 2028 (the “2028 Convertible Notes”), $118.7 million of Convertible Notes due 2030 (the “2030 Convertible Notes”), and $160.0 million of Senior Secured Notes due 2030 (the “2030 Senior Secured Notes”). See Note 8 — Debt for additional information. Our scheduled cash interest obligations on this indebtedness total approximately $23.0 million over the next 12 months from the date of issuance of our unaudited condensed consolidated financial statements. We have historically incurred net losses and negative operating cash flows. During the nine months ended September 30, 2026, we incurred a net loss of $47.9 million and had negative cash flows from operating activities of $6.5 million. Based on our current forecast, we do not expect our existing cash and cash equivalents, together with cash expected to be generated from operations, to be sufficient to fund our operations and satisfy our debt service obligations for at least the next 12 months from the date of issuance of our unaudited condensed consolidated financial statements. As a result, management has concluded that there is substantial doubt about our ability to continue as a going concern. See “Liquidity and Going Concern” in Note 1 — Business in the notes to our condensed consolidated financial statements. Our attainment of profitable operations is dependent upon continued implementation of our business strategy, hiring and retaining our key executives and personnel with the requisite experience to develop our software and AI-based solutions, controlling our operating costs, building our customer base, and other factors. Failure to implement our new business strategy, generate sufficient revenues from our software and services offerings, achieve planned gross margins and operating profitability, control operating costs, or secure additional funding may require us to modify, delay, or abandon some of our planned future expansion or development, or to otherwise enact operating cost reductions available to management, which could have a material adverse effect on our business, operating results, and financial condition. The execution of our strategy has required significant operational changes, including reduction of what has historically been the source of most of our revenue (battery resales), adjust"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/exhibit101-formofindemnifi.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/exhibit102-formofexecutive.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/exhibit103-formofexecutive.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-10xq2026q3_exhibit311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-10xq2026q3_exhibit312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-10xq2026q3_exhibit321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-10xq2026q3_exhibit322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000095/stem-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

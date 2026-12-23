@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052354",
+ "cik": "1979005",
+ "company": "Aimei Health Technology Co., Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/form10-q.htm",
+  "chars_total": 86923,
+  "going_concern": [
+   "ide the Company Working Capital Loans (as defined in Note 5). As of September 30, 2026, there were no amounts outstanding under any Working Capital Loan. Over the period of time to complete a business combination, the Company will be using the funds held outside of the Trust Account for paying existing accounts payable, identifying and evaluating prospective initial business combination candidates, performing due diligence on prospective target businesses, paying for travel expenditures, selecting the target business to merge with or acquire, and structuring, negotiating and consummating the business combination. Going Concern Consideration In connection with the Company’s assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that if the Company is unsuccessful in consummating an initial business combination within the prescribed period of time from the closing of the Initial Public Offering, the requirement that the Company cease all operations, redeem the Public Shares, and thereafter liquidate and dissolve raises substantial doubt about the ability to continue as a going concern within one year after the date that the unaudited financial statements are issued. There is no assurance that the Company’s plans to consummate a business combination will be successful within the Combination Period. The unaudited financial statements do not include any adjustments that might result from the outcome of this uncertainty. The accompanying financial statements have been prepared in conformity with generally accepted accounting principles in the United States (“U.S. GAAP”), which contemplate continuation of the Company as a going concern. NOTE 2 – SIGNIFICANT ACCOUNTING POLICIES Basis of presentation These accompanying unaudited financial statements have been prepared in accordance with U.S. GAAP for interim financial statements and Article 8 of Regulation S-X. The unaudited financial statements as of September 30, 2026 should be read in conjunction with the Company’s financial statements and notes thereto for the year ended December 31, 2025, included in the Company’s Annual Report on Form 10-K. In the opinion of management, the accompanying unaudited financial statements include all adjustments, consi",
+   "pital Loans (as defined in “Note 5—Related Party Transactions” in the notes to our unaudited financial statements). As of September 30, 2026, there were no amounts outstanding under the Working Capital Loans. Over the period of time to complete a business combination, we will be using the funds held outside of the Trust Account for paying existing accounts payable, identifying and evaluating prospective initial business combination candidates, performing due diligence on prospective target businesses, paying for travel expenditures, selecting the target business to merge with or acquire, and structuring, negotiating and consummating the business combination. Going Concern Consideration In connection with our assessment of going concern considerations in accordance with Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that if we are unsuccessful in consummating an initial business combination within the prescribed period of time from the closing of our IPO, the requirement that we cease all operations, redeem the public shares, and thereafter liquidate and dissolve, raises substantial doubt about the ability to continue as a going concern within one year after the date that the unaudited financial statements are issued. There is no assurance that the Company’s plans to consummate a business combination will be successful within the Combination Period. The unaudited financial statements do not include any adjustments that might result from the outcome of this uncertainty. The accompanying unaudited financial statements have been prepared in conformity with generally accepted accounting principles in the United States of America, which contemplate the continuation of our Company as a going concern. 18 Off-Balance Sheet Financing Arrangements We have no obligations, assets, or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guarantee"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/afjk-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/afjk-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/afjk-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/afjk-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1979005/000149315226052354/afjk-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

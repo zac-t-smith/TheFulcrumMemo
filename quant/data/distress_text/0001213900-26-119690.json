@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-119690",
+ "cik": "2055459",
+ "company": "Republic Digital Acquisition Co",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/ea0310363-10q_republic.htm",
+  "chars_total": 124425,
+  "going_concern": [
+   "per warrant. The warrants would be identical to the Private Placement Warrants. As of September 30, 2026, the Company had no borrowings under the Working Capital Loans. The Company does not believe it will need to raise additional funds in order to meet the expenditures required for operating its business. However, if the estimate of the costs of identifying a target business, undertaking in-depth due diligence and negotiating a Business Combination are less than the actual amount necessary to do so, the Company may have insufficient funds available to operate its business prior to the initial Business Combination. Management has determined that as of September 30, 2026, the Company has sufficient funds to finance the working capital needs of the Company within one year from the date of issuance of the accompanying unaudited condensed financial statements. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements - Going Concern,” management has determined that the mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination, raises substantial doubt about the Company’s ability to continue as a going concern. The Company has until May 2, 2027 to complete a Business Combination or face mandatory liquidation. It is uncertain that the Company will be able to consummate a Business Combination by this time. If a Business Combination is not consummated by this date, there will be a mandatory liquidation and subsequent dissolution. 9 REPUBLIC DIGITAL ACQUISITION COMPANY NOTES TO UNAUDITED CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 Emerging Growth Company Status The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the auditor attestation requirements of Section 404 of the Sarbanes-Oxley Act of 2002, reduced disclosure obligations regarding executive compensation in its periodic reports and proxy statements, and exemptions from the requirements of holding a nonb"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/ea031036301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/ea031036301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/ea031036301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/ea031036301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/rdag-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/rdag-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/rdag-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/rdag-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2055459/000121390026119690/rdag-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

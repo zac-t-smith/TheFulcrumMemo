@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001575965-26-000072",
+ "cik": "1575965",
+ "company": "Gaming & Leisure Properties, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-20260930.htm",
+  "chars_total": 194361,
+  "going_concern": [
+   "ion and its affiliates. As of September 30, 2026, our portfolio included the real property associated with 16 gaming and related facilities operated by Bally’s Corporation, and we had funded $640.7 million of our commitment to fund up to $940.0 million of real estate construction costs for Bally’s Chicago, which remains under development and on which rent is being paid to us monthly but the recognition of rental income is being deferred, for accounting purposes, until the project is completed. In May 2026, the lenders under Bally’s Corporation’s revolving credit facility conditionally waived compliance with its consolidated net leverage ratio covenant through the delivery of its compliance certificate for the quarter ending March 31, 2027. The waiver remains subject to Bally’s Corporation’s ongoing satisfaction of certain liquidity maintenance requirements, among other conditions. In August 2026, Bally’s Corporation disclosed that, based on its then-current forecasts and excluding financings it was pursuing, it did not project that it would satisfy the liquidity maintenance requirement or the consolidated net leverage ratio covenant once reinstated, and that these conditions raise substantial doubt about its ability to continue as a going concern. If Bally’s Corporation fails to satisfy the waiver conditions or any applicable covenants, absent an additional waiver, its lenders could accelerate the indebtedness under its credit agreement, which could have a material adverse effect on its business, financial condition and results of operations and increase the risk that Bally’s Corporation could become insolvent or seek protection under applicable bankruptcy laws. In that event, Bally’s Corporation may be unable to satisfy its rental and other obligations to us, we may be required to terminate leases with Bally's Corporation and reposition our properties with new tenants and/or complete ongoing development projects. In a bankruptcy proceeding, Bally’s Corporation could seek to reject one or more of its leases with us, in which case our claim for damages would be limited under the U.S. Bankruptcy Code and may not be fully recoverable. Because our properties are special-purpose gaming facilities and any replacement operator would be required to obtain applicable gaming licenses and approvals, we may be unable to re-lease affected properties in a timely manner, w"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-22.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-2026930ex221.htm",
+   "description": "EX-22.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-2026930exhibit311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-2026930exhibit312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-2026930exhibit321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-2026930exhibit322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575965/000157596526000072/glpi-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

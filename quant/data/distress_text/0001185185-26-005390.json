@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001185185-26-005390",
+ "cik": "2070602",
+ "company": "Highview Merger Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmc10q093026.htm",
+  "chars_total": 116530,
+  "going_concern": [
+   "ordance with ASC 205-40, “Going Concern,” as of September 30, 2026, the Company may need to raise additional capital through loans or additional investments from its Sponsor, stockholders, officers, directors, or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. The Company’s liquidity condition and the date for mandatory liquidation and subsequent dissolution, should the Company be unable to complete a Business Combination by August 13, 2027 (absent an extension of the Completion Window), raise substantial doubt about the Company’s ability to continue as a going concern for a period of time within one year after the date that the accompanying unaudited condensed financial statements are issued. Management plans to address this uncertainty through a Business Combination. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Completion Window. The Company intends to complete the initial Business Combination before the end of the Completion Window. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Completion Window. NOTE 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with U.S. GAAP have bee",
+   "nsaction costs in connection with our search for and completion of our initial business combination. There is no limitation on our ability to raise funds through the issuance of equity or equity-linked securities or through loans, advances or other indebtedness in connection with our initial business combination, including pursuant to forward purchase agreements or backstop agreements we may enter into following consummation of the Initial Public Offering. Subject to compliance with applicable securities laws, we would only complete such financing simultaneously with the completion of our initial business combination. If we are unable to complete our initial business combination because we do not have sufficient funds available to us, we will be forced to liquidate the Trust Account. In addition, following our initial business combination, if cash on hand is insufficient, we may need to obtain additional financing in order to meet our obligations. The Company’s liquidity condition and the date for mandatory liquidation and subsequent dissolution, should the Company be unable to complete a business combination by August 13, 2027 (absent an extension of the Completion Window), raise substantial doubt about the Company’s ability to continue as a going concern for a period of time within one year after the date that the accompanying unaudited condensed financial statements are issued. Management plans to address this uncertainty through a business combination. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Completion Window. The Company intends to complete the initial business combination before the end of the Completion Window. However, there can be no assurance that the Company will be able to consummate any business combination by the end of the Completion Window. 20 Table of Contents Controls and Procedures We are required to maintain an effective system of internal controls as defined by Section 404 of the Sarbanes-Oxley Act and to comply with the internal control requirements of the Sarbanes-Oxley Act beginning with our Form 10-K for the fiscal year ended December 31, 2026. Only in the event that we are deemed to be a large accelerated filer or an accelerated filer and no longer an emerging growth company would we be required to comply with the independent registered publ"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmcex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmcex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070602/000118518526005390/hvmc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

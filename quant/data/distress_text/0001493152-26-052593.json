@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-052593",
+ "cik": "1817004",
+ "company": "NEXTNRG, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/form10-q.htm",
+  "chars_total": 337796,
+  "going_concern": [
+   "fully expand to new markets, competition, and the need to enter into collaborations with other companies or acquire other companies to enhance or complement its product and service offerings. There can be no assurances that financing will be available on terms which are favorable, or at all. If the Company is unable to raise additional funding to meet its working capital needs in the future, it will be forced to delay, reduce, or cease its operations. We manage liquidity risk by reviewing, on an ongoing basis, our sources of liquidity and capital requirements. The Company had cash on hand of $ 2,113,767 as of September 30, 2026. The Company has historically incurred significant losses since inception and has not demonstrated an ability to generate sufficient revenues from the sales of its products and services to achieve profitable operations. In making this assessment we performed a comprehensive analysis of our current circumstances including: our financial position, our cash flows and cash usage forecasts for the twelve months ending September 30, 2027, and our current capital structure including equity-based instruments and our obligations and debts. F- 10 These factors create substantial doubt about the Company’s ability to continue as a going concern within the twelve-month period subsequent to the date that these unaudited condensed consolidated financial statements are issued. The unaudited condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Accordingly, the financial statements have been prepared on a basis that assumes the Company will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. Management’s strategic plans include the following: ● Expand into new and existing markets (commercial and residential); ● Obtain additional debt and/or equity-based financing for growth; ● Collaborations with other operating businesses for strategic opportunities; and ● Acquire other businesses to enhance or complement our current business model while accelerating our growth. Note 2 - Summary of Significant Accounting Policies Principles of Consolidation The condensed consolidated financial statements have been prepared in accordance with U.S. GAAP and inc",
+   "to successfully expand to new markets, competition, and the need to enter into collaborations with other companies or acquire other companies to enhance or complement its product and service offerings. There can be no assurances that financing will be available on terms which are favorable, or at all. If the Company is unable to raise additional funding to meet its working capital needs in the future, it will be forced to delay, reduce, or cease its operations. We manage liquidity risk by reviewing, on an ongoing basis, our sources of liquidity and capital requirements. The Company had cash on hand of $2,113,767 at September 30, 2026. The Company has historically incurred significant losses since inception and has not demonstrated an ability to generate sufficient revenues from the sales of its products and services to achieve profitable operations. In making this assessment, we performed a comprehensive analysis of our current circumstances including our financial position, our cash flows and cash usage forecasts for the twelve months ending September 30, 2027, and our current capital structure including equity-based instruments and our obligations and debts. These factors create substantial doubt about the Company’s ability to continue as a going concern within the twelve-month period subsequent to the date that these financial statements are issued. In addition, on November 9, 2026, the Nasdaq Hearings Panel determined to delist the Company’s securities, and trading was suspended at the open of trading on November 12, 2026 (see Note 12). The delisting is expected to reduce the liquidity of the Company’s common stock and impair the Company’s ability to raise capital, and constitutes a Trigger Event under the Company’s Series C Preferred Stock. The condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. Accordingly, the financial statements have been prepared on a basis that assumes the Company will continue as a going concern and which contemplates the realization of assets and satisfaction of liabilities and commitments in the ordinary course of business. Management is actively pursuing strategies to enhance revenue generation, improve operational efficiencies, and secure additional financing on more sustainable terms. We are evaluating various initiatives,"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/nxxt-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/nxxt-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/nxxt-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/nxxt-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226052593/nxxt-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

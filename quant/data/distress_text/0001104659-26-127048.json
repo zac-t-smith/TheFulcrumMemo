@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001104659-26-127048",
+ "cik": "1847064",
+ "company": "PSQ Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1847064/000110465926127048/tm2629135d3_8k.htm",
+  "chars_total": 7463,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 9, 2026, the New York Stock Exchange (the “NYSE”) notified PSQ Holdings, Inc. (the “Company”) that the staff of NYSE Regulation (“NYSE Regulation”) had determined to commence proceedings to delist the Company’s Class A common stock, par value $0.0001 per share (the “Common Stock”), and public warrants, with each whole warrant exercisable for 1/15th of one share of Common Stock at an exercise price of $172.50 per share (the “Warrants”, and together with the Common Stock, the “Securities”) from the NYSE and that trading in the Securities was suspended effective immediately. NYSE Regulation reached its decision to commence delisting proceedings of the Common Stock as a result of the Company’s non-compliance with Section 802.01B of the NYSE’s Listed Company Manual, which requires listed companies to maintain an average global market capitalization over a consecutive 30 trading day period of at least $15 million. Further, NYSE Regulation determined that the Warrants are no longer suitable for listing based on “abnormally low selling price” levels pursuant to Section 802.01D of the NYSE’s Listed Company Manual. NYSE Regulation indicated that it will apply to the Securities and Exchange Commission (the “SEC”) to delist the Securities upon completion of applicable procedures. Under the NYSE’s delisting procedures, the Company has a right to a review of NYSE Regulation’s determination by a Committee of the Board of Directors of the NYSE, provided that the Company files a written request for such review with the Corporate Secretary of the NYSE within ten business days after its receipt of the notice. At this time, the Company does not intend to appeal NYSE Regulation’s determination to delist the Securities. As a result of the suspension in trading and potential delisting, the Common Stock and Warrants began trading on the Pink Limited Market operated by OTC Markets Group, Inc. (the “Pink Market”) on November 10, 2026 under the symbols “PSQH” and “PSQHW”, respectively. The Pink Market is a significantly more limited market than the NYSE, and quotation thereon will likely result in a less liquid market for existing and potential holders of the Securities and could further depress the trading prices of the Securities. The Company is also seeking to list its Securities on the OTCQB Venture Market operated by OTC Markets Group, Inc. (the “OTCQB Market”). However, there can be no assurance that the Company’s Securities will be accepted for trading on the OTCQB Market. There is no guarantee that a broker will continue to make a market in the Securities or that trading of the Securities will continue on the Pink Market or elsewhere. The Company can provide no assurance as to whether the trading volume of the Securities will be sufficient going forward to provide for an efficient trading market. Forward-Looking Statements All statements in this Current Report on Form 8-K may be deemed to be forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, and for purposes of the “safe harbor” provisions under the United States Private Securities Litigation Reform Act of 1995. Although the Company believes the expectations expressed in such forward-looking statements are based on reasonable assumptions, such statements are not guarantees of future performance, and actual results or developments may differ materially from those in the forward-looking statements. Such forward-looking statements include, but are not limited to, expectations, hopes, beliefs, intentions, plans, prospects, financial results or strategies regarding the Company, including the trading of the Securities on the Pink Market, the potential listing of the Securities for trading on the OTCQB Market, and statements regarding the Company’s ability to appeal the NYSE’s determination and current intention not to do so. Many factors could cause actual future events to differ materially from the forward-looking statements in this communication, due to changes in the Company’s liquidity needs and business strategy or other external factors. Such factors include but are not limited to: risks arising from the suspension of trading in, and delisting of, the Securities by the NYSE and risks relating to the trading of the Securities on the Pink Market or potential future trading on the OTCQB Market, including reduced liquidity and the potential for further declines in the trading price of the Securities. Recipients are cautioned not to put undue reliance on forward-looking statements. See the Company’s other filings with the SEC for a discussion of other risks and uncertainties. The Company disclaims any intention or obligation to update or revise any forward-looking statements, whether as a result of new information, future events or otherwise.",
+    "chars_total": 5001,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847064/000110465926127048/psqh-20261109.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847064/000110465926127048/psqh-20261109_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847064/000110465926127048/psqh-20261109_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847064/000110465926127048/psqh-20261109_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

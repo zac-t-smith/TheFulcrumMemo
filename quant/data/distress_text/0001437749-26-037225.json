@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001437749-26-037225",
+ "cik": "1491419",
+ "company": "LiveOne, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/lvo20260930_10q.htm",
+  "chars_total": 240137,
+  "going_concern": [
+   "is Quarterly Report on Form 10 -Q, including these financial statements, have been retroactively adjusted to give effect to the Reverse Stock Split for all periods presented, unless otherwise indicated. Going Concern and Liquidity The Company’s interim unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. The Company’s principal sources of liquidity have historically been its debt and equity issuances and its cash and cash equivalents (which cash, cash equivalents and restricted cash amounted to $ 7.5 million as of September 30, 2026 ). As reflected in its interim unaudited condensed consolidated financial statements included elsewhere herein, the Company has a history of losses, incurred a net loss of $ 8.7 million for the six months ended September 30, 2026 , and used cash of $ 2.2 million in operating activities for the six months ended September 30, 2026 and had a working capital deficiency of $ 29.8 million as of September 30, 2026 . These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date that these financial statements are filed. The Company’s interim unaudited condensed consolidated financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. F- 5 Table of Contents The Company’s ability to continue as a going concern is dependent on its ability to execute its growth strategy and on its ability to raise additional funds. The Company filed a new universal shelf Registration Statement on Form S- 3 (the “Shelf S- 3” ) with the SEC on February 13, 2025, which was declared effective by the SEC on February 26, 2025. Under the Shelf S- 3, the Company has the ability to raise up to $ 150.0 million in cash from the sale of its equity, debt and/or other financial instruments, subject to any limitation as applicable under General Instruction I.B.6 of Form S- 3. In May 2024, the Company entered into an at-the-market agreement with Roth Capital Partners, LLC (\"Roth Capital\"),",
+   "n connection with the closing of our public offering, we announced our intent to launch our bitcoin yield treasury strategy, as part of our board of directors’ approval of our up to $500 million digital asset treasury strategy. In June 2026, we determined to discontinue our digital asset treasury strategy, which we originally adopted July 2025. We no longer intend to pursue a digital asset treasury strategy or hold digital assets as a treasury reserve asset, and as of June 30, 2026, we have disposed of all of our digital asset holdings. We do not expect the discontinuation of the strategy to affect our ongoing business operations. As of September 30, 2026, we have an outstanding Debentures balance of $13.7 million and an SBA loan balance of $0.1 million. As reflected in our condensed consolidated financial statements included elsewhere in this Quarterly Report, we have a history of losses and incurred a net loss of $8.7 million for the six months ended September 30, 2026, and cash used in operating activities of $2.2 million for the six months ended September 30, 2026 and had a working capital deficiency of $29.8 million as of September 30, 2026. These factors, among others, raise substantial doubt about our ability to continue as a going concern within one year from the date that the financial statements are issued. Our condensed consolidated financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should we be unable to continue as a going concern. Our ability to continue as a going concern is dependent on our ability to execute our strategy and on our ability to raise additional funds through the sale of equity and/or debt securities via public and/or private offerings. 17 Table of Contents On October 1, 2024, we announced an amended relationship with our largest OEM customer. Effective December 1, 2024, the OEM customer no longer subsidizes our products to some of its customers, however, we offer all OEM customer vehicles in North America the opportunity to convert to become direct subscribers of our LiveOne music app. The direct subscription to our LiveOne app allows such users for the first time to access their LiveOne music and LiveOne’s other service offerings directly across all of their devices. Our LiveOne"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/ex_1012142.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/ex_1012143.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/ex_1012144.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/ex_1012145.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/lvo-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/lvo-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/lvo-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/lvo-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1491419/000143774926037225/lvo-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001213900-26-124560",
+ "cik": "1616262",
+ "company": "Rocky Mountain Chocolate Factory, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-27",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/ea0313622-8k_rocky.htm",
+  "chars_total": 8709,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 24, 2026, Rocky Mountain Chocolate Factory, Inc. (the “Company”) received a letter (the “Nasdaq Staff Deficiency Letter”) from The Nasdaq Stock Market LLC (“Nasdaq”) indicating that, for the last thirty (30) consecutive business days, the bid price for the Company’s common stock had closed below the minimum $1.00 per share requirement for continued listing on The Nasdaq Capital Market under Nasdaq Listing Rule 5550(a)(2) (the “Minimum Bid Price Requirement”). In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has been provided an initial period of 180 calendar days, or until May 24, 2027, to regain compliance. The Nasdaq Staff Deficiency Letter states that the Nasdaq staff will provide written confirmation that the Company has achieved compliance with Rule 5550(a)(2) if at any time before May 24, 2027 (the “Compliance Period”), the closing bid price of the Company’s common stock closes at $1.00 per share or more for a minimum of ten (10) consecutive business days. The Nasdaq Staff Deficiency Letter has no immediate effect on the listing or trading of the Company’s common stock. The Company intends to continue actively monitoring the bid price for its shares of common stock between now and the expiration of the Compliance Period and will consider all available options to resolve the deficiency with every intention to regain compliance with the Minimum Bid Price Requirement. If the Company does not regain compliance with Rule 5550(a)(2) within the Compliance Period, the Company may be eligible for an additional 180 calendar day compliance period. To qualify, the Company would be required to meet the continued listing requirement for market value of publicly held shares and all other initial listing standards for The Nasdaq Capital Market, with the exception of the bid price requirement, and would need to provide written notice of its intention to cure the deficiency during the second compliance period, for example, by effecting a reverse stock split, if necessary. However, if it appears to the Nasdaq staff that the Company will not be able to cure the deficiency, or if the Company is otherwise not eligible, Nasdaq would notify the Company that its securities would be subject to delisting. In the event of such a notification, the Company may appeal the Nasdaq staff’s determination to delist its securities. There can be no assurance that the Company will be eligible for the additional 180 calendar day compliance period, if applicable, or that the Nasdaq staff would grant the Company’s request for continued listing subsequent to any delisting notification. Forward-Looking Statements Statements made in this report that are not statements of historical or current facts are “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995. We caution readers that forward-looking statements are predictions based on our current expectations about future events. These forward-looking statements are not guarantees of future performance and are subject to risks, uncertainties and assumptions that are difficult to predict. Our actual results, performance, or achievements could differ materially from those expressed or implied by the forward-looking statements as a result of a number of factors, including the risks discussed under the caption “Item 1A. Risk Factors” in Part I of our most recent Annual Report on Form 10-K or any updates discussed under the caption “Item 1A. Risk Factors” in Part II of our Quarterly Reports on Form 10-Q and in our other filings with the Securities and Exchange Commission. We undertake no obligation to publicly update or revise any forward-looking statements, whether as a result of new information, future events or otherwise that occur after the date of this Current Report on Form 8-K, except as required by law. 1",
+    "chars_total": 3976,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On November 24, 2026, the Company and Allen C. Harper, Interim Chief Executive Officer, entered into an amendment to his offer letter, dated July 8, 2026 (the “Offer Letter”), in connection with an extension of his original six (6) month term of service, which began on June 30, 2026, for an additional six (6) months (the “Amendment”). The Amendment also provides that Mr. Harper will (i) continue to receive an annual base salary of $140,000 (or $70,000 for a six-month period) and (ii) receive a special equity incentive grant, as described below. In connection with the Amendment, Mr. Harper was awarded a special equity incentive grant in the form of restricted stock units (“RSUs”) with a value of $130,000 as of November 24, 2026 (the “Grant Date”). The number of shares subject to the RSUs will be calculated by dividing $130,000 by the volume weighted average stock price for the twenty (20) days prior to the Grant Date, with any fractional share rounded to the nearest whole share. The RSUs will vest in six equal monthly installments beginning on January 8, 2027, for as long as Mr. Harper continues to serve as Interim Chief Executive Officer. The RSUs will be governed by the terms of the Company’s 2024 Equity Incentive Plan (as amended from time to time) and the award agreement evidencing the RSU grant. Mr. Harper’s equity incentive grants are subject to the terms and conditions of the other agreements required by the Company as a condition of his employment, as well as any stock ownership guidelines and/or incentive compensation recoupment policies that may be adopted by the Board of Directors or the Compensation Committee of the Board of Directors. All other terms of and conditions of the Offer Letter remain the same. The foregoing description of the Amendment is not complete and is qualified in its entirety by reference to the full text of the Amendment filed as Exhibit 10.1 to this Current Report on Form 8-K and incorporated herein by reference.",
+    "chars_total": 2136,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/ea031362201ex10-1.htm",
+   "description": "AMENDMENT TO THE OFFER LETTER, DATED NOVEMBER 24, 2026, BY AND BETWEEN ROCKY MOU"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/rmcf-20261124.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/rmcf-20261124_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/rmcf-20261124_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616262/000121390026124560/ea031362201ex10-1.htm",
+   "description": "AMENDMENT TO THE OFFER LETTER, DATED NOVEMBER 24, 2026, BY AND BETWEEN ROCKY MOU",
+   "text": "EX-10.1 2 ea031362201ex10-1.htm AMENDMENT TO THE OFFER LETTER, DATED NOVEMBER 24, 2026, BY AND BETWEEN ROCKY MOUNTAIN CHOCOLATE FACTORY, INC., AND ALLEN C. HARPER Exhibit 10.1 November 24, 2026 Allen C. Harper 265 County Road 204 Durango, CO 81301 RE: Service as Interim Chief Executive Officer Dear Al: The Board of Directors of Rocky Mountain Chocolate Factory, Inc. has determined that extending your term of service as Interim Chief Executive Officer is in the best interest of the Company. The original six- month term of service, which began on June 30, 2026, is hereby extended for an additional six-month term (one full year). Base Salary. Your annual base salary of $140,000 ($70,000 for six months), which is payable bi-weekly in accordance with the Company’s normal payroll procedures, will remain the same. Restricted Stock Units. As approved by the Compensation Committee, you will be awarded a special equity incentive grant of restricted stock units (the “RSUs”) with a value of $130,000 as of the date of this letter (the “Grant Date”). The RSUs will vest in six equal monthly installments, beginning on January 8, 2027, for as long as you serve as Interim Chief Executive Officer. The number of shares subject to the RSUs will be calculated by dividing the specified value ($130,000) by the volume weighted average stock price for the twenty (20) days prior to the Grant Date, with any fractional share rounded to the nearest whole share. The RSUs will be governed by the terms of the Company’s 2024 Equity Incentive Plan (as amended from time to time, the “Plan”) and the award agreement evidencing the grant. Your equity incentive grants will be subject to the terms and conditions of the other agreements required by the Company as a condition of your employment, as well as any stock ownership guidelines and/or incentive compensation recoupment policies that may be adopted by the Board or the Compensation Committee. All other terms and conditions of the agreement between you, Allen C. Harper, and the Company, Rocky Mountain Chocolate Factory, Inc. dated July 8, 2026, remain the same. To indicate your acceptance of the terms and conditions of this offer, please sign below and send the executed offer letter to Carrie Cass, Corporate Secretary of the Company. The terms of this offer expire Monday, November 30, 2026, if your signature acceptance is not received as of the end of that business day. Sincerely, /s/ Brian Quinn Brian Quinn Chair of the Compensation Committee of the Board of Rocky Mountain Chocolate Factor, Inc. I hereby acknowledge and agree to the terms and conditions of this offer letter. /s/ Allen C. Harper 11/24/2026 Allen C. Harper Date 265 Turner Drive, Durango, CO 81303",
+   "chars_total": 2723,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

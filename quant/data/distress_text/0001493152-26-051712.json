@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-051712",
+ "cik": "1817004",
+ "company": "NEXTNRG, INC.",
+ "form": "8-K",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226051712/form8-k.htm",
+  "chars_total": 5883,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously reported, on March 16, 2026, NextNRG, Inc. (the “Company”) was notified by The Nasdaq Stock Market LLC (“Nasdaq”) that it did not comply with the $1.00 minimum bid price requirement of Nasdaq Listing Rule 5550(a)(2), and on September 15, 2026, following the expiration of the applicable compliance period, the Company received a determination from the Nasdaq Listing Qualifications Staff to delist the Company’s common stock. Also, as previously reported, on October 21, 2026, the Company was further notified that it did not comply with the $35 million market value of listed securities requirement of Nasdaq Listing Rule 5550(b)(2) or the alternative continued listing standards under Nasdaq Listing Rule 5550(b). As further previously reported in the Company’s Current Report on Form 8-K filed on November 10, 2026, following a hearing held on October 22, 2026, the Nasdaq Hearings Panel (the “Panel”) notified the Company on November 9, 2026, that it had determined to deny the Company’s request to continue its listing on Nasdaq and that trading in the Company’s common stock would be suspended at the open of trading on November 11, 2026. On November 11, 2026, Nasdaq notified the Company that the suspension of trading in the Company’s common stock had been postponed from the open of trading on November 11, 2026, to the open of trading on November 12, 2026. The Company understands that Nasdaq postponed the suspension because Nasdaq had originally believed that the conversion price of Company’s Series C Convertible Non-Voting Preferred Stock, par value $0.0001 per share was $1.35 per share. The applicable conversion price is $13.50 per share. Accordingly, trading in the Company’s common stock on Nasdaq has been suspended at the open of trading on November 12, 2026. The Company has submitted a request for reconsideration to the Panel and also intends to request that the Nasdaq Listing and Hearing Review Council (the “Listing Council”) review the Panel’s decision. Neither the request for reconsideration nor a request for review by the Listing Council will stay the suspension of trading in the Company’s common stock, and there can be no assurance as to the outcome of either request. The Company’s common stock has been quoted on the OTC Markets under the symbol “NXXT” beginning on November 12, 2026. The suspension of trading on Nasdaq does not affect the Company’s operations, and the Company will continue to file periodic and current reports with the Securities and Exchange Commission. This report contains forward-looking statements, including, but not limited to, statements regarding the suspension of trading in the Company’s common stock on Nasdaq, the quotation of the Company’s common stock on the OTC Markets, the outcome of the Company’s request for reconsideration and any request for review by the Listing Council, and the Company’s ability to maintain or regain a listing on Nasdaq. Such statements are subject to risks and uncertainties, and actual results may differ materially from those expressed or implied by such forward-looking statements. Investors are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date of this report. The Company undertakes no obligation to update any forward-looking statement in this report, except as required by law.",
+    "chars_total": 3468,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226051712/nxxt-20261110.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226051712/nxxt-20261110_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1817004/000149315226051712/nxxt-20261110_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

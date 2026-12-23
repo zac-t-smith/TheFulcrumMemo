@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120676",
+ "cik": "2035016",
+ "company": "Ribbon Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ea0311978-10q_ribbon.htm",
+  "chars_total": 108058,
+  "going_concern": [
+   "ies of $ 88,766 . The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of an initial Business Combination. In addition, the Company initially has until January 16, 2027 to consummate the initial Business Combination. If the Company does not complete a Business Combination within the prescribed timeline, the Company will trigger an automatic winding up, dissolution and liquidation pursuant to the terms of the Amended and Restated Memorandum and Articles of Association. Notwithstanding management’s belief that the Company would have sufficient funds to execute its business strategy, there is a possibility that business combination might not happen within the 12-month period from the issuance date of these financial statements. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that the mandatory liquidation, should a business combination not occur, and potential subsequent dissolution, raises substantial doubt about the Company’s ability to continue as a going concern. Therefore, management has determined that such additional condition raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The financial statements do not include any adjustments that might result from the Company’s inability to consummate the initial Business Combination to continue as a going concern. 13 RIBBON ACQUISITION CORP. NOTES TO UNAUDITED FINANCIAL STATEMENTS Note 2 - Significant Accounting Policies (Continued) Use of Estimates The preparation of financial statements in conformity with US GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amounts of expenses during the reporting period. Making estimates requires management to exercise significant judgment. It is at least reasonably possible that the estimate of the effect of a condition, situation or set of circumstances that exis",
+   "us outside of the Trust Account were insufficient to cover such expenses. As of September 30, 2026, we had a working capital deficit of $2,263,277.For the three months ended September 30, 2026, net cash used in operating activities was nil, and for the nine months ended September 30, 2026, net cash used in operating activities was $88,766 The Company has incurred and expects to continue to incur significant costs in pursuit of the consummation of its initial business combination. On January 9, 2026, the Company’s shareholders approved amendments extending the date by which the Company must consummate its initial business combination from January 16, 2026 to January 16, 2027. The Company may seek to fund its working capital needs through additional borrowings from its Sponsor or its affiliates, including the $600,000 promissory note issued to Ribbon Investment Company Ltd. on March 7, 2026. There can be no assurance that the Company’s plans to consummate an initial business combination will be successful within the prescribed time period or that additional financing will be available on acceptable terms, or at all. Accordingly, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the initial business combination or the date the Company is required to liquidate. The accompanying financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 24 Contractual Obligations Administrative Services Agreement Our sponsor has agreed, commencing from the date that our securities are first listed on Nasdaq through the earlier of the consummation of our initial business combination and our"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ea031197801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ea031197801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ea031197801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ea031197801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ribb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ribb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ribb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ribb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035016/000121390026120676/ribb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

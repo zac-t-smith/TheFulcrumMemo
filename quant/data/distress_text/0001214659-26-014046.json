@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001214659-26-014046",
+ "cik": "1104038",
+ "company": "OpenWorld, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/ow102226110q.htm",
+  "chars_total": 311217,
+  "going_concern": [
+   "e audited financial statements, except as otherwise disclosed herein. In the opinion of management, all adjustments considered necessary for a fair presentation have been included and are of a normal recurring nature. The results of operations for interim periods are not necessarily indicative of the results of operations for the full year. Reverse Acquisition OpenWorld, Inc. (f/k/a VerifyMe, Inc.) is the legal acquirer, and Legacy OpenWorld is the accounting acquirer. The merger was accounted for as a reverse acquisition under ASC 805-40, Reverse Acquisitions . Accordingly, the historical financial statements presented are those of Legacy OpenWorld. The assets and liabilities of legacy VerifyMe are included as of September 30, 2026, the acquisition date; no legacy VerifyMe revenue or expenses are included in the periods presented. Historical equity, share counts and earnings per share of Legacy OpenWorld have been retrospectively adjusted to reflect the 77.27 exchange ratio. The 1-for-10 reverse stock split effected by VerifyMe applied only to legacy VerifyMe shares. Liquidity and Going Concern Management evaluated whether conditions and events, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern for one year after the issuance date of these financial statements. The evaluation considered operating losses and operating cash outflows, outstanding accounts payable, near-term debt maturities, the subsequent dividend payment and acquisition-related cash commitments, together with available cash, net proceeds from the completed subsequent financing and the expected timing of customer collections. The RWA contract assets relate to services already performed. Collection is subject to contractual billing and payment conditions, including Financial Close. The Company actively advances the remaining activities supporting capital formation and expects Financial Close and collection within twelve months of September 30, 2026, although timing also depends on investor participation and funding. Based on its cash flow forecast, including the expected timing of collections relative to obligations as they become due, management concluded that the Company has sufficient liquidity to meet its obligations for one year after the issuance date of these financial statements and that substantial doubt about its ability to",
+   "ousand at 12 months, $1.0 million at 24 months, and $1.0 million at 36 months. 48 Table of Contents Management evaluated the Company’s liquidity requirements for one year after the issuance date of these financial statements, considering operating losses and operating cash outflows, outstanding liabilities, debt maturities, the subsequent dividend payment and acquisition-related cash commitments, together with available cash, net proceeds from the completed subsequent financing and expected customer collections. The RWA contract assets relate to services already performed. Collection is subject to contractual billing and payment conditions, including Financial Close. The Company actively advances the remaining activities supporting capital formation and expects Financial Close and collection within twelve months of September 30, 2026, although timing also depends on investor participation and funding. Based on its cash flow forecast, including the expected timing of collections relative to obligations as they become due, management concluded that the Company has sufficient liquidity to meet its obligations for one year after the issuance date of these financial statements and that substantial doubt about its ability to continue as a going concern does not exist. Delays in Financial Close or customer collections could adversely affect liquidity. Management continues to monitor collection timing, expenditure levels and available financing alternatives. See Note 1, “Liquidity and Going Concern.” Operating activities Cash used in operating activities was $4,037 thousand for the nine months ended September 30, 2026, compared to cash provided by operating activities of $5,995 thousand for the nine months ended September 30, 2025. The decrease in operating cash flow was primarily attributable to an unfavorable change in net income (loss) and year-over-year changes in the cash flow impact of operating assets and liabilities, including a $9,015 thousand unfavorable change in contract assets resulting from revenue recognized ahead of billing. These decreases were partially offset by favorable year-over-year changes in the cash flow impact of accounts payable and accrued liabilities of $8,038 thousand, primarily related to non-recurring legal and professional fees incurred in connection with the Merger, accounts receivable of $7,201 thousand, and shares and warrants re"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/ex10_17.htm",
+   "description": "EXHIBIT 10.17"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/ex31_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/ex31_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/ex32_1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/opnw-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/opnw-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/opnw-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/opnw-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/opnw-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001213900-26-120660",
+ "cik": "2030829",
+ "company": "PANTAGES CAPITAL ACQUISITION Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/ea0310210-10q_pantages.htm",
+  "chars_total": 116310,
+  "going_concern": [
+   "in the Merger Agreement and in accordance with the provisions of applicable Law. On April 14, 2026, the Company entered into Amendment No. 1 to the Merger Agreement (the “Amendment”). Pursuant to the Amendment, all parties agreed to remove, as a condition to each party’s obligation to consummate the business combination, that the Company has net tangible assets of at least $ 5,000,001 after giving effect to the redemption and any PIPE Investment (as defined in the Merger Agreement) that was funded prior to or at closing. Going Concern Consideration As of September 30, 2026, the Company had $ 5,410 cash and a working capital deficit of $ 1,587,714 . The Company expects to incur significant professional costs to remain as a publicly traded company and to incur significant transaction costs in pursuit of the consummation of an initial business combination. In connection with the Company’s assessment of going concern considerations in accordance with the Financial Accounting Standards Board (“FASB”) Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management’s plan in addressing this uncertainty is through the borrowing of Working Capital Loans, as defined below (see Note 5). However, the Sponsor and its affiliates are not obligated to provide Working Capital Loans for working capital needs and to extend the Combination Deadline, and there is no assurance that such funding will be available. Management has determined that the plan does not alleviate the substantial doubt about the Company’s ability to continue as a going concern. In addition, if the Company is unable to complete an initial business combination within the Combination Deadline, unless further extended, the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate an initial business combination will be successful within the Combination Deadline. As a result, management has determined that such additional condition also raises substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited fina",
+   "and the proceeds from the IPO and the Private Placement, and Working Capital Loans from Sponsor of $1,555,900 as of September 30, 2026. Following the closing of the IPO and sale of the Private Placement Units on December 6, 2024, a total of $86,250,000 was placed in the Trust Account, and we had $941,835 of cash held outside of the Trust Account available for the payment of accrued offering costs related to the IPO and for working capital purposes. In connection with the IPO, we incurred $2,528,729 in transaction costs, consisting of $1,078,125 underwriting fees, $862,500 of deferred underwriting fees, and $588,104 of other offering costs. 25 As of September 30, 2026, the Company had cash of $5,410 and a working capital deficit of $1,587,714. The Sponsor and its affiliates are not obligated to provide Working Capital Loans for working capital needs and to extend the Combination Deadline. In addition, as described above, the Company has received deficiency notices from Nasdaq, and a delisting of the Company’s securities could adversely affect its ability to obtain financing and complete an initial business combination. These conditions, together with the Combination Deadline, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited financial statements are issued (see Note 1). For the nine months ended September 30, 2026, there was $784,768 of cash used in operating activities resulting from interest and dividend earned on cash and investments held in the Trust Account of $1,806,494 and a decrease in accounts payable and accrued expenses of $18,754. The changes were partially offset by net income of $975,547, a decrease in prepaid expenses of $52,727 and an increase in amounts due to related parties of $12,206. For the nine months ended September 30, 2025, there was $641,488 of cash used in operating activities resulting from interest and dividend earned on cash and investments held in the Trust Account of $2,709,511, a decrease in accounts payable and accrued expenses of $3,774, and a decrease in amounts due to related parties of $33,521. The changes were partially offset by net income of $2,090,753 and a decrease in prepaid expenses of $14,565. For the nine months ended September 30, 2026, there was $62,125,505 of cash provided by investing activities resulting from proceeds from th"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/ea031021001ex10-01.htm",
+   "description": "PROMISSORY NOTE DATED OCTOBER 29, 2026"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/ea031021001ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/ea031021001ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/ea031021001ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/ea031021001ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/pgac-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/pgac-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/pgac-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/pgac-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2030829/000121390026120660/pgac-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

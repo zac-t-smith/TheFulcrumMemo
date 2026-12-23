@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001104659-26-123317",
+ "cik": "1626971",
+ "company": "Corvus Pharmaceuticals, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-20260930x10q.htm",
+  "chars_total": 341721,
+  "going_concern": [
+   "at all. For example, the trading prices for our and other biopharmaceutical companies’ stock have been highly volatile as a result of factors such as the impacts of pandemics and increases in inflation rates or interest rates or the broad imposition of tariffs and other trade controls. As a result, we may face difficulties raising capital through sales of our common stock and any such sales may be on unfavorable terms. Our inability to raise capital as and when needed would have a negative impact on our financial condition and our ability to pursue our business strategy. We will need to generate significant revenue to achieve profitability, and we may never do so. As of September 30, 2026, we had capital resources consisting of cash, cash equivalents and marketable securities of approximately $202.9 million. Based on our currently available cash resources and our currently planned level of operations and cash flows, we expect that our cash resources will be sufficient to enable us to advance our programs into the second quarter of 2028. In accordance with applicable accounting standards, we evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about our ability to continue as a going concern for at least the next 12 months from the date of the issuance of the condensed consolidated financial statements included elsewhere in this Quarterly Report on Form 10-Q and concluded that our existing cash, cash equivalents and marketable securities are sufficient to fund our operations for at least the next 12 months from issuance of the condensed consolidated financial statements. However, the Company will need to continue to raise additional capital to fund its operations. See “Risk Factors—Risks Related to Our Limited Operating History, Financial Condition and Need for Additional Capital.” We currently have no manufacturing capabilities and do not intend to establish any such capabilities. We have no commercial manufacturing facilities for our product candidates. As such, we are dependent on third parties to supply our product candidates according to our specifications, in sufficient quantities, on time, in compliance with appropriate regulatory standards and at competitive prices. 33 Table of Contents Significant Accounting Policies ​ Our significant accounting policies are described in Note 2 to our consolida"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1626971/000110465926123317/crvs-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

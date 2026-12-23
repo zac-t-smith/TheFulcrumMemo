@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120678",
+ "cik": "2024460",
+ "company": "ChampionsGate Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/ea0310224-10q_champions.htm",
+  "chars_total": 108323,
+  "going_concern": [
+   "utual written consent of Futuremain and the Company; (ii) by either Futuremain or the Company following an uncured breach by the other party that causes the applicable closing conditions not to be satisfied, subject to the cure periods and other limitations set forth in the Business Combination Agreement; (iii) by Futuremain if the Parties are unable to agree on an alternative structure or other mutually acceptable arrangements following a determination that Futuremain’s shareholders may not qualify for the intended tax deferral treatment; (iv) by either Futuremain or the Company if the Business Combination has not been consummated on or before December 31, 2027, subject to extension by written agreement and specified limitations; (v) by either Futuremain or the Company if a final, non-appealable order prohibiting the Business Combination is in effect; or (vi) if the applicable transaction proposals fail to receive the required approval of the Company’s shareholders. Going Concern Consideration As of September 30, 2026, the Company had a working capital deficit of $ 544,314 . The Company expects to incur significant costs in pursuit of its acquisition plans. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the unaudited financial statements are issued. Management plans to address this need for capital through the Working Capital Loans, as defined below (see Note 5). In addition, if the Company is unable to complete a Business Combination before the Combination Deadline, which is currently February 28, 2027, as the Company executed a definitive agreement for an initial Business Combination (see above) within 18 months after the Closing Date, the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to raise capital or to consummate a Business Combination will be successful or successful within the required period. As a result, management has determined that such additional conditions also raise substantial doubt about the Company’s ability to continue as a going concern. The unaudited financial statements do not include any adjustments that might result from the Company’s inability to consummate the Business Combination to continue as a going concern. Not",
+   "of identifying a target business, undertaking in-depth due diligence and negotiating an initial business combination are less than the actual amount necessary to do so, we may have insufficient funds available to operate our business prior to our initial business combination. Moreover, we may need to obtain additional financing either to complete our initial business combination or because we become obligated to redeem a significant number of our public shares upon completion of our initial business combination, in which case we may issue additional securities or incur debt in connection with such business combination. In addition, if we are unable to complete a Business Combination within the Combination Period by February 28, 2027 (automatically extended from November 29, 2026 upon our entry into the Business Combination Agreement), or up to August 29, 2027 if extended, our board of directors will proceed to commence a voluntary liquidation and thereby a formal dissolution. There is no assurance that our plans to raise capital or to consummate a Business Combination will be successful or successful within the required period. As a result, management has determined that there is substantial doubt about our ability to continue as a going concern. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 24 Contractual Obligations Registration Rights The holders of the founder shares and Private Placement Units, including any Working Capital Units of those issued upon conversion of Working Capital Loans will be entitled to registration rights pursuant to a registration rights agreement signed on May 27, 2025 by and among the Company and the insiders. The holders of these securities are entitled to make up to three demands, excluding short form demands, that the Company register such"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/ea031022401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/ea031022401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/ea031022401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/ea031022401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/chpgu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/chpgu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/chpgu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/chpgu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026120678/chpgu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

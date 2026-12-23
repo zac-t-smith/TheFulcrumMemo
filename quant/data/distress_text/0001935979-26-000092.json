@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001935979-26-000092",
+ "cik": "1935979",
+ "company": "Biohaven Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.htm",
+  "chars_total": 221231,
+  "going_concern": [
+   "n October 3, 2022, Biohaven Pharmaceutical Holding Company Ltd. (the “Former Parent”) completed the distribution to holders of its common shares of all of our outstanding common shares and the spin-off of Biohaven from the Former Parent (the “Separation”). As a result of the Separation, Biohaven became an independent, publicly traded company as of October 3, 2022, and commenced regular way trading under the symbol “BHVN” on the New York Stock Exchange on October 4, 2022. Basis of Presentation The accompanying condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to the rules and regulations of the Securities and Exchange Commission (\"SEC\"). The accompanying condensed consolidated financial statements include the accounts of Biohaven and our wholly owned subsidiaries. All significant intercompany balances and transactions have been eliminated in consolidation. Going Concern In accordance with Accounting Standards Codification (“ASC”) 205-40, Going Concern, the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these condensed consolidated financial statements are issued. Through October 29, 2026, the Company has funded its operations primarily with funding from the Former Parent, including a cash contribution received at the Separation, proceeds from the sale of its common shares, proceeds from the sale of senior secured notes under its Note Purchase Agreement (as defined in Note 4 \"Fair Value of Financial Assets and Liabilities\" and described in Note 6, \"Notes Payable\"), and proceeds from its recently executed out-license agreement as discussed in Note 11, \"License, Acquisitions and Other Agreements.\" The Company has incurred recurring losses since its inception and expects to continue to generate operating losses for the foreseeable future. As of the date of issuance of these condensed consolidated financial statements, the Company expects its existing cash, cash equivalents, marketable securities, and upfront payments from its recently executed out-license agreements as discussed in Note 11, \"License, Acquisitions and Other Agreements\" will be sufficient to fund operating a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/a2026q3bhvn10-qexhibit311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/a2026q3bhvn10-qexhibit312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/a2026q3bhvn10-qexhibit321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000092/bhvn-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

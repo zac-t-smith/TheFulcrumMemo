@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-053807",
+ "cik": "1668010",
+ "company": "Digital Brands Group, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/form10-q.htm",
+  "chars_total": 223586,
+  "going_concern": [
+   "e measures described below, will not be sufficient to fund its operating expenses, debt obligations and capital expenditure requirements for at least one year from the date these unaudited condensed consolidated financial statements are issued. Throughout the next twelve months, the Company intends to fund its operations from the funds raised through equity offerings, including at-the-market equity financings or other public or private equity offerings. Additionally, the Company intends to fund operations from increased revenues due to its new marketing efforts, including its collegiate apparel program and increased wholesale pricing, through settlement and renegotiation of aged payables, conversions of outstanding debt and accrued interest, and continuing its cost-cutting measures implemented during 2025 and the nine months ended September 30, 2026. The conditions described above — including the Company’s recurring losses, negative operating cash flows, working capital deficit, the matured Bailey sellers’ promissory note and the monthly payment obligations under the RallyTown secured note, of which the August 1 and September 1, 2026 installments were not paid (see Note 7) — raise substantial doubt about the Company’s ability to continue as a going concern, and the Company’s plans depend in significant part on its ability to sell equity securities under the at-the-market facility and the equity line of credit and to realize expected revenues from its collegiate apparel program, which are subject to market conditions and other factors, certain of which are not within the Company’s control. After considering these conditions and management’s plans described above, management has concluded that its plans cannot be considered probable of being effectively implemented and of fully mitigating these conditions within twelve months from the date these financial statements are issued, because the plans depend in significant part on the sale of equity securities and other financing transactions that are not solely within the Company’s control. Accordingly, substantial doubt about the Company’s ability to continue as a going concern exists. The accompanying unaudited condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the",
+   "d cash flow, Changes in working capital, are driven primarily by levels of business activity. Historically each of DBG, Bailey, Stateside and Sundry has maintained credit line facilities to support such working capital needs and makes repayments on that facility with excess cash flow from operations. As of September 30, 2026, we had cash and cash equivalents of $0.8 million and a working capital deficit of $11.6 million, and we had not paid the installments of $400,000 due August 1 and September 1, 2026 under the RallyTown secured payment obligation (see Note 7). In October 2026, we received $1.0 million of the at-the-market offering proceeds held by our sales agent at September 30, 2026. The Company requires significant capital to meet its obligations as they become due. Management believes its existing cash resources and planned operations — including revenues expected from its collegiate apparel program and continued cost reduction measures — together with sales of equity securities under the Company’s at-the-market facility and equity line of credit, may not be sufficient to fund operations for at least twelve months from the date of issuance of these financial statements, and substantial doubt exists about the Company’s ability to continue as a going concern. See Note 2. 45 Cash Flow Activities The following table presents selected captions from our condensed consolidated statements of cash flows for the nine months ended September 30, 2026 and 2025: Nine Months Ended September 30, 2026 2025 Net loss $ (36,115,506 ) $ (9,567,146 ) Non-cash adjustments 10,389,262 3,001,527 Change in operating assets and liabilities 10,286,023 (4,591,025 ) Net cash used in operating activities (15,440,221 ) (11,156,644 ) Net cash provided by (used in) investing activities (270,356 ) 3,100 Net cash provided by financing activities 8,881,533 23,396,112 Net change in cash $ (6,829,044 ) $ 12,242,568 Cash Flows Used In Operating Activities Our cash used in operating activities was $15.4 million for the nine months ended September 30, 2026, compared to $11.2 million for the corresponding period in 2025. The increase reflects the higher operating loss for the period, partly offset by non-cash charges for amortization of prepaid marketing, changes in the fair value of share-based payment liabilities and debt discount amortization, and by working capital, including increases in a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/ex10-4.htm",
+   "description": "EX-10.4"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/dbgi-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/dbgi-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/dbgi-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/dbgi-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1668010/000149315226053807/dbgi-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

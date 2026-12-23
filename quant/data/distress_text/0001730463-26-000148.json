@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001730463-26-000148",
+ "cik": "1730463",
+ "company": "Autolus Therapeutics plc",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930.htm",
+  "chars_total": 182268,
+  "going_concern": [
+   "2025, as filed with the SEC on March 27, 2026 (the “Annual Report”). The information included in these unaudited condensed consolidated interim financial statements should be read in conjunction with the audited consolidated financial statements and the related notes thereto as of and for the year ended December 31, 2025, included in the Annual Report. These unaudited condensed consolidated interim financial statements include all adjustments, consisting of normal recurring adjustments, which, in the opinion of management, are necessary to fairly state the Company’s financial position as of September 30, 2026, and the results of its operation for the three-month and nine-month period ended September 30, 2026, and cash flows for the nine-month period ended September 30, 2026. The interim results and cash flows are not necessarily indicative of results and cash flows that may be expected for the year ending December 31, 2026. Going Concern In accordance with the Financial Accounting Standards Board’s (“FASB”) Accounting Standards Codification (“ASC”) Topic 205-40, Going Concern, the Company has evaluated whether there are conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. The Company has incurred recurring losses since its inception, including net losses of $ 55.1 million and $ 79.1 million for the three months ended September 30, 2026 and 2025, respectively and $ 165.8 million and $ 197.2 million for the nine months ended September 30, 2026 and 2025, respectively. The Company had an accumulated deficit of $ 1,552.6 million and $ 1,386.8 million as of September 30, 2026 and December 31, 2025, respectively. Notwithstanding these conditions, based on its cash and cash equivalents and marketable securities of $ 245.4 million and $ 3.0 million, respectively, as of September 30, 2026, the Company expects that its existing financial resources will be sufficient to fund its operations for at least one year from the date these unaudited condensed consolidated financial statements are issued. Accordingly, management has concluded that there are no conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern with"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autolus-10xqx09302026ex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autolus-10xqx09302026ex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autolus-10xqx09302026ex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730463/000173046326000148/autl-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

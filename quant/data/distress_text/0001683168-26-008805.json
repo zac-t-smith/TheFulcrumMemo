@@ -1,0 +1,74 @@
+{
+ "accession_no": "0001683168-26-008805",
+ "cik": "1109262",
+ "company": "BILI Social International, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_i10q-093026.htm",
+  "chars_total": 100249,
+  "going_concern": [
+   "n the Company’s Annual Report on Form 10-K for the year ended December 31, 2025 filed with the Securities and Exchange Commission (“SEC”). Principles of consolidation The Company’s consolidated financial statements include the financial statements of the Company, its subsidiaries. All inter-company transactions and balances among the Company, its subsidiaries have been eliminated upon consolidation. Going Concern Assessment The Company applies Accounting Standards Codification 205-40 (“ASC 205-40”), Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern , which the Financial Accounting Standards Board (“FASB”) issued to provide guidance on determining when and how reporting companies must disclose going concern uncertainties in their consolidated financial statements. ASC 205-40 requires management to perform assessments of an entity’s ability to continue as a going concern within one year of the date of issuance of the entity’s consolidated financial statements (or within one year after the date on which the consolidated financial statements are available to be issued, when applicable). Further, a company must provide certain disclosures if there is “substantial doubt about the entity’s ability to continue as a going concern” and management plans to alleviate the going concern. In November 2026, the Company analyzed its cash requirements and operations at least through November 2027 and has determined that, based upon the Company’s current available cash and operations, the Company has no substantial doubt about its ability to continue as a going concern. Use of estimates The preparation of consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and the related disclosure of contingent assets and liabilities at the date of these consolidated financial statements, and the reported amounts of revenue and expenses during the reporting period. The Company continually evaluates these estimates and assumptions based on the most recently available information, historical experience and various other assumptions that the Company believes to be reasonable under the circumstances. Significant accounting estimates reflected in the Company’s consolidated financial statements include but are not limited to estimates and ju"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_ex0303.htm",
+   "description": "AMENDMENT NO. 1 TO BYLAWS"
+  },
+  {
+   "type": "EX-3.13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_ex0313.htm",
+   "description": "ARTICLES OF AMENDMENT TO ARTICLES OF INCORPORATION"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bili_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bscl-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bscl-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bscl-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bscl-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1109262/000168316826008805/bscl-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001079973-26-001354",
+ "cik": "1616156",
+ "company": "WEWARDS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/wewa_10q-083126.htm",
+  "chars_total": 61793,
+  "going_concern": [
+   "the FASB issued ASU 2025-01, “ Income Statement - Reporting Comprehensive Income -Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses. ” The guidance requires disclosures about specific expense categories, including but not limited to, purchases of inventory, employee compensation, depreciation, amortization and selling expenses. The ASU is effective in the first annual reporting period beginning after December 15, 2026, and for interim periods within annual reporting periods beginning after December 15, 2027. The Company is currently assessing the effect that adoption of this guidance will have on its Consolidated Financial Statements. There are no other recently issued accounting pronouncements that the Company has yet to adopt that are expected to have a material effect on its financial position, results of operations, or cash flows. NOTE 2 – GOING CONCERN As shown in the accompanying financial statements, the Company has incurred recurring losses from operations resulting in an accumulated deficit of $ 19,639,131 , and as of August 31, 2026, the Company’s cash on hand may not be sufficient to sustain operations. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Management is actively pursuing licensing agreements to commence revenues. Since our CEO and majority shareholder, Mr. Pei, acquired control over the Company in May 2015, we have been wholly dependent upon him and his affiliated companies, to provide financing to us when needed, generally in the form of convertible loans. There can be no assurance that Mr. Pei will continue to make additional financing available to us when needed. The accompanying financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of any uncertainty as to the Company’s ability to continue as a going concern. These financial statements also do not include any adjustments relating to the recoverability and classification of recorded asset amounts, or amounts and classifications of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 3 – RELATED PARTY TRANSACTIONS Contributed Capital During the three months ended August 31,"
+  ],
+  "shell_company": ""
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/ex31x1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/ex32x1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/wewa-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/wewa-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/wewa-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/wewa-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1616156/000107997326001354/wewa-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

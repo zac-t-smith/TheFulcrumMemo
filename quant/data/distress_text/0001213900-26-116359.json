@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-116359",
+ "cik": "1711754",
+ "company": "Inmune Bio, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea0309228-10q_inmune.htm",
+  "chars_total": 66218,
+  "going_concern": [
+   "pany’s significant accounting policies have not changed during the nine months ended September 30, 2026 from those disclosed in its Annual Report on Form 10-K for the year ended December 31, 2025. Going concern These unaudited condensed consolidated financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred significant losses and negative cash flows from operations since inception and expects to incur additional losses until such time that it can generate significant revenue from the commercialization of its product candidates. During the nine months ended September 30, 2026, the Company incurred a net loss of $ 11.4 million and had net cash flows used in operating activities of $ 10.0 million. Given the Company’s projected operating requirements and its existing cash and cash equivalents, the Company is projecting insufficient liquidity to sustain its operations through one year following the date that the financial statements are issued. These conditions and events raise substantial doubt about the Company’s ability to continue as a going concern. 6 In response to these conditions, management is currently evaluating different strategies to obtain the required funding of future operations. Financing strategies may include, but are not limited to, the public or private sale of equity, debt financings or funds from other capital sources, such as government funding, collaborations, strategic alliances, divestment of non-core assets, or licensing arrangements with third parties. There can be no assurances that the Company will be able to secure additional financing, or if available, that it will be sufficient to meet its needs or on favorable terms. Because management’s plans have not yet been finalized and are not within the Company’s control, the implementation of such plans cannot be considered probable. As a result, the Company has concluded that management’s plans do not alleviate substantial doubt about the Company’s ability to continue as a going concern. The unaudited condensed consolidated financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classifica",
+   "lammation by selectively neutralizing soluble TNF. XPro has completed Phase I and Phase II clinical trials for the treatment of Alzheimer’s Disease (“AD”). The Company intends to pursue strategic partnership opportunities to support the further development of XPro in neurodegenerative and/or other indications. The Company does not currently plan to independently advance XPro into later-stage development. ● INKmune™: A novel natural killer (NK) cell-priming platform designed to harness the patient’s own innate immune system to eliminate cancer cells. The INKmune program is currently nearing the completion of an open-label Phase II trial for the treatment of metastatic castrate-resistant prostate cancer (“mCRPC”). The Company has ceased development activity in the INKmune program. 12 By targeting the innate immune system across these distinct therapeutic areas, INmune Bio aims to deliver disease-modifying treatments for patients with high unmet medical needs. We continue to incur significant development and other expenses related to our ongoing operations. As a result, we are not and have never been profitable and have incurred losses in each period since our inception, resulting in substantial doubt in our ability to continue as a going concern. We reported a net loss of $11.4 million for the nine months ended September 30, 2026. As of September 30, 2026 and December 31, 2025, we had cash and cash equivalents of $16.3 million and $24.8 million, respectively. We expect to continue to incur significant losses for the foreseeable future, and we expect these losses to increase as we continue our research and development of, and seek regulatory approvals for, our product candidates. The size of our future net losses will depend, in part, on the rate of future growth of our expenses and our ability to generate revenues, if any. Our recurring net losses and negative cash flows from operations raised substantial doubt regarding our ability to continue as a going concern within one year after the issuance of our unaudited condensed consolidated financial statements for the nine months ended September 30, 2026. Until we can generate sufficient revenue from the commercialization of our product candidates, we expect to finance our operations through the public or private sale of equity, debt financings or other capital sources, such as government funding, collaborations,",
+   "ew years as we advance our products under development. Our primary uses of capital are, and we expect will continue to be, third-party clinical and preclinical research and development services, costs incurred to manufacture our drugs under development, compensation and related expenses, legal, patent and other regulatory expenses and general overhead costs. We believe our use of CROs provides us with flexibility in managing our spending. The Company incurs significant research and development expenses in Australia and the United Kingdom. Fluctuations in the rate of exchange between the United States dollar and the pound sterling as well as the Australian dollar could adversely affect our financial results, including our expenses as well as assets and liabilities. We currently do not hedge foreign currencies but will continue to assess whether that strategy is appropriate. As of September 30, 2026, the cash balance held by our foreign subsidiaries with currencies other than the United States dollar was approximately $0.6 million. Our recurring net losses and negative cash flows from operations, as well as forecast of continued losses and negative cash flows from operations, raised substantial doubt regarding our ability to continue as a going concern within one year after the issuance of our unaudited condensed consolidated financial statements as of and for the nine months ended September 30, 2026. Until we can generate sufficient revenue from the commercialization of our product candidates, we expect to finance our operations through the public or private sale of equity, debt financing or other capital sources, such as government funding, collaborations, strategic alliances, divestment of non-core assets, or licensing arrangements with third parties. Our cash and cash equivalents were $16.3 million and total current assets were $18.7 million at September 30, 2026, which the Company is projecting will be insufficient to sustain its operations through one year following the date that the financial statements are issued. Additional capital may not be available on reasonable terms, if at all. If we are unable to raise additional capital in sufficient amounts or on terms acceptable to us, we may have to significantly delay, scale back or discontinue the development of one or more of our product candidates or cease operations. If we raise additional funds throug"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea030922801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea030922801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea030922801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/ea030922801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/inmb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/inmb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/inmb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/inmb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1711754/000121390026116359/inmb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

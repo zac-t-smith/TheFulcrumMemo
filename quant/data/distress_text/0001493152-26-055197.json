@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-055197",
+ "cik": "2056016",
+ "company": "Radiant Strategies Corp",
+ "form": "10-Q",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/form10-q.htm",
+  "chars_total": 42700,
+  "going_concern": [
+   "are observable, either directly or indirectly, for substantially the full term of the asset or liability; and Level 3: Prices or valuation techniques that require inputs that are both significant to the fair value measurement and unobservable (supported by little or no market activity). 3. GOING CONCERN UNCERTAINTIES The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company incurred a net loss and accumulated deficit of $ 16,434 and $ 41,498 for the six months ended October 31, 2026 and a working capital deficit of $ 35,776 . The Company’s cash position may not be significant enough to support the Company’s daily operations. While the Company believes in the viability of its strategy and in its ability to raise additional funds, there can be no assurances to that effect. The Company’s ability to continue as a going concern is dependent upon its ability to improve profitability and the ability to acquire funding through private placement or loan. If funding from private placement is insufficient, then the Company shall rely on the financial support from its controlling shareholder. These and other factors raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that financial statements are issued. These financial statements do not include any adjustments to reflect the possible future effects on the recoverability and classification of assets or the amounts and classification of liabilities that may result in the Company not being able to continue as a going concern. 4. ACQUISITION OF RADIANT PR SOLUTIONS SDN BHD On February 25, 2025, the Company acquired 100 % of the equity interest of Radiant PR Solutions Sdn. Bhd., a limited liability company incorporated in Malaysia solely owned by our director immediately prior to such acquisition, for the purpose of carrying business activity in Malaysia, for a consideration equivalent to the carrying value of Radiant PR Solutions Sdn. Bhd., MYR 1,000 (approximately $ 236 ) at the date of such transfer. The Company accounts such acquisition under common control acquisition method and measure the recognized assets and liabilities transferred at their carrying amounts in the accounts of the transferring entity at the date of transfer. 5. PREPAYMENT AND DEPOSIT As of October 31, 2026, prepayment"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/rdsc-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/rdsc-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/rdsc-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/rdsc-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056016/000149315226055197/rdsc-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

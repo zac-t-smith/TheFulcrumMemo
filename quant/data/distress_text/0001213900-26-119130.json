@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119130",
+ "cik": "2128045",
+ "company": "Bleichroeder Acquisition Corp. III",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/ea0310869-10q_bleichroeder3.htm",
+  "chars_total": 136108,
+  "going_concern": [
+   "t at the option of the lender. As of September 30, 2026, no such Working Capital Loans were outstanding. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Going Concern,” as of the filing of this Form 10-Q, the Company may need to raise additional capital through loans or additional investments from its Sponsor, shareholders, officers, directors, or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. The Company’s liquidity condition raises substantial doubt about the Company’s ability to continue as a going concern for a period of time for one year after the date that the accompanying condensed financial statements are issued. Management plans to address this uncertainty through a Business Combination with Ursa Major Technologies, Inc. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act, as modified by the Jumpstart Our Business Startups Act of 2012 (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the auditor attestation requirements of Section 404 of the Sar",
+   "warrant at the option of the lender. The warrants would be identical to the Private Placement Warrants. In connection with the Company’s assessment of going concern considerations in accordance with ASC 205-40, “Going Concern,” as of the filing of this Form 10-Q, the Company may need to raise additional capital through loans or additional investments from its Sponsor, shareholders, officers, directors, or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. The Company’s liquidity condition raises substantial doubt about the Company’s ability to continue as a going concern for a period of time within one year after the date that the accompanying condensed financial statements are issued. Management plans to address this uncertainty through a Business Combination with Ursa Major Technologies, Inc. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangem"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/ea031086901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/ea031086901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/ea031086901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/ea031086901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/bccqu-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/bccqu-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/bccqu-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/bccqu-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026119130/bccqu-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

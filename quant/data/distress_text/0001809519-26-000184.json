@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001809519-26-000184",
+ "cik": "1809519",
+ "company": "GoodRx Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000184/gdrx-20261027.htm",
+  "chars_total": 8140,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02. Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review On October 27, 2026, the Audit and Risk Committee of the Board of Directors (the “Board”) of GoodRx Holdings, Inc. (the “Company”), after discussion with management of the Company and the Company’s independent registered public accounting firm, KPMG LLP (“KPMG”), concluded that the Company’s condensed consolidated financial statements for the fiscal quarter and year-to-date periods ended March 31, 2026 and June 30, 2026 (collectively, the “Affected Periods”) should no longer be relied upon due to the understatement of Pharma Direct revenue. Similarly, any previously issued or filed reports, press releases, earnings releases, and investor presentations or other communications describing the Company’s condensed consolidated financial statements and other related financial information for the Affected Periods should no longer be relied upon. In connection with an ongoing Audit and Risk Committee review of the Company’s revenue recognition for certain transactions related to Pharma Direct revenue, the Company determined that a portion of revenue was not recognized during each Affected Period that should have been recognized in each such period in accordance with Accounting Standards Codification 606. This error resulted in an understatement of Pharma Direct revenue and total revenue in each Affected Period. The Company has not identified any impact to previously issued financial statements for periods prior to fiscal year 2026. The Company expects the principal effects on its previously reported results for the Affected Periods to be as follows: (in thousands, except for per share amounts) Three months ended March 31, 2026 Three months ended June 30, 2026 Six months ended June 30, 2026 As Reported Restatement Adjustments As Restated As Reported Restatement Adjustments As Restated As Reported Restatement Adjustments As Restated Pharma Direct revenue $ 52,230 $ 7,500 $ 59,730 $ 61,628 $ 22,273 $ 83,901 $ 113,858 $ 29,773 $ 143,631 Total revenue 194,006 7,500 201,506 200,411 22,273 222,684 394,417 29,773 424,190 Operating income 14,009 5,310 19,319 23,632 14,877 38,509 37,641 20,187 57,828 Net income 1,169 3,791 4,960 8,536 11,056 19,592 9,705 14,847 24,552 Earnings per share: Basic $ 0.00 $ 0.01 $ 0.01 $ 0.03 $ 0.03 $ 0.06 $ 0.03 $ 0.04 $ 0.07 Diluted $ 0.00 $ 0.01 $ 0.01 $ 0.02 $ 0.03 $ 0.06 $ 0.03 $ 0.04 $ 0.07 These amounts are preliminary and remain subject to change as the Company completes its review and the restatement process. The Company is working to complete the restatement of its condensed consolidated financial statements for the Affected Periods by filing amended Forms 10-Q for such periods as soon as practicable. The Company is also assessing the impact of these restatements on its internal control over financial reporting and conclusions with respect to the effectiveness of disclosure controls and procedures for the prior periods. The Company currently expects to report that one or more material weaknesses in internal control over financial reporting existed as of the end of each Affected Period. The Audit and Risk Committee and the Company’s management have discussed the matters disclosed pursuant to this",
+    "chars_total": 3293,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000184/gdrx-20261027.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000184/gdrx-20261027_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1809519/000180951926000184/gdrx-20261027_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-119132",
+ "cik": "1723059",
+ "company": "Bio Essence Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/ea0311906-10q_bioessence.htm",
+  "chars_total": 95661,
+  "going_concern": [
+   "ING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with U.S. generally accepted accounting principles (“U.S. GAAP”) for interim financial information and the applicable rules and regulations of the Securities and Exchange Commission (“SEC”). Accordingly, certain information and footnote disclosures normally included in annual financial statements prepared in accordance with U.S. GAAP have been condensed or omitted. These unaudited condensed financial statements should be read in conjunction with the Company’s audited financial statements and related notes included in its Annual Report on Form 10-K for the year ended December 31, 2025. Going Concern The Company incurred net income of $ 324,992 and net loss of $ 132,890 for the nine months ended September 30, 2026 and 2025, respectively. The Company also had an accumulated deficit of $ 9,228,081 and working capital deficit of $ 1,374,178 as of September 30, 2026. While the Company reported net income for the nine months ended September 30, 2026, management believes that the Company’s accumulated deficit and dependence on additional financing continue to raise substantial doubt about the Company’s ability to continue as a going concern. Management also intends to raise funds by way of a private or public offering, or by obtaining loans from banks or others. While the Company believes in the viability of its strategy to generate sufficient revenue and in its ability to raise additional funds on reasonable terms and conditions, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate sufficient revenue and its ability to raise additional funds by way of a public or private offering. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. 5 Use of Estimates In preparing financial statements in conformity with US GAAP, management makes estimates and assumptions that affect the reported amounts of assets and liabilities and disclosures of contingent assets and liabilities at the dates of the financial statements, as well as the reported amounts of revenues and expenses during the reporting period. Significant estimates, required by management, include th",
+   "assets and liabilities that are not readily apparent from other sources. Actual results may differ from these estimates under different assumptions or conditions. While our significant accounting policies are more fully described in Note 2 to our FS, we believe the following accounting policies are the most critical to assist you in fully understanding and evaluating this management discussion and analysis. Basis of Presentation The accompanying financial statements (“FS”) are prepared in conformity with U.S. Generally Accepted Accounting Principles (“US GAAP”) and applicable rules and regulations of the Securities and Exchange Commission (“SEC”). The functional currency of Bio Essence is U.S. dollars (“$’’). The accompanying financial statements are presented in U.S. dollars (“$”). 19 Going Concern The Company incurred a net income of $324,992 and a net loss of $132,890 for the nine months ended September 30, 2026 and 2025, respectively. The Company incurred a net loss of $150,458 and a net income $12,998 for the three months ended September 30, 2026 and 2025, respectively. The Company also had an accumulated deficit of $9,228,081 as of September 30, 2026. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company plans to increase its income by strengthening its sales force, providing attractive sales incentive programs, and increasing marketing and promotion activities. Management also intends to raise additional funds by way of a private or public offering, or by obtaining loans from banks or others. While the Company believes in the viability of its strategy to generate sufficient revenue and in its ability to raise additional funds on reasonable terms and conditions, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate sufficient revenue and its ability to raise additional funds by way of a public or private offering. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Use of Estimates In preparing financial statements in conformity with US GAAP, management makes estimates and assumptions that affect the reported amounts of assets and liabilities and disclosures of contingent assets and liabilities at"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/ea031190601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/ea031190601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/bioe-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/bioe-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/bioe-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/bioe-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1723059/000121390026119132/bioe-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

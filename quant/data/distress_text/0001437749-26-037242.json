@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001437749-26-037242",
+ "cik": "1356093",
+ "company": "CREATIVE REALITIES, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/crex20260930_10q.htm",
+  "chars_total": 121178,
+  "going_concern": [
+   "tants, advisors and kiosks, and other interactive marketing technologies such as mobile, social media, point-of-sale transactions, beaconing and web-based media that enable our customers to transform how they engage with consumers. We have expertise in a broad range of existing and emerging digital marketing technologies, as well as the following related aspects of our business: content, network management, and connected device software and firmware platforms; customized software service layers; hardware platforms; digital media workflows; and proprietary processes and automation tools. Our main operations are conducted directly through Creative Realities, Inc., and under our wholly owned subsidiaries, Cineplex Digital Media Inc., a Canadian corporation (“CDMI”), and Cineplex Digital Media U.S. Inc., a Delaware corporation (“CDMUS”). Liquidity and Financial Condition In accordance with Accounting Standards Update (“ASU”) No. 2014 - 15, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern (Subtopic 205 - 40 ) (“ASU 205 - 40” ), the Company is required to evaluate whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. As of September 30, 2026, the Company has cash and cash equivalents of $ 1,812 , negative working capital of $ 11,079 , and an accumulated deficit of $ 80,047 . During the three months ended September 30, 2026 the Company continued realizing synergies and cost savings from the acquisition of the Cineplex Digital Media business. The Company improved its operating results (operating loss of $ 2,367 , which was reduced from an operating loss of $ 2,745 during the prior quarter) and used cash in operating activities of $ 362 for the nine months ended September 30, 2026. In addition, on June 30, 2026, the Company completed an underwritten public offering and received net proceeds of $ 10,784 . On July 8, 2026, the Company received additional net proceeds of $ 1,322 from the offering upon the underwriter’s full exercise of its overallotment option. The Company expects that its cash and cash equivalents on hand, cash to be generated from operations and availability under its revolving credit facility will be sufficient"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/ex_1043164.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/ex_1043165.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/ex_1043166.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/ex_1043167.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/crex-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/crex-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/crex-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/crex-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1356093/000143774926037242/crex-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

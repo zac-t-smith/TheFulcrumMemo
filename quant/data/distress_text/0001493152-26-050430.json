@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-050430",
+ "cik": "1879293",
+ "company": "Mag Mile Capital, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/form10-q.htm",
+  "chars_total": 67910,
+  "going_concern": [
+   "ompany does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations. 11 NOTE 3 – GOING CONCERN These financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which assumes that the Company will be able to meet its obligations and continue its operations for one year after the date the financial statements are issued. Realization values may be substantially different from carrying values as shown and these financial statements do not give effect to adjustments that would be necessary to the carrying values and classification of assets and liabilities should the Company be unable to continue as a going concern. For the nine months ended September 30, 2026, the Company reported net income of $ 198,943 , generated cash from operations of $ 53,125 , and had working capital of $ 2,247 . Although the Company has achieved positive results during the current period, it has only recently begun generating net income and still may rely on related parties for financing. As a result, these conditions raise substantial doubt about the Company’s ability to continue as a going concern. The financial statements of the Company do not include any adjustments that may result from the outcome of these aforementioned uncertainties. The Company’s ability to continue as a going concern is dependent upon its ability to continue to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. NOTE 4 - PROPERTY AND EQUIPMENT Property and equipment consists of leasehold improvements, office and other equipment. All property and equipment were fully depreciated in 2024. The Company capitalizes property and equipment with a useful life of greater than 1 one year and a cost of more than $ 2,000 . NOTE 5 – LOAN PAYABLE On May 27, 2020, the Company received a $ 150,000 loan from the Small Business Administration (“Loan”). The Loan accrues interest at 3.75 % and matures in thirty years. Monthly payments of principal and interest of $ 731 are to begin twelve months from the date of the Loan. The Loan can be prepaid at any time without penalty. As of September 30, 2026 and December"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/mmcp-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/mmcp-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/mmcp-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/mmcp-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1879293/000149315226050430/mmcp-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

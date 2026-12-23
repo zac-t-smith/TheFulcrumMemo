@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-052356",
+ "cik": "1487197",
+ "company": "BARFRESH FOOD GROUP INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/form10-q.htm",
+  "chars_total": 71109,
+  "going_concern": [
+   "include completing the New Facility and financing the remaining Construction Obligations through a package comprising a new mortgage on the Company’s unencumbered real estate, equipment financing and the $ 2,470,000 USDA grant. The USDA grant has been approved, and the USDA has extended the date by which the funded phases must be completed, and the grant funds spent, to April 30, 2027. The Company’s real estate is owned free and clear, with no mortgage outstanding; at 80% of the approximately $ 6,000,000 post completion appraised value of the land and building, a mortgage of up to $ 4,800,000 would be supported, compared to the approximately $ 4,200,000 mortgage contemplated by management’s plans. The Company is in discussions with three banks regarding the financing package, one of which has expressed strong interest. In addition, the date by which the Company must vacate and demolish the Existing Facility has been extended to June 30, 2027, and the Company has made significant progress in improving production at the Arps facility during 2026, with gross margin of 20.9 % in the third quarter. The Company’s financial position at September 30, 2026, and its historical results raise substantial doubt about its ability to continue as a going concern. Management believes that the steps necessary to address these conditions are in place or well advanced, and that its plans, once implemented, would improve the Company’s liquidity and mitigate these conditions. However, the mortgage and equipment financing commitments have not yet been signed, and, until definitive agreements have been executed, those plans cannot be considered probable of being effectively implemented. Accordingly, substantial doubt about the Company’s ability to continue as a going concern has not been alleviated. If the anticipated financing is unavailable, the Company will be required to pursue other options, including reducing its operating expenses. 17 Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations. The following discussion should be read in conjunction with the financial information included elsewhere in this Quarterly Report on Form 10-Q (this “Report”), including our unaudited condensed consolidated financial statements and the related notes and with our audited consolidated financial statements and related notes included in our Annual Report"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/brfh-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/brfh-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/brfh-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/brfh-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226052356/brfh-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

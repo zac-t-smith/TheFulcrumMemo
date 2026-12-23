@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001493152-26-052636",
+ "cik": "1331421",
+ "company": "SDR Drone, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/form10-q.htm",
+  "chars_total": 126960,
+  "going_concern": [
+   "ect of the standard on its disclosures. The adoption will affect disclosures only and will not affect the Company’s financial position, results of operations or cash flows. The Company periodically evaluates newly issued accounting standards and has not identified any other recently issued pronouncements expected to have a material effect on its financial statements. NOTE 3 - GOING CONCERN The accompanying unaudited condensed financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. As of September 30, 2026, the Company had an accumulated deficit of $ 5,913,603 . Net loss and net cash flows used in operating activities for the nine months ended September 30, 2026, was $ 598,438 and $ 41,019 , respectively. As of September 30, 2026, the Company had cash of $ 1,341 . In May 2025, the Company discontinued its only operating segment, Jubilee Intel LLC, which generated revenues. The Company requires additional funds to support its operations and to achieve its business development goals, the attainment of which are not assured. These factors and uncertainties raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these financial statements are issued. The financial statements do not include any adjustments relating to the recoverability and classification of recorded assets, or the amounts and classification of liabilities that might be incurred in the event the Company cannot continue in existence. Management intends to seek additional capital from new equity securities offerings, debt financing and debt restructuring to provide funds needed to increase liquidity, fund internal growth and fully implement its business plan. However, management can give no assurance that these funds will be available in adequate amounts, or if available, on terms that would be satisfactory to the Company. 15 The timing and amount of the Company’s capital requirements will depend on a number of factors, including maintaining its status as a public company and supporting shareholder and investor relations. NOTE 4 - INTANGIBLE ASSETS Intellectual Property Transfer and Technology Assignment Agreement. On June 9, 2026, in connection with the Company’s Change of Control Agreement, the Company entered in",
+   "refer to SDR Drone, Inc., formerly Hallmark Venture Group, Inc. Forward-Looking Statements This Quarterly Report contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Forward-looking statements include statements about our plans to commercialize the acquired drone technology, to establish United States production through joint venture and co-production partners, to obtain qualification of and complete our offering under Regulation A, to seek quotation of our common stock on the OTCQB Venture Market, as well as statements about our liquidity, capital requirements and ability to continue as a going concern. Words such as “anticipate,” “believe,” “expect,” “intend,” “plan,” “may,” “will” and similar expressions identify forward-looking statements, although not all forward-looking statements contain those words. Forward-looking statements are not guarantees of future performance. They are based on assumptions and are subject to risks and uncertainties, many of which are outside our control. Those risks include our lack of revenue and our history of losses, our substantial doubt about our ability to continue as a going concern, our dependence on financing from related parties and convertible noteholders, the dilutive effect of our outstanding convertible instruments and Series A Preferred Stock, our covenant to use commercially reasonable efforts to deliver, make available or arrange $5,000,000 of capital under the Intellectual Property Transfer and Technology Assignment Agreement and the related indemnification obligation, our reliance on a single supplier relationship in the Republic of Korea, the fact that the acquired patents and design registrations are registered only in the Republic of Korea, the status of registration of the assignments with the Korean Intellectual Property Office, our continued compliance with the conditions on which the South Carolina Securities Division issued its October 22, 2026 advice and the continuing bar on securities activities in or from South Carolina, the substantial regulatory requirements applicable to unmanned aircraft systems in the United States, and our ability to raise capital on acceptable terms or at all. Actual results may differ materially. Except as required by law, we undertake no obligat",
+   "n financing on acceptable terms, we will be required to curtail or cease our activities. Any financing we do obtain is likely to be substantially dilutive to existing holders. 30 In addition, under the Intellectual Property Transfer and Technology Assignment Agreement we have agreed to use commercially reasonable efforts to raise capital and to deliver, make available or arrange not less than $5,000,000 of capital for the benefit of Sundori Drone Co., Ltd. or for direct investment in Korean or foreign manufacturing facilities over each six-month period beginning June 9, 2026; the first period ends December 9, 2026. As of September 30, 2026, no capital had been delivered, made available or arranged under this commitment, and we do not currently have the resources to reach that amount. The agreement does not provide for termination, reassignment of the intellectual property or liquidated damages if that amount is not reached, but a failure to use commercially reasonable efforts would be a breach of our covenant for which we have agreed to indemnify the assignors against resulting losses, and that indemnification obligation is not subject to the agreement’s liability cap. See Note 5. Substantial Doubt About Our Ability to Continue as a Going Concern. As described in Note 3 to the accompanying financial statements, our recurring losses, our accumulated deficit of $5,913,603, our negative working capital and our lack of revenue raise substantial doubt about our ability to continue as a going concern. The accompanying financial statements do not include any adjustments that might result from the outcome of that uncertainty. Critical Accounting Policies and Estimates Our critical accounting policies are described in Note 2 to the accompanying financial statements and in our Annual Report on Form 10-K/A for the fiscal year ended December 31, 2025. The estimates that require the most significant judgment are the fair value of our derivative liabilities, which is measured using the Black-Scholes model and classified within Level 3 of the fair value hierarchy, and the measurement and useful life of the acquired intellectual property described in Note 4, including our determination that the transfer occurred between entities under common control, the fair value of share-based awards issued for services, which are remeasured at each reporting date until a grant date occu"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/sdco-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/sdco-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/sdco-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/sdco-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1331421/000149315226052636/sdco-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

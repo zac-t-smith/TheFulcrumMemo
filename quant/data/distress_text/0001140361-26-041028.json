@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001140361-26-041028",
+ "cik": "20639",
+ "company": "AmBase Corp",
+ "form": "10-Q",
+ "filed_date": "2026-10-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/ef20080523_10q.htm",
+  "chars_total": 133207,
+  "going_concern": [
+   "allenge to the Strict Foreclosure, see Note 3 and Note 6. A fundamental principle of the preparation of financial statements in accordance with GAAP is the assumption that an entity will continue in existence as a going concern, which contemplates continuity of operations and the realization of assets and settlement of liabilities occurring in the ordinary course of business. In accordance with this requirement, the Company has prepared its accompanying condensed consolidated financial statements assuming the Company will continue as a going concern. The Company has incurred operating losses and used cash for operating activities for the past several years. The Company has continued to keep operating expenses at a reduced level; however, there can be no assurance that the Company’s current level of operating expenses will not increase or that other uses of cash will not be necessary. The Company believes that based on its current level of operating expenses, its existing cash and cash equivalents may not be sufficient to cover operating cash needs through the twelve-month period from the financial statement reporting date. Based on the above factors, management determined there is substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The financial statements do not include adjustments to the carrying value of assets and liabilities, which might be necessary should the Company not continue in operation. 5 Table of Contents AMBASE CORPORATION AND SUBSIDIARIES Notes to Unaudited Condensed Consolidated Financial Statements In order to continue as a going concern and fund anticipated future litigation expenses, the Company will need to raise additional capital. The Company continues to explore all possible strategic alternatives to meet its capital needs, including but not limited to, raising additional capital through the sale of equity or debt securities or long-term borrowings, which may include additional borrowings from management and/or affiliates of the Company, financial institutions or other stockholders of the Company, litigation funding agreements from management and/or affiliates of the Company, financial inst",
+   "11 West 57 th Property, as to the ultimate effect of the Sponsors’, the Company’s or the lenders’ actions on the project, as to the completion or ultimate success of the project, or as to the value or ultimate realization of any portion of the Company’s equity investment in the 111 West 57 th Property. For additional information with regard to the Company’s investment in the 111 West 57 th Property and the legal proceedings related thereto, see Part I – Item 1 – Note 3 and Note 6 to the Company’s unaudited condensed consolidated financial statements. The Company has incurred operating losses and used cash for operating activities for the past several years. The Company has continued to keep operating expenses at a reduced level; however, there can be no assurance that the Company’s current level of operating expenses will not increase or that other uses of cash will not be necessary. The Company believes that based on its current level of operating expenses, its existing cash and cash equivalents may not be sufficient to cover operating cash needs through the twelve-month period from the financial statement reporting date. Based on the above factors, management determined there is substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The financial statements do not include adjustments to the carrying value of assets and liabilities, which might be necessary should the Company not continue in operation. In order to continue as a going concern and fund anticipated future litigation expenses, the Company will need to raise additional capital. The Company continues to explore all possible strategic alternatives to meet its capital needs, including but not limited to, raising additional capital through the sale of equity or debt securities or long-term borrowings, which may include additional borrowings from management and/or affiliates of the Company, financial institutions or other stockholders of the Company, litigation funding agreements from management and/or affiliates of the Company, financial institutions, other stockholders of the Company, or other third parties, or any combination thereof, and seeking recoveries"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/ef20080523_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/ef20080523_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/ef20080523_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/ef20080523_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/abcp-20260930.xsd",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/abcp-20260930_def.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/abcp-20260930_lab.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/abcp-20260930_pre.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/20639/000114036126041028/abcp-20260930_cal.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - CALCULATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001437749-26-037231",
+ "cik": "1716621",
+ "company": "Flyte Aviation, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/vtak20260930_10q.htm",
+  "chars_total": 336836,
+  "going_concern": [
+   "h equivalents of $ 2.4 million. Management expects operating losses and negative cash flows to continue for the foreseeable future. The Company needs to raise additional capital until it is able to generate revenues from operations sufficient to fund its private aviation operations, retained medical technology activities, and other contractual and operating obligations. During the nine months ended September 30, 2026, the Company raised aggregate gross proceeds of approximately $ 18.7 million from the sale of common stock and Series C Convertible Preferred Stock and the exercise of warrants (see Note 13, Equity Offerings, and Note 14, Preferred Stock). In October 2026, certain existing investors agreed to purchase an additional $ 2.05 million of Series C- 4 Convertible Preferred Stock, and on November 1, 2026, the Company entered into a non-binding letter of intent for the sale of the Disposal Group (as defined in Note 4, Discontinued Operations and Assets Held for Sale) (see Note 20, Subsequent Events). There can be no assurance that the sale of the Disposal Group will be completed or as to the amount or timing of any proceeds. Based on the Company's liquidity resources, there is substantial doubt about the Company’s ability to continue as a going concern within 12 months from the date of issuance of the unaudited condensed consolidated financial statements. The accompanying unaudited condensed consolidated financial statements have been prepared on the basis of the Company continuing to operate in the normal course of business and do not reflect any adjustments to the assets and liabilities related to the substantial doubt of its ability to continue as a going concern. 8 Table of Contents Management plans to raise additional capital through public or private equity or debt financing, or other innovative and specialty finance strategies, in order to fulfill its operating and capital requirements for at least 12 months from the date of the issuance of the unaudited condensed consolidated financial statements. However, the Company may not be able to secure such financing in a timely manner or on favorable terms, if at all. Furthermore, if the Company issues equity securities to raise additional funds, its existing stockholders may experience dilution, and the new equity securities may have rights, preferences and privileges senior to those of the Company’s ex",
+   "ief from our creditors. We may not be able to secure financing in a timely manner or on favorable terms, if at all. Due to the challenging economic environment, we have explored and continue to explore a wide variety of possible capital-raising and strategic transactions, including but not limited to private equity offerings, registered issuances, and credit facilities, as well as other innovative and specialty finance strategies or business combinations. There is no guarantee that we will succeed in securing the financing or other strategic transaction needed to sustain our company or that any such transaction will be on our preferred terms. Management's plans to address our liquidity needs include actively pursuing multiple strategies to obtain the capital necessary to continue operations, including equity financing, debt financing, and strategic transactions. We have engaged a financial advisor to assist in evaluating these alternatives. However, there can be no assurance that any strategic transaction will be successfully completed, and any such transaction may not occur on terms favorable to us or our stockholders. As a result of these factors, we have concluded that there is substantial doubt about the Company’s ability to continue as a going concern for a period of one year after the date the condensed consolidated financial statements for the quarter ended September 30, 2026 are issued. The accompanying condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result should we be unable to continue as a going concern and the outcome of this uncertainty. Cash Flows for the Nine Months Ended September 30, 2026 and 2025 (in thousands) For the Nine Months Ended September 30, 2026 2025 Net cash provided by (used in): Operating activities $ (10,156 ) $ (6,784 ) Investing activities (867 ) (51 ) Financing activities 13,328 5,037 Net change in cash and cash equivalents $ 2,305 $ (1,798 ) Net cash used in operating activities During the nine months ended September 30, 2026, net cash used in operating activities of $10.2 million pri"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/ex_1006493.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/ex_1006494.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/ex_1006495.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/ex_1006496.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/vjet-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/vjet-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/vjet-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/vjet-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926037231/vjet-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

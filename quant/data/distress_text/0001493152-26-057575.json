@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-057575",
+ "cik": "1388295",
+ "company": "OneMeta Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/form10-q.htm",
+  "chars_total": 118651,
+  "going_concern": [
+   "d to CECL guidance for certain short-term receivables. The ASU is effective for fiscal years beginning after December 15, 2025. We adopted ASU No. 2025-05 effective January 1, 2026, with no material impact to the Company’s financial statements or results of operations. Note 3. Going Concern These financial statements have been prepared in accordance with generally accepted accounting principles applicable to a going concern, which assumes that the Company will be able to meet its obligations and continue its operations for at least one year after the date these financial statements are issued. Realization values may be substantially different from carrying values as shown and these financial statements do not give effect to adjustments that would be necessary to the carrying values and classification of assets and liabilities should the Company be unable to continue as a going concern. As of September 30, 2026, the Company had no cash, a working capital deficit of $ 6,424,789 , a stockholders’ deficit of $ 6,423,434 and promissory notes past due, had not yet achieved profitable operations ns and expects to incur further losses in the development of its business, all of which raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon its ability to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. 10 Note 4. Related Party Transactions Expense paid on the Company’s behalf During the nine months ended September 30, 2026 and 2025, former chief financial officer paid $ 0 and $ 343,257 of expenses on the Company’s behalf and was repaid $ 0 and $ 153,413 , respectively. As of September 30, 2026 and December 31, 2025, the balance owed to former chief financial officer $ 0 . During the nine months ended September 30, 2026 and 2025, the chief executive officer paid $ 32,164 and $ 0 of expenses on the Company’s behalf and was repaid $ 21,313 and $ 0 , respectively. As of September 30, 2026 and December 31, 2025, the balance owed to chief executive officer $ 10,851 and $ 0 , respectively. Accruals As of September 30, 2026, the accrued related party salary and accrued interest expense was $ 166,154 and $ 17,616 , respectively. As of Decembe",
+   "sociated with these statements. Actual results and the timing of events could differ materially from those discussed in our forward-looking statements as a result of many factors, including those set forth under “Risk Factors” and elsewhere in this Form 10-Q. Overview OneMeta Inc. develops and sells AI-based software for real-time interpretation, translation and transcription. Our principal product, VerbumCall, provides AI over-the-phone interpretation for contact centers and is sold primarily through contact center platform partners. We earn usage fees, generally charged per minute, together with fees for implementation and professional services and, in some cases, software licenses. Our distribution relationships include an OEM Agreement with NICE (October 2024), a Master Reseller Agreement with Avaya LLC (April 2026), a Genesys AppFoundry ISV Partner Agreement (August 2025) and a Five9 ISV Program Agreement (July 2025). Because our partners control the timing of their customers’ deployments, our revenue can vary significantly from quarter to quarter. We have incurred recurring losses, had no cash and a working capital deficit of $6,424,789 as of September 30, 2026, and there is substantial doubt about our ability to continue as a going concern (see “Liquidity and Capital Resources”). Business Summary We develop and market artificial intelligence products that eliminate language barriers in daily communications by providing high-quality, accurate, and efficient interpretation and translation services using natural language processing (NLP) technology. Our proprietary AI and machine learning architecture enable seamless translation and transcription of spoken and written words in seconds across multiple languages. Our VerbumSuite platform facilitates fluid and effective communication among individuals regardless of linguistic differences. With support for real-time conversations over-the-phone, virtual meetings, and online chats in over 140 languages and dialects, Verbum is reshaping how organizations, educational institutions, and customer service centers connect and collaborate. Verbum is used by organizations, educational institutions and customer service centers. Client Adoption and Consumption Growth During the second quarter of 2026, OneMeta onboarded more than 20 new clients to its VerbumCall product, including several Fortune 500 companies, across a",
+   "343,330 increase in other expense. Non-cash items, consisting of stock-based compensation, share-settled expenses recorded as common stock liability, amortization of debt discount, the default warrants, imputed interest and depreciation, totaled $4,692,410. Liquidity and Capital Resources The following table summarizes our total current assets, liabilities and working capital as of September 30, 2026 and December 31, 2025. September 30, 2026 December 31, 2025 Current Assets $ 82,293 $ 121,937 Current Liabilities $ 6,507,082 $ 3,044,251 Working Capital (Deficit) $ (6,424,789 ) $ (2,922,314 ) As of September 30, 2026, we had no cash, a bank overdraft of $47,077 and a working capital deficit of $6,424,789. We have incurred net losses since our inception and we anticipate net losses and negative operating cash flows for the near future and we may not be profitable or realize growth in the value of our assets. To date, our primary sources of capital have been cash generated from common stock sales and debt financing. As of September 30, 2026, the Company had not yet achieved profitable operations and expects to incur further losses in the development of its business, all of which raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent upon its ability to generate future profitable operations and/or to obtain the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management is seeking to obtain additional funds by equity financing and or related party advances, however, there is no assurance of additional funding being available. If we fail to increase our revenue, raise capital or enter into such agreements as and when needed, we may have to significantly delay, scale back or discontinue our operations or the development and commercialization of one or more of our products. We expect to fund operations through the secured note financing described below, usage and prepayment revenue from our channel partners, and additional equity or debt financings, which may not be available on acceptable terms or at all. Management is evaluating the conversion of certain outstanding debt to equity to reduce near-term cash debt-service obligations and interest expense. On November 25, 2026, we entered into a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/ex10-1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/ex10-2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/onei-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/onei-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/onei-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/onei-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1388295/000149315226057575/onei-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119725",
+ "cik": "2054272",
+ "company": "1RT Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/ea0311626-10q_1rtacq.htm",
+  "chars_total": 106765,
+  "going_concern": [
+   "ations of prospective target businesses or their representatives or owners, review corporate documents and material agreements of prospective target businesses, and structure, negotiate and complete a Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” management has determined that the Company currently lacks the liquidity it needs to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that these unaudited condensed financial statements are issued, as the Company expects to continue to incur significant costs in pursuit of its acquisition plans. In addition, if the Company is unable to complete an initial Business Combination by the end of the Completion Window, July 3, 2027, the Company will cease all operations except for the purpose of liquidating, and there will be a mandatory liquidation and subsequent dissolution of the Company. The Company’s liquidity condition and mandatory liquidation within one year of the date these unaudited condensed financial statements are issued raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to address this uncertainty by consummating an initial Business Combination prior to the end of the Completion Window and, as needed, by funding working capital through Working Capital Loans from the Sponsor, its affiliates, or the Company’s officers and directors, who may, but are not obligated to, loan the Company funds (see Note 5). If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. There can be no assurance that new financing will be available to the Company on commercially acceptable terms, if at all, or that the Company will be able to consummate an initial Business Combination by the end of the Completion Window. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after July 3, 2027. NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited",
+   "ss Combination entity at a price of $2.00 per warrant at the option of the lender. In August 2026, our board of directors authorized Working Capital Loans in an aggregate principal amount of up to $800,000. On September 2, 2026, we borrowed $169,000 from our Sponsor under a Working Capital Loan, all of which was outstanding as of September 30, 2026. 23 In connection with our assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements—Going Concern,” management has determined that we currently lack the liquidity we need to sustain operations for a reasonable period of time, which is considered to be at least one year from the date that the financial statements and the notes thereto included elsewhere in this Quarterly Report are issued, as we expect to continue to incur significant costs in pursuit of our acquisition plans. In addition, management has determined that if we are unable to complete an initial Business Combination within the Completion Window (as defined in Note 1 to the unaudited condensed financial statements), then we will cease all operations except for the purpose of liquidating. These conditions raise substantial doubt about our ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the end of the Completion Window. No adjustments have been made to the carrying amounts of assets or liabilities should we be required to liquidate after July 3, 2027. There can be no assurance that our plans to raise capital or to consummate an initial Business Combination will be successful. Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/ea031162601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/ea031162601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/ea031162601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/ea031162601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/onch-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/onch-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/onch-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/onch-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2054272/000121390026119725/onch-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

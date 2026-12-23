@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-116019",
+ "cik": "2042182",
+ "company": "Oyster Enterprises II Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/ea0310859-10q_oyster2.htm",
+  "chars_total": 113788,
+  "going_concern": [
+   "y is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential Business Combination, and reducing overhead expenses. There is no assurance that the Company’s plans to raise additional capital will be successful. The Company has until May 23, 2027, to consummate a Business Combination. If a Business Combination is not consummated by then, the Company may, however, elect to seek to extend the Combination Period consistent with its governing documents, applicable laws, regulations and stock exchange rules. Such an extension will require the approval of the Company’s shareholders, who will be provided the opportunity at that time to redeem all or a portion of their Public Shares which would likely have a material adverse effect on the amount held in the Trust Account and other adverse effects on the Company. Should a Business Combination not occur, there may be a mandatory liquidation of the Trust Account and subsequent dissolution of the Company. Such potential liquidity shortfall and mandatory liquidation condition raise substantial doubt about the Company’s ability to continue as a going concern. These unaudited condensed financial statements do not include any adjustments that might result from the outcome of these uncertainties. 7 NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flows. In the opinion of Management, the accompanying unaudited condensed financial statements include all adjustments, consisting of a normal recurring nature, which are necessary for a fair presentation of t",
+   "e additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential Business Combination, and reducing overhead expenses. There is no assurance that the Company’s plans to raise additional capital will be successful. The Company has until May 23, 2027, to consummate a Business Combination. If a Business Combination is not consummated by then, the Company may, however, elect to seek to extend the period during which we may consummate a Business Combination consistent with applicable laws, regulations and stock exchange rules. Such an extension will require the approval of the Company’s shareholders, who will be provided the opportunity at that time to redeem all or a portion of their Public Shares, which would likely have a material adverse effect on the amount held in the Trust Account and other adverse effects on the Company. Should a Business Combination not occur, there may be a mandatory liquidation of the Trust Account and subsequent dissolution of the Company. Such potential liquidity shortfalls and mandatory liquidation condition raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s unaudited condensed financial statements contained in this Report do not include any adjustments that might result from the outcome of these uncertainties. 19 IPO Promissory Note Prior to the closing of our Initial Public Offering, our Sponsor agreed to loan us an aggregate of up to $300,000 under the IPO Promissory Note to cover expenses related to the Initial Public Offering. Such loans and advances were non-interest bearing and payable on the earlier of December 31, 2025 or the completion of our Initial Public Offering. The loan balance of $239,487 was fully repaid upon the consummation of our Initial Public Offering on May 23, 2025. No additional borrowing is available under the IPO Promissory Note. Working Capital Loans In order to fund working capital deficiencies or finance transaction costs in connection with a Business Combination, the Sponsor, or certain of our officers and directors or their affiliates may, but are not obligated to, loan us Working Capital Loans, as may be required. If we complete a Business Combination, we will repay such Working Capital Loans. In the event that"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/ea031085901ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/ea031085901ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/ea031085901ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/ea031085901ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/oyse-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/oyse-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/oyse-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/oyse-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2042182/000121390026116019/oyse-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

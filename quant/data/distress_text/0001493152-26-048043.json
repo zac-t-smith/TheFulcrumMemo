@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001493152-26-048043",
+ "cik": "1823635",
+ "company": "CXJ GROUP CO., Ltd",
+ "form": "10-Q",
+ "filed_date": "2026-10-22",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/form10-q.htm",
+  "chars_total": 140819,
+  "going_concern": [
+   "s, administrative regulations, or provisions of the State Council to provide for contractual arrangements as a form of foreign investment. Therefore, it is uncertain whether our contractual arrangements would be deemed to be in violation of the market access requirements for foreign investment in the PRC, and if they are deemed to be in violation, how our contractual arrangements should be dealt with. Neither the Company nor its shareholders have a direct equity ownership interest in SZ CXJ VIE. The Company’s relationship to the VIE is defined by the VIE Agreements. Therefore, should the Chinese government disallow or limit the use of the VIE, it could result in your shares significantly declining in value or becoming worthless. Liquidity risk For the three months ended August 31, 2026, we had net cash used in operating activities of $ 108,145 , compared with net cash provided by operating activities of $ 34,787 for the corresponding three-month period in the prior year. We recorded a net profit of $ 27,757 for the current quarter and net loss of $ 46,776 for the comparative period, while we continued to maintain an accumulated deficit as of August 31, 2026. These conditions raise substantial doubt about our ability to continue as a going concern. 20 Currency risk A majority of the Company’s expense transactions are denominated in RMB and a significant portion of the Company and its subsidiaries’ assets and liabilities are denominated in RMB. RMB is not freely convertible into foreign currencies. In the PRC, certain foreign exchange transactions are required by law to be transacted only by authorized financial institutions at exchange rates set by the People’s Bank of China (“PBOC”). Remittances in currencies other than RMB by the Company in the PRC must be processed through the PBOC or other Company foreign exchange regulatory bodies which require certain supporting documentation in order to affect the remittance. The Company maintains certain bank accounts in the PRC. On May 1, 2015, the PRC’s new Deposit Insurance Regulation came into effect, pursuant to which banking financial institutions, such as commercial banks, established in the PRC are required to purchase deposit insurance for deposits in RMB and in foreign currency placed with them. Such Deposit Insurance Regulation would not be effective in providing complete protection for the Company’s accoun"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ex10-1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ecxj-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ecxj-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ecxj-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ecxj-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226048043/ecxj-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

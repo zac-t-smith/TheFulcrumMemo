@@ -1,0 +1,59 @@
+{
+ "accession_no": "0002074652-26-000022",
+ "cik": "2074652",
+ "company": "Venyra Corp",
+ "form": "10-Q",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/venyra_10q31oct26.htm",
+  "chars_total": 53867,
+  "going_concern": [
+   "ments to the API would be beneficial before making it available to the public. Accordingly, the Company decided to continue enhancing the Product prior to its public release and commercial launch. As of October 31, 2026, the Logo Generator API had been developed and accepted by the Company but had not yet been made publicly available or commercially launched. Accordingly, the Logo Generator API was not considered ready for its intended use as of October 31, 2026, and no amortization has been recorded for it. Note 2 – Going Concern The financial statements were prepared on a going concern basis that the Company will be able to settle its obligations and make use of its assets in the ordinary course of business in the near future. Venyra Corporation generated revenue of $ 45,936 and net income of $ 3,633 for the six months ended October 31, 2026, including revenue of $28,236 and net income of $7,854 for the three months ended October 31, 2026. As of October 31, 2026, the Company had cash of $2,323, a working capital deficit of $ 88,594 and an accumulated deficit of $ 37,484 . The Company continues to depend on advances from its director to meet its obligations. As a result, there is substantial doubt about the Company's ability to operate as a going concern. 9 For the Company to continue as a going concern, it must generate profits in the future or obtain the necessary funding to meet its obligations and pay liabilities incurred during normal business operations when they fall due. Management plans to address the Company's liquidity requirements through continued revenue generation and, if available, additional advances from its director or other financing sources. The Company is also considering a potential private offering of common stock. Note 3 – Summary of Significant Accounting Policies Basis of Presentation The financial statements of the Company have been prepared in accordance with generally accepted accounting principles in the United States of America and are presented in US dollars. The Company has adopted an April 30 fiscal year-end. Fair Value of Financial Instruments For the Company's financial instruments, which comprise cash, accounts payable, and advances payable to its sole officer and director, their carrying amounts are approximate to their fair value. This alignment is due to the short timeframe between their inception and their expected"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/ex10_1.htm",
+   "description": "API DEVELOPMENT AGREEMENT"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/ex31.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/ex32.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/vnyr-20261031.xsd",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/vnyr-20261031_cal.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/vnyr-20261031_def.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/vnyr-20261031_lab.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2074652/000207465226000022/vnyr-20261031_pre.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION - PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

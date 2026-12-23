@@ -1,0 +1,70 @@
+{
+ "accession_no": "0001493152-26-053734",
+ "cik": "1568969",
+ "company": "Techlott Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/form10-q.htm",
+  "chars_total": 83441,
+  "going_concern": [
+   "eeping monitoring technology for which patent applications were filed and has no revenue from operations. Since its incorporation and as of the financial statements date, SleepX holds 66.7 % of the voting interest of Ta-nooma. D. Going Concern The financial statements are presented on a going-concern basis. To date, the Company has not generated any significant revenues, suffered recurring losses from operations, incurred negative cash flows from operating activities, and is dependent upon external sources for financing its operations. As of September 30, 2026 the Company had an accumulated deficit of $ 30,750,000 . In 2025, the Company recognized an intangible asset in the amount of $ 21,101,317 in connection with the issuance by the Company of shares of common stock to Techlott Enterprises Ltd. as consideration for the asset acquisition, with the equity component valued at $ 18,739,546 . As a result of this transaction, the Company recorded an increase in shareholders’ equity at the end of 2025 in the same amount, resulting in a total shareholders’ equity surplus of $ 12,935 thousand at December 31, 2025, and $ 8,168 thousand at September 30, 2026. The accumulated deficit raises substantial doubt about the Company’s ability to continue as a going concern. The Company intends to continue to finance its operating activities by attempting to raise capital. There are no assurances that the Company will be successful in obtaining an adequate level of financing needed for its long-term research and development activities on commercially reasonable terms or at all. If the Company will not have sufficient liquidity resources, the Company may not be able to continue the development of its technology platform or may be required to implement cost reduction measures and may be required to delay part of its development activities. The financial statements do not include any adjustments for the values of assets and liabilities and their classification that may be necessary in the event that the Company is no longer able to continue its operations as a “going concern”. 10 TECHLOTT INC. NOTES TO THE UNAUDITED FINANCIAL STATEMENTS NOTE 2 - SIGNIFICANT ACCOUNTING POLICIES The interim financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America (“U.S. GAAP”). The interim financial statements do not includ",
+   "ed to the anti-dilution right granted to the investor and recorded as a liability. After September 30, 2026 we received $40,000 from the sale of common stock on October 26, 2026. We expect to continue to incur substantial expenses in connection with the development of the Platform, the addition of new customers, geographic expansion, and our public-reporting compliance. Based on management’s current projections, our existing cash resources will be sufficient to fund our operations through December 31, 2026. We will require additional capital to fund our operations beyond that date and to execute our long-term strategic objectives. There is no assurance that we will be able to obtain additional capital on commercially reasonable terms, or at all. If we are unable to raise additional capital, we may be required to delay, scale back, or eliminate planned activities, which would have a material adverse effect on the Company. Going Concern For the nine months ended September 30, 2026, and as of the date of this report, we assessed our financial condition and concluded that, based on our current and projected cash resources and commitments and the other factors mentioned above, there is substantial doubt about our ability to continue as a going concern. Our financial statements have been prepared assuming that we will continue as a going concern and, accordingly, do not include adjustments relating to the recoverability and realization of assets and classification of liabilities that might be necessary should we be unable to continue in operation. We had an accumulated deficit of $30,750,000 and a working capital deficit of $10,405,000 on September 30, 2026, as well as negative operating cash flows. Included in this amount is a non-monetary liability of approximately $8,832,000 related to anti-dilution obligations, reflecting the potential issuance of shares to investors and controlling shareholders in connection with future equity issuances. Excluding this non-monetary component, our working capital deficit would have been approximately $1,573,000. The report of our independent registered public accounting firm on our consolidated financial statements for the year ended December 31, 2025 contained an explanatory paragraph stating that our recurring losses and limited operations raise substantial doubt about our ability to continue as a going concern. The condense"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/ex3-2.htm",
+   "description": "EX-3.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/lott-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/lott-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/lott-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/lott-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568969/000149315226053734/lott-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,73 @@
+{
+ "accession_no": "0001193125-26-483844",
+ "cik": "1527753",
+ "company": "Personalis, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-01",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/d168910d8k.htm",
+  "chars_total": 18481,
+  "items": {
+   "2.01": {
+    "text": "Item 2.01 Completion of Acquisition or Disposition of Assets. The disclosures under the Introductory Note, Item 3.01, Item 5.01, Item 5.02 and Item 5.03 of this Current Report on Form 8-K are incorporated herein by reference. Merger Consideration . Pursuant to Section 2.9 of the Merger Agreement, on November 24, 2026, Tempus notified Personalis of its determination to make a Parent Cash Election. Specifically, Tempus determined that the Cash Share Number is equal to 36,923,077 shares of common stock, $0.0001 par value per share, of Personalis (“ Personalis Common Stock ”) and, accordingly, that the aggregate amount of the Cash Consideration will be approximately $600 million based on 108,740,631 shares of Personalis Common Stock issued and outstanding immediately prior to the Effective Time (as defined below) determined without regards to demands for appraisal that may be or have been perfected. The Cash Share Number is subject to automatic reduction (which, if applicable, would result in a corresponding increase in the share portion of the Merger Consideration) in accordance with Section 2.9 of the Merger Agreement to the extent necessary to satisfy the Reorg Threshold, determined using the Closing Date Parent Trading Price. Personalis and Tempus determined that no adjustment to the Cash Share Number will be required pursuant to Section 2.9 of the Merger Agreement. Pursuant to the Merger Agreement, at such time as the certificate of merger with respect to the First Merger was filed with the Secretary of State of the State of Delaware (the “ Effective Time ”), each share of Personalis Common Stock that was issued and outstanding immediately prior to the Effective Time (other than Cancelled Shares and Dissenting Shares) (“ Eligible Shares ”) was automatically converted into the right of the holder thereof to receive subject to applicable tax withholdings and deductions: • (i) for the portion of Eligible Shares subject to the Parent Cash Election, an amount in cash equal to $16.25 per share, without interest (which may include a fraction of a share and, in that context, will be rounded to the nearest four decimal places), in respect of that number of Eligible Shares of such holder (which, for the avoidance of doubt, may include a fraction of an Eligible Share and, in that context, shall be rounded to the nearest four decimal places) equal to the product obtained by multiplying (x) the number of Eligible Shares held by such holder by (y) a fraction (the “ Cash Consideration Fraction ”), the numerator of which is the Cash Share Number and the denominator of which is the total number of shares of Company Common Stock issued and outstanding as of immediately prior to the Effective Time (other than Cancelled Shares) and (ii) for the remaining portion of Eligible Shares not subject to the Parent Cash Election, a number of validly issued, fully paid and nonassessable shares of Tempus Class A Common Stock, equal to the Exchange Ratio for the holder’s remaining shares; • cash in lieu of fractional shares of Tempus Class A Common Stock in accordance with the Merger Agreement (the “ Fractional Share Consideration ”); and • amounts, if any, of post-closing distributions payable in respect of the Tempus Class A Common Stock issuable in the First Merger. As of the Closing Date, (i) the Cash Consideration Fraction was approximately 0.3858 being the Cash Share Number of 36,923,077 divided by 95,701,564, being the number of shares of Personalis Common Stock issued and outstanding immediately prior to the Effective Time, excluding the number of Cancelled Shares; and (ii) the Exchange Ratio was 0.2445. In order to fund a portion of the Merger Consideration payable in connection with the Mergers and related transaction costs, on November 25, 2026, Tempus, as borrower, entered into a Credit Agreement with Ares Capital Corporation, as administrative agent and collateral agent, Ares Capital Management LLC, as lead arranger and bookrunner, ACF Finco I LP, as revolving agent, and the lenders party thereto, providing for (i) $385.0 million in senior secured term loan commitments (the “ Term Loan Facility ” and the term loans funded thereunder, the “ Term Loans ”) and (ii) $115.0 million in revolving commitments (the “ Revolving Credit Facility ,” the revolving commitments thereunder, the “ Revolving Commitments ,” and the revolving loans funded thereunder, the “ Revolving Loans ”). On November 30, 2026, Tempus borrowed $385.0 million in Term Loans under the Term Loan Facility and $115.0 million in Revolving Loans under the Revolving Credit Facility. The description of the Credit Agreement set forth in Item 1.01 of Tempus’ Current Report on Form 8-K filed on November 25, 2026 is incorporated herein by reference. The foregoing description of the Credit Agreement and the description incorporated herein by reference are summaries and do not purport to be complete, and are qualified in their entirety by reference to the full text of the Credit Agreement, a copy of which will be filed as an exhibit to Tempus’ next Annual Report on Form 10-K. Treatment of Company Equity Awards. The Merger Agreement provides that, at the Effective Time (or immediately prior thereto, as applicable) and subject to applicable tax withholdings and deductions: • each In-the-Money Company Option (i) held by a former employee or any non-employee director (whether vested or unvested) or (ii) held by any current service provider that was vested and exercisable, in each case, that was outstanding and unexercised immediately prior to the Effective Time was cancelled and converted into the right to receive the Stock Consideration in respect of each Net Option Share subject to such In-the-Money Company Option immediately prior to the Effective Time; • each other In-the-Money Company Option that was outstanding and unexercised immediately prior to the Effective Time was assumed by Parent and converted automatically into an option to purchase a number of shares of Parent Class A Common Stock equal to the product obtained by multiplying (x) the number of shares subject to such In-the-Money Company Option immediately prior to the Effective Time, by (y) the Exchange Ratio, rounded down to the nearest whole share, with an exercise price per share of Parent Class A Common Stock equal to (i) the per share exercise price for each share subject to the corresponding Company Option immediately prior to the Effective Time divided by (ii) the Exchange Ratio, rounded up to the nearest whole cent; • each Out-of-the-Money Company Option that was outstanding and unexercised immediately prior to the Effective Time (whether vested or unvested) was cancelled without any consideration; • each Company RSU (whether vested or unvested) that was held by a non-employee director of the Company outstanding as of immediately prior to the Effective Time was automatically accelerated to be fully vested as of immediately prior to the Effective Time and was cancelled in exchange for the Stock Consideration; • each other Company RSU that was outstanding immediately prior to the Effective Time was assumed and converted automatically into a restricted stock unit with respect to a number of shares of Parent Class A Common Stock equal to the product obtained by multiplying (i) the total number of shares of Company Common Stock subject to such Company RSU immediately prior to the Effective Time by (ii) the Exchange Ratio, rounded to the nearest whole share; • the unvested portion of each Company PSU that was outstanding immediately prior to the Effective Time was accelerated and has vested with respect to that number of Company PSUs equal to (i) the total outstanding Company PSUs multiplied by (ii) the quotient obtained by dividing (x) the number of full calendar quarters that had elapsed from (and including) the start of the applicable measurement period through (and including) the Closing Date by (y) the number of full calendar quarters in the measur",
+    "chars_total": 9429,
+    "truncated": true
+   },
+   "3.01": {
+    "text": "Item 3.01. On December 1, 2026, the Company (i) notified Nasdaq of the completion of the Mergers and (ii) requested that Nasdaq (A) suspend trading of the Company Common Stock effective prior to the opening of trading on December 1, 2026, and (B) file with the SEC a Form 25, Notification of Removal from Listing and/or Registration, to delist the Company Common Stock and deregister the Company Common Stock under Section 12(b) of the Securities Exchange Act of 1934, as amended (the “ Exchange Act ”). As a result, the Company Common Stock will no longer be listed on Nasdaq. The Company intends to file with the SEC a certification on Form 15 under the Exchange Act, requesting the suspension of the Company’s reporting obligations under Sections 13 and 15(d) of the Exchange Act and the termination of registration of the Company Common Stock under Section 12(g) of the Exchange Act.",
+    "chars_total": 887,
+    "truncated": false
+   },
+   "3.03": {
+    "text": "Item 3.03 Material Modification of Rights of Security Holders. The disclosures under the Introductory Note, Item 2.01, Item 3.01, Item 5.01 and Item 5.03 of this Current Report on Form 8-K are incorporated herein by reference.",
+    "chars_total": 226,
+    "truncated": false
+   },
+   "5.01": {
+    "text": "Item 5.01 Changes in Control of the Registrant. The disclosures under the Introductory Note, Item 2.01, Item 3.01 and Item 5.02 of this Current Report on Form 8-K are incorporated herein by reference. As a result of the completion of the Mergers, a change in control of the Company occurred. Following the consummation of the Mergers, the Surviving Company (as successor to the Company) became a direct, wholly-owned subsidiary of Parent.",
+    "chars_total": 438,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. The disclosures under the Introductory Note, Item 2.01 and Item 5.01 of this Current Report on Form 8-K are incorporated herein by reference. In connection with the Mergers and as contemplated by the Merger Agreement, each of Christopher Hall, Olivia K. Bloom, A. Blaine Bowman, Karin Eastham, Woodrow A. Myers, Jr., M.D., Lonnie Shoff and Kenneth J. Widder, M.D. resigned from the board of directors of the Company and all committees thereof, effective as of the Effective Time. Following the Second Merger, the Surviving Company is managed by its sole member, Tempus. As of the Effective Time, each of the executive officers of the Company as of immediately prior to the Effective Time ceased to be officers of the Company. In accordance with the Merger Agreement, the officers of Merger Sub II as of immediately prior to the Second Effective Time continued as the officers of the Surviving Company.",
+    "chars_total": 1058,
+    "truncated": false
+   },
+   "5.03": {
+    "text": "Item 5.03 Amendments to Articles of Incorporation or Bylaws; Change of Fiscal Year. The disclosures under the Introductory Note and Item 2.01 of this Current Report on Form 8-K are incorporated herein by reference. At the Effective Time, pursuant to the Merger Agreement, the certificate of incorporation and bylaws of the Company, each as in effect immediately prior to the Effective Time, were amended and restated in their entirety to read as the certificate of incorporation and bylaws of Merger Sub I, each as in effect immediately prior to the Effective Time. Pursuant to the Merger Agreement, following the consummation of the Second Merger, the Company ceased to exist and the Surviving Company continued as the surviving entity. Pursuant to the Merger Agreement, the articles of organization and operating agreement of Merger Sub II, each as in effect immediately prior to the Second Effective Time, became the articles of organization and operating agreement of the Surviving Company, except that the name of the Surviving Company became “Personalis, LLC.” The articles of organization, as amended, and the amended and restated operating agreement of the Surviving Company are filed as Exhibits 3.1 and 3.2, respectively, to this Current Report on Form 8-K, and are incorporated herein by reference.",
+    "chars_total": 1309,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/d168910dex31.htm",
+   "description": "EX-3.1"
+  },
+  {
+   "type": "EX-3.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/d168910dex32.htm",
+   "description": "EX-3.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/psnl-20261201.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/psnl-20261201_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526483844/psnl-20261201_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

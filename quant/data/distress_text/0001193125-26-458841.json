@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001193125-26-458841",
+ "cik": "1510964",
+ "company": "CV Sciences, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-20260930.htm",
+  "chars_total": 122751,
+  "going_concern": [
+   "es, the 2026 Act narrows the federal definition of hemp, by limiting hemp-derived consumable products to 0.4 mg of total tetrahydrocannabinol (“THC”), inclusive of THCA, per container. It remains uncertain whether these provisions will take effect as written, or instead be delayed, amended or replaced by subsequent congressional action. Products containing less than this amount may continue to be sold, but such products currently represent a small portion of the overall hemp-derived product market. The Company is evaluating the potential impact of this legislation on its product portfolio, supply chain, and future operating results. 7 CV SCIENCES, INC. NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (UNAUDITED) The Company is in the process of assessing and, if necessary, modifying its product formulations, labeling, and related compliance measures in response to this legislation. While management cannot reasonably estimate the financial effect of this legislation at this time, it could have a material adverse impact on the Company's business, results of operations, and cash flows. The Company's financial operating results and accumulated deficit, amongst other factors, raise substantial doubt about the Company's ability to continue as a going concern. The Company will continue to pursue the actions outlined above, as well as work towards increasing revenue and operating cash flows to meet its future liquidity requirements. However, there can be no assurance that the Company will be successful in any capital-raising efforts that it may undertake, and the failure of the Company to raise additional capital could adversely affect its future operations and viability. Use of Estimates - The preparation of the condensed consolidated financial statements in conformity with U.S. GAAP requires management to make judgments, estimates and assumptions that affect the reported amounts in the condensed consolidated financial statements and accompanying notes. Actual results may differ from these estimates. Significant estimates include the valuation of intangible assets and goodwill, inputs for valuing equity awards, valuation of inventory and assumptions related to revenue recognition. Fair Value Measurements - Fair value is defined as the price that would be received from the sale of an asset or paid to transfer a liability (an exit price) in the principal or most",
+   "financial statement issuance date and to provide related note disclosure in certain circumstances. Our condensed consolidated financial statements and corresponding notes have been prepared assuming the Company will continue as a going concern. We generated cash flows from operations of $0.2 million for the nine months ended September 30, 2026. However, we generated negative cash flows from operations for the last several years and had an accumulated deficit of $89.5 million as of September 30, 2026. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund our operations and growth initiatives. The Company intends to position itself so that it will be able to raise additional funds through the capital markets, issuance of debt, and/or securing lines of credit in order to continue its operations. However, there can be no assurances that additional working capital will be available to us on favorable terms, or at all, which would be likely to have a material adverse effect on the Company's ability to continue its operations. The Company's financial operating results and accumulated deficit, amongst other factors, raise substantial doubt about the Company's ability to continue as a going concern. The Company will continue to work towards increasing revenue and operating cash flows to meet its future liquidity requirements. However, there can be no assurance that the Company will be successful in any capital-raising efforts that it may undertake, and the failure of the Company to raise additional capital could adversely affect its future operations and viability. A summary of our changes in cash flows for the three and nine months ended September 30, 2026 and 2025 is provided below: Three months ended September 30, Nine months ended September 30, 2026 2025 2026 2025 (in thousands) (in thousands) Net cash flows provided by (used in): Operating activities $ 63 $ (259 ) $ 184 $ (53 ) Investing activities — (11 ) (10 ) (100 ) Financing activities (18 ) (234 ) (140 ) 79 Effect of exchange rate changes on cash (3 ) (1 ) (4 ) 1 Net increase (decrease) in cash 42 (505 ) 30 (73 ) Cash, beginning of period 266 886 278 454 Cash, end of period $ 308 $ 381 $ 308 $ 381 27 28 Operating Activities Net cash used in operating activities includes net loss adjusted for non-cash items such as depreciation, amortization"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex10_18.htm",
+   "description": "EX-10.18"
+  },
+  {
+   "type": "EX-10.19",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex10_19.htm",
+   "description": "EX-10.19"
+  },
+  {
+   "type": "EX-10.20",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex10_20.htm",
+   "description": "EX-10.20"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510964/000119312526458841/cvsi-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

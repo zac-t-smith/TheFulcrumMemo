@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-108211",
+ "cik": "1930021",
+ "company": "New Horizon Aircraft Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-10-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/ea0305755-10q_newhorizon.htm",
+  "chars_total": 62980,
+  "going_concern": [
+   ". Going Concern and Liquidity The accompanying unaudited condensed consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“GAAP”) which contemplates continuation of the Company as a going concern and the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred and expects to continue to incur significant costs in pursuit of the Company’s development plans. Funding of these activities has primarily been through the net proceeds received from the issuance of Class A ordinary shares and preferred shares, as well as the issuance of related and third-party convertible debt and non-dilutive government grants. Horizon is a pre-revenue organization that is currently building a full-scale technical demonstrator aircraft in pursuit of certifying its Cavorite X7 aircraft. While management estimates that cash on-hand of more than $ 70 million will be sufficient to fund our current operating plan for at least the next 12 months from the date these unaudited condensed interim consolidated financial statements were available to be issued, there is substantial doubt around the Company’s ability to meet the going concern assumption beyond that period without raising additional capital. There can be no assurance that we will be successful in achieving our business plans, that our current capital will be sufficient to support our ongoing operations, or that any additional financing will be available in a timely manner or on acceptable terms, if at all. If events or circumstances occur such that we do not meet our business plans, we may be required to raise additional capital, alter, or scale back our aircraft design, development, and certification programs, or be unable to fund capital expenditures. Any such events could have a material adverse effect on our financial position, results of operations, cash flows, and ability to achieve our intended business plans. 5 NOTE 3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation Principles of Consolidation and Financial Statement Presentation The accompanying unaudited condensed interim consolidated financial statements are presented in Canadian dollars in conformity with GAAP and pursuant to the rules and regulations of the Securities and Exchange Commission (“SEC”). Th",
+   "uidity The accompanying consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“GAAP”), which contemplates continuation of the Company as a going concern and the realization of assets and the satisfaction of liabilities in the normal course of business. The Company has incurred and expects to continue to incur significant costs in pursuit of the Company’s commercialization plans. We have devoted many resources to the design and development of our eVTOL prototype aircraft. Funding of these activities has primarily been through the net proceeds received from the issuance of Class A ordinary shares, preferred shares, and the issuance of related and third-party convertible debt. Horizon is a pre-revenue organization focused on research and development and flight-testing of our eVTOL aircraft. With more than $70 million of cash on-hand as of August 31, 2026, management expects that the Company has sufficient funds for its current operating plan for at least the next 12 months from the date the unaudited condensed interim consolidated financial statements were available to be issued. There remains substantial doubt regarding the Company’s ability to meet the going concern assumption beyond that period without securing additional capital. There can be no assurance that we will be successful in achieving our business plans, that our current capital will be sufficient to support our ongoing operations, or that any additional financing will be available in a timely manner or on acceptable terms, if at all. If events or circumstances occur such that we do not meet our business plans, we may be required to raise additional capital, alter, or scale back our aircraft design, development, and certification programs, or be unable to fund capital expenditures. Any such events could have a material adverse effect on our financial position, results of operations, cash flows, and ability to execute our business plans. 14 Components of Results of Operations Revenue The Company is working to design, develop, certify, and manufacture our eVTOL aircraft and has not yet generated revenues in any of the periods presented. We do not expect to begin generating significant revenues until we are able to complete the design, development, and certification of our eVTOL aircraft. Operating Expenses Re"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/ea030575501ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/ea030575501ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/ea030575501ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/ea030575501ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/hovr-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/hovr-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/hovr-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/hovr-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026108211/hovr-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

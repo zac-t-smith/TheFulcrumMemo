@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-116411",
+ "cik": "1901203",
+ "company": "CN Healthy Food Tech Group Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/ea0311046-10q_cnhealthy.htm",
+  "chars_total": 87899,
+  "going_concern": [
+   "ear ended December 31, 2025, filed with the Securities and Exchange Commission (the “SEC”) on March 31, 2026. The accompanying unaudited condensed consolidated financial statements include the accounts of CN Healthy and its wholly owned subsidiaries. All significant intercompany balances and transactions have been eliminated upon consolidation. Note 2 – Summary of Significant Accounting Policies There have been no material changes to the Company’s significant accounting policies from those described in the audited consolidated financial statements included in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025, other than the addition of the policy on default interest accrual on notes payable described below. Significant accounting policies of importance to the reader are summarized below; refer to the Company’s Annual Report on Form 10-K for the year ended December 31, 2025 for the full discussion of significant accounting policies. Going Concern In accordance with ASC 205-40, Presentation of Financial Statements — Going Concern, management evaluates at each reporting period whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. The Company is in default of its payment obligations under the September 2025 Note Payable, the Assumed Note Payable and the Sponsor Note Payable, with an aggregate of approximately $ 3.9 million of principal and accrued interest in default (see Note 6 and Note 7), and the Company’s common stock and warrants are subject to a trading halt pending the Company’s appeal of Nasdaq’s delisting determination. These conditions, considered in the aggregate, raised substantial doubt about the Company’s ability to continue as a going concern. Management evaluated these conditions together with its plans: (i) the Company held cash and cash equivalents of $ 21.5 million at September 30, 2026 and generated net income of $ 2.61 million for the nine months ended; (ii) management is actively engaged in negotiations with the noteholders to extend maturities and, where applicable, reduce default interest rates; and (iii) the Company is pursuing an intra-group financing arrangement under which CN Healthy Food Tech Group Corp. would obtain funding from its PRC"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/ea031104601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/ea031104601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/ea031104601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/ea031104601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/iroh-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/iroh-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/iroh-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/iroh-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026116411/iroh-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

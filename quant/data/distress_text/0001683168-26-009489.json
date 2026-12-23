@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001683168-26-009489",
+ "cik": "1978111",
+ "company": "Naploy Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/naploy_10q-103126.htm",
+  "chars_total": 54630,
+  "going_concern": [
+   "quivalents at beginning of the period 20,228 12,717 Cash and equivalents at end of the period $ 67,570 $ 10,111 Supplemental cash flow information: Cash paid for: Interest $ – $ – Taxes $ – $ – The accompanying notes are an integral part of these unaudited financial statements. 7 NAPLOY CORP. NOTES TO THE UNAUDITED FINANCIAL STATEMENTS THREE MONTHS ENDED OCTOBER 31, 2026 AND 2025 NOTE 1 – ORGANIZATION AND BASIS OF PRESENTATION Naploy Corp. was incorporated in the State of Wyoming and established on April 6, 2023. Our primary focus is on launching a news blog that provides the latest updates on health-related topics, including but not limited to medical breakthroughs, healthy lifestyle tips, and updates on healthcare policies. NOTE 2 – GOING CONCERN The Company’s financial statements have been prepared assuming that it will continue as a going concern, which contemplates continuity of operations, realization of assets, and liquidation of liabilities in the normal course of business. As reflected in the financial statements, the Company had an accumulated deficit of $ 126,757 at October 31, 2026, a net loss of $ 47,686 for the three months ended October 31, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. While the Company believes in the viability of its strategy to commence operations and generate sufficient revenue and in its ability to raise additional funds, there can be no assurances to that effect. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate sufficient revenue and its ability to raise additional funds by way of a public or private offering. The financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America (“US GAAP”). The Company’s year-end is July 31. Interim Financial Statements The unaudited interim financial statements of the Company have been prepared in accordance with accoun",
+   "usted for non-cash amortization in the amount of $2,250 and increase in deferred revenue of $2,367. CASH FLOWS FROM INVESTING ACTIVITIES For the three months ended October 31, 2026 and 2025, we have not generated any cash flows from investing activities. CASH FLOWS FROM FINANCING ACTIVITIES Net cash provided by financing activities was $46,000 for the three months ended October 31, 2026, comprised of proceeds from related party ($21,000) and proceeds from sale of common stock ($25,000). By comparison, net cash provided by financing activities was $0 for the three months ended October 31, 2025. Since inception, we have sold 2,000,000 shares of our common stock to our officer and director Frederick Sidney Reinhard Arnold at a price of $0.0001 per share, for aggregate proceeds of $200, and 1,803,370 shares to our shareholders at a price of $0.02 per share, for aggregate proceeds of $36,067, and 50,000 shares at a price of $0.5 per share, for aggregate proceeds of $25,000. We are a development stage corporation with limited operations and no sufficient revenues from our business operations. Our auditors have issued a going concern opinion. This means that our auditors believe there is substantial doubt that we can continue as an on-going business for the next twelve months. In case we need additional financing, our Mr. Ulloa Bonilla agreed to loan us funds to implement our business plan. 20 OFF-BALANCE SHEET ARRANGEMENTS We have no off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources. Item 3. Quantitative and Qualitative Disclosures About Market Risk None. Item 4. Controls and Procedures Our management is responsible for establishing and maintaining a system of disclosure controls and procedures (as defined in Rule 13a-15(e) and 15d-15(e) under the Exchange Act) that is designed to ensure that information required to be disclosed by us in the reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported, within the time periods specified in the Commission’s rules and forms. Disclosure controls and procedures include, without limitation, controls and procedures designed to ensure that information required to be disclosed"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/naploy_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/naploy_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/none-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/none-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/none-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/none-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1978111/000168316826009489/none-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

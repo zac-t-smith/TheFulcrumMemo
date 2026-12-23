@@ -23,8 +23,26 @@ export type DistressSignal =
   | 'nt_10q'          // NT 10-Q: quarterly report will be late
   | 'going_concern'   // 10-K/10-Q containing "substantial doubt" and "going concern" (text match)
   | '8k_2.06'         // 8-K Item 2.06: material impairment
-  | '8k_forbearance'  // 8-K Item 1.01/2.03 mentioning forbearance
-  | '8k_rsa';         // 8-K Item 1.01/2.03 mentioning a restructuring support agreement
+  | '8k_forbearance'            // 8-K Item 1.01/2.03 mentioning forbearance
+  | '8k_rsa'                    // 8-K mentioning a restructuring support agreement
+  | '8k_missed_payment'         // 8-K saying a payment was skipped, deferred, or is in a grace period
+  | '8k_cro'                    // 8-K Item 5.02 naming a Chief Restructuring Officer
+  | '8k_restructuring_advisor'  // 8-K naming restructuring advisors or counsel
+  | '8k_credit_amendment'       // 8-K Item 1.01/2.03 amending, waiving or restating a credit agreement
+  | '8k_unrestricted_sub'       // 8-K designating, or moving value into, an unrestricted or non-guarantor subsidiary
+  | '8k_consent_solicitation'   // 8-K on a consent solicitation or exit consents
+  | '8k_supplemental_indenture'; // 8-K on a supplemental indenture tied to consents, waivers or stripped covenants
+
+// Deterministic "this may be a false alarm" markers. A flag never removes a
+// filing from the feed; it marks the row for a closer read.
+export type DistressRiskFlag =
+  | 'spac_or_shell'              // SIC 6770, or the filing's cover page ticks "shell company"
+  | 'bid_price_only'             // Item 3.01 about the minimum bid price and nothing else
+  | 'acquired_delisting'         // Item 3.01 filed with a change in control (Item 5.01)
+  | 'impairment_only'            // Item 2.06 in an 8-K with no debt or liquidity language
+  | 'early_stage_going_concern'  // going-concern language at a company reporting under $1M of funded debt
+  | 'routine_amendment'          // credit-agreement change with no waiver, default, pricing, maturity or collateral change
+  | 'exhibit_only_mention';      // the signal's phrase is only in an exhibit, not the 8-K's own text
 
 export interface DistressFiling {
   accessionNo: string;        // EDGAR accession number, dashed
@@ -41,4 +59,6 @@ export interface DistressFiling {
   sic: string | null;         // SIC industry code
   snippet: string;            // up to 300 chars from the document; may be ''
   fetchedAt: string;          // ISO timestamp of the run that first saw it
+  matchIn: string;            // 'filing', or the exhibit type (e.g. 'EX-99.1') that carried the match
+  riskFlags: DistressRiskFlag[]; // empty when no false-alarm rule fired
 }

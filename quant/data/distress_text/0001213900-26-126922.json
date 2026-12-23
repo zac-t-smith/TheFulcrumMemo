@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-126922",
+ "cik": "1500198",
+ "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
+ "form": "8-K",
+ "filed_date": "2026-12-04",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026126922/ea0314551-8k_neuroone.htm",
+  "chars_total": 4003,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 2, 2026, NeuroOne Medical Technologies Corporation (the “Company”) received written notice (the “Notice”) from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that it is not in compliance with Nasdaq Listing Rule 5550(a)(2) because the closing bid price of the Company’s common stock for the last 30 consecutive business days was lower than the minimum bid price requirement of $1.00 per share (the “Minimum Bid Price Requirement”). Pursuant to Nasdaq Listing Rule 5810(c)(3)(A)(iv), the Company is not eligible for any compliance period specified in Nasdaq Listing Rule 5810(c)(3)(A) because the Company has effected a reverse stock split during the prior one-year period. The Notice further informed the Company that the Company’s common stock would be delisted from The Nasdaq Capital Market unless the Company appeals the delisting determination by requesting a hearing before the Nasdaq Hearings Panel (the “Panel”) by December 9, 2026. The Company’s request for a hearing will stay any further delisting action by the Staff pending the Panel’s decision, and the Company’s common stock is expected to remain listed and eligible for trading on Nasdaq during that period. The Company intends to timely request a hearing before the Panel to appeal the determination by the Staff, and to present its plan to regain and sustain compliance with the Minimum Bid Price Requirement. There can be no assurance that the Company will ultimately regain compliance and remain listed on Nasdaq. 1",
+    "chars_total": 1677,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026126922/nmtc-20261202.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026126922/nmtc-20261202_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026126922/nmtc-20261202_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

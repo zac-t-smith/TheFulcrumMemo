@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001640334-26-001701",
+ "cik": "1673475",
+ "company": "GPO Plus, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox_10q.htm",
+  "chars_total": 89852,
+  "going_concern": [
+   "tive control over 53.67 % of our outstanding voting securities. Mr. Pojunis’s ownership has since been diluted to 8.23 %, and Mr. Chen no longer holds any equity interest in the Company. GPOX is pioneering the future of distribution to convenience stores and gas stations with our groundbreaking DSD distribution model. Our technology-driven distribution network is strategically designed to optimize effectiveness and maximize reach through a network of Regional Hubs and Mini Hubs. This innovative structure enhances our efficiency and service quality, setting a new benchmark for excellence in the distribution industry. NOTE 2 - GOING CONCERN The Company’s financial statements as of July 31, 2026, have been prepared using generally accepted accounting principles in the United States of America (“US GAAP”) applicable to a going concern, which contemplate the realization of assets and liquidation of liabilities in the normal course of business. The Company has not yet established an ongoing source of revenue sufficient to cover its operating costs and allow it to continue as a going concern. The Company has incurred a cumulative deficit of $ 46,980,971 . These factors among others raise substantial doubt about the ability of the Company to continue as a going concern for a reasonable period of time. In order to continue as a going concern, the Company will need, among other things, additional capital resources. Management’s plan is to obtain such resources for the Company by obtaining capital from management and significant shareholders sufficient to meet its minimal operating expenses and seeking third party equity and/or debt financing. However, management cannot provide any assurances that the Company will be successful in accomplishing any of its plans. These financial statements do not include any adjustments related to the recoverability and classification of assets or the amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 3 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with US GAAP for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X. In the opinion of management, all adjustments (consisting of normal r"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox-20260731.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox-20260731_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox-20260731_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox-20260731_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1673475/000164033426001701/gpox-20260731_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

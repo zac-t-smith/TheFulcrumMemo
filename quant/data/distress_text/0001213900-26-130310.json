@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-130310",
+ "cik": "1505497",
+ "company": "BioRestorative Therapies, Inc.",
+ "form": "8-K/A",
+ "filed_date": "2026-12-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/ea0315827-8ka1_biorestor.htm",
+  "chars_total": 6054,
+  "items": {
+   "4.02": {
+    "text": "Item 4.02 Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review. On December 15, 2026, the Audit Committee (the “ Audit Committee ”) of the Board of Directors of BioRestorative Therapies, Inc. (the “ Company ”) concluded that the Company’s previously issued audited consolidated financial statements as of and for the year ended December 31, 2025 (the “ 2025 Financial Statements ”), included in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 filed with the Securities and Exchange Commission (the “ SEC ”) on March 26, 2026, should no longer be relied upon because of errors in the 2025 Financial Statements. The errors were identified in the course of a re-audit of the 2025 Financial Statements by Bush & Associates CPA LLC (“ Bush ”), the Company’s independent registered public accounting firm. The 2025 Financial Statements did not recognize a right-of-use asset and a lease liability for the Company’s Melville, New York operating lease, as required by Accounting Standards Codification (“ ASC ”) Topic 842, Leases , and did not include an impairment charge on the Company’s finite-lived license intangible assets, as required by ASC Topic 360, Property, Plant, and Equipment . The 2025 Financial Statements also omitted certain year-end expense accruals and treated as offering costs certain professional fees that should have been expensed. On December 16, 2026, the Company filed with the SEC Amendment No. 1 on Form 10-K/A to its Annual Report on Form 10-K for the fiscal year ended December 31, 2025, which includes the Company’s restated consolidated financial statements as of and for the year ended December 31, 2025 and the report of Bush on those financial statements. On December 16, 2026, the Audit Committee concluded that the Company’s previously issued unaudited condensed consolidated financial statements as of and for the three months ended March 31, 2026 (the “ Q1 2026 Financial Statements ”), included in the Company’s Quarterly Report on Form 10-Q for the quarter ended March 31, 2026 filed with the SEC on May 14, 2026, should also no longer be relied upon because of the effect on the Q1 2026 Financial Statements of the errors described above. The Q1 2026 Financial Statements were prepared from balances as of December 31, 2025 that did not reflect the correction of those errors and, among other things, did not recognize the right-of-use asset and lease liability for the Company’s Melville, New York operating lease and did not reflect the impairment charge on the Company’s finite-lived license intangible assets. The Audit Committee, through its Chair, and the Company’s management have discussed the matters disclosed in this",
+    "chars_total": 2757,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/brtx-20261215.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/brtx-20261215_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/brtx-20261215_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,109 @@
+{
+ "accession_no": "0001493152-26-057690",
+ "cik": "1961847",
+ "company": "INNO HOLDINGS INC.",
+ "form": "10-K",
+ "filed_date": "2026-12-21",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/form10-k.htm",
+  "chars_total": 379749,
+  "going_concern": [
+   "balance sheets of Inno Holdings Inc. and its subsidiaries (the “Company”) as of September 30, 2026 and 2025, the related consolidated statements of operations and comprehensive income (loss), consolidated statement of changes in stockholders’ equity, and consolidated statement of cash flows for each of the two years in the period ended September 30, 2026, and the related notes (collectively referred to as the “consolidated financial statements”). In our opinion, the consolidated financial statements present fairly, in all material respects, the financial position of the Company as of September 30, 2026 and 2025, and the results of its operations and its cash flows for each of the two years in the period ended September 30, 2026, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 2 to the financial statements, the Company incurred an accumulated deficit of $20,391,001 and a negative cash flow from operations amounting to $8,220,484 for year ended September 30, 2026. This raises substantial doubt about the Company’s ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note 2. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These consolidated financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s consolidated financial statements based on our audit. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (the “PCAOB”) and are required to be independent with respect to the Company in accordance with the United States federal securities laws. and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex4-3.htm",
+   "description": "EX-4.3"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex10-2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex10-3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-10.26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex10-26.htm",
+   "description": "EX-10.26"
+  },
+  {
+   "type": "EX-10.27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex10-27.htm",
+   "description": "EX-10.27"
+  },
+  {
+   "type": "EX-10.28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex10-28.htm",
+   "description": "EX-10.28"
+  },
+  {
+   "type": "EX-10.36",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex10-36.htm",
+   "description": "EX-10.36"
+  },
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex21-1.htm",
+   "description": "EX-21.1"
+  },
+  {
+   "type": "EX-23.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex23-1.htm",
+   "description": "EX-23.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/inhd-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/inhd-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/inhd-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/inhd-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226057690/inhd-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

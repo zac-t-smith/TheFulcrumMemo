@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001805833-26-000066",
+ "cik": "1805833",
+ "company": "System1, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/sst-20261201.htm",
+  "chars_total": 6013,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 1, 2026, the New York Stock Exchange (\"NYSE\") notified System1, Inc. (the \"Company\") that the staff of NYSE Regulation (\"NYSE Regulation\") had determined to commence proceedings to delist the Company's Class A common stock, par value $0.0001 per share (the \"Common Stock\") from the NYSE and that trading in the Securities was suspended effective immediately. NYSE Regulation reached its decision to commence delisting proceedings of the Common Stock as a result of the Company’s non-compliance with Section 802.01B of the NYSE’s Listed Company Manual, which requires listed companies to maintain an average global market capitalization over a consecutive 30 trading day period of at least $15 million. Although the Company has the right to appeal the NYSE Regulation staff's determination, the Company has decided that it is in the best interests of the Company and its stockholders to transition to the OTC Markets, which transition process was already being pursued by the Company's management prior to the staff’s determination. As a result of the suspension in trading as of the NYSE’s close of market on December 1, 2026, the Common Stock will begin trading on the OTCQB Venture Market operated by OTC Markets Group, Inc. on December 2, 2026 under the symbol \"SSTO\". Forward-Looking Statements All statements in this Current Report on Form 8-K may be deemed to be forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, and for purposes of the \"safe harbor\" provisions under the United States Private Securities Litigation Reform Act of 1995. Although the Company believes the expectations expressed in such forward-looking statements are based on reasonable assumptions, such statements are not guarantees of future performance, and actual results or developments may differ materially from those in the forward-looking statements. Such forward-looking statements include, but are not limited to, expectations, hopes, beliefs, intentions, plans, prospects, financial results or strategies regarding the Company, including the potential listing of the Securities for trading on the OTCQB Market, and statements regarding the Company’s ability to appeal the NYSE’s determination and current intention not to do so. Many factors could cause actual future events to differ materially from the forward-looking statements in this communication, due to changes in the Company’s liquidity needs and business strategy or other external factors. Such factors include but are not limited to: risks arising from the suspension of trading in, and delisting of, the Securities by the NYSE and risks relating to the trading of the Securities on the OTCQB Market, including reduced liquidity and the potential for further declines in the trading price of the Securities. Recipients are cautioned not to put undue reliance on forward-looking statements. See the Company's other filings with the SEC for a discussion of other risks and uncertainties. The Company disclaims any intention or obligation to update or revise any forward-looking statements, whether as a result of new information, future events or otherwise. Section 9 - Financial Statements and Exhibits",
+    "chars_total": 3393,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/ex991pressrelease-nysedeli.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/sst-20261201.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/sst-20261201_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/sst-20261201_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/sst-20261201_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805833/000180583326000066/ex991pressrelease-nysedeli.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 2 ex991pressrelease-nysedeli.htm EX-99.1 Document Exhibit 99.1 System1 Transitions from NYSE to OTCQB Market LOS ANGELES, CA – December 1, 2026 – System1, Inc. (OTCQB: SSTO) (\"System1\" or the \"Company\"), which operates flagship internet utilities including CouponFollow, MapQuest, and Startpage , and a best-in-class customer acquisition and marketing platform powered by artificial intelligence, today announced its common stock will be delisted from the New York Stock Exchange (\"NYSE\") and begin trading on the OTCQB Venture Market (\"OTCQB\") effective at the open of trading on December 2, 2026 under the ticker symbol \"SSTO\". \"This transition is in line with our previously announced plan to move off of the NYSE, lower costs and reallocate resources across the organization to focus on growth initiatives,\" said Tridivesh Kidambi, Chief Financial Officer of System1. \"Our priority remains to maximize liquidity and cash flow while continuing to invest in our highest-return opportunities.\" Shareholders are not required to take any action as a result of the NYSE delisting and transition to the OTCQB. The Company remains subject to the periodic reporting requirements of the Securities Exchange Act of 1934, as amended. About System1, Inc. System1 operates flagship internet utilities including CouponFollow, MapQuest, and Startpage, and a best-in-class marketing platform powered by artificial intelligence, enabling third party publishers to monetize and maximize the value of user traffic across a wide range of advertising category verticals. For more information, visit www.system1.com. Investors: System1 Investor Relations ir@system1.com",
+   "chars_total": 1658,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

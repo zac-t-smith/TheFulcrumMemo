@@ -1,0 +1,28 @@
+{
+ "accession_no": "0001193125-26-489977",
+ "cik": "1958777",
+ "company": "FibroBiologics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/fblg-20261207.htm",
+  "chars_total": 6385,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 7, 2026, FibroBiologics, Inc. (the “Company”) received an Additional Staff Determination letter (the “Staff Determination”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that Nasdaq Staff had determined that the bid price of the Company’s listed securities has closed at less than $1 per share over the previous 30 consecutive business days, from October 23 through December 4, 2026, and, as a result, the Company does not comply with Nasdaq Listing Rule 5550(a)(2) (the “Bid-Price Rule”). The Staff Determination indicated that the Bid-Price Rule deficiency serves as an additional bases for delisting the Company’s securities from Nasdaq. The Staff Determination also indicated that, in addition to the previously-reported stockholders’ equity deficiency under Nasdaq Listing Rule 5550(b)(1) (the “Equity Rule”), the Nasdaq Hearings Panel (the “Panel”) will consider the Company’s plan to regain compliance with the Bid-Price Rule in their decision regarding the Company’s request for continued listing on The Nasdaq Capital Market. At the Company’s hearing before the Panel, the Company intends to present its plan to regain compliance with both the Bid Price Rule and the Equity Rule. The Company’s securities will remain listed and trading on The Nasdaq Capital Market at least pending the issuance of the Panel’s decision and the expiration of any extension that may be granted to the Company by the Panel. There can be no assurance that the Company will be successful in its appeal, that the Panel will grant the Company’s request for continued listing, or that the Company will be able to regain or maintain compliance with any applicable Nasdaq listing requirements. The Company will continue to actively monitor its performance with respect to the listing standards and will evaluate all available options to regain compliance with the Bid-Price Rule and the Equity Rule or one of the alternatives to the Equity Rule set forth in Nasdaq Listing Rule 5550(b). Forward-Looking Statements This report contains \"forward-looking statements\" as defined in the Private Securities Litigation Reform Act of 1995. Forward-looking statements include, but are not limited to, statements regarding the Company’s intent or ability to regain compliance with the Bid-Price Rule, the Equity Rule, and other Nasdaq listing requirements, the Company’s ability to appeal the Staff’s delisting determination, and the Company’s intentions to actively monitor its performance with respect to Nasdaq’s listing standards and to evaluate available options to regain compliance with the Nasdaq listing requirements within the required time period. These forward-looking statements are based on the Company’s management's current expectations, estimates, projections and beliefs, as well as a number of assumptions concerning future events. These forward-looking statements are not guarantees of future performance, conditions or results, and involve a number of known and unknown risks, uncertainties, assumptions and other important factors, many of which are outside the Company’s management's control, that could cause actual results to differ materially from the results discussed in the forward-looking statements, including those set forth under the caption \"Risk Factors\" and elsewhere in the Company’s annual, quarterly and current reports (i.e., Form 10-K, Form 10-Q and Form 8-K) as filed or furnished with the SEC and any subsequent public filings. Copies are available on the SEC's website, www.sec.gov. Forward-looking statements speak only as of the date they are made. Readers are cautioned not to put undue reliance on forward-looking statements, and the Company assumes no obligation and, except as required by law, does not intend to update or revise these forward-looking statements, whether as a result of new information, future events, or otherwise. The Company gives no assurance that it will achieve its expectations.",
+    "chars_total": 4108,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526489977/fblg-20261207.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

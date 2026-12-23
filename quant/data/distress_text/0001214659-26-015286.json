@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001214659-26-015286",
+ "cik": "1677077",
+ "company": "Alzamend Neuro, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-09",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzn12426210q.htm",
+  "chars_total": 103181,
+  "going_concern": [
+   "2, 2025. All share amounts in these condensed financial statements have been updated for all periods presented to reflect the Reverse Split. 2. LIQUIDITY AND GOING CONCERN The accompanying condensed financial statements have been prepared on the basis that the Company will continue as a going concern. As of October 31, 2026, the Company had cash of $ 4.6 million, working capital of $ 3.8 million, an accumulated deficit of $ 72.1 million and stockholders’ equity of $ 4.1 million. For the three and six months ended October 31, 2026, the Company had a net loss of $ 1.8 million and $ 4.8 million, respectively. For the six months ended October 31, 2026, cash used in operating activities was $ 4.1 million. Historically, the Company has financed its operations principally through issuances of equity and debt instruments. The Company expects to continue to incur losses for the foreseeable future and will need to continue raising capital until it is able to generate revenues from operations sufficient to fund its development and commercial operations during the twelve-month period subsequent to the issuance of the financial statements included in this Quarterly Report. These factors create substantial doubt about the Company’s ability to continue as a going concern . In order to continue as a going concern, the Company will need to raise additional funds. The Company plans to seek additional funding through equity and debt financings. The terms of any additional financing may adversely affect the holdings or rights of the Company’s stockholders. If the Company is unable to obtain funding, it could be required to delay, reduce or eliminate research and development programs and planned clinical trials, which would adversely affect the Company’s business operations and future prospects. 3. SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying condensed financial statements of the Company have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) and the rules of the Securities and Exchange Commission (“SEC”) applicable to interim reports of companies filing as a smaller reporting company. These condensed financial statements should be read in conjunction with the audited financial statements and notes thereto contained in the Company’s Annual Report on Form 10-K for the year ended April 3",
+   "and 2025, we incurred general and administrative stock-based compensation expense of $143,000 and $74,000, respectively, related to stock option grants to executives, employees and consultants. The increase in stock-based compensation expense for the six months ended October 31, 2026 was a result of a greater number of stock options vesting. Marketing Fees During the six months ended October 31, 2025, we incurred marketing fees of $150,000, which primarily represented expenses related to the marketing and branding of our company. We did not incur any marketing fees during the six months ended October 31, 2026. 28 Liquidity and Capital Resources The accompanying condensed financial statements have been prepared assuming that we will continue as a going concern. We have incurred recurring net losses and our operations have not generated any cash flows. We believe that we will continue to incur operating and net losses each quarter until at least the time we begin significant deliveries of our products. We believe our current cash on hand is insufficient to fund our planned operations through one year after the date the condensed financial statements are issued. These factors create substantial doubt about our ability to continue as a going concern for at least one year after the date that our condensed financial statements are issued. Our inability to continue as a going concern could have a negative impact on our company, particularly if we are unable to obtain the requisite financing. We intend to finance our future development activities and our working capital needs largely through the sale of equity securities with some additional funding from other sources, including debt financing, until such time as funds provided by operations are sufficient to fund working capital requirements. Our condensed financial statements do not include any adjustments relating to the recoverability and classification of recorded assets, or the amounts and classifications of liabilities that might be necessary should we be unable to continue as a going concern. As of October 31, 2026, we had cash of $4.6 million and an accumulated deficit of $72.1 million. We have incurred recurring losses and reported losses for the three and six months ended October 31, 2026 totaling $1.8 million and $4.8 million, respectively. In the past, we have financed our operations principally throug"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/ex31_1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/ex31_2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/ex32_1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzm-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzm-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzm-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzm-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1677077/000121465926015286/alzm-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001104659-26-128256",
+ "cik": "1083220",
+ "company": "XCel Brands, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-20260930x10q.htm",
+  "chars_total": 138784,
+  "going_concern": [
+   "des $2.12 million of liabilities for our Senior Secured Notes, which were recently issued in April 2026 and have a maturity date of in April 2027 (see below for additional details related to this refinancing transaction). Management is seeking to refinance this debt, although we cannot provide any assurance that we will be able to do so. Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As of September 30, 2026 we have incurred recurring losses, a history of cash flows used in operating activities, a working capital deficit, and an accumulated deficit. While we have undertaken significant restructuring and cost reduction efforts, obtained additional funding through a combination of equity issuances and debt financing, and continue to explore strategic financing alternatives and operational efficiencies to improve liquidity, management has determined that there is nonetheless substantial doubt about the Company’s ability to meet its financial obligations as they become due within twelve months from the date these financial statements are issued. ​ These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management intends to continue exploring strategic financing alternatives and operational efficiencies to improve liquidity. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. ​ Commentary on the components of our cash flows for the current quarter as compared with the prior year quarter is set forth below. Operating Activities Net cash used in operating activities was approximately $2.88 million in the current nine months, compared with approximately $5.20 million in the prior year nine months. The current nine months net cash used in operating activities was primarily attributable to the combination of the net loss of $(7.31) million plus non-cash items of approximately $4.71 million and the net change in operating assets and liabilities of approximately $(0.28) million. Non-cash items were primarily comprised of $2.52 million of depreciation and amortization expense, and $1.64 million of aggregate non-cash interest expenses. The net change in operating assets and liabilities was primarily driven by changes in"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-ex10d1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926128256/xelb-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

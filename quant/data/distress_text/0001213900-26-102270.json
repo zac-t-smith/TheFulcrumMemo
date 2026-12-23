@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-102270",
+ "cik": "826253",
+ "company": "AURA SYSTEMS INC",
+ "form": "10-Q",
+ "filed_date": "2026-09-22",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ea0306036-10q_aura.htm",
+  "chars_total": 71611,
+  "going_concern": [
+   "2026. These financial statements should be read in conjunction with that report. The results of operations for the period ended May 31, 2026, may not necessarily be indicative of the results of the full fiscal year ending February 28, 2027. The Company’s fiscal year ends on the last calendar day of February. Accordingly, the current fiscal year will end on February 28, 2027, and is referred to as “Fiscal 2027”. Our prior fiscal years ended February 28, 2026, February 28, 2025, and February 29, 2024, and are referred to as “Fiscal 2026”, “Fiscal 2025,” and “Fiscal 2024”, respectively. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. The Company has not yet generated sufficient revenues to fund operations, has experienced recurring operating losses, and relies on debt and equity offerings to generate working capital. During the three-month period ended May 31, 2026, the Company recognized a net loss of $ 8,408 and used $ 719 in cash for operating activities. As of May 31, 2026, the Company also had a shareholders’ deficit of $ 53,566 and notes payable totaling $ 5,446 were past due. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year of the date that the financial statements are issued. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s February 28, 2026 financial statements, raised substantial doubt about the Company’s ability to continue as a going concern. The financial statements do not include any adjustments that might be necessary if the Company cannot continue as a going concern. If the Company is unable to generate profits and obtain financing for its working capital requirements, it may have to further curtail its business or cease operations altogether. Substantial additional capital resources will be required to fund continuing expenditures related to our research, development, manufacturing and business development activities. The Company’s continuation as a going concern depends on its ability to generate sufficient cash flow to meet its obligations on a timely basis, retain its current financing, obtain additional financing, and ultimately attain profitability. 5 Use of Estimates The preparation of financial statements in conformity with U.S. GAAP requ",
+   "able to lower professional services fees, offset by higher travel and meeting expenses and increased health insurance premiums during the period. 18 Other Income (Expense) and Interest Expense Interest expense decreased by $114 to $480 for the three months ended May 31, 2026, as compared to $594 for the three months ended May 31, 2025. The Company estimated the fair value of the conversion option derivative liability using a Black-Scholes option pricing model and recorded changes in the fair value of the derivative liability of $7,028 and $1,570 for the three months ended May 31, 2026 and 2025, respectively. Net Loss We recorded net losses of $8,408 and $2,841 for the three months ended May 31, 2026 and 2025, respectively. Our net loss increased due to lower gross profit, higher operating expenses, and changes in the fair value of our derivative liability. Liquidity and Capital Resources For the three months ended May 31, 2026, we recorded a net loss of $8,408, used cash in operations of $719, and, as of May 31, 2026, had a shareholders’ deficit of $53,566. In addition, notes payable with an aggregate balance of $5,446 had reached maturity and were past due. These conditions raise substantial doubt about our ability to continue as a going concern for at least one year from the date of issuance of these financial statements. In addition, the Company’s independent registered public accounting firm, in its report on the Company’s February 28, 2026, audited financial statements, raised substantial doubt about the Company’s ability to continue as a going concern. Prior to Fiscal 2026, to maintain liquidity, we relied on external sources of financing, principally equity and private indebtedness. We have no bank line of credit and will require additional debt or equity financing to fund ongoing operations. Based on a cash flow analysis conducted by management, we estimate that we will need an additional $5,246 to maintain existing operations for Fiscal 2027 and to increase shipment volume to customers. We cannot assure the reader that additional financing will be available, nor that the commercial targets will be met in the amounts required to keep the business operating. Issuing additional equity shares in connection with such financing could dilute the interests of our existing stockholders, and the dilution could be substantial. If we cannot raise the funds need"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ea030603601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ea030603601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ea030603601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ea030603601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ausi-20260531.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ausi-20260531_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ausi-20260531_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ausi-20260531_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026102270/ausi-20260531_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

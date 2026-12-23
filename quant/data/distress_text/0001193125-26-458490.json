@@ -1,0 +1,44 @@
+{
+ "accession_no": "0001193125-26-458490",
+ "cik": "1615219",
+ "company": "Decoy Therapeutics Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.htm",
+  "chars_total": 83097,
+  "going_concern": [
+   "rson Cancer Center (“MDACC”) in MDACC’s sponsored clinical trial evaluating SP-2577 in combination with azacytidine in adult patients with myelodysplastic syndromes and chronic myelomonocytic leukemia through December 2025. No further enrollment is planned. The Company is seeking strategic alternatives for this program including potential out-licensing. The Company plans to integrate certain assets, particularly the proprietary compound SP-3164, to expand the Company's opportunities in creating a novel class of peptide conjugates called peptide-based proteolysis targeting chimeras (“P-PROTACs”). The Company believes the synergies from the Merger are evident in our combined approach to drug development, integrating expertise in peptide conjugates with our small molecule assets. This combination enables the Company to address a wider range of diseases and potentially “undruggable” targets. Going Concern Decoy has no products approved for commercial sale, has not generated any revenue from product sales to date and has had recurring losses from operations since its inception. The lack of revenue from product sales to date and recurring losses from operations since its inception raise substantial doubt as to the Company's ability to continue as a going concern. The accompanying financial statements are prepared using accounting principles generally accepted in the United States applicable to a going concern entity, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts and classification of liabilities should the Company be unable to continue as a going concern. Based on Decoy's expected cash requirements, Decoy believes that there is substantial doubt that its existing cash and cash equivalents, will be sufficient to fund its operations through one year from the financial statements' issuance date. The Company may attempt to obtain additional capital through the sale of equity securities in one or more offerings or through issuances of debt instruments, and may also consider new collaborations or selectively partnering its technology. However, the Company cannot provide any assurance that it will be successful in accomplishing any of its plans. If the Company is unable to"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-ex4_1.htm",
+   "description": "EX-4.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1615219/000119312526458490/dcoy-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

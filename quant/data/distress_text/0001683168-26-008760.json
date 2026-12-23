@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-008760",
+ "cik": "1753391",
+ "company": "TANCHENG GROUP CO., LTD.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/tancheng_i10q-093026.htm",
+  "chars_total": 75270,
+  "going_concern": [
+   "y’s annual consolidated financial statements and accompanying notes included in its Annual Report on Form 10-K for the fiscal year ended December 31, 2025 (the “2025 Form 10-K”). 7 TANCHENG GROUP CO., LTD. NOTES TO THE UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (cont.) (b) Going Concern The accompanying unaudited condensed consolidated financial statements, which include the balances and results of operations of the Company, have been prepared pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (“SEC”) and in conformity with GAAP. The accompanying unaudited condensed consolidated financial statements are presented on the basis that the Company is a going concern. The going concern assumption contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The Company incurred a net loss of $ 338,896 and had net cash used in operating activities of $ 375,738 for the nine months ended September 30, 2026. As of September 30, 2026, the Company had a working capital deficit of $ 2,329,773 and an accumulated deficit of $ 2,411,469 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern will require the Company to obtain additional financing to fund its operations. In assessing the going concern, the board of directors has considered: · The Company has obtained financial support from the related parties. · The Company will accelerate the rollout of new business initiatives to revitalize its revenue generation capabilities. Specifically, the Company plans to enter into collaborative arrangements with affiliated entities to jointly develop and launch new cultural tourism projects. The Company cannot assure that it will be successful in obtaining adequate financial support from related parties or in achieving or maintaining profitability in the near term. The Company’s financial statements do not give effect to any adjustments relating to the carrying values and classification of assets and liabilities that would be necessary should the Company be unable to continue as a going concern. (c) Economic and Political Risks The Company’s operations are conducted in the PRC. Accordingly, the Company’s business, financial condition and results of",
+   "tatements have been prepared on a going concern basis, which contemplates the realization of assets and liquidation of liabilities during the normal course of operations. For the nine months ended September 30, 2026 and 2025, the Company recognized nil and US$216,028 in revenues, respectively. As of September 30, 2026, the Group reported an accumulated deficit of US$2,411,469 and a working capital deficit of US$2,329,773. Additionally, the Group incurred net cash used in operating activities of US$375,738 for the nine months then ended. 26 The Company has historically depended on financing from related parties to support its operations. The Company’s future operations are dependent upon equity or debt financing and its ability to generate profits through operations at an indeterminate time in the future. The Company cannot assure that it will be successful in completing an equity or debt financing or in achieving or maintaining profitability in the near term. The Company’s operating results for future periods are subject to numerous uncertainties and it is uncertain if the Company will be able to reduce or eliminate its net losses for the foreseeable future. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Cash Flows As of September 30, 2026, we had cash and cash equivalents of $1,003,323. The following table provides detailed information about our net cash flows for the nine months ended September 30, 2026 and 2025: For the nine months ended September 30, 2026 2025 Cash flows: Net cash used in operating activities $ (375,738 ) $ (376,322 ) Net cash provided by financing activities 1,344,267 298,904 Effect of exchange rate changes on cash and cash equivalents 17,556 1,443 Net increase/(decrease) in cash and cash equivalents 986,085 (75,975 )) Cash and cash equivalents at the beginning of the period 17,238 100,653 Cash and cash equivalents at the end of the period $ 1,003,323 $ 24,678 Operating Activities Net cash used in operating activities was $375,738 for the nine months ended September 30, 2026. The difference between our net loss of $338,896 and net cash outflows from operating activities was due to the add-back of non-cash depreciation of a motor vehicle in the amount of $21,149 and the cash used in operating assets and liabilities in an aggregate amount of $57,991. The net changes in operating assets"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/tancheng_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/tancheng_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/tancheng_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/tancheng_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/qsjc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/qsjc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/qsjc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/qsjc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1753391/000168316826008760/qsjc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

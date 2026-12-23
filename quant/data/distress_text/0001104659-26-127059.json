@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001104659-26-127059",
+ "cik": "2098410",
+ "company": "Bluerock Acquisition Corp. II",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-20260930x10q.htm",
+  "chars_total": 115702,
+  "going_concern": [
+   "required. If the Company completes the initial Business Combination, the Company will repay such loaned amounts. In the event that the initial Business Combination does not close, the Company may use a portion of the working capital held outside the Trust Account to repay such loaned amounts, including the repayment of loans from the Sponsor to pay for any amount deposited to pay for any extension of the time to complete the initial Business Combination, but no proceeds from the Trust Account would be used for such repayment. Up to $ 1,500,000 of such loans may be convertible into warrants, at a price of $ 1.00 per Warrant at the option of the lender, upon consummation of the initial Business Combination. The warrants would be identical to the Private Placement Warrants. The terms of such loans by the Company’s officers and directors, if any, have not been determined and no written agreements exist with respect to such loans. There are no such outstanding related party loans as of September 30, 2026. 7 Table of Contents ​ BLUEROCK ACQUISITION CORP. II NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (Unaudited) In accordance with ASC 205‑40, management evaluated whether substantial doubt exists about the Company's ability to continue as a going concern within one year after the date these unaudited condensed financial statements are issued. Before the Initial Public Offering, the Company had no cash and a working capital deficit and depended on Sponsor advances and on completing the Initial Public Offering, which raised substantial doubt. The Initial Public Offering and the Private Placement on September 28, 2026 resolved those conditions. However, as of September 30, 2026, the Company had $ 1,094,329 of cash outside the Trust Account and working capital of $ 543,268 . Management projects that these funds will not be sufficient to meet the Company's obligations over the look‑forward period, which, before considering management's plans, raises substantial doubt. On November 2, 2026, the Sponsor provided a letter (the “Sponsor Commitment Letter”) committing the Sponsor or its affiliates to fund the Company's operational and regulatory obligations as they come due, and to satisfy its liabilities if the Company cannot, until the earlier of the closing of a Business Combination and one year from the issuance of these financial statements. Accordingly,",
+   "n prospective target businesses, travel to and from the offices, plants or similar locations of prospective target businesses or their representatives or owners, review corporate documents and material agreements of prospective target businesses, and structure, negotiate and complete a Business Combination. In order to fund working capital deficiencies or finance transaction costs in connection with a Business Combination, the Sponsor, or certain of our officers and directors or their affiliates may, but are not obligated to, loan us funds as may be required. If we complete a Business Combination, we would repay such loaned amounts. In the event that a Business Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts but no proceeds from our Trust Account would be used for such repayment. Up to $1,500,000 of such loans may be convertible into Warrants, at a price of $1.00 per Warrant at the option of the lender, upon consummation of the initial Business Combination. The Warrants would be identical to the Private Placement Warrants. ​ 23 Table of Contents ​ In accordance with ASC 205‑40, we evaluated whether substantial doubt exists about our ability to continue as a going concern within one year after the date these unaudited condensed financial statements are issued. Before the Initial Public Offering, we had no cash and a working capital deficit and depended on Sponsor advances and on completing the Initial Public Offering, which raised substantial doubt. The Initial Public Offering and the Private Placement on September 28, 2026 resolved those conditions. However, as of September 30, 2026, we had $1,094,329 of cash outside the Trust Account and working capital of $543,268. We project that these funds will not be sufficient to meet our obligations over the look‑forward period, which, before considering management's plans, raises substantial doubt. On November 2, 2026, the Sponsor provided a letter (the “Sponsor Commitment Letter”) committing the Sponsor or its affiliates to fund our operational and regulatory obligations as they come due, and to satisfy its liabilities if we cannot, until the earlier of the closing of a Business Combination and one year from the issuance of these financial statements. Accordingly, substantial doubt has been alleviated. Off-Balance Sheet Arrangements"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2098410/000110465926127059/tmb-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,39 @@
+{
+ "accession_no": "0001193125-26-450019",
+ "cik": "1681087",
+ "company": "Tectonic Therapeutic, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-20260930.htm",
+  "chars_total": 371701,
+  "going_concern": [
+   "ss proceeds of $ 22.7 million and net proceeds of $ 22.3 million after deducting commissions and offering expenses of $ 0.4 million . During the nine months ended September 30, 2026, the Company sold 1,092,798 shares of its common stock under the ATM at an average price per share of $ 33.05 for gross proceeds of $ 36.1 million and net proceeds of $ 35.4 million after deducting commissions and offering expenses of $ 0.7 million . As the Company continues to develop its proprietary platform and potential product candidates, it will require significant additional research and development efforts, including extensive preclinical and clinical testing and regulatory approval prior to commercialization. It may never achieve profitability, and until it does, it will continue to need to raise additional capital to fund its operations. The Company had cash and cash equivalents of $ 234.7 million as of September 30, 2026. In accordance with Accounting Standards Update (“ASU”) 2014-15, Disclosure of Uncertainties about an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40), the Company has evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these condensed consolidated financial statements are issued. The Company believes that its existing cash and cash equivalents will be sufficient to allow the Company to fund operations beyond twelve months from the date of issuance of these condensed consolidated financial statements . 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND BASIS OF PRESENTATION Basis of Presentation The accompanying unaudited interim condensed consolidated financial statements have been prepared in conformity with U.S. generally accepted accounting principles (“GAAP”). Any reference in these notes to applicable guidance refers to GAAP as codified in the Accounting Standards Codification (“ASC”) and as amended by ASUs issued by the Financial Accounting Standards Board 9 (“FASB”). These condensed consolidated financial statements are unaudited and, in the opinion of management, include all adjustments (consisting only of normal recurring adjustments and accruals) necessary for a fair statement of the results for the periods presented in accordance with GAAP. The year-end condensed consolidated"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681087/000119312526450019/tecx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

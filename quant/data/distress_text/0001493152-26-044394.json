@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-044394",
+ "cik": "2033383",
+ "company": "Fusemachines Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-25",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2033383/000149315226044394/form8-k.htm",
+  "chars_total": 6055,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on March 27, 2026, Fusemachines Inc. (the “Company”) received written notice from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that the Company no longer satisfied Nasdaq Listing Rule 5450(b)(2)(A), which requires the Company to maintain a minimum Market Value of Listed Securities (“MVLS”) of $50,000,000 (the “MVLS Requirement”) for continued listing on The Nasdaq Global Market. In accordance with Nasdaq Listing Rule 5810(c)(3)(C), Nasdaq provided the Company 180 calendar days, or until September 23, 2026, to regain compliance with the MVLS Requirement. On September 24, 2026, Nasdaq notified the Company that, based upon the Company’s continued non-compliance with the MVLS Requirement as of September 23, 2026, the Company’s securities were subject to delisting from Nasdaq unless the Company requests a hearing before the Nasdaq Hearings Panel (the “Panel”). The Company plans to timely request a hearing before the Panel, which request will stay any further suspension or delisting action by Nasdaq at least until a hearing is held and any extension that the Panel may grant to the Company following the hearing has expired. There can be no assurance that the Panel will grant the Company’s request for continued listing. Although the Company is considering all available options to regain compliance with the MVLS Requirement, there can be no assurance that the Company will be able to do so. Forward-Looking Statements. This Current Report on Form 8-K contains forward-looking statements within the meaning of the “safe harbor” provisions of the United States Private Securities Litigation Reform Act of 1995. Forward-looking statements generally relate to future events or future financial or operating performance of the Company. In some cases, you can identify forward-looking statements by terminology such as “anticipate,” “believe,” “continue,” “could,” “estimate,” “expect,” “forecast,” “future,” “intend,” “may,” “might,” “plan,” “possible,” “potential,” “predict,” “project,” “propose,” “seek,” “should,” “strive,” “will,” or “would” or the negatives of these terms or variations of them or similar terminology. Specifically, the Company’s statements regarding its intent and ability to regain compliance with Nasdaq’s continued listing requirements, potential actions to regain compliance, the continued listing of the Company’s securities on Nasdaq, and other similar statements are forward-looking statements. These statements are subject to risks, uncertainties, and other factors which may be beyond the control of the Company and could cause actual outcomes to differ materially from those expressed or implied by such forward-looking statements, including the Company’s ability to improve or sustain its market value of listed securities for the requisite period, market conditions, and the Company’s financial and operating performance. These and other risks are described more fully in the Company’s other filings with the Securities and Exchange Commission (the “Commission”), including the Company’s Registration Statement on Form S-4 (File No. 333-283520) declared effective by the Commission on June 30, 2025, the Company’s Annual Report on Form 10-K filed with the Commission on March 27, 2026, and other documents the Company files with the Commission from time to time. The Company undertakes no obligation to update forward-looking statements, except as required by law.",
+    "chars_total": 3588,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033383/000149315226044394/fuse-20260924.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033383/000149315226044394/fuse-20260924_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033383/000149315226044394/fuse-20260924_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033383/000149315226044394/fuse-20260924_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

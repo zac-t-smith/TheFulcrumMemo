@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-109073",
+ "cik": "1905956",
+ "company": "TREASURE GLOBAL INC",
+ "form": "10-K",
+ "filed_date": "2026-10-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/ea0306002-10k_treausre.htm",
+  "chars_total": 424661,
+  "going_concern": [
+   "atements to conform these statements to actual results. PRESENTATION OF INFORMATION Except as otherwise indicated by the context, references in this Annual Report to the “Company,” “TGL,” the “registrant,” “we,” “our,” or “us” in this Annual Report mean Treasure Global Inc. and its subsidiaries, which include the collective operations of Treasure Global Inc and its consolidated subsidiaries. This Annual Report includes our audited consolidated financial statements as of and for the fiscal years ended June 30, 2026 and 2025. These financial statements have been prepared in accordance with generally accepted accounting principles in the United States (“U.S. GAAP”). All financial information in this Annual Report is presented in U.S. dollars, unless otherwise indicated, and should be read in conjunction with our audited consolidated financial statements and the notes thereto included in this Annual Report. ii SUMMARY OF RISK FACTORS Our business is subject to a number of risks. You should be aware of these risks before making an investment decision. These risks are discussed more fully in Item 1A: Risk Factors in this Annual Report. These risks include, among others, that: ● There is substantial doubt about our ability to continue as a going concern; ● We have a limited operating history in an evolving industry, which makes it difficult to evaluate our future prospects and may increase the risk that we will not be successful; ● If we fail to raise capital when needed it will have a material adverse effect on the Company’s business, financial condition and results of operations; ● None of our material contracts are long term and if not renewed could have a material adverse effect on our business; ● We rely on email, internet search engines and application marketplaces to drive traffic to our ZCITY platform, certain providers of which offer products and services that compete directly with our products. If links to our applications and website are not displayed prominently, traffic to our ZCITY platform could decline and our business would be adversely affected; ● The ecommerce market is highly competitive and if the Company does not have sufficient resources to maintain research and development, marketing, sales and client support efforts on a competitive basis our business could be adversely affected; ● If we are unable to expand our systems or develop or acquir",
+   "officers and directors pursuant to Section 16 under the Exchange Act are also made available, free of charge on our website, as soon as reasonably practicable after copies of those filings are provided to us by those persons. These materials can be accessed through the “Investors” section of our website. The information contained in, or that can be accessed through, our website is not part of this Annual Report on Form 10-K. 18 I tem 1a. R isk Factors. Investing in our common stock is highly speculative and involves a significant degree of risk. Before you invest in our securities, you should give careful consideration to the following risk factors, in addition to the other information included in this Annual Report on Form 10-K, including our financial statements and related notes, before deciding whether to invest in our securities. The occurrence of any of the adverse developments described in the following risk factors could materially and adversely harm our business, financial condition, results of operations or prospects. In that case, the trading price of our common stock could decline, and you may lose all or part of your investment. Risks Related to Our Business There is substantial doubt about our ability to continue as a going concern. We have incurred substantial operating losses since our inception. For the year ended June 30, 2026, we had approximately $1.6 million cash on hand, an accumulated deficit of approximately $72.5 million at June 30, 2026, a net loss of approximately $11.1 million for the year ended June 30, 2026, and approximately $6.9 million net cash used by operating activities for the year ended June 30, 2026. The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. We anticipate incurring additional losses until such time, if ever, that we will be able to effectively market our products. Also, we will seek to obtain additional capital through the sale of debt or equity financing or other arrangements to fund operations; however, there can be no assurance that we will be able to raise needed capital under acceptable terms, if at all. The sale of additional equity may dilute existing stockholders and newly issued shares may contain senior rights and preferences compared to currently",
+   "ear ended June 30, 2026, and approximately $6.9 million net cash used by operating activities for the year ended June 30, 2026. The accompanying consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. We anticipate incurring additional losses until such time, if ever, that we will be able to effectively market our products. Also, we will seek to obtain additional capital through the sale of debt or equity financing or other arrangements to fund operations; however, there can be no assurance that we will be able to raise needed capital under acceptable terms, if at all. The sale of additional equity may dilute existing stockholders and newly issued shares may contain senior rights and preferences compared to currently outstanding shares of common stock. Issued debt securities may contain covenants and limit our ability to pay dividends or make other distributions to stockholders. If we are unable to obtain such additional financing, future operations would need to be scaled back or discontinued. Due to these factors, management believes that there is substantial doubt in our ability to continue as a going concern for twelve months from the issuance of these consolidated financial statements. If we have insufficient capital to operate our business under our current business plan, we have contingency plans for our business that include, among other things, the delay of the introduction of new products and a reduction in headcount which is expected to substantially reduce revenue growth and delay our profitability. There can be no assurance that our implementation of these contingency plans will not have a material adverse effect on our business. We have a limited operating history in an evolving industry, which makes it difficult to evaluate our future prospects and may increase the risk that we will not be successful. We have a limited operating history on which to base an evaluation of our business and prospects. We are subject to all the risks inherent in a small company seeking to develop, market and distribute new services, particularly companies in evolving markets such as the internet, technology and payment systems. The likelihood of our success must be considered, in light of the problems, expenses, difficulties, complic"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/ea030600201ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/ea030600201ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/ea030600201ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/ea030600201ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/tgl-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/tgl-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/tgl-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/tgl-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026109073/tgl-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

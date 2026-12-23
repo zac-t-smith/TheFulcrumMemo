@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001493152-26-051870",
+ "cik": "1750106",
+ "company": "Alset Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/form10-q.htm",
+  "chars_total": 210206,
+  "going_concern": [
+   "g company principally engaged through its subsidiaries in the development of EHome communities and other real estate, financial services, digital transformation technologies, biohealth activities and consumer products with operations in the United States, Singapore, Hong Kong, Australia, South Korea, the People’s Republic of China, and Taiwan. We manage a significant portion of our businesses through our 85.8 % owned subsidiary, Alset International Limited (“Alset International”), a public company traded on the Singapore Stock Exchange. The Company has four operating segments based on the products and services we offer, which include three of our principal businesses – real estate, digital transformation technology and biohealth – as well as a fourth category consisting of certain other business activities. Going Concern The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company has incurred recurring losses from operations. As of and for the nine months ended September 30, 2026, the Company had an accumulated deficit of $ 303,888,646 and a net loss of $ 6,744,385 . These conditions initially raised substantial doubt about the Company’s ability to continue as a going concern within one year after the date the consolidated financial statements are issued. Management has evaluated its plans to address these conditions, including the Company’s current liquidity, expected operating cash inflows, cash generated from real estate activities, and approximately $ 11.8 million invested in trading securities, which can be readily converted into cash as needed. As of September 30, 2026, the Company had cash of $ 9,685,744 and restricted cash of $ 0 , compared to cash of $ 25,184,990 and restricted cash of $ 107,982 as of December 31, 2025. Based on these factors and management’s plans, management believes that the substantial doubt previously identified has been alleviated. However, there can be no assurance that the Company will be successful in executing its plans or generating sufficient liquidity, and failure to do so could adversely affect the Company’s operations. 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation and Principles of Consolidation The Company’s condensed consolidated financial statements have been prepared in accordance with accounting principles gene"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/ex31-1a.htm",
+   "description": "EX-31.1A"
+  },
+  {
+   "type": "EX-31.1B",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/ex31-1b.htm",
+   "description": "EX-31.1B"
+  },
+  {
+   "type": "EX-31.2A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/ex31-2a.htm",
+   "description": "EX-31.2A"
+  },
+  {
+   "type": "EX-31.2B",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/ex31-2b.htm",
+   "description": "EX-31.2B"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/aei-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/aei-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/aei-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/aei-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226051870/aei-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001096906-26-001753",
+ "cik": "1755101",
+ "company": "APPlife Digital Solutions Inc",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds-20260930_10q.htm",
+  "chars_total": 137643,
+  "going_concern": [
+   "plit. Any stockholder who would otherwise be entitled to receive a fractional share of common stock as a result of the Reverse Stock Split instead received one (1) whole share of common stock in lieu thereof (i.e., fractional shares were rounded up to the next whole share). The Reverse Stock Split applies to the shares of common stock issuable upon the exercise of the Company’s outstanding warrants and stock options, with proportionate adjustments made to the exercise prices thereof in accordance with their terms. All common share and per share figures have been retroactively restated to account for this reverse split. Going Concern The Company has generated losses and negative cash flows from operations since inception. The Company has historically financed its operations from debt and equity financing. The Company anticipates additional equity and debt financings to fund operations in the future. Should management fail to adequately address the issue, the Company may have to reduce its business activities or curtail its operations. There can be no assurance that any additional financing will be available to the Company on satisfactory terms and conditions, if at all. This raises substantial doubt about its ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent on the Company’s ability to raise additional capital and implement its business plan. The condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The accompanying condensed consolidated financial statements have been prepared on a going concern basis of accounting, which contemplates continuity of operations, realization of assets and classification of liabilities and commitments in the normal course of business. The accompanying condensed consolidated financial statements do not reflect any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classifications of liabilities that might result if the Company is unable to continue as a going concern. Basis of Presentation The accompanying condensed consolidated financial statements have been prepared on the accrual basis of accounting in accordance with accounting principles generally accepted in the United States, or U.S. GAAP. All intercompany t",
+   "($120,000), audit, accounting and legal fees ($66,710) and consulting expense for shares issued for services ($40,000). Other Income (Expenses) For the three months ended September 30, 2026, other expenses include interest expense of $46,227, amortization of debt discounts on Series B Preferred Stock, convertible promissory notes and promissory notes to related and non-related parties of $256,169, derivative expense of $70,409, and the change in the fair value of the derivative liabilities of $422,958. For the three months ended September 30, 2025, a majority of the other income represents $517,381 in the change in fair value of derivative liabilities, offset by interest expense of $46,418. Net loss We reported a net loss of $1,129,902 and net income of $96,322 for the three months ended September 30, 2026 and 2025, respectively. Going Concern As reflected in the accompanying condensed consolidated financial statements, the Company has revenue generating operations and has an accumulated deficit of $9,425,233 as of September 30, 2026. In addition, there is a working capital deficiency of $5,092,085 and a stockholder’s deficiency of $6,383,865 as of September 30, 2026. This raises substantial doubt about its ability to continue as a going concern. The ability of the Company to continue as a going concern is dependent on the Company’s ability to raise additional capital and implement its business plan. The condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. The Company anticipates additional equity and debt financing to fund operations in the future. Should management fail to adequately address the issue, the Company may have to reduce its business activities or curtail its operations. Liquidity and Capital Resources Our cash balance was $24,253 on September 30, 2026. We recorded a net loss of $1,129,902 and net income of $96,322 for the three months ended September 30, 2026 and 2025, respectively. We expect our expenses will continue to increase during the foreseeable future as a result of increased operations and the development of our business 30 operations. Consequently, we are dependent on the proceeds raised in the convertible notes from related and non-related parties which, together with a $5,000 advance from a related party, generated $151,290 in c"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds_ex31z1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds_ex31z2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds_ex32z1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds_ex32z2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABELS LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1755101/000109690626001753/alds-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

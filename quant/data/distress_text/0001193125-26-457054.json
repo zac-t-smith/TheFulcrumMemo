@@ -1,0 +1,39 @@
+{
+ "accession_no": "0001193125-26-457054",
+ "cik": "2035832",
+ "company": "Aktis Oncology, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457054/ck0002035832-20260930.htm",
+  "chars_total": 101114,
+  "going_concern": [
+   "cluding 2,647,500 shares pursuant to the full exercise of the underwriters' option to purchase additional shares, resulting in aggregate net proceeds of approximately $ 334.4 million, after deducting underwriter discounts, commissions and other offering expenses. Immediately prior to the closing of the IPO, the Company's outstanding redeemable convertible preferred stock automatically converted into 32,184,389 shares of common stock and 1,872,829 shares of Class A non-voting common stock. Following the closing of the IPO, no shares of redeemable convertible preferred stock were outstanding. In connection with the closing of the IPO, the Company's certificate of incorporation was amended and restated to authorize 480,000,000 shares of common stock, par value $ 0.0001 per share, 10,000,000 shares of Class A common stock, par value $ 0.0001 per share and 10,000,000 shares of undesignated preferred stock, par value $ 0.0001 per share. Liquidity In accordance with Accounting Standards Update (“ASU”) 2014-15, Disclosure of Uncertainties About an Entity’s Ability to Continue as a Going Concern (Subtopic 205-40), the Company has evaluated whether there are conditions and events that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the condensed consolidated financial statements are issued. The accompanying condensed consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The Company has incurred losses since inception, including net losses of $ 72.4 million and $ 48.6 million for the nine months ended September 30, 2026 and 2025, respectively. As of September 30, 2026, the Company had an accumulated deficit of $ 229.0 million. 5 Table of Contents The Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company's ability to continue as a going concern within the twelve months after the date that these condensed consolidated financial statements are issued. The Company believes that its existing cash, cash equivalents, and marketable securities of $ 492.9 million as of September 30, 2026 , will be sufficient to allow the Company to fund operations at least twelve months from the date that"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457054/ck0002035832-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457054/ck0002035832-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457054/ck0002035832-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2035832/000119312526457054/ck0002035832-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

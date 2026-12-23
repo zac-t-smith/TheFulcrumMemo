@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-051723",
+ "cik": "1463208",
+ "company": "Transportation & Logistics Systems, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/form10-q.htm",
+  "chars_total": 233186,
+  "going_concern": [
+   "able and accrued expenses has been presented separately as changes in liabilities of discontinued operations. These reclassifications had no effect on previously reported net income (loss), total stockholders’ equity (deficit), or net cash provided by (used in) operating, investing, or financing activities. Going concern These unaudited consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in these unaudited consolidated financial statements, the Company had a net loss of $ 1,081,480 for the nine months ended September 30, 2026. The net cash used in operations was $ 231,203 and $ 458,574 for the nine months ended September 30, 2026 and 2025, respectively. Additionally, the Company had an accumulated deficit and working capital deficit of $ 149,083,971 and $ 9,852,957 , respectively, on September 30, 2026. Furthermore, subsequent to the discontinuation of its transportation and logistics business and prior to the acquisition of 80 % of PGS on November 1, 2026, the Company had no operating business. These factors raise substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the issuance date of this Quarterly Report. The Company has previously restructured certain of its debt and obligations and is continuing to negotiate the restructuring of its remaining debts and obligations, as well as assessing the possibility of replacing its discontinued businesses and/or enter into new line(s) of business, whether by acquisition or otherwise. However, there can be no assurance that it will, in fact, be able to replace its former business and/or enter into new line(s) of business, or to do so profitably. Management cannot provide assurance that the Company will ultimately achieve profitable operations or become cash flow positive or raise additional debt and/or equity capital. The Company is seeking to raise capital through additional debt and/or equity financings to fund its operations in the future. Although the Company has historically raised capital from sales of preferred shares, from the issuance of promissory notes and convertible promissory notes, and from the exercise of warrants, there is no assurance that it will be able to continue to do s",
+   "$39 related to Severance Trucking and TLSS Ops, respectively. Although we had historically raised capital from sales of shares of common stock, the sale of the Series E Preferred and the Series G Preferred, and from the issuance of convertible promissory notes and notes payable, the Company, in mid-February 2024, was unable to raise additional capital or secure additional lending to meet its debt and liability obligations and, as a result, the Company had to cease its remaining operations. Our consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the settlement of liabilities and commitments in the normal course of business. As reflected in the accompanying unaudited consolidated financial statements, we had a net loss of $1,081,480 for the nine months ended September 30, 2026. The net cash used in operations was $231,203 and $458,574 for the nine months ended September 30, 2026 and 2025, respectively. Additionally, we had an accumulated deficit and working capital deficit of $149,083,971 and $9,852,957 on September 30, 2026, respectively. These factors, in addition to the cessation of all operations, raise substantial doubt about our ability to continue as a going concern for a period of twelve months from the date of this Quarterly Report. Management cannot provide assurance that we will remain current in our SEC filings, successfully restructure our debts and liabilities, find a new business opportunity, achieve profitable operations, become cash flow positive or raise additional debt and/or equity capital. We are seeking to raise capital through additional debt and/or equity financing to fund the Company in the future and to pay our debt obligations. Although we have historically raised capital from sales of preferred shares, and from the issuance of promissory notes and convertible promissory notes, there is no assurance that it will be able to continue to do so. If the Company is unable to raise additional capital or secure additional lending in the near future, management expects that the Company would need to further curtail its operations. Our consolidated financial statements do not include any adjustments related to the recoverability and classification of assets or the amounts and classification of liabilities that might be necessary should we be unable to continue as a go"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/tlss-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/tlss-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/tlss-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/tlss-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1463208/000149315226051723/tlss-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

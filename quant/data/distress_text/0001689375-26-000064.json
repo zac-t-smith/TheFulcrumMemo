@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001689375-26-000064",
+ "cik": "1689375",
+ "company": "Entrada Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.htm",
+  "chars_total": 494566,
+  "going_concern": [
+   "vailable to us. These statements relate to future events or our future operational or financial performance, and involve known and unknown risks, uncertainties and other factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements expressed or implied by these forward-looking statements. Forward-looking statements contained in this Quarterly Report include, but are not limited to, statements about: • the initiation, timing, progress, results and costs of conducting our research and development programs, our current and future preclinical studies, and our current and future clinical trials, including statements regarding the timing of initiation and completion of studies or trials and related preparatory work, the period during which the results of the trials will become available, and our current and future programs; • the ability of our preclinical studies and clinical trials to demonstrate safety and efficacy of our therapeutic candidates, and other positive results; • the beneficial characteristics, and the potential safety, efficacy and therapeutic effects of our therapeutic candidates; • substantial doubt regarding our ability to continue as a going concern and our need to raise capital in the near term in order to maintain our operations; • the timing, scope and likelihood of regulatory filings and approvals, including timing of any Investigational New Drug application (\"IND\") and final U.S. Food and Drug Administration (\"FDA\") or foreign equivalent approval of our current therapeutic candidates or any future therapeutic candidates; • the timing or content of any update regarding our regulatory filings; • the ability to leverage our proprietary EEV platform (\"EEV Platform\") to efficiently develop additional therapeutic candidates, including by applying learnings from one program to other programs and from one indication to our other indications; • our estimates of the number of patients that we will enroll and our ability to initiate, recruit and enroll patients in and conduct and successfully complete clinical trials at the pace that we project; • the costs of manufacturing and our ability to scale-up our manufacturing and processing approaches to appropriately address our anticipated commercial needs, which will require significant resources; • our ability to es",
+   "\"Entrada Therapeutics,\" \"the Company,\" \"we,\" \"us,\" \"our,\" and similar designations refer to Entrada Therapeutics, Inc. and, where appropriate, our wholly-owned subsidiary. 5 Table of Contents SUMMARY OF MATERIAL AND OTHER RISKS ASSOCIATED WITH OUR BUSINESS Our business is subject to numerous risks and uncertainties and are subject to change based on various factors, including those highlighted in the section entitled \"Risk Factors\" and elsewhere in this Quarterly Report on Form 10-Q (\"Quarterly Report\"). These risks include, but are not limited to, the following: • We have a limited operating history, have incurred significant operating losses since our inception and expect to incur significant losses for the foreseeable future. We may never generate any revenue from product sales or become profitable or, if we achieve profitability, we may not be able to sustain it. • We will require additional financing to achieve our goals, and a failure to obtain this necessary capital when needed on acceptable terms, or at all, could force us to delay, limit, reduce or terminate our development programs, commercialization efforts or other operations. • We have identified conditions that raise substantial doubt about our ability to continue as a going concern. If we fail to obtain additional financing or cannot obtain financing at the levels we require, we may be forced to delay, reduce or discontinue our plans and operations or unable to complete the development and commercialization of our product candidates. • We are early in our development efforts and as a result it will be years before we commercialize a therapeutic candidate, if ever. If we are unable to identify and advance therapeutic candidates through preclinical studies and/or clinical trials, obtain marketing approval and ultimately commercialize them, or experience significant delays in doing so, our business will be materially harmed. • Our business is highly dependent on the clinical advancement of our programs and modalities and is especially dependent on the success of our lead therapeutic candidates, ENTR-601-44 and ENTR-601-45, as well as ENTR-601-50, ENTR-601-51, ENTR-801 and our partnered candidate VX-670. Delay or failure to advance programs or modalities, including ENTR-601-44, ENTR-601-45, ENTR-601-50, ENTR-601-51, ENTR-801 and VX-670 could adversely impact our business. • Our Endosomal Escape Ve",
+   "ations, including raising capital. The Company is subject to risks and uncertainties common to earlier-stage companies in the biotechnology industry, including, but not limited to, technical risks associated with the successful research, development and manufacturing of therapeutic candidates, development by competitors of new technological innovations, dependence on key personnel, protection of proprietary technology, compliance with government regulations, and the ability to secure additional capital to fund operations. Therapeutic candidates currently under development will require significant additional research and development efforts, including extensive preclinical and clinical testing and regulatory approval prior to commercialization. These efforts will require significant amounts of additional capital, adequate personnel and infrastructure. Even if the Company's product development efforts are successful, it is uncertain when, if ever, the Company will realize revenue from product sales. In accordance with Accounting Standards Codification (\"ASC\") 205-40, Going Concern, the Company evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about its ability to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. Since its inception, the Company has incurred significant net losses and expects to continue to generate operating losses and negative operating cash flows for the foreseeable future. As of September 30, 2026, the Company had an accumulated deficit of $ 395.3 million. To date, the Company has funded its operations primarily through the sale of equity securities and collaboration payments. The Company expects that its cash, cash equivalents and marketable securities of $ 193.0 million as of September 30, 2026 will be sufficient to fund its operations and capital expenditure requirements into the fourth quarter of 2027. This estimate is based on the Company's current operating plan and excludes the potential effects of any future financing events or milestone payments that may be received under the Vertex Agreement. These conditions raise substantial doubt about the Company's ability to continue as a going concern within 12 months from the date these condensed consolidated financial statements are issued. The Company will n"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930x10qex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930x10qex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930x10qex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1689375/000168937526000064/trda-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

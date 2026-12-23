@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-052405",
+ "cik": "1868640",
+ "company": "Roadzen Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/form10-q.htm",
+  "chars_total": 274999,
+  "going_concern": [
+   "rdance with generally accepted accounting principles in the United States (“U.S. GAAP”) and the rules and regulations of the Securities and Exchange Commission (the “SEC”) and reflect the Parent Company’s accounts and operations and those of the Parent Company’s subsidiaries in which the Parent Company has a controlling financial interest. The accompanying consolidated financial statements reflect all adjustments that management considers necessary for a fair presentation of the results of operations for the periods presented. All intercompany balances and transactions have been eliminated upon consolidation. When the Parent Company does not have a controlling interest in an investee but exerts significant influence over the investee, the Parent Company applies the equity method of accounting. b) Liquidity and going concern The accompanying consolidated financial statements have been prepared assuming the Company will continue as a going concern. The Company has experienced operating losses in current and preceding periods. As of September 30, 2026 and 2025, the Company also had negative operating cash flows and negative working capital positions. These events, among others, raise substantial doubt over the Company’s ability to continue as a going concern for a reasonable period of time. The Company expects to have ongoing requirements for capital investment to implement its business plans to achieve revenue growth forecast, control operating costs, and meet cash flow requirements. The Company’s ability to continue as a going concern is dependent upon, among other things, the Company’s mitigation plan to (i) raise additional funds from existing or new credit facilities, (ii) receive funds by raising additional share capital and/or (iii) re-structure existing liabilities. 6 The Company has undertaken multiple initiatives to achieve these goals, including agreeing to convert certain liabilities into equity and working to restructure and convert other current liabilities into equity or long-term notes, including the recently executed conversions of notes into Ordinary Shares. The Company’s Indian subsidiary, Roadzen AI, has also issued a Private Placement Offer under which it will sell a minority equity stake through a number of separate transactions in November 2026, and is pursuing additional potential financing opportunities. The Company’s plans may change a",
+   "other things, the Company’s mitigation plan to (i) raise additional funds from existing or new credit facilities, (ii) receive funds by raising additional share capital and/or (iii) re-structure existing liabilities. 6 The Company has undertaken multiple initiatives to achieve these goals, including agreeing to convert certain liabilities into equity and working to restructure and convert other current liabilities into equity or long-term notes, including the recently executed conversions of notes into Ordinary Shares. The Company’s Indian subsidiary, Roadzen AI, has also issued a Private Placement Offer under which it will sell a minority equity stake through a number of separate transactions in November 2026, and is pursuing additional potential financing opportunities. The Company’s plans may change as a result of many factors currently unknown. Based on the progress made to date – demonstrated by completed transactions, advanced negotiations, and investor commitments – management believes it has formulated and is executing a viable plan to obtain sufficient liquidity to meet obligations as they fall due over the next 12 months. As a result, management expects to alleviate the substantial doubt regarding the Company’s ability to continue as a going concern. The consolidated financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary if the Company is unable to continue as a going concern. c) Use of estimates The preparation of the consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions, which affect the reported amounts in the consolidated financial statements and accompanying notes. Estimates are based on historical experience, where applicable, and other assumptions which management believes are reasonable under the circumstances. On an ongoing basis, the Company evaluates its estimates and underlying assumptions, including those related to the allowance for accounts receivables, fair values of financial instruments, measurement of defined benefit obligations, impairment of non-financial assets, useful lives of property, plant and equipment and intangible assets, income taxes, certain deferred tax assets and tax liabilities, and other contingent liabilities. Although these estimates are in"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/rdzn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/rdzn-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/rdzn-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/rdzn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868640/000149315226052405/rdzn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

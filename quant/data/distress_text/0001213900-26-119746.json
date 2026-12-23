@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-119746",
+ "cik": "1701963",
+ "company": "Versus Systems Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/ea0310557-10q_versus.htm",
+  "chars_total": 76701,
+  "going_concern": [
+   "e and includes a QR code that launches Versus’ interactive experiences without requiring an app download. When fans scan the Drinkfinger, Versus delivers real time games, predictions, instant win rewards, and AR features that increase engagement and provide measurable value for brands and venues. This partnership is expected to expand the Company’s reach with new customers, deepen fan interaction at live events, and create incremental revenue opportunities through rewards, sponsorship activations, and data driven engagement programs. 5 VERSUS SYSTEMS INC. NOTES TO THE CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Unaudited) 1. NATURE OF OPERATIONS AND LIQUIDITY (continued) Going Concern These condensed consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 0.9 million and continues to incur operating losses. The Company is not currently generating sufficient cash flows from operations to fund its ongoing operating and development activities. These conditions raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date these condensed consolidated financial statements are issued. The Company’s continuation as a going concern is dependent upon its ability to attain profitable operations and generate funds therefrom and/or raise equity capital or borrowings sufficient to meet current and future obligations. These consolidated financial statements do not include any adjustments as to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. These adjustments could be material. Management’s plans include attempting to secure additional required funding through equity or debt financing, if available, seeking to enter into a partnership or other strategic agreement regarding, or sales or out-licensing of, its technology. There can be no assurance that we will be able to obtain required funding in the future. In the absence of additional financing, the Company’s available cash resources would be reduced in the near term, which could require the Company to scale back",
+   "t regarding, or sales or out-licensing of, its technology. There can be no assurance that we will be able to obtain required funding in the future. In the absence of additional financing, the Company’s available cash resources would be reduced in the near term, which could require the Company to scale back or temporarily defer certain operating or development activities. Such actions could have a material effect on the Company’s business and relationships with partners. If adequate funding is not secured, the Company may need to explore strategic alternatives, which could include restructuring or other actions that may adversely impact stockholder value. The Company has implemented cost-optimization initiatives, including workforce realignment and prioritization of development programs to align expenditures with near-term strategic objectives. Management believes that continued focus on strategic partnerships, product licensing, and disciplined cost management may provide the Company with opportunities to improve liquidity and position the business for longer-term growth. However, there can be no assurance that such initiatives will be sufficient to mitigate the conditions raising substantial doubt about the Company’s ability to continue as a going concern. 2. BASIS OF PRESENTATION Basis of presentation These condensed interim consolidated financial statements have been prepared in accordance with U.S. generally accepted accounting principles (U.S. GAAP) and the requirements of the Securities and Exchange Commission (“SEC”) for interim reporting. As permitted under those rules, certain footnotes or other financial information that are normally required by U.S. GAAP can be condensed or omitted. These condensed consolidated financial statements have been prepared on the same basis as the annual consolidated financial statements included in the Annual Report on Form 10-K for the fiscal year ended December 31, 2025, filed with the SEC on April 15, 2026. In the opinion of our management, the information in these condensed consolidated financial statements reflects all adjustments, all of which are of a normal and recurring nature necessary for a fair statement of the financial position and results of operations for the reported interim periods. We consider events or transactions that occur after the balance sheet date but before the financial statements are issue",
+   "ere primarily financed through residual proceeds from the Company’s initial public offering of common shares in January 2021 and subsequent equity and debt transactions, including warrant exercises and private placements. In October 2024, warrant holders exercised approximately $0.9 million of warrants, and in October and December 2024 the Company raised $2.5 million through convertible notes and another $1.7 million in June 2026 as a result of a common stock issuance. Our cash and cash equivalents as of September 30, 2026 was $0.9 million. Our primary cash needs are for working capital requirements, headcount, capital expenditures and to fund our operations. We are subject to the risks and uncertainties common to emerging growth businesses. Management believes that current resources and expected operating revenues may not be sufficient to fund planned activities for the next twelve months. The report of our independent registered public accounting firm on the Company’s consolidated financial statements for the year ended December 31, 2025 and 2024 included an explanatory paragraph noting that recurring operating losses, accumulated deficit, and negative operating cash flows raise substantial doubt about the Company’s ability to continue as a going concern within one year after the issuance of those financial statements. We are pursuing initiatives intended to improve cash flows from operations and continue to evaluate strategic and financing alternatives to strengthen liquidity. To execute the business plan and support growth initiatives, the Company may seek additional financing through equity or debt offerings, credit facilities, or other arrangements. There can be no assurance that such financing will be available on terms acceptable to the Company, or at all. Any future equity or equity-linked financing could dilute existing stockholders and may affect the market price of the Company’s common shares, while debt financing, if obtained, could impose covenants or interest obligations. If sufficient funding is not secured when required, the Company may need to further align its operating expenditures with available resources, which could impact certain development programs or staffing levels. Management believes that disciplined cost control, continued customer engagement, and expansion into new markets may provide a foundation for improved liquidity over t"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/ea031055701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/ea031055701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/ea031055701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/ea031055701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/vs-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/vs-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/vs-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/vs-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1701963/000121390026119746/vs-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

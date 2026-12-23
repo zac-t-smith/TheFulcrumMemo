@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001185185-26-006014",
+ "cik": "2142627",
+ "company": "BHAV Acquisition Corp II",
+ "form": "10-Q",
+ "filed_date": "2026-12-14",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai210q093026.htm",
+  "chars_total": 134730,
+  "going_concern": [
+   "dditional Private Placement Units on November 12, 2026 as a result of the underwriters’ partial exercise of the over-allotment option, at which time the capital in excess of the funds deposited in Trust Account and/or used to fund offering and other operating expenses was released to the Company for working capital purposes. Accordingly, the Company had cash of $ 962,801 and a working capital of $ 719,238 following the completion of the Initial Public Offering on October 30, 2026. Further, the Company has incurred, and expects to continue to incur, significant costs in pursuit of its initial Business Combination. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements – Going Concern,” the Company’s management has evaluated the Company’s liquidity and financial condition and determined that if the Company is unable to complete an initial Business Combination by June 30, 2027, then the Company will cease all operations except for the purpose of winding up. The Company’s date for mandatory liquidation and subsequent dissolution, should an initial Business Combination not occur, raises substantial doubt about the Company’s ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the mandatory liquidation date, however, there is no assurance that the Company will be able to successfully effect a Business Combination. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. 7 Table of Contents BHAV ACQUISITION CORP II NOTES TO CONDENSED FINANCIAL STATEMENTS (UNAUDITED) NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) and pursuant to the rules and regulations of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of oper",
+   "pital deficit of $189,015. The Company completed its Initial Public Offering and the sale of the Private Placement Units on October 30, 2026, and the sale of additional Units and additional Private Placement Units on November 12, 2026, as a result of the underwriters’ partial exercise of the over-allotment option, at which time the capital in excess of the funds deposited in Trust Account and/or used to fund offering and other operating expenses was released to the Company for working capital purposes. Further, the Company has incurred and expects to continue to incur significant costs in pursuit of its acquisition plans. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC Topic 205-40, “Presentation of Financial Statements – Going Concern,” the Company’s management has evaluated the Company’s liquidity and financial condition and determined that if the Company is unable to complete an initial Business Combination by June 30, 2027, then the Company will cease all operations except for the purpose of winding up. The Company’s date for mandatory liquidation and subsequent dissolution, should a Business Combination not occur, raises substantial doubt about the Company’s ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the mandatory liquidation date, however, there is no assurance that the Company will be able to successfully effect a Business Combination. The unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Related Party Transactions See “Note 5 – Related Party Transactions” in the unaudited condensed financial statements contained elsewhere in this report. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai2ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai2ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai2ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526006014/bhai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

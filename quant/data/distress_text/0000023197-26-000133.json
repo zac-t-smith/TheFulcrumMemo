@@ -1,0 +1,79 @@
+{
+ "accession_no": "0000023197-26-000133",
+ "cik": "23197",
+ "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
+ "form": "10-Q",
+ "filed_date": "2026-12-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031.htm",
+  "chars_total": 238079,
+  "going_concern": [
+   "cial covenants under the Credit Facility. If demonstrated, the interest rate margins would have reverted to: (i) for Base Rate Loans, a margin ranging from 7.50 % to 9.00 % and (ii) for SOFR Loans, a margin ranging from 8.50 % to 10.00 %, in each case, based on whether our Net Leverage Ratio during the applicable determination period ranges from less than 1.75 x to greater than or equal to 3.25 x, respectively. The Third Amendment deferred $ 3,037,500 of scheduled term loan repayments otherwise due on July 31, 2025 until: (x) the maturity of the Credit Facility, or (y) January 31, 2026, in the case that we had not filed by December 31, 2025, either (i) a Form 10-K annual report accompanied by an opinion of our independent registered public accounting firm free from any “going concern” or like qualification or exception with respect to our consolidated financial statements for the relevant fiscal year ended, or (ii) a Form 10-Q quarterly report that included footnote disclosure (with which our independent registered public accounting firm would not disagree) in the financial statements accompanied thereby that affirmatively included management's assessment that there is no longer a substantial doubt about our ability to continue as a going concern. With the filing of our Form 10-K for the fiscal year ended July 31, 2025, the $ 3,037,500 became due upon the maturity of the Credit Facility. 20 Index COMTECH TELECOMMUNICATIONS CORP. AND SUBSIDIARIES NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS (Unaudited) On June 14, 2026, in connection with entering into the Strategic Transaction, we amended the Credit Facility (the \"Fourth Amendment\") which, among other things: (a) provides consent to the consummation of the Strategic Transaction; (b) acknowledges and agrees that the Strategic Transaction shall not result in a Change of Control as defined in the Credit Facility, as amended; (c) suspends, through the four quarter period ending July 31, 2027, testing of the Net Leverage Ratio, Fixed Charge Coverage Ratio and Minimum EBITDA covenants; (d) clarifies that the Advance Payment will not be required to be applied to prepay the applicable obligations in accordance with the terms of the Credit Facility until the Strategic Transaction closes; and (e) provides that the Maximum Revolver Amount under the Credit Facility shall not be reduced to an amount less than $ 2"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit101-cmtlxnyrenemplo.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit102-comtechxbonditr.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit103-comtechxwalther.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit311q1-fy27.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit312q1-fy27.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit321q1-fy27.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/exhibit322q1-fy27.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000133/cmtl-20261031_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

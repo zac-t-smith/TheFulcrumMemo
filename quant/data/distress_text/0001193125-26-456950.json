@@ -1,0 +1,51 @@
+{
+ "accession_no": "0001193125-26-456950",
+ "cik": "1937987",
+ "company": "Falcon's Beyond Global, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-20260930.htm",
+  "chars_total": 149812,
+  "going_concern": [
+   "ble,” “potential,” “predict,” “project,” “seek,” “should,” “strive,” “target,” “will,” “would” and similar expressions may identify forward-looking statements, but the absence of these words does not mean that a statement is not forward-looking. You should not place undue reliance on these forward-looking statements. Should one or more of a number of known and unknown risks and uncertainties materialize, or should any of our assumptions prove incorrect, the Company’s actual results or performance may be materially different from those expressed or implied by these forward-looking statements. The following important factors, risks, and uncertainties could cause actual results to differ materially from those indicated by the forward-looking statements in this Quarterly Report: • We may not be able to sustain our growth, effectively manage our anticipated future growth, implement our business strategies or achieve the results we anticipate. • The impairments of our intangible assets and equity method investments in our joint ventures have materially and adversely impacted our business and results of operations and may do so again in the future. • Our current liquidity resources raise substantial doubt about our ability to continue as a going concern and holders of our securities could suffer a total loss of their investment. • We will require additional capital to support the growth of our business. This capital might not be available on acceptable terms, if at all, or if available may result in restrictions on our operations or substantial dilution to our stockholders. • Our FBD business is in transition, and the repositioning and rebranding of FBD projects will be subject to timing, budgeting and other risks which could have a material adverse effect on us. • Our growth plans in FCG and FBB may take longer than anticipated or may not be successful. • Our ability to execute on our strategy and business model is dependent on the quality of our services, and our failure to offer high quality services could have a material adverse effect on our sales and results of operations. • Anticipated synergies across our three business lines may not create the diversified revenue streams that we believe they will. • A significant portion of FCG’s revenue is derived from two large clients of FCG and any loss of, or decrease in services to, those clients could harm FCG’s res",
+   "mance obligations, primarily under new creative and attraction services contracts. Although these contract liabilities are classified as current liabilities, their settlement is generally expected to occur through the delivery of goods and services and the recognition of revenue rather than through a cash repayment. The Company continues to evaluate financing alternatives with respect to these obligations and may utilize available cash to settle such obligations, to the extent sufficient liquidity is available. See “Note 6 – Long-term debt and borrowing arrangements” and “Note 3 – Revenue” for additional discussion. 6 Management’s assessment of the Company’s ability to meet its obligations over the next twelve months is based on current liquidity levels and assumes the continued execution of its operating plan and certain financing and capital initiatives. While the Company generated positive cash flows from operations for the nine months ended September 30, 2026, following negative operating cash flows in prior comparable periods, the Company continues to have ongoing capital needs to support its growth initiatives and to settle short-term debt obligations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company continues to take active steps to strengthen its capital position and improve liquidity, including pursuing additional financing and evaluating strategic alternatives; however, because these actions had not been completed as of the date of issuance of these financial statements, they do not alleviate the substantial doubt described above. There can be no assurance that additional capital or financing, if obtained, will provide sufficient funding for the next twelve months from the date of this Quarterly Report on Form 10-Q. This Quarterly Report on Form 10-Q does not reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from the possible inability of the Company to continue as a going concern. 2. Summary of significant accounting policies Revenue recognition The Company recognizes revenue in accordance with ASC 606, Revenue from Contracts with Customers (“ASC 606”). Revenue is recognized when control of goods or services transfers to customers in an amount that reflects the consideration the Comp",
+   "d performance obligations, primarily under new creative and attraction services contracts. Although these contract liabilities are classified as current liabilities, their settlement is generally expected to occur through the delivery of goods and services and the recognition of revenue rather than through a cash repayment. We continue to evaluate financing alternatives with respect to these obligations and may utilize available cash to settle such obligations, to the extent sufficient liquidity is available. See “Note 6 – Long-term debt and borrowing arrangements” and “Note 3 – Revenue” in our unaudited condensed consolidated financial statements for further discussion. We assess our ability to meet obligations over the next twelve months based on current liquidity levels and assume the continued execution of our operating plan and certain financing and capital initiatives. While we generated positive cash flows from operations for the nine months ended September 30, 2026, following negative operating cash flows in prior comparable periods, we continue to have ongoing capital needs to support our growth initiatives and to settle short-term debt obligations. These conditions raise substantial doubt about our ability to continue as a going concern. We continue to take active steps to strengthen our capital position and improve liquidity, including pursuing additional financing and evaluating strategic alternatives; however, because these actions had not been completed as of the date of issuance of these financial statements, they do not alleviate the substantial doubt described above. There can be no assurance that additional capital or financing, if obtained, will provide sufficient funding for the next twelve months from the date of this Quarterly Report on Form 10-Q. This Quarterly Report on Form 10-Q does not reflect the possible future effects on the recoverability and classification of assets or the amounts and classifications of liabilities that may result from the possible inability of us to continue as a going concern. 24 Results of Operations The following comparisons are historical results and are not indicative of future results, which could differ materially from the historical financial information presented. The following table summarizes our results of operations for the following periods: Three months ended September 30, Nine months ended Sep"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-21.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-ex21_1.htm",
+   "description": "EX-21.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1937987/000119312526456950/fbyd-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

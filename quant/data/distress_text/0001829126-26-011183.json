@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001829126-26-011183",
+ "cik": "787496",
+ "company": "Longevity Diversified Holdings, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/ubuyholdings_10q.htm",
+  "chars_total": 42562,
+  "going_concern": [
+   "fied Holdings, Inc.” and a one-for-ten (1-for-10) reverse stock split. The name change and 1-for-10 split was approved by FINRA on July 1, 2026 See Note 4 – Equity and Note 5 – Subsequent Events. The Company’s fiscal year-end is May 31. NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“U.S. GAAP”). Reverse Stock Split On July 1, 2026, the Company effected a 1-for-10 reverse stock split. This split has been retroactively applied to all periods and figures in the Company’s financial statements unless specifically stated otherwise. Going Concern As of August 31, 2026, the Company had $- 0 - in cash and cash equivalents. The Company had a net loss of $ 20,784 for the fiscal year ended August 31, 2026, had negative working capital of $ 162,341 and an accumulated deficit of $ 14,369,200 on August 31, 2026. Historically, the Company’s principal sources of liquidity have been cash provided by related parties. The Company’s operating results for future periods are subject to numerous uncertainties. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Management intends to seek equity and debt financing in addition to the funding provided by related parties. There can be no assurance that the Company will be able to secure any financing, and on reasonable terms. Use of Estimates The preparation of financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the reported amounts of liabilities at the date of the financial statements. The most significant estimates relate to debt and liabilities. The Company bases its estimates on historical experience, known or expected trends, and various other assumptions that are believed to be reasonable given the quality of information available as of the date of these financial statements. The results of these assumptions provide the basis for making estimates about the carrying amounts of assets and liabilities that are not readily apparent from other sources. Actual results could differ from these estimates. Cash and cash equivalents The Company considers all highly liquid temporary cash investments with an original maturity of three months or less as cash e"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/ubuyholdings_ex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/ubuyholdings_ex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/ubuyholdings_ex32-1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/ubuyholdings_ex32-2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/cik0000787496-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/cik0000787496-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/cik0000787496-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/cik0000787496-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/787496/000182912626011183/cik0000787496-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

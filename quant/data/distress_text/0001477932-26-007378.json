@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-007378",
+ "cik": "1394108",
+ "company": "SUIC Worldwide Holdings Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-12-02",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic_10q.htm",
+  "chars_total": 62033,
+  "going_concern": [
+   "net loss per share because their effect was anti-dilutive: Convertible Promissory Notes to purchase common stock: 231,700,000 shares. Total potentially dilutive shares excluded: 231,700,000 shares. Accounting pronouncements issued but not yet adopted In November 2024, the FASB issued ASU 2024-03, Income Statement—Reporting Comprehensive Income—Expense Disaggregation Disclosures (Subtopic 220-40). This update requires to disclose the composition of certain expense line items in the notes to financial statements, including inventory, employee compensation, and depreciation. The Company is currently evaluating the provisions of this ASU and assessing the potential impact on its financial statements and related disclosures. NOTE 3 – Going Concern The accompanying condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company had a working capital deficit of $( 660,341 ), an accumulated deficit of $ 2,701,575 , and stockholders’ equity (deficit) of $( 885,810 ) as of September 30, 2026. The Company did not generate cash income from its continuing operations during the nine months ended September 30, 2026. There is substantial doubt about the ability of the entity to continue as a going concern within one year after the date that the condensed consolidated financial statements are issued. The condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. The Company is seeking external sources of financing and developing new business in new fields to generate adequate cash flow for the purpose of mitigating such unfavorable situation, including the formation of its wholly-owned subsidiary, Aurenia Group Corp, in August 2026 to engage in online sales of beauty masks and related products. As we have disclosed on the Company’s OTC profile, the Company plans to enter into joint ventures and cooperation agreements with other companies in order to attract new investment and expand new business practices. NOTE 4 – Loan Receivable There is a loan receivable from North America Chinese Financial Association of $ 1,231 as of September 30, 2026. This loan was made on January 3, 2025 and did not have interest. F-11 Table of Contents NOTE 5 – Related Party Transactions Shoou -Chyn Kan is a significant creditor of the Company that could inf",
+   "vely. Expenses Operating expenses were $46,242 and $67,460 for the nine months ended September 30, 2026 and 2025 respectively. Cost of revenue: Cost of revenue were $10,000 and $7,100 for the nine months ended September 30, 2026 and 2025 respectively. Bad debts expense: Bad debts expenses were $0 and $15,702 for the nine months ended September 30, 2026 and 2025 respectively. Interest expense: During the nine months ended September 30, 2026 and 2025, the Company had interest expense of $18,904 and $17,827 incurred on convertible promissory notes of $12,211 and $13,126, interest expense of $1,220 and $730 incurred on short-term loans, and interest expense of $5,473 and $3,971 incurred on credit card payable respectively. Net income (loss) As a result of the foregoing, the Company generated net loss of $(55,146) and $(70,898) for the nine months ended September 30, 2026 and 2025 respectively. Liquidity and Capital Resources We have funded our operations to date primarily through loans and advances from Ms. S.C. Kan, a related party. As of September 30, 2026, we had a working capital deficit of $(660,341). Due to our net loss and negative cash flows from operating activities, there is substantial doubt about the Company’s ability to continue as a going concern within one year after the date these condensed consolidated financial statements are issued. Management recognizes that the Company must generate sustainable sales—including through its newly formed e-commerce subsidiary, Aurenia Group Corp—and obtain additional external or related-party financing to continue developing its operations. As of September 30, 2026, we had a working capital deficit of $(660,341). Our current assets on September 30, 2026 were $14,470 consisting of $8,785 cash, $5,040 prepaid expenses $5,040, and $645 in inventories. Our current liabilities were $674,811 primarily composed of short term debt of $154,097, accrued liabilities $144,605, other payables- non related parties $259,445, loans payable- related parties $76,000.00, credit card payable $33,659, and accounts payable $7,005. Long term liability is composed of convertible promissory notes of $231,700. 4 Table of Contents As of September 30, 2025, we had a working capital deficit of $(581,448). Our current assets on September 30, 2025 were $7,512 primarily consisting of cash $7,512. Our current liabilities were $588,960 primaril"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1394108/000147793226007378/suic-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-109853",
+ "cik": "1874097",
+ "company": "Cyngn Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1874097/000121390026109853/ea0308739-8k_cyngn.htm",
+  "chars_total": 5406,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On October 14, 2026, Cyngn Inc. (the “Company”) received a notification letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, because the closing bid price for the Company’s common stock listed on Nasdaq was below $1.00 for 30 consecutive business days, the Company no longer meets the minimum bid price requirement for continued listing on The Nasdaq Capital Market under Nasdaq Listing Rule 5550(a)(2), requiring a minimum bid price of $1.00 per share (the “Minimum Bid Price Requirement”). The notification has no immediate effect on the listing of the Company’s common stock. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has a period of 180 calendar days from October 14, 2026, or until April 12, 2027, to regain compliance with the Minimum Bid Price Requirement. If at any time before April 12, 2027, the bid price of the Company’s common stock closes at or above $1.00 per share for a minimum of 10 consecutive business days, Nasdaq will provide written confirmation of compliance and the matter will be closed. Under Nasdaq Listing Rule 5810(c)(3)(H), the staff of Nasdaq (the “Staff”) may, in its discretion, require the Company to satisfy the Minimum Bid Price Requirement for a period in excess of 10 consecutive business days, but generally no more than 20 consecutive business days, before determining that the Company has demonstrated an ability to maintain long-term compliance. The notification letter also stated that in the event the Company does not regain compliance with the Minimum Bid Price Requirement by April 12, 2027, the Company may be eligible for additional time. To qualify for additional time, the Company would be required to meet the continued listing requirement for market value of publicly held shares and all other initial listing standards for The Nasdaq Capital Market, with the exception of the bid price requirement, and would need to provide written notice of its intention to cure the deficiency during the second compliance period, by effecting a reverse stock split, if necessary. If the Company meets these requirements, Nasdaq will inform the Company that it has been granted an additional 180 calendar days to regain compliance. However, if it appears to the Staff that the Company will not be able to cure the deficiency, or if the Company is otherwise not eligible, the Staff would notify the Company that its securities will be subject to delisting, at which time the Company may appeal the delisting determination to a Nasdaq Hearings Panel. The Company intends to continue actively monitoring the bid price for its common stock through April 12, 2027, and will consider available options to resolve the deficiency and regain compliance with the Minimum Bid Price Requirement. There can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement or maintain compliance with any other Nasdaq continued listing requirement. 1",
+    "chars_total": 3110,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1874097/000121390026109853/cyn-20261014.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1874097/000121390026109853/cyn-20261014_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1874097/000121390026109853/cyn-20261014_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

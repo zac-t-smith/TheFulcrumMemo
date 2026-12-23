@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001437749-26-036648",
+ "cik": "1742927",
+ "company": "REVIVA PHARMACEUTICALS HOLDINGS, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/rvph20260930_10q.htm",
+  "chars_total": 128848,
+  "going_concern": [
+   "generate significant revenues to achieve profitability, and it may never do so. The Company’s current cash on hand is not sufficient to satisfy its operating cash needs for the 12 months from the filing of this Quarterly Report on Form 10-Q. During the nine months ended September 30, 2026, the Company raised capital through registered financial offerings, including sales of common stock pursuant to the Company’s May 2025 ATM Sales Agreement (Note 5) and the sale of common stock, common stock warrants, and pre-funded warrants through a public offering (Note 4). The Company believes that it has adequate cash on hand to cover anticipated outlays into the third quarter of 2027, but will need additional fundraising activities and cash on hand prior to such time. The Company has based this estimate, however, on assumptions that may prove to be wrong, and could spend available financial resources much faster than it currently expects. The Company will need to raise additional funds to continue funding its development efforts and operations. The Company intends to secure such additional funding, although there are no guarantees or commitments for additional funding. These conditions raise substantial doubt regarding the Company’s ability to continue as a going concern for a period of one year after the date the consolidated financial statements are issued. The amount and timing of the Company's future funding requirements will depend on many factors, including the pace and results of the Company's clinical development efforts. The Company will seek to fund its operations through public or private equity or debt financings or other sources, which may include collaborations with third parties. Adequate additional financing may not be available to the Company on acceptable terms, or at all. Should the Company be unable to raise sufficient additional capital, the Company may be required to undertake cost-cutting measures including delaying, discontinuing certain clinical activities or ceasing operations. These circumstances raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the consolidated financial statements are issued. F-7 Use of estimates The preparation of condensed consolidated financial statements in conformity with U.S. GAAP requires management to make estimates and assumptions that affect the",
+   "ities, such as warrants. As of September 30, 2026, we had cash and cash equivalents of approximately $17.5 million. To fund our current operating plans, we will need to raise significant additional capital. Our existing cash and cash equivalents will not be sufficient for us to complete development of our product candidates and, if applicable, to prepare for commercializing any product candidate that may receive approval. Accordingly, we will continue to require substantial additional capital beyond our existing cash to continue our clinical development and potential commercialization activities. We believe that we have adequate cash on hand to cover anticipated outlays into the third quarter of 2027, but will need additional fundraising activities and cash on hand prior to such time. We have based this estimate, however, on assumptions that may prove to be wrong, and could spend available financial resources much faster than we currently expect. We will need to raise additional funds to continue funding our development efforts and operations. We intend to secure such additional funding, although there are no guarantees or commitments for additional funding. These conditions raise substantial doubt regarding our ability to continue as a going concern for a period of one year after the date the consolidated financial statements are issued. The amount and timing of our future funding requirements will depend on many factors, including the pace and results of our clinical development efforts. We will seek to fund our operations through public or private equity, debt financings or other sources, which may include collaborations with third parties. Adequate additional financing may not be available to us on acceptable terms, or at all. Our failure to raise capital as and when needed would have a negative impact on our financial condition, and our ability to pursue our business strategy, and our ability to continue as a going concern. We cannot assure you that we will ever be profitable or generate positive cash flow from operating activities. We expect to continue to incur significant expenses and operating losses for the foreseeable future as we continue our research and pre-clinical and clinical development of our product candidates including our planned bioequivalence study to confirm comparability of the new formulation of brilaroxazine, our planned RECOVER-2"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/ex_1039030.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/ex_1039031.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/ex_1039032.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/ex_1039033.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/rvph-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/rvph-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/rvph-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/rvph-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926036648/rvph-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

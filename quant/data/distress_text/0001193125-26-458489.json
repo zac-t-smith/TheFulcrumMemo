@@ -1,0 +1,28 @@
+{
+ "accession_no": "0001193125-26-458489",
+ "cik": "1856725",
+ "company": "Rani Therapeutics Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526458489/rani-20261110.htm",
+  "chars_total": 5226,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on May 11, 2026, Rani Therapeutics Holdings, Inc. (the “Company”) received a letter from the Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, based upon the closing bid price of the Company’s Class A common stock for the preceding 30 consecutive business days, the Company was not in compliance with Nasdaq Listing Rule 5450(a)(1), which requires listed securities to maintain a minimum closing bid price of $1.00 per share (the “Minimum Bid Price Requirement”). The Company was initially provided 180 calendar days, or until November 9, 2026, to regain compliance with the Minimum Bid Price Requirement. On November 10, 2026, the Company received written notice from Nasdaq notifying the Company that it had approved the Company’s application to transfer the listing of its Class A common stock from The Nasdaq Global Market to The Nasdaq Capital Market and had granted the Company an additional 180 calendar days, or until May 10, 2027, to regain compliance with the Minimum Bid Price Requirement. The transfer to The Nasdaq Capital Market was effective at the opening of business on November 12, 2026. The Company’s Class A common stock will continue to trade under the symbol “RANI.” According to the notice, the Company was eligible for the additional compliance period because it met the applicable market value of publicly held shares requirement for continued listing and all other applicable requirements for initial listing on The Nasdaq Capital Market, other than the Minimum Bid Price Requirement, and provided written notice of its intention to cure the deficiency, including by effecting a reverse stock split, if necessary. To regain compliance with the Minimum Bid Price Requirement, the closing bid price of the Company’s Class A common stock must be at least $1.00 per share for a minimum of 10 consecutive business days at any time during the additional 180-day compliance period. Nasdaq may, in its discretion, require the Company to maintain a closing bid price of at least $1.00 per share for a longer period, generally not exceeding 20 consecutive business days, before determining that the Company has regained compliance. If the Company regains compliance with the Minimum Bid Price Requirement, Nasdaq will provide the Company with written confirmation of compliance and will close the matter. The Company intends to actively monitor the closing bid price of its Class A common stock and will evaluate available options to regain compliance with the Minimum Bid Price Requirement. There can be no assurance that the Company will regain compliance with the Minimum Bid Price Requirement during the additional compliance period or otherwise maintain compliance with the other continued listing requirements of The Nasdaq Capital Market.",
+    "chars_total": 2910,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526458489/rani-20261110.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

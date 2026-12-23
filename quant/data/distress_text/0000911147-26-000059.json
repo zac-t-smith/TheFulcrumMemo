@@ -1,0 +1,38 @@
+{
+ "accession_no": "0000911147-26-000059",
+ "cik": "911147",
+ "company": "CENTURY CASINOS INC /CO/",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000059/cnty-20261118x8k.htm",
+  "chars_total": 6854,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On November 18, 2026, Century Casinos, Inc. (the “Company”) received notice from The Nasdaq Stock Market (“Nasdaq”) that it was not in compliance with the minimum bid price requirement for continued inclusion on The Nasdaq Capital Market under Nasdaq Listing Rule 5550(a)(2) (“Rule 5550(a)(2)”), because the closing bid price for its common stock had been below $1.00 per share for 30 consecutive business days. Nasdaq’s notice has no immediate effect on the listing or trading of the Company’s common stock on The Nasdaq Capital Market. The notice indicates that the Company will have 180 calendar days, until May 17, 2027, to regain compliance with Rule 5550(a)(2). The Company can regain compliance with Rule 5550(a)(2) if the closing bid price of its common stock is at least $1.00 per share for a minimum of ten (10) consecutive business days during the 180-day compliance period. If the Company does not regain compliance during the initial compliance period, it may be eligible for an additional 180 day period to regain compliance. To qualify, it would be required to meet the continued listing requirement for market value of its publicly held shares and all other Nasdaq initial listing standards, with the exception of the minimum bid price requirement under Rule 5550(a)(2), and it would need to provide written notice to Nasdaq of its intention to cure the deficiency during the second compliance period. If it appears to Nasdaq that the Company will not be able to cure the deficiency, or if it is otherwise not eligible, Nasdaq may notify the Company that its common stock will be subject to delisting. The Company would have the right to appeal a determination to delist its common stock, and its common stock would remain listed on The Nasdaq Capital Market until the completion of the appeal process. The Company intends to actively monitor the minimum bid price of its common stock and may, as appropriate, consider available options to regain compliance with Rule 5550(a)(2), including undertaking a reverse stock split. However, there can be no assurance that the Company will be able to regain compliance with Rule 5550(a)(2). Forward-Looking Statements This current report on Form 8-K may contain certain “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, Section 21E of the Securities Exchange Act of 1934, as amended, and the Private Securities Litigation Reform Act of 1995. Forward-looking statements may be identified by words such as “expect,” “anticipate,” “believe,” “intend,” “estimate,” “plan,” “target,” “goal,” “potential” or similar expressions, or future or conditional verbs such as “will,” “may,” “might,” “should,” “would,” “could,” or similar variations. These statements are based on the beliefs and assumptions of the management of the Company based on information currently available to management. Such forward-looking statements include, but are not limited to, statements about the Company’s ability to remediate deficiencies and comply with the continued listing requirements of Nasdaq and the effects thereof. Such forward-looking statements are subject to risks, uncertainties and other factors that could cause actual results to differ materially from future results expressed or implied by such forward-looking statements. While there is no assurance that any list of risks and uncertainties or risk factors is complete, below are certain factors which could cause actual results to differ materially from those contained or implied in the forward-looking statements: including the possibility that the Company cannot regain compliance with Nasdaq continued listing requirements in a timely manner or at all; the potential that the Company will receive future deficiency notices from the Staff regarding noncompliance with the Nasdaq listing rules; the possibility that the Company may ultimately be subject to delisting; and other risks described in the section entitled “Risk Factors” under Item 1A in each of the Company’s Annual Report on Form 10-K for the year ended December 31, 2025 and in subsequent periodic and current filings the Company makes with the U.S. Securities and Exchange Commission. The Company disclaims any obligation to revise or update any forward-looking statement that may be made from time to time by it or on its behalf. ‎ SIGNATURE Pursuan t t o th e requirement s o f th e Securitie s Exchang e Ac t o f 1934 , th e Registran t ha s dul y cause d thi s repor t t o b e signe d o n it s behal f b y th e undersigned hereunt o dul y authorized. Centur y Casinos , Inc. Date: November 20, 2026 B y: /s / Margare t Stapleton Margare t S tapleton Chief Financial Officer",
+    "chars_total": 4815,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000059/cnty-20261118.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000059/cnty-20261118_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000059/cnty-20261118_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

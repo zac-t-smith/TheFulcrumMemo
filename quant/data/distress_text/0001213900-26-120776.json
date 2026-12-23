@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001213900-26-120776",
+ "cik": "1681682",
+ "company": "ENDRA Life Sciences Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ea0312285-10q_endra.htm",
+  "chars_total": 137199,
+  "going_concern": [
+   "mpany entered into a side letter agreement that requires the Company to maintain approximately $ 3.8 million in a segregated deposit account subject to a deposit account control agreement. The Side Letter also provides for a payment obligation to LHE upon the occurrence of certain events specified in the agreement. The Company evaluated the Payment Obligation under ASC 450, Contingencies , and ASC 480, Distinguishing Liabilities from Equity . See Note 10, Commitments and Contingencies, for additional information regarding the Side Letter and related Payment Obligation. Pursuant to a consent and limited waiver subsequently entered into between the parties, ENDRA was permitted to enter into an Investor Relations Agreement with RedChip Companies, Inc. and make payments due thereunder, in reduction of the amount otherwise required to be maintained in a segregated account. The Company has not established an ongoing source of revenue sufficient to cover its operating costs and to allow it to continue as a going concern and will require additional financing to fund its future planned operations, including research and development and commercialization of its products. These matters raise substantial doubt about the Company’s ability to continue as going concern. The accompanying financial statements for the nine months ended September 30, 2026 have been prepared assuming the Company will continue as a going concern, but the ability of the Company to continue as a going concern is dependent on the Company obtaining adequate capital to fund operating losses until it establishes a revenue stream and becomes profitable. Management’s plans to continue as a going concern include raising additional capital through sales of equity securities and borrowing. However, management cannot provide any assurances that the Company will be successful in accomplishing any of its plans. Therefore, substantial doubt about the entity’s ability to continue as a going concern exists. If the Company is not able to obtain the necessary additional financing on a timely basis, the Company will be required to delay, reduce the scope of, or eliminate one or more of the Company’s research and development activities or commercialization efforts or perhaps even cease the operation of its business. The ability of the Company to continue as a going concern is dependent upon its ability to successful",
+   "expenses, and related disclosures. Management evaluates its estimates and judgments on an ongoing basis based on historical experience and other factors believed to be reasonable under the circumstances. Actual results may differ from these estimates. Digital Assets The Company’s accounting for digital assets requires management to make judgments regarding the recognition, measurement and presentation of its digital asset activities. The Company measures digital assets within the scope of ASC 350-60 at fair value based on quoted market prices in active markets and recognizes changes in fair value in earnings. Management also maintains records of the cost basis and disposition of digital assets and evaluates transactions involving digital assets, including staking rewards, to determine the appropriate timing and presentation of amounts recognized in the consolidated financial statements. Changes in market conditions, the availability of observable market data, or the nature of the Company’s digital asset activities could affect the amounts recognized and disclosed in future periods. Going Concern Management evaluates whether conditions and events, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern for one year after the date the consolidated financial statements are issued. This assessment requires significant judgment regarding, among other matters, the Company’s current liquidity, expected operating expenditures, ability to raise additional capital, access to restricted cash, compliance with Nasdaq continued listing requirements, and the timing and outcome of strategic transactions. Actual results may differ from management’s assumptions and could affect the Company’s conclusions regarding its ability to continue as a going concern. 29 Classification of Private Placement Securities In connection with the Company’s 2026 private placement, management evaluated the terms of the securities issued to determine their appropriate classification within stockholders’ equity, temporary equity or liabilities under applicable U.S. GAAP. This evaluation requires judgment regarding the contractual terms of the instruments, including redemption, settlement and other rights of the holders, and whether such provisions are within the Company’s control. Changes in facts or circumstances, or the interpretation of con",
+   "erger or the payment of the Payment Obligation, the Company is required to maintain a cash balance equal to or greater than $3.8 million in a segregated bank account, with spending of such cash balance subject to a deposit control agreement that is mutually acceptable to the Company and the Purchaser. Please see the Company’s Current Report on Form 8-K filed with the SEC on May 28, 2026 for more details regarding the 2026 Private Placement and Side Letter Agreement. As of September 30, 2026, we had approximately $4.9 million in cash and cash equivalents, of which $3.4 million is restricted cash. We expect to incur significant costs in connection with the Merger, even if the Merger is ultimately not consummated, including legal and professional services costs related to filing a registration statement with the SEC and obtaining stockholder approval. We anticipate that our cash position is sufficient to fund our operations at least through the anticipated closing of the proposed Merger. However, management believes that without the closing of the Merger, given our current cash position and forecasted negative cash flows from operating activities over the next twelve months, there is substantial doubt about our ability to continue as a going concern after the date that is one year from the date that these financial statements are issued. If we do not consummate the Merger, we may be required to return all or a portion of the remaining proceeds from the May 2026 Private Placement to LHE and we would need additional capital to allow us to continue to execute our clinical trials and commercialization plans through 2026 and beyond. If we do not consummate the Merger, we will consider additional potential financing options that may be available to us, including sales of our common stock through our at-the-market sales program (the “ATM Program”) with Lucid Capital Markets, LLC (“Lucid”), which are limited due to registration statement rules relating to public float. Except for the ATM Program, we have no commitments to obtain any additional funds, and there can be no assurance funds will be available in sufficient amounts or on acceptable terms. If we are unable to obtain sufficient additional financing in a timely fashion and on terms acceptable to us, our financial condition and results of operations may be materially adversely affected and we may not be able to c"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ea031228501ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ea031228501ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ea031228501ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ndra-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ndra-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ndra-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ndra-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ndra-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

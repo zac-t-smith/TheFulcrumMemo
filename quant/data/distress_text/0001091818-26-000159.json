@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001091818-26-000159",
+ "cik": "1619096",
+ "company": "Summit Networks Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/sntw-093026_10q.htm",
+  "chars_total": 44848,
+  "going_concern": [
+   "orkflow and platform framework design, and intellectual-property protection activities. As of September 30, 2026, the Company had not completed a commercial software platform, entered into any binding MVP participation agreement or customer contract, or commenced material revenue-generating operations relating to the proposed initiative. The Company may also evaluate selected strategic cooperation, investment or acquisition opportunities that complement its business objectives. NOTE 2. GOING CONCERN The accompanying condensed consolidated financial statements have been prepared assuming that the Company will continue as a going concern. The Company had accumulated deficit of $ 2,046,719 and a working capital deficiency of $ 1,101,952 as of September 30, 2026. The Company has never generated consistent net income since inception. There is no guarantee that Company will generate consistent revenue and net income in the future. The ability of the Company to continue as a going concern is dependent on the undertaking of its shareholders to provide continuing financial support to enable the Company to meet its liabilities as and when they fall due. These conditions, among others, raise substantial doubt about the Company’s ability to continue as a going concern. The condensed consolidated financial statements do not include adjustments that might result from the outcome of this uncertainty. The Company continues to evaluate business opportunities and financing alternatives. Its operations remain substantially dependent on financial support from shareholders and related parties, as well as its ability to obtain additional financing. 6 NOTE 3. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation and Consolidation The accompanying unaudited interim condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a comple",
+   "and other ongoing corporate operating requirements. The Company continues to rely substantially on shareholder and related-party financial support in order to maintain operations and execute its strategic initiatives. On July 1, 2025, the Chief Executive Officer entered into an agreement to provide the Company with up to CAD $500,000 in financing support. As of June 30, 2026, total advances under this arrangement were approximately $353,478 (CAD$488,881). On June 22, 2026, the Chief Executive Officer entered into another agreement to provide the Company with up to CAD $659,750 in financing support. No additional advances were made under these financing arrangements during the third quarter of 2026. 13 The Company may seek additional financing through debt, equity, strategic investment, joint ventures or other arrangements. There can be no assurance that additional financing will be available on acceptable terms, or at all. The Company’s ability to continue as a going concern depends on its ability to obtain continuing financial support, secure additional financing, manage operating expenses and ultimately establish sustainable revenue-generating operations. These conditions raise substantial doubt about the Company’s ability to continue as a going concern, as discussed in the accompanying financial statements. Management Priorities In support of the Company's long-term strategy, management expects that, subject to the availability of financial resources, regulatory requirements and Board approval where required, the Company's principal priorities during the remainder of 2026 will include: · strengthening the Company's corporate governance framework; · enhancing executive management responsibilities, internal operational controls and functional accountability; · continuing to strengthen internal compliance, management accountability and operational governance in preparation for future commercial operations; · evaluating the potential procurement of directors' and officers' liability insurance, subject to available financial resources; · continuing preparations for the Company's long-term business plan and the proposed Supply Chain Trust Infrastructure initiative; · advancing workflow design, implementation planning and market validation activities relating to the Company's proposed digital infrastructure and technology-enabled service platforms; · evaluating"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/sntw-20260930.xsd",
+   "description": ""
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/sntw-20260930_cal.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/sntw-20260930_def.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/sntw-20260930_lab.xml",
+   "description": ""
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1619096/000109181826000159/sntw-20260930_pre.xml",
+   "description": ""
+  }
+ ],
+ "exhibits": []
+}

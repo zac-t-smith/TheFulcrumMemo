@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001654954-26-009779",
+ "cik": "1392449",
+ "company": "Green Planet Bio Engineering Co. Ltd.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb_10q.htm",
+  "chars_total": 24757,
+  "going_concern": [
+   "for purposes of allocating resources and evaluating financial performance. Accordingly, we determined we operate a single reporting segment. Our CEO assesses performance and decides how to allocate resources primarily based on net income which is reported on our Statement of Operations. Total assets on the Balance Sheets represent our segment assets. Recent Changes in Accounting Standards Management does not believe that any other recently issued, but not yet effective accounting pronouncements, if adopted, would have a material effect on the accompanying unaudited condensed financial statements. 3. Going Concern The unaudited condensed financial statements have been prepared assuming that the Company will continue as a going concern. As at September 30, 2026, the Company has a working capital deficit of $ 526,265 , and accumulated deficit of $ 1,155,885 and a net loss of $ 25,289 , for the nine months ended September 30, 2026. The Company is currently a public reorganized shell corporation and has no current business activity. The Company’s ability to continue as a going concern is dependent on continued support from a related party of the majority stockholder. This gives rise to substantial doubt about the Company’s ability to continue as a going concern for a period of twelve months from the issuance date of this filing. The Company’s financial statements do not include any adjustments that might result from the outcome of this uncertainty. 4. Amount Due to a Related Company The Company relies on a related party of the majority stockholder to advance funds to finance its operating expenses. The Company’s Chief Executive Officer, Chief Financial Officer and Director of the Company is also a director of the related party. The amounts advanced of $ 522,415 are interest-free, unsecured and are repayable upon demand. 5. Stockholders’ Deficit Series A Preferred stock The Company is authorized under its Articles of Incorporation to issue 10,000,000 shares of Series A preferred stock with a par value of $ 0.001 per share. Each share of the Company’s preferred stock provides the holder with the right to vote 1,000 votes on all matters submitted to a vote of the stockholders of the Company and is convertible into 1,000 shares of the Company’s common stock. The preferred stock is non-participating and carries no dividend. The Company does not have any issued shares",
+   "30, 2026 and September 30, 2025. Expenses consist of accounting and filing fees. Liquidity and capital resources The Company had no active business operations for the nine months ended September 30, 2026. Accordingly, all of the Company’s cash flow needs were provided by a related party of Global Funds, the majority stockholder to pay expenses necessary as a public company. Going forward, the Company will continue to source adequate funding from future investors to execute business opportunities when they arise in the future. However, such funding and business opportunities will rely entirely on the prevailing circumstances when the funding or profitable business opportunities are identified. If such opportunities are not identified in the near term, the Company will experience delay in effecting its business plans. The financial statements have been prepared assuming that the Company will continue as going concern. The Company is currently a public reorganized shell corporation and has no current business activity. The Company’s ability to continue as a going concern is dependent on continued support from a related party of Global Funds, a majority stockholder. This gives rise to substantial doubt about the Company’s ability to continue as a going concern. Risk factors The Company’s critical accounting policies are still being applied despite the fact that Company has no ongoing business operations. Significant Estimates We prepare our financial statements in conformity with generally accepted accounting principles in the United States of America. As such, we are required to make estimates, judgments and assumptions that we believe are reasonable based upon historical experience, current trends and other factors. These estimates, judgments and assumptions affect the reported amounts of assets and liabilities at the date of the financial statements and the reported amounts of revenue and expenses during the periods presented. Actual results could be different than those estimates. Off-Balance Sheet Arrangements We do not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources that is material to investors. Market Risks There has been no material chan"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb_ex31.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb_ex32.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392449/000165495426009779/gplb-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

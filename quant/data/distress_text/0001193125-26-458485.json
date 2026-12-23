@@ -1,0 +1,50 @@
+{
+ "accession_no": "0001193125-26-458485",
+ "cik": "1213037",
+ "company": "Cardiff Oncology, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-20260930.htm",
+  "chars_total": 69698,
+  "going_concern": [
+   "the results of its operations and cash flows for the periods presented. The unaudited condensed balance sheet at December 31, 2025, has been derived from the audited financial statements at that date but does not include all of the information and disclosures required by GAAP for annual financial statements. The operating results presented in these unaudited interim condensed financial statements are not necessarily indicative of the results that may be expected for any future periods. These unaudited interim condensed financial statements should be read in conjunction with the audited financial statements and the notes thereto for the year ended December 31, 2025, included in the Company’s annual report on Form 10-K filed with the SEC on February 24, 2026. Going Concern Uncertainty The Company has incurred net losses since its inception and has negative operating cash flows. As of September 30, 2026, the Company had $ 33.8 million in cash, cash equivalents and short-term investments, which is not sufficient to meet its funding requirements for at least the next 12 months following the filing of this Form 10-Q. Management has performed an analysis and concluded that there exists a substantial doubt about the Company's ability to continue as a going concern. The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of this uncertainty. The Company's ability to continue as a going concern is dependent upon its ability to obtain additional equity or debt financing, obtain government grants or reduce expenditures. The Company cannot be certain that additional funding will be available on acceptable terms, or at all. To the extent that the Company can raise additional funds by issuing equity securities, the Company’s stockholders may experience additional dilution. 2. Summary of Significant Accounting Policies During the nine months ended September 30, 2026, there have been no changes to the Company’s significant accounting policies as described in its Annual Report on Form 10-K for the fiscal year ended December 31, 2",
+   "te with NMS, which was resolved on September 14, 2026, as well as employee severance costs recognized during the current period. Interest Income Interest income was $1.3 million for the nine months ended September 30, 2026 as compared to $2.5 million for the same period of 2025. Our interest income is primarily from our short-term investment portfolios and money market accounts. The amount of interest income earned varies each period based on the balance of our accounts and interest rates. LIQUIDITY AND CAPITAL RESOURCES As of September 30, 2026, and December 31, 2025, we had working capital of $26.7 million and $43.7 million, respectively. We have incurred net losses since our inception and have negative operating cash flows. As of September 30, 2026, we had $33.8 million in cash, cash equivalents and short-term investments. Based on our current projections, we expect that our capital resources are sufficient to fund our operations to the end of the third quarter of 2027, which is not sufficient to meet our funding requirements for at least the next 12 months following the issuance of our financial statements. Management has performed an analysis and concluded that there exists a substantial doubt about our ability to continue as a going concern, see Note 1 Business Organization and Overview - Going Concern Uncertainty to the financial statements for additional details. Our drug development efforts are in their early stages, and we cannot make estimates of the costs or the time that our development efforts will take to complete, or the timing and amount of revenues related to the sale of our drug candidates. The risk of completion of any program is high because of the many uncertainties involved in developing new drug candidates to market, including the long duration of clinical testing, the specific performance of proposed products under stringent clinical trial protocols, extended regulatory approval and review cycles, our ability to raise additional capital, the nature and timing of research and development expenses, and competing technologies being developed by organizations with significantly greater resources. For the foreseeable future, we expect to continue to incur losses and require additional capital to further advance our clinical trial programs and support our other operations. We cannot be certain that additional funding will be available on a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-ex10_2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1213037/000119312526458485/crdf-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001640384-26-000019",
+ "cik": "1640384",
+ "company": "POWERCOMPUTE, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-20260930.htm",
+  "chars_total": 150978,
+  "going_concern": [
+   "incurred losses in recent years as it has prepared to grow its business through expansion and acquisition opportunities. The Company must also consider its current liquidity as well as future market and economic conditions that may be deemed outside the control of the Company as they relate to obtaining financing and generating future profits. As of September 30, 2026, the Company had approximately $ 653 t housand available cash on-hand and Bitcoin with a fair market value of approximately $ 5.3 million . The Company has experienced significant cumulative net losses of approximately $ 48.9 million from January 1, 2024 through September 30, 2026 . These losses resulted in the usage of all cash proceeds from the Company’s public offerings in 2021, 2025 and 2026. The Company’s net cash used in operating activities for the nine months ended September 30, 2026 was approximately $ 9.9 8 million and net working capital was approximately $ 5.0 million. Additionally, as of September 30, 2026 the Company had $ 1.25 million of outstanding debt under a loan due to the Brown Family Enterprises, LLC (the \"Brown Loan\") with repayment terms extended until December 31, 2027. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The Company has a history of refinancing debt and management was able to extend the remaining balance of the Brown Loan until December 31, 2027. Management ’ s plans to address these conditions also include the continued use of its at-the-market (“ATM”) program. The ATM program is currently effective and has been utilized to raise capital; however, future proceeds under the ATM program depend, among other things, on the Company's ability to maintain compliance with Nasdaq's continued listing requirements, including applicable market value requirements, market conditions, trading volume, the Company's stock price, and other factors that are not within the Company's control . As of the date these financial statements are issued, management has not concluded that its plans are probable of mitigating the conditions and events that raise substantial doubt within one year after the date these financial statements are issued. Accordingly, substantial doubt about the Company's ability to continue as a going concern has not been alleviated. The financial statements do not reflect any adjustments that may be requir",
+   "anagement for future operations, are forward-looking statements. These forward-looking statements are identified by the use of words such as “may,” “will,” “should,” “expect,” “estimate,” “believe,” “intend,” “forecast,” “anticipate,” “project,” “predict,” “plan,” “guidance,” and other similar expressions, or the negative of these expressions. However, the absence of these or similar words or expressions does not mean a statement is not forward-looking. We have based these forward-looking statements on our current expectations and projections about future events. These forward-looking statements are not guarantees and are subject to known and unknown risks, uncertainties, and assumptions about us that may cause our actual results, levels of activity, performance, or achievements to be materially different from any future results, levels of activity, performance, or achievements expressed or implied by such forward-looking statements. Important factors which could materially affect our results and our future performance include, without limitation: • our ability to retain the listing of our securities on the Nasdaq Capital Market, • our operating losses and indebtedness could raise substantial doubt about our ability to continue as a going concern, • our ability to successfully execute on our strategic expansion from Bitcoin mining into high-performance computing (“HPC”) and artificial intelligence (“AI”) infrastructure services, • our plans and expectations regarding the conversion of existing Bitcoin mining facilities to support HPC and AI workloads, including the expected timeline, cost, and scope of such conversions, • our ability to attract and retain customers for our HPC and AI infrastructure services on commercially reasonable terms, including the negotiation of long-term contracts that generate predictable, recurring revenue, • potential strategic initiatives, including joint ventures, partnerships, acquisitions, or divestitures related to our HPC and AI or Bitcoin operations, • our expectations regarding the relative economic returns of HPC and AI infrastructure services compared to Bitcoin operations and the anticipated pace of transition between these business lines, • our ability to successfully develop, market, and operate GPU-as-a-service offerings for AI and HPC customers, • the relatively early stage of our Bitcoin mining business and our lac",
+   "king effect, we expect to be in violation of the new rule, which could trigger an immediate suspension and delisting from Nasdaq. We can provide no assurance that we will be able to regain compliance with this new MVLS requirement if and when it retakes effect. There is no guarantee that we will be able to remain in compliance with Nasdaq’s listing requirements in the future. Any failure to maintain compliance with continued listing requirements of the Nasdaq Capital Market could result in delisting of our common stock from the Nasdaq Capital Market and negatively impact our company and holders of our common stock, including by reducing the willingness of investors to hold our common stock because of the resulting decreased price, liquidity and trading of our common stock, limited availability of price quotations and reduced news and analyst coverage. Delisting may adversely impact the perception of our financial condition, cause reputational harm with investors, our employees and parties conducting business with us and limit our access to debt and equity financing. Risks Related to our Financial Condition Our operating losses and indebtedness may currently and in the future raise substantial doubt as to our ability to continue as a going concern. In connection with the filing of this Quarterly Report on Form 10-Q, we evaluated our ability to continue as a going concern for the twelve months following the issuance of the financial statements contained herein. The Company has experienced significant operating losses from January 1, 2024 through September 30, 2026 with cumulative losses of approximately $48.9 million. As of September 30, 2026, the Company had $653 thousand available cash on-hand and Bitcoin with a fair market value of $5.3 million. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management's plans to address these conditions include a plan to refinance certain indebtedness and the continued use of its ATM program. The ATM program is currently effective and has been utilized to raise capital; however, future proceeds under the ATM program depend, among other things, on the Company's ability to maintain compliance with Nasdaq's continued listing requirements, including applicable market value requirements, market conditions, trading volume, the Company's stock price, and other factors that are"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-ex3_1.htm",
+   "description": "EX-3.1"
+  },
+  {
+   "type": "EX-10.8",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-ex10_8.htm",
+   "description": "EX-10.8"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-ex32_2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1640384/000164038426000019/lmfa-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

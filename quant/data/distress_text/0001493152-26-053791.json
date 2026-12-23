@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-053791",
+ "cik": "1473490",
+ "company": "Global AI, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/form10-q.htm",
+  "chars_total": 81816,
+  "going_concern": [
+   "ated disclosure of certain costs and expenses on an interim and annual basis. The new standard is effective for annual periods beginning after December 15, 2026 and interim periods beginning after December 15, 2027 and can be applied prospectively with the option for retrospective application to all prior periods presented in the financial statements, with early adoption permitted. The Company is currently evaluating the potential impact of adopting this new guidance on its consolidated financial statements and related disclosures. Reclassification Certain prior year balances have been reclassified to conform to current period presentation. Note 2 – Going Concern The accompanying unaudited condensed consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. For the nine months ended September 30, 2026, the Company incurred a net loss of $ 2,833,535 and used $ 1,241,455 of cash in operating activities. As of September 30, 2026, the Company had negative working capital of $ 8,034,275 and a stockholders’ deficit of $ 4,108,465 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date these financial statements are issued. Management is actively seeking investor funding to improve liquidity and financial position. On July 9, 2026, the Company and an investor entered into a Subscription Agreement, pursuant to which the Company agreed to sell, and the investor agreed to purchase, 250,000 shares of the Company’s Class A common stock for an aggregate purchase price of $ 500,000 , representing a purchase price of $ 2.00 per share (see Note 6). The Company issued the shares of Class A common stock on July 9, 2026. In addition, as of September 30, 2026, the Company had received $ 665,000 as advances in respect of a Subscription Agreement entered into on November 20, 2026, pursuant to which the Company agreed to sell, and the investor agreed to purchase, 500,000 shares of the Company’s Class A common stock for an aggregate purchase price of $ 1,000,000 , representing a purchase price of $ 2.00 per share (see Note 8). However, there is no assurance that such future funding will be obtained or that any transaction will be completed successfully. The accompan",
+   "future capital requirements will depend on numerous factors, including the rate of growth of the Agentic AI Platform business, the timing and size of future acquisitions pursuant to the Company’s M&A Program, working capital and capital expenditure needs, and the timing of cash flows from operations. The Company may seek to raise additional capital through equity issuances, debt financings, or other arrangements, although there can be no assurance that such financing will be available on favorable terms, or at all. The Company’s M&A Program is expected to require ongoing access to capital. The Company expects to finance future acquisitions through the issuance of equity securities, the incurrence of indebtedness, or other forms of consideration. The use of any particular form of consideration will depend on the size and structure of the applicable acquisition, prevailing market conditions, and the Company’s overall capital structure and strategic objectives. 16 As of September 30, 2026, the Company had $22,327 in cash. The Company has sustained losses from operations, and such losses are expected to continue. The Company’s auditors have included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern in their report for the year ended December 31, 2025. In addition, the Company had a working capital deficit at September 30, 2026, of $8,034,275 with minimal revenues. The foregoing raises substantial doubt about the Company’s ability to continue as a going concern. On July 9, 2026, the Company and KSY Capital Investments, Inc. (“KSY”) entered into a Subscription Agreement, pursuant to which the Company agreed to sell, and KSY agreed to purchase, 250,000 shares of the Company’s Class A common stock for an aggregate purchase price of $500,000, representing a purchase price of $2.00 per share. The Company issued the shares of Class A common stock on July 9, 2026. In addition, as of September 30, 2026, the Company had received $665,000 as advances in respect of a Subscription Agreement entered into on November 20, 2026 for the sale of 500,000 shares of Class A common stock at $2.00 per share (see Note 8). There can be no assurance that the level of funding needed will be acquired or that the Company will generate sufficient revenues to sustain operations for the next twelve months. The unaudited condensed co"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/ex10-2.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/glai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/glai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/glai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/glai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226053791/glai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

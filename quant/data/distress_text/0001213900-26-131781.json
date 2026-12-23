@@ -1,0 +1,56 @@
+{
+ "accession_no": "0001213900-26-131781",
+ "cik": "2001249",
+ "company": "MEDICAL EXERCISE INC.",
+ "form": "10-Q",
+ "filed_date": "2026-12-22",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ea0315452-10q_medical.htm",
+  "chars_total": 65372,
+  "going_concern": [
+   "rovide physical therapy and strength-based rehabilitation services for individuals suffering from back and neck pain. The Company operated from a single location until it terminated its operating lease effective June 30, 2024. Following the discontinuation of its back and neck pain rehabilitation model, the Company began transitioning to a fitness and longevity-based business model. As part of this transition, the Company disposed of all of its rehabilitation-related equipment, abandoned its legacy website, and began developing a franchisor/franchisee operating model supported by a virtual corporate headquarters and a new website. On November 5, 2024, the Company changed its name from MedX Back Pain Clinics Inc. to Medical Exercise Inc. to better reflect its revised business strategy. The Company’s fiscal year end is March 31. NOTE 2 — GOING CONCERN AND MANAGEMENT’S LIQUIDITY PLANS As of September 30, 2026, the Company had cash of $ 906 and a working capital deficit (current liabilities in excess of current assets) of $ 282,342 . During the six months ended September 30, 2026, the net loss was $ 97,203 and net cash used in operating activities was $ 63,359 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern for one year from the issuance of the financial statements. The Company has experienced net losses and negative cash flows from operations since inception. The Company’s ability to continue its operations is dependent upon its ability to obtain additional capital through public or private equity offerings, debt financings or other sources; however, financing may not be available to the Company on acceptable terms, or at all. The Company’s failure to raise capital as and when needed could have a negative impact on its financial condition and its ability to pursue its business strategy, and the Company may be forced to curtail or cease operations. Management’s plans regarding these matters encompass the following actions: 1) obtain funding from new investors from a combination of debt and equity offerings in order to alleviate the Company’s working capital deficiency and 2) implement its business plan to increase revenues. The Company’s continued existence is dependent upon its ability to obtain additional funding sources and to develop profitable operations. However, the outcome of management’s plans cannot",
+   "nts may differ materially from those described in or implied by these forward-looking statements due to several factors, including those discussed below and elsewhere in this quarterly report. Overview Medical Exercise Inc. is a provider of health and wellness services focused on fitness, exercise and longevity. Following the discontinuation of our legacy back and neck pain treatment operations, we transitioned to a franchise-based business model under the OnCore Longevity System. In May 2026, we completed our franchise disclosure document and entered into our first franchise agreement with Degco Fitness Ventures Ltd. (“Degco”), a related party owned by our Chief Executive Officer, to establish and operate an OnCore Longevity Center in Regina, Saskatchewan, Canada. Going Concern We have financed our operations primarily through the sale of equity securities, advances from stockholders and short-term debt. As of September 30, 2026, we had cash of $906, a working capital deficit of $282,342 and a stockholders’ deficit of $280,710. During the six months ended September 30, 2026, we incurred a net loss of $97,203 and used $63,359 of cash in operating activities. These conditions raise substantial doubt about our ability to continue as a going concern for one year from the issuance of the financial statements. The accompanying financial statements do not include any adjustments that might result from the outcome of this uncertainty. Management’s plans to address these conditions include raising additional capital through debt or equity financings and implementing our business plan to develop and expand our OnCore Longevity franchise system. Our ability to continue as a going concern is dependent upon obtaining sufficient additional financing and ultimately achieving profitable operations and positive cash flows from operating activities. There can be no assurance that additional financing will be available on acceptable terms, or at all, or that we will generate sufficient revenues to offset our operating losses. If we are unable to obtain additional financing or generate sufficient revenues, we may be forced to curtail or cease operations. See Note 2 to the accompanying financial statements. Revision of Previously Issued Interim Financial Statements During the preparation of our financial statements for the six months ended September 30, 2026, we identified an e",
+   "from the sale of common shares of $8,500 and a decrease in advances received from related parties of $103,394 (consisting of advances from our Chief Executive Officer of $98,394 and from a director of $5,000 in the prior year period, with none received in the current year period), partially offset by the absence of repayments of advances to our Chief Executive Officer ($1,300 in the prior year period), proceeds of $5,000 from the issuance of a note payable and a $1,000 advance from a stockholder in the current year period. Liquidity and Working Capital As of September 30, 2026, we had $906 in cash, total current assets of $1,906 and current liabilities of $284,248, resulting in a working capital deficit of $282,342. Current liabilities include $174,949 of unsecured, non-interest-bearing advances due on demand to our Chief Executive Officer and a director. Subsequent to September 30, 2026, we issued unsecured demand promissory notes to unrelated stockholders totaling $40,000 ($20,000 on each of October 15, 2026 and November 16, 2026), bearing interest at 10.0% per annum. We have incurred net losses and negative cash flows from operations since inception, and these conditions raise substantial doubt about our ability to continue as a going concern for one year from the issuance of the financial statements. Our ability to continue operations depends on obtaining additional capital through equity offerings, debt financings or other sources and on implementing our business plan to increase revenues. Financing may not be available to us on acceptable terms, or at all. See Note 2 to the financial statements. Off Balance Sheet Arrangements We have no off-balance sheet arrangements that have, or are reasonably likely to have, a material effect on our financial condition, results of operations or liquidity. Item 3. Quantitative and Qualitative Disclosures About Market Risk. As a smaller reporting company, we are not required to provide information required by this Item. Item 4. Controls and Procedures. As of September 30, 2026, our management, with the participation of our Chief Executive Officer and Chief Financial Officer, evaluated the effectiveness of our disclosure controls and procedures, as defined in Rules 13a-15(e) and 15d-15(e) under the Securities Exchange Act of 1934, as amended. Based on this evaluation, our Chief Executive Officer and Chief Financial Of"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ea031545201ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ea031545201ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ck0002001249-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ck0002001249-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ck0002001249-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ck0002001249-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2001249/000121390026131781/ck0002001249-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

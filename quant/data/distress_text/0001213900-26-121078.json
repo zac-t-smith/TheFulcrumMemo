@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001213900-26-121078",
+ "cik": "1558569",
+ "company": "iSpecimen Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ea0311746-10q_ispecimen.htm",
+  "chars_total": 167327,
+  "going_concern": [
+   "0, 2025 as a result of the development and improvement of the Company’s internally developed software. While the Company plans to improve its sales and revenues, the Company is taking steps to significantly reduce and manage expenditures to improve its financial position and ensure continued funding of operations. However, as certain elements of the Company’s operating plan are not within the Company’s control, the Company is unable to assess their probability of success. During the nine months ended September 30, 2026, the Company engaged in raising capital through equity financing as discussed in Note 8. The Company may be unsuccessful in increasing its revenues or containing its operating expenses, or it may be unable to raise additional capital on commercially favorable terms. The Company’s failure to generate additional revenues or contain operating costs would have a negative impact on the Company’s business, results of operations and financial condition and the Company’s ability to continue as a going concern. If the Company does not generate enough revenue to provide an adequate level of working capital, its business plan will be scaled down further. These conditions raise substantial doubt regarding the Company’s ability to continue as a going concern for a period of one year from the date these unaudited condensed financial statements are issued. Management’s plan to mitigate the conditions that raise substantial doubt includes generating additional revenues, deferring certain projects and capital expenditures and eliminating certain future operating expenses for the Company to continue as a going concern. However, there can be no assurance that the Company will be successful in completing any of these options. As a result, management’s plans cannot be considered probable and thus do not alleviate substantial doubt about the Company’s ability to continue as a going concern. The accompanying unaudited condensed financial statements have been prepared on a going concern basis, which contemplates the realization of assets and satisfaction of liabilities in the ordinary course of business. The unaudited condensed financial statements do not include any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classification of liabilities that might result from the outcome of the uncertainties described",
+   "when compared to the nine months ended September 30, 2025 as a result of the development and improvement of the Company’s internally developed software. While the Company plans to improve its sales and revenues, the Company is taking steps to significantly reduce and manage expenditures to improve its financial position and ensure continued funding of operations. However, as certain elements of the Company’s operating plan are not within the Company’s control, the Company is unable to assess their probability of success. During the nine months ended September 30, 2026, the Company engaged in raising capital through equity financing as discussed in Note 8. We may be unsuccessful in increasing our revenues or containing our operating expenses, or we may be unable to raise additional capital on commercially favorable terms. Our failure to generate additional revenues or contain operating costs would have a negative impact on our business, results of operations and financial condition and our ability to continue as a going concern. If we do not generate enough revenue to provide an adequate level of working capital, our business plan will be scaled down further. These conditions raise substantial doubt regarding our ability to continue as a going concern for a period of one year after the date of this Quarterly Report. Management’s plan to mitigate the conditions that raise substantial doubt includes generating additional revenues through its revenue enhancement projects, deferring certain projects and capital expenditures and eliminating certain future operating expenses for us to continue as a going concern. However, there can be no assurance that we will be successful in completing any of these options. As a result, management’s plans cannot be considered probable and thus do not alleviate substantial doubt about our ability to continue as a going concern. 35 Cash Flows Operating Activities For the nine months ended September 30, 2026, net cash used in operating activities was approximately $6,752,000, which consisted of a net loss of approximately $5,850,000 offset by non-cash charges of approximately $294,000, which included approximately $564,000 related to amortization of internally developed software, approximately $1,000 in stock-based compensation, approximately $4,000 in bad debt expense, approximately $7,000 related to depreciation of property and eq",
+   "gations, subject to exceptions for required regulatory and legal disclosures, and (iv) New York governing law with disputes subject to binding JAMS arbitration. The Settlement Agreement is not an admission of liability or wrongdoing by either party. 41 Item 1A. Risk Factors. There have been no material changes with respect to risk factors previously disclosed in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025, filed with the SEC on April 1, 2026, except that investors should consider the following developments that occurred during the period covered by this Quarterly Report: (i) the Company’s revenue declined approximately 71% for the nine months ended September 30, 2026 compared to the prior-year period; (ii) the Company effected a second reverse stock split at a ratio of 1-for-40 in April 2026 to regain or maintain compliance with Nasdaq’s minimum bid price requirement; (iii) the Company’s sales and marketing expenses increased approximately 99% for the nine months ended September 30, 2026 compared to the prior-year period, primarily driven by advertising and promotion costs, while revenue continued to decline; and (iv) management has concluded that substantial doubt exists regarding the Company’s ability to continue as a going concern, and management’s plans to mitigate such doubt cannot be considered probable. These developments may amplify the risks described in the Company’s Annual Report on Form 10-K. Item 2. Unregistered Sales of Equity Securities and Use of Proceeds. None. Item 3. Defaults Upon Senior Securities . None. Item 4. Mine Safety Disclosures. Not Applicable. Item 5. Other Information . On February 17, 2026, Ms. Siyun Yang resigned as a director of the Company, effective immediately. Ms. Yang’s resignation was not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices. Ms. Yang had served as an independent director since February 2025 and was a member of the Audit Committee, Compensation Committee and the Nominating and Corporate Governance Committee of the Board of Directors. The Company is evaluating candidates to fill the vacancy on the Board of Directors and its committees. On August 26, 2026, Katharyn Field informed the Board of Directors (the “Board”) of the Company of her decision to transition from her role as Chief Executive Officer. Ms"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ea031174601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ea031174601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ea031174601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ea031174601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ispc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ispc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ispc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ispc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026121078/ispc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

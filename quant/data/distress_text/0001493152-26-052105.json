@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-052105",
+ "cik": "1935033",
+ "company": "KEEMO Fashion Group Ltd",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/form10-q.htm",
+  "chars_total": 75774,
+  "going_concern": [
+   "nder common control in accordance with ASC 805-50, Business Combinations (“ASC 805-50”) the assets and liabilities of GW Reader Holding Group were recognized at their historical carrying amounts on the date of combination. The accompanying condensed consolidated financial statements include the results of GW Reader Holding Group from September 2, 2025, the date of acquisition. Prior to that date, the Company had no subsidiaries requiring consolidation. Accordingly, the comparative prior-period financial information is presented on a parent-only basis before September 2, 2025 and on a consolidated basis thereafter. The condensed consolidated financial statements include the accounts of the Company and its subsidiaries and all intercompany transactions and balances have been eliminated. Acquired businesses are included in the condensed consolidated financial statements from the date on which control is transferred to the Company. Going Concern For the six months ended September 30, 2026, the Company incurred a net loss of $ 33,595 and the current liabilities of the Company exceeded its current assets by $ 637,816 and has a shareholders’ deficits of $ 344,318 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company’s profit generating operations in the future and/or obtaining the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they become due. These condensed consolidated financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts and classification of liabilities that might be necessary should the Company be unable to continue as a going concern. The Company expects to finance its operations primarily through continuing financial support from a shareholder. In the event that we require additional funding to finance the growth of the Company’s current and expected future operations as well as to achieve our strategic objectives, the shareholder has indicated the intent and ability to provide additional financing. Use of Estimates and Significant Judgements Management uses estimates and judgements in preparing these condensed consolidated financial statements in accordance with US GAAP. These estimates and judgements affe"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/kmfg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/kmfg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/kmfg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/kmfg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1935033/000149315226052105/kmfg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

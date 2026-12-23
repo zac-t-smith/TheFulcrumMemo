@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001104659-26-128566",
+ "cik": "1604191",
+ "company": "GridAI Technologies Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-20260930x10q.htm",
+  "chars_total": 195446,
+  "going_concern": [
+   "n. -7- Table of Contents ​ Risks and Uncertainties The Company records intellectual property acquired in business acquisitions that has not reached technological feasibility and which has no alternative future use as In-Process Research and Development (“IPR&D”) at the acquisition date. On March 13, 2024, the Company entered into an acquisition agreement with ImmunogenX, LLC (“IMGX”) which included intellectual property and patents for Latiglutenase and CypCel, which was accounted for as a business acquisition (see Note 3 and Note 4). The IMGX transaction was subsequently rescinded on December 31, 2025, and the Company no longer holds the related intellectual property or patents. The finite-lived intangible assets acquired in connection with the Grid AI acquisition, including developed technology, customer relationships and trade name, are amortized over their respective estimated useful lives, as disclosed in Note 8. The commencement of amortization is based on the assets being available for their intended use and is not dependent on the timing of commercial revenue generation. For tax purposes, intangible assets related to IPR&D are considered indefinite-lived intangible assets. Substantial Doubt about the Company’s Ability to Continue as a Going Concern As of September 30, 2026, the Company had cash and cash equivalents of $ 239,834 , a working capital deficit of approximately $ 11.0 million and an accumulated deficit of approximately $ 228.0 million. The Company has incurred significant losses and needs additional capital to execute its operations and meet obligations. These circumstances raise substantial doubt about its ability to continue as a going concern. The financial statements do not reflect adjustments that could arise if the Company cannot continue as a going concern. The Company has been, and is expected to continue, exploring various potential strategies available including but not limited to raising capital, restructuring its indebtedness and identifying and evaluating potential strategic alternatives but there can be no assurance that these efforts will be successful, that the Company will be able to raise necessary capital on acceptable terms, reach agreement with lenders, or that the strategic review process will result in the Company pursuing any transaction or that any transaction, if pursued, will be completed on attractive terms or a",
+   "e Company will be able to raise necessary capital on acceptable terms, reach agreement with lenders, or that the strategic review process will result in the Company pursuing any transaction or that any transaction, if pursued, will be completed on attractive terms or at all. The Company is evaluating all potential strategic options, including a merger, reverse merger, sale, wind-down, liquidation and dissolution or other strategic transaction. Additionally, there can be no assurances that any particular course of action, business arrangement or transaction, or series of transactions, will be pursued, successfully consummated or lead to increased stakeholder value or that it will make any cash distributions to stockholders. Any failure in these efforts could force the Company to delay, limit or terminate operations, make reductions in its workforce, discontinue research and development programs, liquidate all or a portion of assets or pursue other strategic alternatives, and/or seek protection under the provisions of the U.S. Bankruptcy Code. Without adequate working capital, the Company may not be able to meet its obligations and continue as a going concern. These conditions raise substantial doubt about the Company’s ability to continue as a going concern one year from the date these financial statements are issued. If the Company is not able to obtain necessary capital, it may be required to terminate operations, liquidate all or a portion of assets and/or seek bankruptcy protection. As a result, the Company concluded that its plans at this stage do not alleviate substantial doubt about the ability to continue as a going concern. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Although the Company received approximately $ 11.0 million of financing-related cash receipts after September 30, 2026, these amounts do not eliminate the need for additional capital to fund planned activities and satisfy future obligations. Management therefore concluded that substantial doubt regarding the Company’s ability to continue as a going concern has not been alleviated. Basis of Presentation and Principles of Consolidation The accompanying condensed consolidated financial statements have been prepared in accordance with generally accepted accounting principles in the United States of America (“GAAP”) and inclu",
+   "ked securities and debt financings. In 2025, our business changed significantly as a result of the acquisition of Grid AI Corp. and the completion of the rescission transaction involving ImmunogenX, LLC. Notwithstanding those transactions, as of September 30, 2026, we remained dependent on external sources of capital to fund our operations, satisfy our obligations and execute our business plan. As of September 30, 2026, cash and cash equivalents were approximately $0.2 million, the working capital deficit was approximately $11.0 million and accumulated deficit was approximately $228.0 million. Subsequent to September 30, 2026, the Company received approximately $11.0 million of financing-related cash receipts, as described in Note 23. These receipts are not included in the September 30 cash balance. We remain dependent on obtaining additional working capital funding from the sale of equity and/or debt securities, warrant exercises, strategic transactions, commercial arrangements, or other sources of financing in order to continue operations and execute our business plan. Without adequate funding, we may not be able to meet our obligations as they become due. These conditions raise substantial doubt about our ability to continue as a going concern. Our primary sources of liquidity have been capital raises through equity and debt financings. During 2025 and 2026, we also entered into promissory note arrangements and other financing transactions to fund working capital needs. Our ability to raise additional capital may be affected by market conditions, our operating performance, our Nasdaq listing status, the trading price of our common stock, our capital structure, and broader macroeconomic and geopolitical conditions. We expect to incur expenditures in the foreseeable future related to the operation and development of the Grid AI and AMPX business and the administration of the consolidated group, maintenance of our public company infrastructure, professional fees, financing costs, debt service, and, subject to available capital, development activities related to Adrulipase. Our failure to raise capital as and when needed would have a material adverse impact on our financial condition, our ability to meet obligations, and our ability to pursue our business strategies. We may seek funds through additional equity and/or debt financings, warrant exercises, strate"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926128566/grdx-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

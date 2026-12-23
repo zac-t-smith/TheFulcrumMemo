@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-008087",
+ "cik": "1813603",
+ "company": "Hestia Insight Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-10-26",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hestia_i10q-083126.htm",
+  "chars_total": 76298,
+  "going_concern": [
+   "densed financial statements include the accounts of Hestia Insight Inc. and its subsidiaries, including Hestia Investments Inc. through July 31, 2026, the date it was deconsolidated. In these notes, the terms “us,” “we” or “our” refer to Hestia Insight Inc. The accompanying financial statements are prepared on the basis of accounting principles generally accepted in the United States of America (“U.S. GAAP”). The Company is a devoting substantial efforts to establishing its new business, financial planning, raising capital, and research into investments and services which may become part of the Company’s investment and services portfolios. The Company has not realized significant revenues from inception through the date of these financial statements. 5 Presented as a Going Concern The financial statements have been prepared assuming the Company will continue as a going concern. On July 31, 2026, the Company disposed of Hestia Investments Inc., its only operating subsidiary (Note 10), and it currently has no revenue-generating operations. At August 31, 2026, the Company had cash of $ 3,852 , liabilities of $ 343,703 and an accumulated deficit of $ 1,499,005 . These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. Management plans to fund operations through advances from its Chairman, equity financing and a potential merger or acquisition. There is no assurance these plans will succeed. The financial statements do not include any adjustments that might result from this uncertainty. Note 2 – Summary of significant accounting policies Cash and Cash Equivalents For purposes of reporting within the balance sheets and the statements of cash flows, the Company considers all cash on hand, cash accounts not subject to withdrawal restrictions or penalties, cash on deposit in attorney trust accounts, and all highly liquid debt instruments purchased with a maturity of three months or less to be cash and cash equivalents. Prepaid Expenses The Company records amounts which have been paid in advance of receiving future economic benefits anticipated by the payment as prepaid expenses. Prepaid expenses are recorded as assets and expensed over the period that the benefits are received from the payment. Investments in Equities ASC Topic 820, Fair Value Measurements",
+   "dinary routine litigation incidental to our normal business operations. We are not currently a party to, and our property is not subject to, any material legal proceedings. Reports to Security Holders We intend to furnish our shareholders annual reports containing financial statements audited by our independent registered public accounting firm and to make available quarterly reports containing unaudited financial statements for each of the first three quarters of each year. We file Quarterly Reports on Form 10-Q, Annual Reports on Form 10-K and Current Reports on Form 8-K with the SEC in order to meet our timely and continuous disclosure requirements. We may also file additional documents with the SEC if they become necessary in the course of our company’s operations. 17 Going Concern Our financial statements have been prepared assuming the Company will continue as a going concern. On July 31, 2026, the Company disposed of Hestia Investments Inc., its only operating subsidiary (Note 10), and it currently has no revenue-generating operations. At August 31, 2026, the Company had cash of $3,852, liabilities of $343,703 and an accumulated deficit of $1,499,005. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. The report of our independent registered public accounting firm on our financial statements for the year ended November 30, 2025 also contained an explanatory paragraph regarding our ability to continue as a going concern. Management plans to fund operations through advances from its Chairman, equity financing and a potential merger or acquisition. There is no assurance these plans will succeed, and if they do not, investors could lose their entire investment in the Company. The financial statements do not include any adjustments that might result from this uncertainty. Our ability to continue as a going concern is dependent upon our ability to carry out our business plan, achieve profitable operations, obtain additional working capital funds from our significant shareholders, and or through debt and equity financing. However, there can be no assurance that any additional financing will be available to us on satisfactory terms and conditions, if any. Critical Accounting Policies and Estimates Our discussion and analysis of our financial co"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hestia_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hestia_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hestia_ex3200.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hsta-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hsta-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hsta-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hsta-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1813603/000168316826008087/hsta-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

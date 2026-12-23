@@ -1,0 +1,33 @@
+{
+ "accession_no": "0001193125-26-441719",
+ "cik": "1529864",
+ "company": "Enova International, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-30",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1529864/000119312526441719/enva-20261030.htm",
+  "chars_total": 3394,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. Revolving Credit Facility On October 30, 2026, Enova International, Inc. (the “ Company ”) and certain of its subsidiaries amended their existing secured asset-backed revolving credit facility by entering into that certain Fourth Amendment to Amended and Restated Credit Agreement (the “ Fourth Amendment ”) with Bank of Montreal, as administrative agent and collateral agent, and the lenders party thereto. Among other changes, the Fourth Amendment increases the total commitment amount from $825,000,000 to $900,000,000. The foregoing description of the Fourth Amendment does not purport to be complete and is subject to and qualified in its entirety by reference to the Amended and Restated Credit Agreement, as amended by the Fourth Amendment, that will be filed as an exhibit to the Company’s Annual Report on Form 10-K for the year ending December 31, 2026.",
+    "chars_total": 917,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information provided in Item 1.01 above is incorporated herein by reference.",
+    "chars_total": 205,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1529864/000119312526441719/enva-20261030.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001740797-26-000026",
+ "cik": "1740797",
+ "company": "AVAI BIO, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/avai10q_30sept2026.htm",
+  "chars_total": 123502,
+  "going_concern": [
+   "capabilities and expertise and it intends to contribute its intellectual property, know- how, and resources to Insulinova to achieve the purposes of the Agreement. AVAI will contribute all of the resources and capital required by Insulinova, Inc’s formation and operation for the next eighteen (18) months, not to exceed $1.5 million USD in capital and its resources in exchange for the common stock of Insulinova. AVAI will use its best efforts to assist in arranging additional funding as needed, as described in the Agreement, at no cost to Austrianova. The ownership of Insulinova shall be 50% AVAI and 50% Austrianova. The Insulinova will be governed and operated pursuant to the terms of a limited liability company agreement. 10 Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States (“GAAP”), which contemplate continuation of the Company as a going concern. The Company had recurring losses as of September 30, 2026, and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses The Company intends to position itself so that it will be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying condensed financial statements have been prepared by the Company in accordance with GAAP without audit. In the opinion of management, all adjustments (which include only normal recurring adjustments) necessary to present fairly the financial position, results of operations, and cash flows as of September 30, 2026, and for the related periods presented. The results for the six months ended September 30, 2026, are not necessarily indicative of the results of operations for the full year. These financial statements and related footnotes should be read in conjunction with the consol",
+   "ed in operating activities for six months ended September 30, 2026, compared the six months ended September 30, 2025, decreased by $122,313. This decrease was primarily driven by a decrease in net loss and prepaid expenses compared to the previous year. CASH FLOWS FROM INVESTING ACTIVITIES For the six months ended September 30, 2026 and 2025, net cash flows used in investing activities was $58,600 and $0, respectively. During the six months ended September 30, 2026, net cash from investing activities consisted of API Acquisition costs. CASH FLOWS FROM FINANCING ACTIVITIES During the six months ended September 30, 2026, net cash from financing activities was $646,980 consisting of capital stock issued, convertible notes payable, due from subsidiaries, loan from related parties, loan receivable and loan payable. During the six months ended September 30, 2025, net cash from financing activities was $622,832 consisting of capital stock issued, convertible notes payable, loan from related parties, loan receivable and loan payable. There is no assurance that our company will be able to obtain further funds required for our continued working capital requirements. Going Concern - There is substantial doubt about our ability to continue as a going concern as the continuation of our business is dependent upon public offering and achieving a profitable level of operations. The issuance of additional equity securities by us could result in a significant dilution in the equity interests of our current stockholders. Obtaining commercial loans, assuming those loans would be available, will increase our liabilities and future cash commitments. 24 Due to the uncertainty of our ability to meet our current operating and capital expenses, in their report on our audited consolidated financial statements, our independent auditors included an explanatory paragraph regarding substantial doubt about our ability to continue as a going concern. Our financial statements have been prepared assuming that we will continue as a going concern, which contemplates that we will realize our assets and satisfy our liabilities and commitments in the ordinary course of business. OFF-BALANCE SHEET ARRANGEMENTS The Company does not have any off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on the Company's financial condition, changes in financial c"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/ex31_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/ex31_2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/ex32_1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/ex32_2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/avai-20260930.xsd",
+   "description": "INLINE XBRL TAXONOMY EXTENSION SCHEMA DOCUMEN"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/avai-20260930_cal.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/avai-20260930_def.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/avai-20260930_lab.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1740797/000174079726000026/avai-20260930_pre.xml",
+   "description": "INLINE XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

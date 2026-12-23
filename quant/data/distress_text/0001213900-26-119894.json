@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119894",
+ "cik": "2086524",
+ "company": "K2 Capital Acquisition Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ea0311714-10q_k2capital.htm",
+  "chars_total": 117301,
+  "going_concern": [
+   "apital Loans, the Company may have insufficient funds to continue operations prior to the completion of an initial Business Combination. In addition, the Company has a limited period of time, until July 30, 2027 (the “Completion Window”), to consummate an initial Business Combination. It is uncertain that the Company will be able to complete an initial Business Combination within the Completion Window. If the Company does not complete an initial Business Combination by such date and does not obtain an extension in accordance with its governing documents, the Company will be required to cease operations except for the purpose of winding up, redeem the public shares, and liquidate. The mandatory liquidation date and dissolution requirement are outside of management’s control and cannot be mitigated by the Sponsor’s commitment to provide Working Capital Loans. Accordingly, while management believes that the Sponsor’s commitment to provide Working Capital Loans will enable the Company to meet its working capital needs through the assessment period, the uncertainty regarding the Company’s ability to consummate an initial Business Combination before the mandatory liquidation date raises substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date these unaudited condensed financial statements are issued. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Emerging Growth Company The Company is an “emerging growth company,” as defined in Section 2(a) of the Securities Act of 1933, as amended (the “Securities Act”), as modified by the Jumpstart Our Business Startups Act of 2012, as amended (the “JOBS Act”), and it may take advantage of certain exemptions from various reporting requirements that are applicable to other public companies that are not emerging growth companies including, but not limited to, not being required to comply with the independent registered public accounting firm attestation requirements of Section 404 of the Sarbanes-Oxley Act of 2002, reduced disclosure obligations regarding executive compensation in its periodic reports and proxy statements, and exemptions from the requirements of holding a nonbinding advisory vote on executive compensation and shareholder approval of any golden parachute paymen",
+   "apital Loans, the Company may have insufficient funds to continue operations prior to the completion of an initial Business Combination. In addition, the Company has a limited period of time, until July 30, 2027 (the “Completion Window”), to consummate an initial Business Combination. It is uncertain that the Company will be able to complete an initial Business Combination within the Completion Window. If the Company does not complete an initial Business Combination by such date and does not obtain an extension in accordance with its governing documents, the Company will be required to cease operations except for the purpose of winding up, redeem the public shares, and liquidate. The mandatory liquidation date and dissolution requirement are outside of management’s control and cannot be mitigated by the Sponsor’s commitment to provide Working Capital Loans. Accordingly, while management believes that the Sponsor’s commitment to provide Working Capital Loans will enable the Company to meet its working capital needs through the assessment period, the uncertainty regarding the Company’s ability to consummate an initial Business Combination before the mandatory liquidation date raises substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the date these unaudited condensed financial statements are issued. The accompanying unaudited condensed financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual obligations We do not have any long-term debt, capital lease obligations, operating lease obligations or long-term liabilities, other than an as follows: General and Administrative Services The Company entered into an agreement, comme"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ea031171401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ea031171401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ea031171401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ea031171401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ktwou-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ktwou-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ktwou-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ktwou-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2086524/000121390026119894/ktwou-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

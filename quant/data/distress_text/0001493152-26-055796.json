@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-055796",
+ "cik": "1853816",
+ "company": "Dermata Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/form8-k.htm",
+  "chars_total": 4741,
+  "items": {
+   "1.03": {
+    "text": "Item 1.03. Bankruptcy or Receivership. On December 8, 2026, Dermata Therapeutics, Inc., a Delaware corporation (the “ Company ”) ceased operations and filed a voluntary petition for relief under the provisions of Chapter 7 of Title 11 of the United States Code, 11 U.S.C. § 101 et seq. (the “ Bankruptcy Code ”) in the United States Bankruptcy Court for the District of Delaware (the “ Bankruptcy Court ”)(the “ Bankruptcy Filing ”). As a result of the Bankruptcy Filing, a Chapter 7 trustee will be appointed by the Bankruptcy Court and will administer the Company’s bankruptcy estate, including liquidating the assets of the Company in accordance with the Bankruptcy Code. Once a Chapter 7 trustee is appointed, an initial hearing for creditors will be scheduled, and the Notice of Bankruptcy Case Filing will be sent to known creditors.",
+    "chars_total": 839,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02. Departure of Directors and Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On December 7, 2026, the Company terminated all of its remaining employees and executive officers without cause, including Gerald Proehl, its President and Chief Executive Officer, and Kyri Van Hoose, its Chief Financial Officer, effective concurrent with the Bankruptcy Filing. Following the Bankruptcy Filing, the Company does not have any executive officers or employees. Effective concurrent with the Bankruptcy Filing, each of Gerald Proehl, David Hale, Steven Mento, Kathleen Scott, Brittany Bradrick, Wendell Wierenga, and Andrew Sandler will no longer be members of the Board of Directors. Upon the Bankruptcy Filing, the Board of Directors will be dissolved at no fault of the directors and such dissolution is not the result of any disagreements with the Company regarding the Company’s operations, policies, or practices. The dissolution of the Company’s directors effectively eliminates the powers of the Board of Directors, and following the Bankruptcy Filing, the Company does not have directors serving on the Board of Directors. Cautionary Note Regarding Trading in the Company’s Securities The Company cautions that trading in its commons stock after the filing of the Bankruptcy Filing is highly speculative and poses substantial risk of loss. It is unlikely that holders of the Company’s common stock will receive any payment or other distribution on account of those shares from the bankruptcy proceedings.",
+    "chars_total": 1576,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/drma-20261207.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/drma-20261207_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/drma-20261207_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-050220",
+ "cik": "793524",
+ "company": "RESEARCH FRONTIERS INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/form10-q.htm",
+  "chars_total": 60912,
+  "going_concern": [
+   "al requirements; and changes in relationships with existing licensees would have a favorable or negative impact depending upon the nature of such changes. We have incurred recurring losses since inception and expect to continue to incur losses as a result of costs and expenses related to our research and continued development of our SPD technology and our corporate general and administrative expenses. Our capital requirements and operations to date have been substantially funded through sales of our common stock, exercise of options and warrants and royalty fees collected. As of September 30, 2026, we had working capital of approximately $ 0.5 million, cash and cash equivalents of approximately $ 0.6 million, shareholders’ equity of approximately $ 0.6 million and an accumulated deficit of approximately $ 129.3 million. Based upon the Company’s current working capital, recurring losses and negative cash flow from operations, if the Company is unable to generate sufficient cash from operating activities, collect amounts owed to it by third parties, or raise additional funds for a period of 12 months from the issuance of these condensed consolidated financial statements, this raises substantial doubt about the Company’s ability to continue as a going concern. To alleviate this substantial doubt the Company expects to generate sufficient cash flow from operations through increased use of its SPD Technology by existing licensees, through the Company entering into new license agreements, as well as through the collection of amounts owed to it, and, depending upon the level and timing of collections of money owed or owing to it, the Company might need to raise additional capital over the next 12 months to fund working capital requirements . There is no assurance that the Company’s plans will be successful. The accompanying condensed consolidated financial statements have been prepared on the basis that the Company will continue as a going concern and do not include any adjustments that might result from these uncertainties. On February 18, 2026, the Company entered into subscription agreements from a group of privately accredited investors, which included family members of a director of the Company, as well as the owner of a licensee of the Company licensed to produce SPD-SmartGlass products including for the retrofit architectural glass market. The investors purc",
+   "28, 2029 and prior to the expiration of the warrants. The shares were issued to the investors in a private placement and, along with the shares issued in connection with the exercise of any warrants in the future, are not registered and therefore currently subject to at least a six-month holding period by the investor. During the nine months ended September 30, 2026, the Company’s cash and cash equivalents balance decreased by $19,671 as a result of cash used to fund operations of $1,394,558, as well as cash used for the purchase of fixed assets of $113 partially offset by cash received from the sale of common stock and warrants of $1,375,000. As of September 30, 2026, the Company had cash and cash equivalents of approximately $0.6 million, working capital of $0.5 million and total shareholders’ equity of $0.6 million. Based upon the Company’s current working capital, recurring losses and negative cash flow from operations, if the Company is unable to generate sufficient cash from operating activities, collect amounts owed to it by third parties, or raise additional funds for a period of 12 months from the issuance of these condensed consolidated financial statements, this raises substantial doubt about the Company’s ability to continue as a going concern. To alleviate this substantial doubt, the Company expects to generate sufficient cash flow from operations through increased use of its SPD Technology by existing licensees, through the Company entering into new license agreements, as well as through the collection of amounts owed to it, and, depending upon the level and timing of collections of money owed or owing to it, the Company may need to raise additional capital over the next 12 months to fund working capital requirements . There is no assurance that the Company’s plans will be successful. The accompanying condensed consolidated financial statements have been prepared on the basis that the Company will continue as a going concern and do not include any adjustments that might result from these uncertainties. The Company expects to use its cash to fund its research and development of SPD light valves, its expanded marketing initiatives, and for other working capital purposes. There can be no assurances that expenditures will not exceed the anticipated amounts or that additional financing, if required, will be available when needed or, if available, t"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/refr-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/refr-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/refr-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/refr-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/793524/000149315226050220/refr-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-120398",
+ "cik": "1834526",
+ "company": "GP-Act III Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/ea0311893-10q_gpact3.htm",
+  "chars_total": 146941,
+  "going_concern": [
+   "stments from its Sponsor, shareholders, officers, directors, or third parties. The Company’s officers, directors and Sponsor may, but are not obligated to, loan the Company funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet the Company’s working capital needs. Accordingly, the Company may not be able to obtain additional financing. If the Company is unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. The Company cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. Management plans to address this uncertainty through a business combination. If a business combination is not consummated by the end of the Combination Period, currently May 8, 2027, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition, the date of mandatory liquidation and subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. 8 GP-ACT III ACQUISITION CORP. NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) Risks and Uncertainties The United States and global markets are experiencing volatility and disruption following the geopolitical instability resulting from the ongoing Russia-Ukraine conflict, the Israel-Hamas conflict and the military conflict involving the United States, Israel and Iran, including the joint U.S.-Israel military operation against Iran in February 2026 and subsequent retaliatory strikes. In response to the ongoing Russia-Ukraine conflict, the North Atlantic Treaty Organization (“NATO”) deployed additional military forces to eastern Europe, and the United States, the United Kingdom, the Europe",
+   "hrough loans or additional investments from our co-sponsors, Sponsor HoldCo, shareholders, officers, directors, or third parties. Our officers, directors and co-sponsors may, but are not obligated to, loan us funds, from time to time or at any time, in whatever amount they deem reasonable in their sole discretion, to meet our working capital needs. Accordingly, we may not be able to obtain additional financing. If we are unable to raise additional capital, it may be required to take additional measures to conserve liquidity, which could include, but not necessarily be limited to, curtailing operations, suspending the pursuit of a potential transaction, and reducing overhead expenses. We cannot provide any assurance that new financing will be available to it on commercially acceptable terms, if at all. Management plans to address this uncertainty through a business combination. If a business combination is not consummated by the end of the Combination Period, currently May 8, 2027, there will be a mandatory liquidation and subsequent dissolution of the Company. Management has determined that the liquidity condition, the date of mandatory liquidation and subsequent dissolution raise substantial doubt about the Company’s ability to continue as a going concern. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after the Combination Period. The Company intends to complete the initial Business Combination before the end of the Combination Period. However, there can be no assurance that the Company will be able to consummate any Business Combination by the end of the Combination Period. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. 28 Contractual Obligations We do not have any long-term debt, capital lease obligation"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/ea031189301ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/ea031189301ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/ea031189301ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/ea031189301ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/gpat-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/gpat-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/gpat-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/gpat-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1834526/000121390026120398/gpat-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-049633",
+ "cik": "1743745",
+ "company": "Greenlane Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-02",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/form8-k.htm",
+  "chars_total": 4284,
+  "items": {
+   "5.02": {
+    "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On October 27, 2026, the Board of Directors (the “Board”) of Greenlane Holdings, Inc. (the “Company”) appointed Peter Kampian as a director of the Company. Mr. Kampian has not been appointed to any committee of the Board as of the date of this report. There is no arrangement or understanding between Mr. Kampian and any other person pursuant to which he was selected as a director. Mr. Kampian will be compensated for his service as a non-employee director in accordance with the Company’s non-employee director compensation program as in effect from time to time, under which he will receive an annual cash fee of $60,000, paid in quarterly installments. Mr. Kampian did not receive an equity award in connection with his appointment. The Company will enter into its form of indemnification agreement for directors and officers with Mr. Kampian, the form of which was filed as Exhibit 10.2 to the Company’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2020.",
+    "chars_total": 1137,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure. On November 2, 2026, the Company issued a press release announcing Mr. Kampian’s appointment. A copy is furnished as Exhibit 99.1. The information in this Item 7.01, including Exhibit 99.1, is furnished and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, and shall not be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such filing.",
+    "chars_total": 621,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/ex99-1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/gnln-20261027.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/gnln-20261027_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/gnln-20261027_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/ex99-1.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Greenlane Appoints Peter Kampian to its Board of Directors Experienced public company chief financial officer and director brings financial reporting and capital markets expertise BOCA RATON, Fla., November 2, 2026 (GLOBE NEWSWIRE) -- Greenlane Holdings, Inc. (“Greenlane” or the “Company”) (Nasdaq: GNLN), a publicly traded company with a digital asset treasury strategy focused on the acquisition, management and strategic deployment of BERA, the native token of the Berachain blockchain network, today announced that its Board of Directors (the “Board”) has appointed Peter Kampian as a director, effective October 27, 2026. The Board has determined that Mr. Kampian is an independent director under Nasdaq listing standards. Following his appointment, the Board consists of four directors. Mr. Kampian is a Chartered Professional Accountant with more than 30 years of experience as a chief financial officer, director and advisor of public and private companies in the energy, cannabis, clean technology and mining sectors. Since 2009, he has served as Chief Executive Officer of Edge Financial Consulting Services Corp., a financial consulting firm providing restructuring, chief financial officer and other advisory services. He has also served as chief financial officer of several public and private companies, including Algonquin Power & Utilities Corp. and Mettrum Health Corp.; as a board advisor to U.S. and Canadian public companies; and as chief restructuring officer of several entities. Mr. Kampian has served as a director of Aduro Clean Technologies Inc. (Nasdaq: ADUR; TSX: ACT) since April 2021 and currently chairs its audit committee, and has been a director of Matador Technologies Inc. (TSXV: MATA), a bitcoin ecosystem and treasury company, since 2024. He previously served as a director of Statehouse Holdings Inc. (formerly Harborside Inc.). He holds the CPA, CA and ICD.D designations. “Peter brings deep public company finance and audit committee experience, along with a working knowledge of how digital asset treasury companies are governed and reported,” said Bruce Linton, Chairman of the Board. “We are pleased to welcome him to the Board.” “I am pleased to join Greenlane’s Board,” said Mr. Kampian. “I look forward to working with my fellow directors and the management team.” About Greenlane Holdings, Inc. Greenlane Holdings, Inc. (Nasdaq: GNLN) is a publicly traded digital asset treasury company focused on accumulating BERA and actively participating in Berachain’s Proof-of-Liquidity infrastructure. For more information, visit www.gnln.com. Investor Contact Tyler Burns, Investor Relations tyler.burns@greenlane.com (613) 697-0367",
+   "chars_total": 2715,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0,
+ "matched": {
+  "8k_cro": {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226049633/ex99-1.htm",
+   "offset": 1496,
+   "chars_total": 2715,
+   "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Greenlane Appoints Peter Kampian to its Board of Directors Experienced public company chief financial officer and director brings financial reporting and capital markets expertise BOCA RATON, Fla., November 2, 2026 (GLOBE NEWSWIRE) -- Greenlane Holdings, Inc. (“Greenlane” or the “Company”) (Nasdaq: GNLN), a publicly traded company with a digital asset treasury strategy focused on the acquisition, management and strategic deployment of BERA, the native token of the Berachain blockchain network, today announced that its Board of Directors (the “Board”) has appointed Peter Kampian as a director, effective October 27, 2026. The Board has determined that Mr. Kampian is an independent director under Nasdaq listing standards. Following his appointment, the Board consists of four directors. Mr. Kampian is a Chartered Professional Accountant with more than 30 years of experience as a chief financial officer, director and advisor of public and private companies in the energy, cannabis, clean technology and mining sectors. Since 2009, he has served as Chief Executive Officer of Edge Financial Consulting Services Corp., a financial consulting firm providing restructuring, chief financial officer and other advisory services. He has also served as chief financial officer of several public and private companies, including Algonquin Power & Utilities Corp. and Mettrum Health Corp.; as a board advisor to U.S. and Canadian public companies; and as chief restructuring officer of several entities. Mr. Kampian has served as a director of Aduro Clean Technologies Inc. (Nasdaq: ADUR; TSX: ACT) since April 2021 and currently chairs its audit committee, and has been a director of Matador Technologies Inc. (TSXV: MATA), a bitcoin ecosystem and treasury company, since 2024. He previously served as a director of Statehouse Holdings Inc. (formerly Harborside Inc.). He holds the CPA, CA and ICD.D designations. “Peter brings deep public company finance and audit committee experience, along with a working knowledge of how digital asset treasury companies are governed and reported,” said Bruce Linton, Chairman of the Board. “We are pleased to welcome him to the Board.” “I am pleased to join Greenlane’s Board,” said Mr. Kampian. “I look forward to working with my fellow directors and the management team.” About Greenlane Holdings, Inc. Greenlane Holdings, Inc. (Nasdaq: GNLN) is a publicly traded digital asset treasury company focused on accumulating BERA and actively participating in Berachain’s Proof-of-Liquidity infrastructure. For more information, visit www.gnln.com. Investor Contact Tyler Burns, Investor Relations tyler.burns@greenlane.com (613) 697-0367"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-119848",
+ "cik": "1975940",
+ "company": "Fly-E Group, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/ea0311824-10q_flyegroup.htm",
+  "chars_total": 214401,
+  "going_concern": [
+   "une 30, 2026 repayment deadline has passed and the Company remains in default under the credit facility. The Company has recorded the outstanding principal balance and has accrued interest in accordance with the contractual interest rates and the post-forbearance interest rate of 15.375 % per annum. On October 30, 2026, Peapack Private Bank & Trust filed a complaint in the Supreme Court of the State of New York, County of Queens, against the Company, two of the Company’s subsidiaries as co-borrowers, certain corporate guarantors, and two individual guarantors. The complaint alleges, among other things, breaches of a $ 5 million revolving credit note, a loan and security agreement, related guaranties, and a forbearance agreement, and seeks to hold the defendants jointly and severally liable for approximately $ 3.94 million in outstanding principal, together with accrued and default interest, late charges, attorneys’ fees, costs, and other expenses. The complaint also seeks, among other relief, possession of certain collateral securing the obligations. The Company is reviewing the complaint and evaluating its available defenses and other responses. Management has determined there is substantial doubt about its ability to continue as a going concern. Management plans to alleviate the going concern risk through (i) equity financing to support the Company’s working capital; (ii) other available sources of financing (including debt) from banks and other financial institutions; and (iii) financial support from the Company’s related parties. There is no assurance that the Company will be successful in implementing the foregoing plans or that additional financing will be available to the Company on commercially reasonable terms, or at all. The Company’s inability to secure needed financing when required could require material changes to the Company’s business plans and could have a material adverse effect on the Company’s ability to continue as a going concern and results of operations. The consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and liquidation of liabilities in the normal course of business. The consolidated financial statements do not include any adjustments that might result from the outcome of such uncertainties. 7 2 — SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES (a) Basis of Prese",
+   "st and forbearance fee of the loan, respectively. The Company entered into a forbearance and modification agreement with the bank on May 28, 2026, extending the repayment deadline to June 30, 2026, at an interest rate of 12.875%, and the agreement requires the Company to pay $123,877 in interest and a $4,000 forbearance fee in respect of the loan. During the six months ended September 30, 2026, the Company paid $94,753 of interest on this loan. Upon expiration of the forbearance period on June 30, 2026, the interest rate increased to 15.375% per annum in accordance with the forbearance agreement. As of the date of this report, the June 30, 2026 repayment deadline has passed and the Company remains in default under the credit facility. The Company has recorded the outstanding principal balance and has accrued interest in accordance with the contractual interest rates and the post-forbearance interest rate of 15.375% per annum. The Company is in ongoing negotiations with the bank for a renewal or further extension; however, there can be no assurance that such negotiations will be successful or that the bank will not exercise its remedies under the loan documents. These factors raise substantial doubt as to the Company’s ability to continue as a going concern. For the next 12 months from the issuance date of this report, we plan to alleviate the going concern risk through (i) equity financing to support the Company’s working capital; (ii) other available sources of financing (including debt) from banks and other financial institutions; and (iii) financial support from the Company’s related parties. The issuance and sale of additional equity would result in further dilution to our stockholders. The incurrence of indebtedness would result in increased fixed obligations and could result in operating covenants that would restrict our operations. We cannot assure you that financing will be available in amounts or on terms acceptable to us, if at all. In the event that financing sources are not available, or that we are unsuccessful in increasing our gross profit margin and reducing operating losses, we may be unable to implement our current plans for expansion, repay debt obligations or respond to competitive pressures, any of which would have a material adverse effect on our business, financial condition and results of operations and may materially adversely affect"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/ea031182401ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/ea031182401ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/ea031182401ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/ea031182401ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/flye-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/flye-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/flye-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/flye-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1975940/000121390026119848/flye-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

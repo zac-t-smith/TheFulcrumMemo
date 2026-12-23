@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001390478-26-000020",
+ "cik": "1390478",
+ "company": "SELLAS Life Sciences Group, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm",
+  "chars_total": 88072,
+  "going_concern": [
+   "iwan (\"SLS009 Territory\"). Both GPS and SLS009 have potential as monotherapies or in combination with other immunotherapeutic agents to address a broad spectrum of hematologic, or blood, cancers and solid tumor indications. 2. Liquidity During the nine months ended September 30, 2026, the Company received approximately $ 85.1 million from the exercise of 50.4 million outstanding warrants at a weighted average exercise price of $ 1.69 per share. In March 2026, the Company entered into a sales agreement with TD Securities (USA) LLC (\"TD Cowen\") to sell shares of its common stock, from time to time, with aggregate gross proceeds of up to $ 150.0 million, through an at-the-market equity offering program (the \"2026 ATM\"). The Company has not sold any shares of common stock pursuant to the 2026 ATM to date. As of September 30, 2026, the Company had cash and cash equivalents of approximately $ 134.7 million and restricted cash and cash equivalents of $ 0.1 million. In accordance with Accounting Standards Codification (\"ASC\") 205-40, Presentation of Financial Statements - Going Concern , the Company evaluated whether there are conditions and events, considered in the aggregate, that raise substantial doubt about its ability to continue as a going concern within one year after the consolidated financial statements are issued. The Company expects its cash and cash equivalents will be sufficient to fund its current planned operations for at least the next twelve months from the date of issuance of these consolidated financial statements, although the Company may pursue additional capital resources through public or private equity or debt financings or by entering into additional license agreements or collaborations with other companies. Management's expectations with respect to its ability to fund current planned operations are based on estimates that are subject to risks and uncertainties. If actual results are different from management's estimates, the Company may need to seek additional strategic or financing opportunities sooner than would otherwise be expected. There is no guarantee that any of these strategic or financing opportunities will be executed or executed on favorable terms, and some could be dilutive to existing stockholders. If the Company is unable to obtain additional funding on a timely basis, it may be forced to significantly curtail, delay, or dis"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930ex311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930ex312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930ex321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930ex322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

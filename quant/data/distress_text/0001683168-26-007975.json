@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001683168-26-007975",
+ "cik": "2112634",
+ "company": "Sensei Harbor Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-10-20",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/senseiharbor_10q-083126.htm",
+  "chars_total": 41524,
+  "going_concern": [
+   "he Company’s audited financial statements and notes filed with the SEC for the year ended May 31, 2026. Going Concern The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“GAAP”), which contemplate the continuation of the Company as a going concern. The Company is an early-stage company with limited revenues. It had an accumulated deficit of $ 27,571 and a negative working capital of $ 48,821 as of August 31, 2026. As of May 31, 2026, the Company had an accumulated deficit of $ 21,162 and a net loss of $ 12,878 for the year ended May 31, 2026. In addition, the Company had not yet established a stable source of revenues sufficient to cover operating costs and allow it to continue operations over an extended period of time. Management expects that the Company will continue to require additional capital to fund its operations in the near term. The Company intends to obtain additional financing through equity or debt financings and other potential capital sources. However, there can be no assurance that such financing will be available on acceptable terms, or at all. These conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the financial statements are issued. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. 8 Use of Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amount of revenues and expenses during the reporting period. Actual results could differ from those estimates. Cash and Cash Equivalents The Company considers all highly liquid investments with original maturities of three months or less to be cash equivalents. Revenue Recognition The Company recognizes revenue in accordance with Accounting Standards Update (“ASU”) No. 2014-09, “Revenue from Contracts with Customer” . The Company applies the following five steps in order to determine the appropriate amount of revenue to be recognized as it fulfills its obligations under each of its agreements: Step 1: Identify the contract with a"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/senseiharbor_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/senseiharbor_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/none-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/none-20260831_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/none-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/none-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2112634/000168316826007975/none-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001683168-26-008696",
+ "cik": "1511820",
+ "company": "Stemtech Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stemtech_i10q-093026.htm",
+  "chars_total": 100569,
+  "going_concern": [
+   "ccounting principles generally accepted in the United States of America (“U.S. GAAP”) and considering the requirements of the United States Securities and Exchange Commission (“SEC”). All intercompany accounts and transactions have been eliminated in consolidation. Going Concern The accompanying consolidated financial statements have been prepared on a going concern basis of accounting, which contemplates continuity of operations, realization of assets and classification of liabilities and commitments in the normal course of business. The accompanying consolidated financial statements do not reflect any adjustments relating to the recoverability and classification of recorded asset amounts or the amounts and classifications of liabilities that might result if the Company is unable to continue as a going concern. The Company has experienced recurring net losses and negative cash flows from operations since inception and has an accumulated deficit of approximately $ 36.8 million and a working capital deficiency of approximately $ 10.7 million at September 30, 2026. The Company has funded its activities to date almost exclusively from debt and equity financing. These conditions raise substantial doubt about the Company's ability to continue as a going concern. The Company will continue to require substantial funds to implement its new investment acquisition plans. Management's plans in order to meet its operating cash flow requirements include financing activities such as private placements of its common stock, preferred stock offerings, and issuances of debt and convertible debt instruments. The Company’s ability to continue as a going concern for the next twelve months from the issuance of these consolidated financial statements depends on its ability to execute its business plan, increase revenue, and reduce expenditures. The Company has reduced its labor force, cut out significant overhead and increased sales in attempts to address the above. Cash and Cash Equivalents Cash and cash equivalents include investments in highly liquid financial instruments with original maturities of three months or less. The Company maintains accounts at financial institutions that, from time to time, may exceed the federal depository insurance coverage limit. On September 30, 2026, the uninsured cash balance amounted to approximately $ 0.00 . Inventory The Company values inven",
+   "ely. During the nine months ended September 30, 2026, we met our short-term liquidity requirements primarily through the conversion of outstanding convertible debt obligations into equity, notes payable financing, including inventory financing and a business advance from Channel Partners Capital, LLC, and the utilization of our factoring facility. As of September 30, 2026, our current assets were $558,275, compared to $457,062 as of December 31, 2025. The increase in current assets was primarily attributable to increases in inventory as the Company continued to replenish product levels. As of September 30, 2026, our current liabilities were $11,221,410, compared to $10,587,013 as of December 31, 2025. Current liabilities at September 30, 2026 were comprised of $5,910,763 of accounts payable and accrued expenses, $2,711,999 in notes payable, $1,832,414 in convertible debentures net of discounts, $762,918 in factoring liabilities, and $3,316 of deferred revenues. Our working capital deficit at September 30, 2026 was $10,663,135 compared to a working capital deficit of $10,129,951 at December 31, 2025. The Company continues to carry a significant working capital deficit, which raises substantial doubt about its ability to continue as a going concern. See Note 2 to the accompanying condensed consolidated financial statements. 26 Cash Flows from Operating Activities For the nine months ended September 30, 2026, net cash used in operating activities was $777,119, compared to $610,584 for the same period in 2025, reflecting an increase in cash used of $166,535. The primary non-cash adjustments to reconcile net loss to operating cash flows for the nine months ended September 30, 2026 included depreciation and amortization of $125,619; non-cash stock-based compensation of $328,388 and shares issued for services of $305,744; and a non-cash loss on extinguishment of debt of $123,444. Changes in working capital during the nine months ended September 30, 2026 included an increase in accounts receivable of $6,400; an increase in inventory of $78,982; a decrease in prepaid expenses and other current assets of $1,479; an increase in accounts payable and accrued expenses of $500,502; a decrease in long term deposits of $16,480; and a decrease in deferred revenues of $168,169, reflecting the net effect of customer prepayments and subsequent order fulfillment. Cash Flows from"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stemtech_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stemtech_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stemtech_ex3201.htm",
+   "description": "CERTIFICATION OF"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stemtech_ex3202.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stek-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stek-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stek-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stek-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1511820/000168316826008696/stek-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

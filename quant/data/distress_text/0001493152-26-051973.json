@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-051973",
+ "cik": "1871181",
+ "company": "FAMILY OFFICE OF AMERICA, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/form10-q.htm",
+  "chars_total": 154768,
+  "going_concern": [
+   "hief operating decision maker, Mr. Pat Adams, the Company’s Chief Executive Officer, who comprehensively manages the entire business. The Company does not currently operate any separate lines of businesses. Going Concern The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates, among other things, the realization of assets and satisfaction of liabilities in the normal course of business. The Company had an accumulated deficit of $ 4,926,259 at September 30, 2026, had a working capital deficit of $ 319,606 and $ 308,174 at September 30, 2026 and December 31, 2025, respectively, had a net loss of $ 41,362 and a net profit of $ 97,281 , and a net loss of $ 50,944 and $ 249,493 for the three and nine months ended September 30, 2026 and 2025, respectively, and net cash provided by operating activities of $ 442,223 and net cash used in operating activities of $ 100,988 for the nine months ended September 30, 2026 and 2025, respectively, with $ 1.7 M of revenue for the nine months ended September 30, 2026 and positive operating cash flow, but a lack of operational history. These matters raise substantial doubt about the Company’s ability to continue as a going concern. While the Company is attempting to expand operations and generate revenues, the Company’s cash position may not be significant enough to support the Company’s daily operations. Management intends to raise additional funds by way of a private offering. Management believes that the actions presently being taken to further implement its business plan and generate revenues provide the opportunity for the Company to continue as a going concern. While management believes in the viability of its strategy to generate revenues and in its ability to raise additional funds or transact an asset sale, there can be no assurances to that effect or on terms acceptable to the Company. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate revenues. 12 The condensed consolidated financial statements do not include any adjustments that might be necessary if the Company is unable to continue as a going concern. NOTE 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES This summary of significant accounting policies of the Company is pres",
+   "ember 30, 2025 primarily due to increases in warrants for services, stock based compensation - related parties, professional fees, consulting fees, and general and administration costs. Liquidity and Capital Resources Going Concern The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates, among other things, the realization of assets and satisfaction of liabilities in the normal course of business. The Company had an accumulated deficit of $4,926,259 at September 30, 2026, had a working capital deficit of $319,606 and $308,174 at September 30, 2026 and December 31, 2025, respectively, had a net loss and a net profit of $41,362 and $97,281, and a net loss of $50,944 and $249,493 for the three and nine months ended September 30, 2026 and 2025, respectively, and net cash provided by operating activities of $442,223 and net cash used in operating activities of $100,988 for the nine months ended September 30, 2026 and 2025, respectively, with $1.7M of revenue for the nine months ended September 30, 2026 and positive operating cash flow, but a lack of operational history. These matters raise substantial doubt about the Company’s ability to continue as a going concern. While the Company is attempting to expand operations and increase revenues, the Company’s cash position may not be significant enough to support the Company’s daily operations. Management intends to raise additional funds by way of a public offering or an asset sale transaction. Management believes that the actions presently being taken to further implement its business plan and generate revenues provide the opportunity for the Company to continue as a going concern. While management believes in the viability of its strategy to generate revenues and in its ability to raise additional funds or transact an asset sale, there can be no assurances to that effect or on terms acceptable to the Company. The ability of the Company to continue as a going concern is dependent upon the Company’s ability to further implement its business plan and generate revenues. The condensed consolidated financial statements do not include any adjustments that might be necessary if we are unable to continue as a going concern. General – Overall, we had an increase in cash flows for nine months ended September 30, 2026 of $599,653"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/fofa-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/fofa-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/fofa-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/fofa-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1871181/000149315226051973/fofa-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,61 @@
+{
+ "accession_no": "0001104659-26-125167",
+ "cik": "1819411",
+ "company": "Gain Therapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930x10q.htm",
+  "chars_total": 153941,
+  "going_concern": [
+   "0, 2026, the results of its operations and its statements of stockholders’ equity and its statements of cash flows for the periods ended September 30, 2026 and 2025. The results for the periods ended September 30, 2026 and 2025 are not necessarily indicative of the results to be expected for the year ending December 31, 2026, any other interim periods, or any future year or period. These interim condensed consolidated financial statements should be read in conjunction with the audited consolidated financial statements as of and for the year ended December 31, 2025, and the notes thereto, which are included in the Annual Report. The accompanying interim condensed consolidated financial statements reflect the application of significant accounting policies as described below and elsewhere in these notes to the unaudited interim condensed consolidated financial statements. As of September 30, 2026, the Company’s significant accounting policies and estimates, which are detailed in the Annual Report, have not changed. 12 Table of Contents Going Concern At each reporting period, the Company evaluates whether there are relevant conditions or events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company has incurred recurring losses and negative cash flows from operations since its inception and has primarily funded these losses through the completion of its IPO in March 2021, other equity financings, and research grants. The Company anticipates incurring additional losses until such time, if ever, that it can generate significant sales of its product candidates currently in development. Substantial additional capital will be needed by the Company to fund its operations and to develop its product candidates. The Company’s activities have consisted primarily of performing research and conducting preclinical and clinical studies, organizing and staffing the Company, expanding its operations, securing financing, developing and securing its in-licensed technology. The Company faces risks associated with early-stage biotechnology companies whose product candidates are in development. Product candidates currently under development will require significant additional research and development efforts, including extensive preclini",
+   "nical and clinical studies, organizing and staffing the Company, expanding its operations, securing financing, developing and securing its in-licensed technology. The Company faces risks associated with early-stage biotechnology companies whose product candidates are in development. Product candidates currently under development will require significant additional research and development efforts, including extensive preclinical and clinical testing, establishing manufacturing capacity and obtaining regulatory approval prior to commercialization. These efforts require significant amounts of additional capital for the Company to complete its research and development activities, achieve its research and development objectives, defend its intellectual property rights, and recruit and retain skilled personnel and key members of management. Even if the Company’s product development efforts are successful, it is uncertain when, if ever, the Company will realize revenue from product sales. In accordance with ASC 205-40, “Presentation of Financial Statements – Going Concern”, the Company has evaluated whether there are certain conditions and events, considered in the aggregate, that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that the financial statements are issued. The Company assessed that its existing cash and cash equivalents of $ 11.7 million as of September 30, 2026 will not be sufficient to fund its estimated operating and capital expenditures for a period of at least 12 months from the date these financial statements are issued. Because of the current liquidity situation and lack of expected revenues in the foreseeable future, substantial doubt exists about its ability to continue as a going concern. The Company will need to obtain additional capital and/or other funding in order to continue operations beyond the second quarter of 2027. Management plans to raise additional capital primarily through private and/or public equity financings and/or convertible debt financings. As an additional action, management is currently reviewing the cost structure throughout the organization, looking for opportunities to optimize expenditures and create efficiencies with the objective of improving the Company’s overall cash burn rate, optimizing the research and development expenses and reducing general",
+   "en. Cash requirements may vary materially from those now planned because of changes in direction of our research and development programs, competitive and technical advances, patent developments, regulatory changes or other developments. If adequate additional funds are not available when required, or if we are unsuccessful in entering into partnership agreements for further development of our pipeline, management may need to curtail our development efforts and planned operations to conserve cash. ​ 33 Table of Contents Going Concern ​ As of September 30, 2026 and December 31, 2025, we had an accumulated deficit of $114.8 million and $101.4 million, respectively, and as of September 30, 2026, we had cash and cash equivalents of $11.7 million. During the three and nine months ended September 30, 2026, we incurred net losses of $3.2 million and $13.4 million, respectively. During the nine months ended September 30, 2026, we incurred negative cash flows from operations of $12.5 million. Our current operating plan indicates that we will continue to incur losses from operations and negative cash flows from operating activities. Our projected cash outflows for the upcoming periods raise substantial doubt about our ability to continue as a going concern for at least 12 months from the issuance of the financial statements included elsewhere in this Quarterly Report. We will need to raise additional capital to fund continued operations beyond the second quarter of 2027. We plan to address our liquidity needs by taking steps to improve our operations and cash position, including identifying access to future capital and potential cost-reduction measures. ​ Financing Requirements; Current Financing Environment Until such time, if ever, as we can generate substantial product revenues to support our business and corporate strategy, we expect to finance our cash needs through a combination of public and private equity offerings, including at-the-market offerings, debt financings, government or private party grants, collaborations, strategic alliances and licensing arrangements. We may not be able to obtain financing on acceptable terms, or at all, and we may not be able to enter into strategic alliances or other arrangements on favorable terms, or at all. The terms of any financing may adversely affect our holdings or the rights of our stockholders. If we are unable to obt"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125167/ganx-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

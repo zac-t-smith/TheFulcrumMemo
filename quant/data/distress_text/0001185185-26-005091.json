@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001185185-26-005091",
+ "cik": "2091680",
+ "company": "Bitari Inc",
+ "form": "NT 10-K",
+ "filed_date": "2026-10-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005091/biaint10k073126.htm",
+  "chars_total": 4145,
+  "nt_narrative": {
+   "text": "Bitari Inc. (the “Company”) is unable, without unreasonable effort or expense, to file its Annual Report on Form 10-K for the fiscal year ended July 31, 2026 (the “Form 10-K”) by the filing deadline due to a delay experienced by the Company in completing its financial statements and other disclosures in the Form 10-K. As a result, the Company is still in the process of completing its audit for the fiscal year ended July 31, 2026, and compiling certain other required information for its Form 10-K. The Company anticipates that it will file the Form 10-K no later than the fifteenth calendar day following the prescribed due date.",
+   "chars_total": 633,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

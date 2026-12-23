@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001683168-26-009736",
+ "cik": "1787740",
+ "company": "Valion Bio, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-22",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009736/valion_8k.htm",
+  "chars_total": 3700,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 16, 2026, Valion Bio, Inc. (the “Company”) received a deficiency letter (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that it is not in compliance with Nasdaq Listing Rule 5550(b)(1) (“Rule 5550(b)(1)”), which requires a listed company to maintain stockholders’ equity of at least $2,500,000. The Notice states that the Company reported a stockholders’ equity deficiency of $12,400,000 in its Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2026, and that, as of the date of the Notice, the Company did not satisfy either of the alternatives to the stockholders’ equity requirement set forth in Nasdaq Listing Rules 5550(b)(2) and 5550(b)(3), which require a market value of listed securities of at least $35 million or net income from continuing operations of at least $500,000 in the most recently completed fiscal year, or in two of the three most recently completed fiscal years, respectively. The Company has until February 1, 2027, to submit to Nasdaq a plan to regain compliance with Rule 5550(b)(1). The Company is evaluating alternatives available to it to regain compliance and intends to timely submit a plan. 2",
+    "chars_total": 1346,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009736/vbio-20261216.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009736/vbio-20261216_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009736/vbio-20261216_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

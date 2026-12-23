@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001213900-26-116410",
+ "cik": "1890361",
+ "company": "ASPAC III Acquisition Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ea0308532-10q_aspac3.htm",
+  "chars_total": 148163,
+  "going_concern": [
+   "sh on hand is insufficient, the Company may need to obtain additional financing in order to meet its obligations. 11 The Company has until November 12, 2028 to consummate the initial Business Combination (assuming no further extensions). There is no assurance that the Company’s plans to consummate a Business Combination will be successful by November 12, 2028. If the Company does not complete a Business Combination, the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. Notwithstanding management’s belief that the Company would have sufficient funds to execute its business strategy, there is a possibility that business combination might not happen within the Combination Period. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standard Board’s Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, management has determined that the mandatory liquidation, should a Business Combination not occur, and potential subsequent dissolution, along with the need to receive additional financing, raise substantial doubt about the Company’s ability to continue as a going concern until the earlier of the consummation of the Business Combination or the date the Company is required to liquidate. The unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Risks and Uncertainties Various social and political circumstances in the U.S. and around the world (including rising trade tensions between the U.S. and China, and other uncertainties regarding actual and potential shifts in the U.S. and foreign, trade, economic and other policies with other countries), may contribute to increased market volatility and economic uncertainties or deterioration in the U.S. and worldwide. As a result of these circumstances and the ongoing global conflicts and/or other future global conflicts, the Company’s ability to consummate a Business Combination, or the operations of a target business with which the Company ultimately consummates a Business Combination, may be materially and adversely affected. In addition, the Company’s ability to consummate a transaction may be dependent on the ability to raise equity and debt fi",
+   "or incur debt in connection with such Business Combination. Subject to compliance with applicable securities laws, we would only complete such financing simultaneously with the completion of our Business Combination. If we are unable to complete our Business Combination because we do not have sufficient funds available to us, we will be forced to cease operations and liquidate the Trust Account. In addition, following our Business Combination, if cash on hand is insufficient, we may need to obtain additional financing in order to meet our obligations. In addition, if the Company is unable to complete a Business Combination within the Combination Period, the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful. In connection with the Company’s assessment of going concern considerations in accordance with Financial Accounting Standards Board (“FASB”) Accounting Standards “Codification Subtopic 205-40, Presentation of Financial Statements - Going Concern”, management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern. The management’s plan in addressing this uncertainty is through the Working Capital Loan (see Note 5). In addition, if the Company is unable to complete a Business Combination within the Combination Period, the Company’s board of directors would proceed to commence a voluntary liquidation and thereby a formal dissolution of the Company. There is no assurance that the Company’s plans to consummate a Business Combination will be successful within the Combination Period. As a result, management has determined that such an additional condition also raises substantial doubt about the Company’s ability to continue as a going concern. The interim unaudited condensed consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty. Off-Balance Sheet Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, whi"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ea030853201ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ea030853201ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ascb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ascb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ascb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ascb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1890361/000121390026116410/ascb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

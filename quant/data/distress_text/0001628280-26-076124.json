@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001628280-26-076124",
+ "cik": "1814287",
+ "company": "Abacus Global Management, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-30",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125.htm",
+  "chars_total": 5314,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing As previously disclosed in a Form 12b-25 Notification of Late Filing (the “Form 12b-25”) filed by Abacus Global Management, Inc. (the “Company”) on November 17, 2026, the Company is delayed in filing its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 (the “Form 10-Q”) with the U.S. Securities and Exchange Commission (the “SEC”). On November 25, 2026, the Company received written notice (the “Notice”) from the New York Stock Exchange (the “NYSE”) notifying the Company that it is not in compliance with the NYSE’s continued listing standards as set forth in Section 802.01E of the NYSE Listed Company Manual due to the Company’s failure to timely file its Form 10-Q. Under the NYSE’s rules, the Company can regain compliance with this NYSE listing standard by filing the Form 10-Q with the SEC on or before May 14, 2027. In accordance with the NYSE notice, the Company has contacted the NYSE to discuss the status of its Form 10-Q filing. The Company is working to complete its Form 10-Q as soon as practicable and to file the Form 10-Q with the SEC within the six-month period provided by the rules of the NYSE. The NYSE further noted that, if the Company fails to file the Form 10-Q within the six-month period, the NYSE may grant, at its sole discretion, an extension of up to six additional months for the Company to regain compliance, depending on the Company’s specific circumstances. The Notice also provides that the NYSE may nevertheless commence suspension and delisting proceedings at any time if it deems that the circumstances warrant. The Company currently expects to file the Form 10-Q within the six-month period granted by the Notice; however, there can be no assurance that the Form 10-Q will be filed within such period.",
+    "chars_total": 1876,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events The Company has recently received inquiries and requests for information from the U.S. Securities & Exchange Commission and the U.S. Attorney’s Office for the Southern District of New York. The inquiries appear to relate primarily to matters addressed in the 2025 short seller report, the Company's ongoing litigation with Coventry, accounting for capital account credits provided to the limited partners of certain private funds established by the Company starting in the second quarter of 2025, and accounting associated with certain transactions between the Company and its related party funds. The Company’s Board of Directors has established a Special Committee that has retained counsel to oversee the response to these inquiries. The Company is cooperating and responding to the governmental inquiries.",
+    "chars_total": 832,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026076124/abl-20261125_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

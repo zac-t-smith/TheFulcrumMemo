@@ -1,0 +1,59 @@
+{
+ "accession_no": "0001628280-26-072709",
+ "cik": "2131524",
+ "company": "Braveheart Bio, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930.htm",
+  "chars_total": 464234,
+  "going_concern": [
+   ", par value $ 0.0001 per share. Liquidity and Capital Resources Since inception, the Company has devoted substantially all of its resources to research and development activities, business planning, establishing and maintaining its intellectual property portfolio, hiring personnel, raising capital, and providing general and administrative support for these operations. The Company has a limited operating history, and the sales and income potential of its business is unproven. The Company has incurred net losses and negative cash flows from operating activities since its inception and expects to continue to incur net losses into the foreseeable future as it continues the development of its therapeutic candidates. As of September 30, 2026, the Company had an accumulated deficit of $ 122.4 million and cash, cash equivalents and investments of $ 503.5 million. For the nine months ended September 30, 2026 and 2025, the Company had a net loss of $ 55.8 million and $ 59.6 million, respectively, and net cash used in operating activities of $ 46.5 million and $ 0.7 million, respectively. The Company has evaluated whether there are conditions and events considered in the aggregate that raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date that these condensed financial statements are issued. As of November 10, 2026, the issuance date of the condensed financial statements, the Company expects that its cash, cash equivalents and investments will be sufficient to fund its operating expenses and capital expenditure requirements for at least the next twelve months. The Company will need additional financing to support its continuing operations and pursue its growth strategy. Until such time as the Company can generate significant revenue from product sales, if ever, the Company expects to finance its cash needs through a combination of equity offerings, debt or royalty financings, and collaborations. The Company may not be able to obtain financing on acceptable terms, or at all, and the Company may not be able to enter into collaborations or other arrangements. The terms of any financing may adversely affect the holdings or the rights of the Company’s stockholders. If the Company is 12 Table of Contents unable to obtain sufficient funding, the Company will be forced to delay, scale back or discontinue some or all o"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/brve-q32610xqexhibit311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/brve-q32610xqexhibit312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/brve-q32610xqexhibit321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2131524/000162828026072709/bhb-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

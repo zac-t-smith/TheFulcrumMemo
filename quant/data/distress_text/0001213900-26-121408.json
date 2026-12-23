@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-121408",
+ "cik": "1769624",
+ "company": "Triller Group Inc.",
+ "form": "NT 10-Q",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1769624/000121390026121408/ea0312592-nt10q_triller.htm",
+  "chars_total": 3866,
+  "nt_narrative": {
+   "text": "The registrant has determined that it is unable, without unreasonable effort or expense, to file its Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 by the prescribed due date because it requires additional time to complete the financial statements and to prepare the Form 10-Q. The registrant anticipates that it will require additional time allowed to review its financial statements to ensure adequate disclosure of the financial information required to be included in the Form 10-Q.",
+   "chars_total": 509,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

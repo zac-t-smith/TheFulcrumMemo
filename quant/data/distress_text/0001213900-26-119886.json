@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001213900-26-119886",
+ "cik": "1841330",
+ "company": "Pasithea Therapeutics Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ea0310948-10q_pasithea.htm",
+  "chars_total": 109214,
+  "going_concern": [
+   "dependent on obtaining additional working capital funding from the sale of equity and/or debt securities in order to continue to execute its development plans and continue operations. 5 The accompanying condensed consolidated financial statements have been prepared as if the Company will continue as a going concern. The Company has incurred significant operating losses and negative cash flows from operations since inception. On September 30, 2026, the Company had cash and cash equivalents of approximately $ 41.2 million and an accumulated deficit of approximately $ 84.7 million. The Company has incurred recurring losses, has experienced recurring negative operating cash flows, and requires significant cash resources to execute its business plans. Historically, the Company’s major sources of cash have been comprised of proceeds from various public and private offerings of its capital stock. The Company is dependent on obtaining additional working capital funding from the sale of equity and/or debt securities in order to continue to execute its development plans and continue operations. Management considered whether or not there are conditions or events, in the aggregate, that raise substantial doubt about the entity’s ability to continue as a going concern, and concluded that there are none as it estimates that its cash, cash equivalents and marketable securities will be sufficient to fund its operating expenses and capital expenditure requirements for at least 12 months from the issuance date of these condensed consolidated financial statements. NOTE 2 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES AND NEW ACCOUNTING STANDARDS Basis of Presentation The accompanying unaudited condensed consolidated financial statements as of and for the three and nine months ended September 30, 2026 and 2025 have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and with the instructions to Article 10 of Regulation S-X. In the opinion of management, the unaudited condensed consolidated financial statements include all adjustments, consisting only of normal recurring adjustments, considered necessary for a fair presentation of the Company’s condensed consolidated financial position as of September 30, 2026 and the condensed consolidated results of operations and cash flows for"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ea031094801ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ea031094801ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ea031094801ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ea031094801ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ktta-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ktta-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ktta-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ktta-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841330/000121390026119886/ktta-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

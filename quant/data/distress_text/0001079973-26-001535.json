@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001079973-26-001535",
+ "cik": "1396536",
+ "company": "DUOS TECHNOLOGIES GROUP, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duos_10q-093026.htm",
+  "chars_total": 281486,
+  "going_concern": [
+   "In September 2025, the FASB issued ASU No. 2025-06, Intangibles: Goodwill and Other‒Internal-Use Software (Subtopic 350-40): Targeted Improvements to the Accounting for Internal-Use Software (ASU 2025-06). The guidance modernizes the recognition and disclosure framework for internal-use software costs by removing all references to software development project stages so that the guidance is neutral to different software development methods. This ASU is effective for annual reporting periods beginning after December 15, 2027, and interim reporting periods within those annual reporting periods, and can be applied using a prospective, retrospective or modified transition approach with early adoption permitted. The Company is evaluating the impact of adopting ASU 2025-06. Management does not believe that any other recently issued, but not yet effective accounting pronouncements, if adopted, would have a material effect on the accompanying financial statements. NOTE 2 – LIQUIDITY Under Accounting Codification ASC 205, Presentation of Financial Statements—Going Concern (Subtopic 205-40) (“ASC 205-40”), the Company has the responsibility to evaluate whether conditions and/or events raise substantial doubt about its ability to meet its future financial obligations as they become due within one year after the date that the financial statements are issued. As required by ASC 205-40, this evaluation shall initially not take into consideration the potential mitigating effects of plans that have not been fully implemented as of the date the financial statements are issued. Management has assessed the Company’s ability to continue as a going concern in accordance with the requirement of ASC 205-40. As reflected in the accompanying consolidated financial statements, the Company had net income of $ 45,216,449 for the nine months ended September 30, 2026. During the same period, cash used by operating activities was $ 779,166 . The working capital surplus and accumulated deficit as of September 30, 2026, were $ 105,547,985 and $ 38,986,591 , respectively. Recently on February 26, 2026, the Company priced a public offering of its common stock for gross proceeds of approximately $ 65 million. The offering closed on March 2, 2026, and was conducted pursuant to the Company’s effective shelf registration statement on Form S-3 and related prospectus supplements filed with the SEC."
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/ex31x1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/ex31x2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/ex32x1.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/ex32x2.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duot-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duot-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duot-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duot-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001535/duot-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

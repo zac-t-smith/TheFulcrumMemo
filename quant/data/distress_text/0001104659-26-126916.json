@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001104659-26-126916",
+ "cik": "1893899",
+ "company": "Alaska Silver Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-20260930x10q.htm",
+  "chars_total": 92082,
+  "going_concern": [
+   "d. The Company is a public company whose common shares are listed for trading on the TSX Venture Exchange (“TSXV”) under the symbol “WAM”. The Company’s registered office is 1600-1021 West Hastings St., Vancouver BC V6E 0C3. As discussed further below, the Company is in the mineral exploration and development business. Going Concern These condensed consolidated financial statements have been prepared with the going concern assumption, which assumes that the Company will continue in operation for the foreseeable future and, accordingly, will be able to realize its assets and discharge its liabilities in the normal course of operations. The Company has no current source of operating revenue, has incurred a loss of $ 3,374,696 in the period and has an accumulated operating deficit of $ 52,739,982 . The Company will require further financing to operate and further develop its business. The Company’s ability to realize its assets and discharge its liabilities is dependent upon it obtaining financing as necessary and ultimately upon its ability to dispose of its mineral property interests on a profitable basis or otherwise achieve profitable operations. These material uncertainties cast substantial doubt on the Company’s ability to continue as a going concern. Failure to arrange adequate financing on acceptable terms and/or achieve profitability may have an adverse effect on the Company’s financial position, operational success, cash flow, and prospects. These condensed consolidated financial statements do not give effect to adjustments to assets or liabilities that would be necessary should the Company be unable to continue as a going concern. These adjustments could be material. 2. BASIS OF PRESENTATION AND SIGNIFICANT ACCOUNTING POLICIES Statement of Compliance These condensed consolidated financial statements have been prepared in conformity with generally accepted accounting principles of the United States of America (“US GAAP”) and the rules and regulations of the Securities and Exchange Commission (“SEC”). The condensed consolidated financial statements do not include all disclosures required of annual consolidated financial statements and, accordingly, should be read in conjunction with our annual financial statements for the year ended December 31, 2025. These condensed consolidated financial statements were authorized for issue by the Board of Directors"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-ex31d1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-ex31d2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-ex32d1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-ex32d2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-20260930.xsd",
+   "description": "EX-101.SCH"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-20260930_cal.xml",
+   "description": "EX-101.CAL"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-20260930_def.xml",
+   "description": "EX-101.DEF"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-20260930_lab.xml",
+   "description": "EX-101.LAB"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1893899/000110465926126916/wamff-20260930_pre.xml",
+   "description": "EX-101.PRE"
+  }
+ ],
+ "exhibits": []
+}

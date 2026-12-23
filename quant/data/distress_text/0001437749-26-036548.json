@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001437749-26-036548",
+ "cik": "1056358",
+ "company": "MANNATECH INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/mtex20260930_10q.htm",
+  "chars_total": 140261,
+  "going_concern": [
+   "as part of its ongoing project to make technical corrections, clarifications, and other incremental improvements across numerous areas of the FASB Accounting Standards Codification. These amendments are to enhance clarity and consistency in applying U.S GAAP. ASU- 2025 - 12 is effective for annual and interim periods beginning after December 15, 2026, with early adoption permitted. Certain earnings per share related amendments must be applied retrospectively, while others may be applied prospectively or retrospectively. The Company is currently evaluating the impact of the adoption of ASU 2025 - 12 on its consolidated financial statements and related disclosures. Other recently issued accounting pronouncements did not or are not believed by management to have a material impact on the Company’s present or future financial statements. 13 Table of Contents MANNATECH, INCORPORATED AND SUBSIDIARIES NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS NOTE 2: LIQUIDITY AND GOING CONCERN Basis of evaluation. In accordance with ASC 205‑40, Presentation of Financial Statements — Going Concern , management evaluated whether conditions and events, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date the accompanying consolidated financial statements are issued. The accompanying financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the realization of assets and satisfaction of liabilities in the normal course of business. The consolidated financial statements do not include any adjustments related to the recoverability and classification of recorded asset amounts or the amounts and classifications of liabilities that might result from the outcome of this uncertainty. Conditions and events. As of September 30, 2026 , our cash and cash equivalents was $ 5.4 million and working capital of $ 3.0 million, compared to cash and cash equivalents of $ 6.2 million and working capital of $ 1.8 millio n as of December 31, 2025. The Company experienced a decline in net sales, incurred operating losses and negative cash flows from operating activities during the year ended December 31, 2025, which caused liquidity constraints. Since December 31, 2025, management has substantially implemented the capital discipline, cost reduct",
+   "es and negative cash flows from operating activities during the year ended December 31, 2025, which caused liquidity constraints. Since December 31, 2025, management has substantially implemented the capital discipline, cost reduction, and compensation and headcount measures described in Management’s plans below. These cost-side measures have contributed to an improvement in the Company’s operating cash flow during the nine months ended September 30, 2026, as compared to the operating losses and negative cash flows from operating activities experienced during the year ended December 31, 2025. Net sales, however, have not yet stabilized and continued to decline during the nine months ended September 30, 2026. Management continues to monitor the Company’s sales trends, operating results, and liquidity position closely, and will take further action as circumstances warrant. Management also considered (i) capital expenditure requirements that have historically reduced available liquidity and (ii) an organizational structure that is no longer aligned with the Company’s current operating scale, resulting in inefficiencies and elevated fixed costs. These conditions and events have raised substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. Management ’ s plans . To address the conditions noted above, management has implemented or commenced the following plans: ● Capital discipline : suspension of non‑essential capital expenditures; no discretionary capital projects are planned for fiscal year 2026. ● Cost reduction plan: execution of a comprehensive cost program to better align fixed and variable costs with current operations, including reductions in certain functional areas and fixed selling, general and administrative expenses. ● Margin initiatives : targeted pricing actions and continued supply chain optimization intended to improve gross margin. ● Compensation and cost controls : adjustments to compensation structures and other controls designed to reduce operating expenses and improve cash flow. ● Revenue stabilization and growth : initiatives aimed at stabilizing and increasing revenue to support improved operating performance and liquidity. ● Systems remediation : actions to remediate 2025 order‑processing issues in North America that negatively affected revenue and",
+   "flows from operations, and accordingly does not address the liquidity conditions described above. Separately, for the nine months ended September 30, 2026, net cash provided by operating activities was approximately $ 0.1 million, compared to net cash used in operating activities of approximately $ 3.0 million for the nine months ended September 30, 2025, an improvement due primarily to a reduction in operating losses. A substantial portion of the improvement in net income for the nine -month period, however, is attributable to the non-cash deferred tax benefit recognized in connection with the October 2026 restructuring of certain foreign subsidiaries described above, rather than to a corresponding increase in cash-generative operating performance. Management believes that the plans described above, if successfully implemented, will meaningfully improve the Company’s financial position and liquidity over time, and will continue to monitor the Company’s performance, liquidity, and capital resources closely. Further action will be considered as needed. Notwithstanding these developments, as of the date of this Report, management has not concluded that the conditions giving rise to substantial doubt about the Company’s ability to continue as a going concern have been resolved, and substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued continues to exist. Certain of these actions have been implemented as of the date of this Report. See Item 2, Management’s Discussion and Analysis of Financial Condition and Results of Operations, for further discussion of these initiatives and their status. Management’s plans are subject to inherent risk and uncertainty. There can be no assurance that the Company will be successful in its efforts, and there can be no assurance that management will be able to execute their plan nor that the Company will achieve sufficient revenue, profitable operations, or liquidity to continue as a going concern. 14 Table of Contents MANNATECH, INCORPORATED AND SUBSIDIARIES NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS NOTE 3: INVENTORIES Inventories consist of raw materials, finished goods, and promotional materials. The Company provides an allowance for any slow-moving or obsolete inventories. The allowance for slow-moving inventory obs"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/ex_1011380.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/ex_1011381.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/ex_1011382.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/ex_1011383.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/mtex-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/mtex-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/mtex-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/mtex-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1056358/000143774926036548/mtex-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

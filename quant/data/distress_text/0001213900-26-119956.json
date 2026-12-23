@@ -1,0 +1,74 @@
+{
+ "accession_no": "0001213900-26-119956",
+ "cik": "1972529",
+ "company": "Armlogi Holding Corp.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea0311957-10q_armlogi.htm",
+  "chars_total": 102359,
+  "going_concern": [
+   ", 2026. Net loss As a result of the foregoing, our net loss for the three months ended September 30, 2026 was $4.1 million, compared with $6.5 million for the same period in 2025, representing a decrease in net loss of $2.4 million. 26 Liquidity and Capital Resources Going Concern Our financial statements for the three months ended September 30, 2026 and 2025 have been prepared on a going concern basis, which assumes that the Company will be able to realize its assets and discharge its liabilities in the normal course of business. The Company incurred a net loss of $4.1 million and $1.8 million net cash used in operating activities during the three months ended September 30, 2026 and, as of that date, had a negative working capital of $29.3 million and accumulated deficits of $16.6 million. Without additional financing, the Company may not be able to fund its ongoing operations. In connection with assessment of going concern considerations in accordance with Financial Accounting Standards Board’s Accounting Standards Update (“ASU”) 2014-15, “Disclosures of Uncertainties about an Entity’s Ability to Continue as a Going Concern,” management has determined that these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date In order to strengthen the Company’s liquidity in the foreseeable future, the Company has taken, or expects to undertake, the following measures: ● actively expanding its service offerings to new customers, optimizing warehouse utilization, and developing higher-margin logistics solutions to improve profitability and cash generation; ● planning to execute a cost optimization plan, including delaying certain non-essential capital expenditures, reducing third-party service costs, and improving operational efficiency across warehouse operations to preserve cash flow; and ● pursuing other equity financing activities to fund its operations. The Company can make no assurances that required financing will be available for the amounts needed, or on terms commercially acceptable to the Company, if at all. If one or all of the foregoing measures do not occur or subsequent capital raises are insufficient to bridge financial and liquidity shortfalls, there would likely be a material adverse effect on the Company and would materially adversely affect its ability to continue as a going con"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea031195701ex10-1.htm",
+   "description": "LOAN AGREEMENT BETWEEN ARMSTRONG LOGISTIC INC., AS BORROWER, AND DNA MOTOR, AS L"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea031195701ex10-2.htm",
+   "description": "LOAN AGREEMENT BETWEEN ARMSTRONG LOGISTIC INC., AS BORROWER, AND ATW INC, AS LEN"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea031195701ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea031195701ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea031195701ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/ea031195701ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/btoc-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/btoc-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/btoc-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/btoc-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026119956/btoc-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,64 @@
+{
+ "accession_no": "0001493152-26-049827",
+ "cik": "1922335",
+ "company": "Syra Health Corp",
+ "form": "10-Q",
+ "filed_date": "2026-11-03",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/form10-q.htm",
+  "chars_total": 112981,
+  "going_concern": [
+   "segment performance and deciding how to allocate resources. The amendments in this update were effective for fiscal years beginning after December 15, 2023, and interim periods within fiscal years beginning after December 15, 2024. The Company adopted this standard on a retrospective basis within our annual report for the year ended December 31, 2024, with no material impact to our financial statements. Management does not believe that any recently issued, but not yet effective, accounting pronouncements, if currently adopted, would have a material effect on the Company’s financial statements. F- 9 Note 2 – Going Concern As shown in the accompanying interim financial statements, as of September 30, 2026, the Company had a cash balance of $ 2,383,413 , working capital of $ 2,962,208 and an accumulated deficit of $ 8,884,695 since inception. The Company is too early in its development stage to project revenue with a necessary level of certainty. Therefore, the Company may not have sufficient funds to sustain its operations for the next twelve months from the issuance date of these financial statements and may need to raise additional cash to fund its operations. These factors raise substantial doubt about the Company’s ability to continue as a going concern. The Company has commenced sales and continues to develop its operations. In the event sales do not materialize at the expected rates, management would seek additional financing or would attempt to conserve cash by further reducing expenses. There can be no assurance that the Company will be successful in achieving these objectives. The Company continues to pursue sources of additional capital through debt and financing transactions or arrangements, including equity financing or other means. The Company may not be successful in identifying suitable funding transactions in a sufficient time period or at all and may not obtain the required capital by other means. If the Company does not succeed in raising additional capital, resources may not be sufficient to fund its business. The Company’s ability to scale production and distribution capabilities and further increase the value of its brands, is largely dependent on its success in raising additional capital. From January through April of 2023, the Company raised a total of $ 1,455,000 of capital from the sale of convertible notes. On October 3, 2023, the Co"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/syra-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/syra-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/syra-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/syra-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1922335/000149315226049827/syra-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

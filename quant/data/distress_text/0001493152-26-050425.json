@@ -1,0 +1,54 @@
+{
+ "accession_no": "0001493152-26-050425",
+ "cik": "1022899",
+ "company": "Protagenic Therapeutics, Inc.\\new",
+ "form": "10-Q",
+ "filed_date": "2026-11-06",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/form10-q.htm",
+  "chars_total": 125767,
+  "going_concern": [
+   "30, 2026, the Company had an accumulated deficit of $ 5,660,439 . Management engaged with multiple investors to raise capital that will keep the company on track for filing their planned Investigational New Drug (IND) application in Q1 2027. Additionally, PTIX is continuing to explore strategic and financing options, including possible corporate transactions involving a partnership for its lead program, royalty-based financing arrangements, and other business development opportunities. While there can be no assurance that these efforts will result in additional capital or strategic transactions on acceptable terms, or at all, management believes that these initiatives represent potential avenues to strengthen the Company’s liquidity position. Based on its cash resources as of September 30, 2026, the Company does not have sufficient resources to fund its operations past twelve months from the date these condensed consolidated financial statements are available to be issued. The Company expects that additional capital will be required during the next 12 months to continue executing its business plan and to meet its obligations as they become due. Accordingly, these conditions raise substantial doubt about the Company’s ability to continue as a going concern within one year after the date these financial statements are issued. These financial statements do not include any adjustments to the recoverability and classification of recorded asset amounts or the classification of liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 3 - SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying unaudited condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“U.S. GAAP”) for interim financial information and the rules and regulations of the Securities and Exchange Commission (“SEC”) for interim financial information. In the opinion of the Company’s management, the accompanying condensed consolidated financial statements, as of September 30, 2026 and for the three and six months ended September 30, 2026, reflect all adjustments, consisting of normal, recurring adjustments, considered necessary for a fair presentation of the results. The condensed consolidated balance sheet as of September 30, 2026"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ptix-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ptix-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ptix-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ptix-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226050425/ptix-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

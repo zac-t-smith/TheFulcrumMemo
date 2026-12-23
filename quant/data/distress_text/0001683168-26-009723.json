@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001683168-26-009723",
+ "cik": "2144182",
+ "company": "Jaovi Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-12-22",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/jaovi_i10q-113026.htm",
+  "chars_total": 72328,
+  "going_concern": [
+   "Jaovi Inc. (“the Company”) is a Wyoming development-stage company that develops and operates a cloud-based project management software platform designed for modern teams and organizations. Our executive and business office is located at Coopemangle Los Delfines Casa 94, Puerto Cortes de Osa, Puntarenas, 60504, Costa Rica, our telephone number is +1(307)6556510 and our email address is jaovi.inc@gmail.com. We maintain our statutory registered agent’s office at 30 N Gould St Ste R Sheridan, WY 82801. Note 2 – GOING CONCERN The accompanying financial statements have been prepared in conformity with accounting principles generally accepted in the United States (“GAAP”), which contemplate continuation of the Company as a going concern. The Company had $ 2,487 revenues for the six months ended November 30, 2026. The Company currently has losses and has not completed its efforts to establish a stabilized source of revenue sufficient to cover operating costs over an extended period of time. As reflected in the financial statements, the Company had an accumulated deficit of $ 39,662 on November 30, 2026, a net loss of $ 36,131 for the six months ended November 30, 2026. These factors raise substantial doubt about the Company’s ability to continue as a going concern. Therefore, there is substantial doubt about the Company’s ability to continue as a going concern. Management anticipates that the Company will be dependent, for the near future, on additional investment capital to fund operating expenses The Company intends to position itself so that it will be able to raise additional funds through the capital markets. In light of management’s efforts, there are no assurances that the Company will be successful in this or any of its endeavors or become financially viable and continue as a going concern. Note 3 – SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying financial statements have been prepared in accordance with GAAP. The Company’s year-end is May 31. Use of Estimates The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the reported amounts of assets and liabilities and disclosure of contingent assets and liabilities at the date of the financial statements and the reported amount of revenues and expenses during the reporting period. Actual results could dif",
+   "e to continue in operation. We expect we will require additional capital to meet our long term operating requirements. We expect to raise additional capital through, among other things, the sale of equity or debt securities. LIQUIDITY AND CAPITAL RESOURCES As of November 30, 2026, our total assets were $94,050. Total assets were comprised of $47,252 in current assets and $46,798 in intangible assets. As of November 30, 2026, our current liabilities were $100,744 and Stockholders’ deficit was $6,694. CASH FLOWS FROM OPERATING ACTIVITIES For the six months ended November 30, 2026 net cash flows used in operating activities was $3,965. CASH FLOWS FROM INVESTING ACTIVITIE S For the six months ended November 30, 2026 we have generated $0 in investing activities. CASH FLOWS FROM FINANCING ACTIVITIES For the six months ended November 30, 2026 net cash flows used in financing activities was $41,768. 24 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION OR PLAN OF OPERATIONS We are a development stage corporation with limited operations and limited revenues from our business operations. Our auditors have issued a going concern opinion. This means that our auditors believe there is substantial doubt that we can continue as an on-going business for the next twelve months. We do not anticipate that we will generate significant revenues until we have raised the funds necessary to conduct a marketing program. There is no assurance we will ever generate revenue even if we raised all necessary funds. To meet our need for cash we are attempting to raise money from the offering. We believe that we will be able to raise enough money through offering to expand operations, but we cannot guarantee that once we expand operations we will stay in business after doing so. If we are unable to successfully attract customers or generate sufficient revenues, we may quickly use the proceeds from the offering and will need to obtain additional financing. To provide additional financial flexibility, Mr. Jorge Alberto Oviedo Mora, our sole officer and director, has entered into a written Loan Agreement with the Company pursuant to which he may provide loans to the Company from time to time to support its business operations, software development activities, working capital needs, public company reporting expenses, and implementation of its business plan. The Loan Agreement does not"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/jaovi_ex3101.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/jaovi_ex3102.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/jaovi_ex3201.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/none-20261130.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/none-20261130_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/none-20261130_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/none-20261130_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2144182/000168316826009723/none-20261130_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

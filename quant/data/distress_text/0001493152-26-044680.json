@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-044680",
+ "cik": "1969475",
+ "company": "Bayview Acquisition Corp",
+ "form": "8-K",
+ "filed_date": "2026-09-29",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226044680/form8-k.htm",
+  "chars_total": 6254,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. As previously disclosed, on July 2, 2026, Bayview Acquisition Corp., a Cayman Islands exempted company (the “Company”) received a written notice from the Hearings Panel (the “Panel”) of Nasdaq stating that the Panel had determined to delist the Company’s securities from Nasdaq due to the Company’s failure to complete its business combination with Oabay Inc., a Cayman Islands exempted company limited by shares (“Oabay”) on or before June 19, 2026. Accordingly, the Panel suspended trading of the Company’s securities from Nasdaq, effective as of the open of trading on July 7, 2026. On July 17, 2026, the Company submitted a written Request for Review of Hearings Panel Decision and requested that Nasdaq grant a limited extension of the business combination deadline to December 19, 2026. Nasdaq confirmed receipt of the request on July 20, 2026, and on July 31, 2026, the Company submitted a Memorandum Appealing Hearings Panel Decision to Nasdaq in support of the request. On September 22, 2026, the Company received two written notices from the Listing and Hearing Review Council (the “Council”) of Nasdaq stating that the Council has affirmed the Panel’s decisions to (a) set the June 19, 2026 deadline for the Company to complete its business combination with Oabay, and (b) thereafter, suspend the trading of the Company’s securities. The Company anticipates that Nasdaq will file a Form 25-NSE with the SEC, which will remove the Company’s securities from listing and registration on Nasdaq. The Company intends to list its Ordinary Shares and Rights on the OTC Markets under the tickers “BAYA” and “BAYAR” respectively. On September 16, 2026, the Company’s market maker filed a Form 211 with The Financial Industry Regulatory Authority (FINRA), to initiate a public quotation for the Company’s Ordinary Shares on the OTC Pink Market. There may be a very limited market in which the Company’s securities are traded, and the trading price of the Company’s securities may be adversely affected. The Company can provide no assurance that its securities will trade on this market, whether broker-dealers will continue to provide public quotes of its securities on this market, or whether the trading volume of its securities will be sufficient to provide for an efficient trading market for existing and potential holders of its securities. Forward-Looking Statements This Current Report on Form 8-K may include “forward-looking statements” within the meaning of the safe harbor provisions of the United States Private Securities Litigation Reform Act of 1995. Certain of these forward-looking statements can be identified by the use of words such as “believes,” “expects,” “intends,” “plans,” “estimates,” “assumes,” “may,” “should,” “will,” “seeks,” or other similar expressions. Such statements are subject to certain risks and uncertainties that may cause the Company’s actual results to differ from the expectations expressed in the forward-looking statements. There can be no assurance that the Company will achieve such expectations. The forward-looking statements contained in this report speak only as of the date of this report and the Company undertakes no obligation to publicly update any forward-looking statements to reflect changes in information, events or circumstances after the date of this report, unless required by law.",
+    "chars_total": 3461,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226044680/baya-20260922.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226044680/baya-20260922_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226044680/baya-20260922_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1969475/000149315226044680/baya-20260922_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

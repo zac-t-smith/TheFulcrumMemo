@@ -1,0 +1,39 @@
+{
+ "accession_no": "0001193125-26-448582",
+ "cik": "2056611",
+ "company": "Latigo Biotherapeutics, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-20260930.htm",
+  "chars_total": 501968,
+  "going_concern": [
+   "gative cash flows from operations since its inception and expects to continue to incur substantial losses for the foreseeable future, and its ability to achieve and sustain profitability will depend on the successful development, approval, and commercialization of any product candidates it may develop, and on the achievement of sufficient revenue to support its cost structure. The Company may never achieve profitability and, unless and until it does, it will need to continue to raise additional capital. The Company historically financed its operations primarily through the issuances of convertible promissory notes, demand notes and redeemable convertible preferred stock, and most recently, through sale of its common stock in its IPO. The Company completed its IPO in August 2026, receiving net proceeds of approximately $ 364.4 million after deducting underwriting discounts, commissions, and offering expenses. As a result, the Company's existing cash and cash equivalents are sufficient to fund the Company's operating plans for at least the 12-month period following the date that these unaudited condensed financial statements and accompanying notes were issued. Accordingly, the prior substantial doubt about the Company's ability to continue as a going concern has been alleviated. 2. Summary of Significant Accounting Policies Reverse Stock Split On July 28, 2026 the Company amended its amended and restated certificate of incorporation to effect a 1-for-6.42441 reverse stock split of the Company’s common stock and redeemable convertible preferred stock (the Reverse Stock Split). The par value and authorized shares of the common stock and redeemable convertible preferred stock were not adjusted as a result of the Reverse Stock Split. All issued and outstanding common stock, redeemable convertible preferred stock, options to purchase common stock, and per share amounts contained in the financial statements have been retroactively adjusted to give effect to the Reverse Stock Split for all periods presented. Initial Public Offering In August 2026, the Company completed its IPO, pursuant to which the Company issued and sold 22,080,000 shares of its common stock at a public offering price of $ 18.00 per share (the IPO Price), including 2,880,000 additional shares of its common stock pursuant to the exercise in full by the underwriters of their option to purchase shares"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-ex31_1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-ex31_2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-ex32_1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2056611/000119312526448582/ltgo-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

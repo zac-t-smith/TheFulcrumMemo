@@ -1,0 +1,74 @@
+{
+ "accession_no": "0000909494-26-000013",
+ "cik": "909494",
+ "company": "TUCOWS INC /PA/",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930.htm",
+  "chars_total": 265069,
+  "going_concern": [
+   "Note 19. Redeemable Preferred Units\", and the units were cancelled and retired, which removed Ting’s preferred-unit redemption obligation, accrued preferred return and related Return Breach (as defined in \"Note 19. Redeemable Preferred Units\") exposure. In connection with the purchase of the Series A Preferred Units, the Company provided Ting with a $ 5.0 million intercompany term loan. In addition, Ting sold its Centennial, Colorado data center to the Company for $ 6.0 million cash consideration and has implemented other cost efficiency measures to reduce its cash requirements. As a result of these actions, management has concluded that the substantial doubt about Ting’s ability to meet its obligations within one year of the issuance date of these financial statements has been alleviated. Ting’s third-party debt has no recourse to the Company. Accordingly, the Company’s direct financial exposure to Ting is limited to the intercompany loan, which eliminates on consolidation, and certain contractual guarantees as disclosed in \"Note 19. Redeemable Preferred Units\" and “Note 20. Commitments and Contingencies.\" The Company does not believe that Ting's financial condition gives rise to substantial doubt about the Company's ability to continue as a going concern. 3. Recent Accounting Pronouncements Recent Accounting Pronouncements Not Yet Adopted In November 2024, the FASB issued ASU No. 2024-03, “Income Statement - Reporting Comprehensive Income - Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses” (ASU 2024-03), which requires that a public entity disclose the amounts of (a) purchases of inventory, (b) employee compensation, (c) depreciation and (d) intangible asset amortization included in each relevant expense caption presented on the face of the income statement. The standard also requires an entity to disclose a qualitative description of the amounts remaining in relevant expense captions that are not separately disaggregated quantitatively as well as disclose the total amount of selling expenses and, annually, the entity’s definition of selling expenses. ASU 2024-03 will be effective for annual periods beginning after December 15, 2026, with either retrospective or prospective application. The standard allows for early adoption of these requirements and we are currently evaluating the disclosure impacts of our"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/ex-101xthird_amendmentxtox.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/ex-102xtingfiberxgenerateu.htm",
+   "description": "EX-10.2"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930xexx311.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930xexx312.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930xexx321.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930xexx322.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/tcx-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": []
+}

@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-109913",
+ "cik": "826253",
+ "company": "AURA SYSTEMS INC",
+ "form": "NT 10-Q",
+ "filed_date": "2026-10-15",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/826253/000121390026109913/ea0308793-nt10q_aurasys.htm",
+  "chars_total": 4137,
+  "nt_narrative": {
+   "text": "Aura Systems, Inc. (the “Company”) will be unable to file its Quarterly Report on Form 10-Q for the three months ended August 31, 2026 (the “Form 10-Q”) by the prescribed due date because the Company requires additional time to finalize its financial statements. The delay is primarily due to unforeseen challenges encountered during the year-end closing process, including complications in the integration of recently acquired business units and the reconciliation of certain accounting records. As a result, the Company needs additional time to ensure the accuracy and completeness of its financial reporting. The Company currently expects to file the Form 10-Q within the five-day extension period provided under Rule 12b-25 of the Securities Exchange Act of 1934, as amended.",
+   "chars_total": 779,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

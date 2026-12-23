@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001213900-26-123103",
+ "cik": "1760026",
+ "company": "Regenerative Medical Technology Group Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/ea0313215-10q_regenerative.htm",
+  "chars_total": 144537,
+  "going_concern": [
+   "segment disclosure requirements for entities with a single reportable segment among other disclosure requirements. This update is effective for fiscal years beginning after December 15, 2023, and interim periods within fiscal years beginning after December 15, 2024. Adoption of this standard is on a modified retrospective basis and had no impact on the Company’s financial position, results of operations, cash flows or net income per share. As of 2026 and 2025 the Company had one reporting segment, all revenue is reported under this segment Global Stem Cells Group. Other accounting standards and amendments to existing accounting standards that have been issued and have future effective dates are not applicable or are not expected to have a significant impact on the Company’s condensed consolidated financial statements. Page 11 of 41 Going Concern The financial statements have been prepared assuming the Company will continue as a going concern. The Company has incurred losses since inception, resulting in an accumulated deficit of $ 82,683,053 and a working capital deficit of $ 43,161,495 as of September 30, 2026, and future losses are anticipated. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue its operations as a going concern is dependent on management’s plans, which include the raising of capital through debt and/or equity markets with some additional funding from other traditional financing sources, including term notes, until such time that funds provided by operations are sufficient to fund working capital requirements. The Company will require additional funding to finance the growth of its current and expected future operations as well to achieve its strategic objectives. There can be no assurance that financing will be available in amounts or terms acceptable to the Company, if at all. The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. These financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. NOTE 3 – REVENUE RECOGNITION The Company",
+   "ur revenues have increased, future losses are anticipated. Based upon the current financial condition, we do not have sufficient cash to operate our business at the current level for the next twelve months. We intend to fund operations through increased sales and debt and/or equity financing arrangements, which may be insufficient to fund expenditures or other cash requirements. We plan to seek additional financing in a private equity offering to secure funding for operations. There can be no assurance that we will be successful in raising additional funding. If we are not able to secure additional funding, the implementation of our business plan will be impaired, and we could go out of business. There can be no assurance that such additional financing will be available to us on acceptable terms or at all. Page 34 of 41 Going Concern The financial statements have been prepared assuming the Company will continue as a going concern. The Company has incurred losses since inception, resulting in an accumulated deficit of approximately $82,683,053 and a working capital deficit of $43,161,495 as of September 30, 2026, and future losses are anticipated. These factors, among others, raise substantial doubt about the Company’s ability to continue as a going concern. The ability of the Company to continue its operations as a going concern is dependent on management’s plans, which include the raising of capital through debt and/or equity markets with some additional funding from other traditional financing sources, including term notes, until such time that funds provided by operations are sufficient to fund working capital requirements. The Company will require additional funding to finance the growth of its current and expected future operations as well to achieve its strategic objectives. There can be no assurance that financing will be available in amounts or terms acceptable to the Company, if at all. The accompanying financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. These financial statements do not include any adjustments relating to the recovery of the recorded assets or the classification of the liabilities that might be necessary should the Company be unable to continue as a going concern. Off-Balance Sheet Arrangements As of Sept"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/ea031321501ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/ea031321501ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/ea031321501ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/rmtg-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/rmtg-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/rmtg-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/rmtg-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1760026/000121390026123103/rmtg-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

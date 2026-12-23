@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001185185-26-005591",
+ "cik": "1314196",
+ "company": "OLB GROUP, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olbgroup10q093026.htm",
+  "chars_total": 152365,
+  "going_concern": [
+   "nning after December 15, 2027, and interim reporting periods within those annual reporting periods, with early adoption permitted, and may be applied using a prospective, modified or retrospective transition approach. The Company is evaluating the impact of ASU 2025-06 on its consolidated financial statements, including with respect to its software development activities described in Note 1, but does not currently expect the adoption to have a material impact. The Company has implemented all new accounting pronouncements that are in effect. These pronouncements did not have any material impact on the consolidated financial statements unless otherwise disclosed, and the Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position, results of operations or cash flows. NOTE 3 – LIQUIDITY AND CAPITAL RESOURCES The Company’s unaudited consolidated financial statements have been prepared in accordance with U.S. GAAP. In accordance with ASC 205-40, Presentation of Financial Statements—Going Concern , management has evaluated whether conditions or events, considered in the aggregate, raise substantial doubt about the Company’s ability to continue as a going concern for the one-year period following the date these unaudited consolidated financial statements are issued. As of September 30, 2026, the Company had cash of approximately $ 1,079,000 , prepaid expenses of approximately $ 2,097,000 , other receivables of approximately $ 889,000 , and other current assets of approximately $ 229,000 . As of September 30, 2026, the Company had accounts payable and accrued expenses of approximately $ 3,641,000 . During the first quarter of 2026, the Company raised more than $ 3,700,000 of cash through a registered direct offering and a private investment in public equity (“PIPE”) transaction. On August 7, 2026, the Company entered into an Equity Distribution Agreement with Maxim Group LLC providing for the sale and issuance by the Company of shares of its common stock, par value $ 0.0001 per share, from time to time in an “at the market offering” program (the “ATM”). During the three months ended September 30, 2026, the Company sold 3,282,042 shares of common stock under the ATM for net proceeds of approximately $ 1,058,000 . On September 18, 2026 and September 30, 2026, related",
+   "282,042 shares of common stock under the ATM for net proceeds of approximately $ 1,058,000 . On September 18, 2026 and September 30, 2026, related party debt and accrued compensation totalling $ 1,291,858 was converted into shares of common stock. In addition, the Company is in the process of spinning off DMINT into a stand-alone entity, which is expected to occur during the next twelve months. Following the spin-off, the Company will no longer be responsible for the capital requirements associated with operating the Bitcoin Mining Segment. DMINT, as a stand-alone entity, intends to seek additional capital, as necessary, through equity financings or borrowings secured by its assets, which include the property located in Selmer, Tennessee and its Bitcoin mining computers. Based on management’s evaluation of the Company’s existing liquidity, recent capital-raising activities, expected cash requirements, and other relevant conditions and events, management concluded that the Company has sufficient liquidity to meet its obligations as they become due for at least one year from the date these unaudited consolidated financial statements are issued. Accordingly, management concluded that substantial doubt about the Company’s ability to continue as a going concern does not exist. 14 Table of Contents The Company has reviewed its cash flow activity during the nine months ended September 30, 2026 and projected cash flow forecast through November 2027 and performed an overall analysis of market trends to determine whether or not it has sufficient liquidity to continue as a going concern for a period of at least twelve months from the date of this Quarterly Report. Based on projected cash to be used in operations to be offset by expected proceeds from the ATM program and loan proceeds from Ronny Yakov under the loan agreement, the Company believes it has sufficient liquidity in order to sustain operations for at least the twelve months following the filing of this Quarterly Report. However, management recognizes that it may be required to obtain additional resources to successfully execute its business plans. No assurances can be given that management will be successful in raising additional capital, if needed, or on acceptable terms. Management believes that the Company’s existing cash resources, together with the ATM, related party financing, and other available fundi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olbgroupex31-1.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olbgroupex31-2.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olbgroupex32.htm",
+   "description": "EXHIBIT 32"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olb-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olb-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olb-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olb-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olb-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

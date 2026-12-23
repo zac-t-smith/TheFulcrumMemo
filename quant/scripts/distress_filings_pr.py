@@ -32,7 +32,14 @@ LABELS = {
     "going_concern": "Going-concern language (10-K / 10-Q, unscored text match)",
     "8k_2.06": "Material impairment (8-K 2.06)",
     "8k_forbearance": "Forbearance (8-K 1.01 / 2.03)",
-    "8k_rsa": "Restructuring support agreement (8-K 1.01 / 2.03)",
+    "8k_rsa": "Restructuring support agreement (8-K)",
+    "8k_missed_payment": "Missed or deferred payment, grace period (8-K)",
+    "8k_cro": "Chief Restructuring Officer named (8-K 5.02)",
+    "8k_restructuring_advisor": "Restructuring advisors or counsel named (8-K)",
+    "8k_credit_amendment": "Credit agreement amended, waived or restated (8-K 1.01 / 2.03)",
+    "8k_unrestricted_sub": "Unrestricted or non-guarantor subsidiary designation or transfer (8-K)",
+    "8k_consent_solicitation": "Consent solicitation or exit consents (8-K)",
+    "8k_supplemental_indenture": "Supplemental indenture tied to consents or waivers (8-K)",
 }
 TIERS = {"1": "Tier 1: critical", "2": "Tier 2: elevated", "3": "Tier 3: watch"}
 

@@ -1,0 +1,69 @@
+{
+ "accession_no": "0001437749-26-035093",
+ "cik": "738214",
+ "company": "AEMETIS, INC",
+ "form": "10-Q",
+ "filed_date": "2026-11-05",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx20260930_10q.htm",
+  "chars_total": 131093,
+  "going_concern": [
+   "p develop plans for additional growth of our India business and to execute on a potential initial public offering (\"IPO\") of stock in our India subsidiary. Maintain Self-Sustaining Cash Flow . Our India business has been self-sustaining in recent years from a cash and liquidity perspective, and we expect this to continue. 26 (Tabular data in thousands, except par value and per share data) Table of Contents Financing While we are implementing our plans to improve liquidity, we have been raising cash for operations by selling equity through our at-the-market stock sales program, and we expect to continue to do so. We also plan to seek additional funding for existing and new business opportunities through a combination of working with our senior lender, restructuring or refinancing existing loan agreements, entering into additional debt agreements for specific projects, obtaining project specific equity and debt for development projects, and obtaining additional debt from the current EB- 5 Phase II offering. Summary Notwithstanding our plans to improve liquidity and the favorable recent events described above, based on the extent of our debt and reliance on our senior secured lender, substantial doubt exists about our ability to continue as a going concern over the next twelve months. 27 (Tabular data in thousands, except par value and per share data) Table of Contents Item 2. Management ’ s Discussion and Analysis of Financial Condition and Results of Operations Our Management ’ s Discussion and Analysis of Financial Condition and Results of Operations (MD&A) is provided in addition to the accompanying consolidated condensed financial statements and notes to assist readers in understanding our results of operations, financial condition, and cash flows. MD&A is organized as follows: ● Overview. Discussion of our business and overall analysis of financial and other highlights affecting us to provide context for the remainder of MD&A. ● Results of Operations. An analysis of our financial results comparing the three and nine months ended September 30, 2026 and 2025. ● Liquidity and Capital Resources. An analysis of changes in our balance sheets and cash flows and discussion of our financial condition. ● Critical Accounting Policies and Estimates. Accounting policies and estimates that we believe are important to understanding the assumptions and judgments incorpor"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/ex_1030978.htm",
+   "description": "EXHIBIT 10.1 - PUPA AMENDMENT #13"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/ex_1006680.htm",
+   "description": "EXHIBIT 31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/ex_1006681.htm",
+   "description": "EXHIBIT 31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/ex_1006682.htm",
+   "description": "EXHIBIT 32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/ex_1006683.htm",
+   "description": "EXHIBIT 32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/738214/000143774926035093/amtx-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}

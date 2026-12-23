@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001213900-26-118086",
+ "cik": "2033593",
+ "company": "Stellar V Capital Corp. (Cayman Islands)",
+ "form": "10-Q",
+ "filed_date": "2026-11-10",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/ea0310896-10q_stellar5.htm",
+  "chars_total": 106797,
+  "going_concern": [
+   "Company completes a Business Combination, the Company would repay such loaned amounts at that time. Up to $ 1,500,000 of such Working Capital Loans may be converted into units of the post-Business Combination entity at a price of $ 10.00 per unit. The units would be identical to the Private Placement Units. As of September 30, 2026 and December 31, 2025, the Company had no borrowings under the Working Capital Loans. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements-Going Concern”, the Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the unaudited condensed financial statements. The Company cannot ensure that its plans to raise capital or to consummate an initial Business Combination will be successful. In addition, management has determined that if the Company is unable to complete an initial Business Combination within the Combination Period by July 31, 2027, then the Company will cease all operations except for the purpose of liquidating. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the mandatory liquidation date. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after July 31, 2027. 7 STELLAR V CAPITAL CORP. NOTES TO CONDENSED FINANCIAL STATEMENTS SEPTEMBER 30, 2026 (UNAUDITED) NOTE 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of presentation The accompanying unaudited condensed financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America (“GAAP”) for interim financial information and in accordance with the instructions to Form 10-Q and Article 8 of Regulation S-X of the SEC. Certain information or footnote disclosures normally included in financial statements prepared in accordance with GAAP have been condensed or omitted, pursuant to the rules and regulations of the SEC for interim financial reporting. Accordingly, they do not include all the information and footnotes necessary for a complete presentation of financial position, results of operations, or cash flo",
+   "iness Combination does not close, we may use a portion of the working capital held outside the Trust Account to repay such loaned amounts, but no proceeds from our Trust Account would be used for such repayment. Up to $1.5 million of such Working Capital Loans may be converted into units of the post Business Combination entity at a price of $10.00 per Unit. The units would be identical to the Private Placement Units. In connection with the Company’s assessment of going concern considerations in accordance with FASB ASC 205-40, “Presentation of Financial Statements-Going Concern”, the Company lacks the financial resources it needs to sustain operations for a reasonable period of time, which is considered to be one year from the date of the issuance of the unaudited condensed financial statements. The Company cannot ensure that its plans to raise capital or to consummate an initial Business Combination will be successful. In addition, Management has determined that if the Company is unable to complete an initial Business Combination within the Combination Period by July 31, 2027, then the Company will cease all operations except for the purpose of liquidating. These conditions raise substantial doubt about the Company’s ability to continue as a going concern. Management plans to consummate an initial Business Combination prior to the mandatory liquidation date. No adjustments have been made to the carrying amounts of assets or liabilities should the Company be required to liquidate after July 31, 2027. 20 Off-Balance Sheet Financing Arrangements We have no obligations, assets or liabilities, which would be considered off-balance sheet arrangements as of September 30, 2026. We do not participate in transactions that create relationships with unconsolidated entities or financial partnerships, often referred to as variable interest entities, which would have been established for the purpose of facilitating off-balance sheet arrangements. We have not entered into any off-balance sheet financing arrangements, established any special purpose entities, guaranteed any debt or commitments of other entities, or purchased any non-financial assets. Contractual Obligations We do not have any capital lease obligations, operating lease obligations or long-term liabilities, other than an agreement to pay an aggregate of $10,000 per month for office space, utilities, and secre"
+  ],
+  "shell_company": "true"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/ea031089601ex31-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/ea031089601ex31-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/ea031089601ex32-1.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/ea031089601ex32-2.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/svccw-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/svccw-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/svccw-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/svccw-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033593/000121390026118086/svccw-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

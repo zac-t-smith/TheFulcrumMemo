@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-054815",
+ "cik": "820771",
+ "company": "Goliath Film & Media Holdings",
+ "form": "10-Q",
+ "filed_date": "2026-12-01",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/form10-q.htm",
+  "chars_total": 65872,
+  "going_concern": [
+   "rs. No shares of preferred stock are issued and outstanding at October 31, 2026 and April 30, 2026. The Company has authorized 199,000,000 shares of par value $ 0.001 common stock, of which 138,964,917 shares are issued and outstanding at October 31, 2026 and April 30, 2026, respectively. No shares of common stock have been issued during the three and six months ended October 31, 2026. As of October 31, 2026, the Company has not issued an aggregate 38,153,269 common shares to three shareholders (a total of 32,153,269 to related parties and 6,000,000 to a third party). These shares are reflected in the weighted-average shares outstanding but they are not included in the Company’s issued shares balance of 138,964,917 . NOTE 3 - GOING CONCERN The Company’s financial statements are prepared using accounting principles generally accepted in the United States of America applicable to a going concern, which contemplates the realization of assets and liquidation of liabilities in the normal course of business. However, the Company does not have significant cash or other current assets, nor does it have an established source of revenues sufficient to cover its operating costs, which raises substantial doubt about our ability to continue as a going concern for a period of one year from the issuance of these financial statements. Under the going concern assumption, an entity is ordinarily viewed as continuing in business for the foreseeable future with neither the intention nor the necessity of liquidation, ceasing trading, or seeking protection from creditors pursuant to laws or regulations. Accordingly, assets and liabilities are recorded on the basis that the entity will be able to realize its assets and discharge its liabilities in the normal course of business. The ability of the Company to continue as a going concern is dependent upon its ability to successfully accomplish the plan described in the preceding paragraph and eventually attain profitable operations. The accompanying financial statements do not include any adjustments that may be necessary if the Company is unable to continue as a going concern. During the next year, the Company’s foreseeable cash requirements will relate to continual development of the operations of its business, maintaining its good standing and making the requisite filings with the Securities and Exchange Commission. The Company ma",
+   "tion Agreement for each motion picture. Terms may be perpetual or limited by years. The motion pictures that we are acquiring will have a term of five years. We will generally obtain a fee of 20% to 30% of gross revenues. Licensing will be flexible for usage applications on a yearly or multi-year basis. Most markets, especially foreign territories have a tendency to continuously renew content licensing. How many employees do you have? Do you have an office? We have no employees. Our administrative office is in Carson City, Nevada. Do you have a website? Our website is www.goliathfilmandmediainternational.com. We have a mirror site at www.goliathfilmandmedia.com Recent Accounting Pronouncements We have evaluated new accounting pronouncements that have been issued and are not yet effective for us and determined that there are no such pronouncements expected to have an impact on our future financial statements. Plan of Operations We had net losses of $13,874 and $36,266, and a net income of $7,863 and a net loss of $15,524, for the three and six months ended October 31, 2026 and 2025, respectively, and historical losses totaling $1,183,692 as of October 31, 2026. These factors create substantial doubt about the Company’s ability to continue as a going concern. The Company’s management plan to continue as a going concern revolves around its ability to execute its business strategy of digital content, as well as raising the necessary capital to pay ongoing general and administrative expenses of the Company. 16 Results of Operations Three Months Ended October 31, 2026 Compared to Three Months Ended October 31, 2025 Distribution Revenues During the three months ended October 31, 2026 and 2025, we had distribution revenues of $0 and $20,335, respectively, due to distribution fees paid to us by Mar Vista related to the motion pictures “Merry Ex’s” and “Bridal Boot Camp”. Cost of Sales During the three months ended October 31, 2026 and 2025, we had no cost of sales as revenues are based on distributions which have no costs. Operating expenses Operating expenses increased by $1,402, or 11.2%, to $13,874 in the three months ended October 31, 2026 from $12,472 in the three months ended October 31, 2025 primarily due to increases in professional fees of $1,637, offset primarily by a decrease of $235 of other operating expenses. Operating expenses for the three months ende"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/gfmh-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/gfmh-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/gfmh-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/gfmh-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/820771/000149315226054815/gfmh-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

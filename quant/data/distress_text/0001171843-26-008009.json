@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001171843-26-008009",
+ "cik": "1376321",
+ "company": "ZW Data Action Technologies Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326008009/f8k_121126.htm",
+  "chars_total": 7043,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 10, 2026, ZW Data Action Technologies Inc., a Nevada corporation (the “Company”) received a notice in the form of a letter (“Deficiency Letter”) from the Nasdaq Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) stating that the Company was not in compliance with Nasdaq Listing Rule 5550(a)(2) because the bid price for the Company’s common stock had closed below $1.00 per share for the previous 30 consecutive business days (the “Minimum Bid Price Requirement”). The Nasdaq Deficiency Letter has no immediate effect on the listing of the Company’s common stock, and its common stock will continue to trade on The Nasdaq Capital Market under the symbol “CNET” at this time. In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has been given 180 calendar days, or until June 8, 2027, to regain compliance with the Minimum Bid Price Requirement. If at any time before June 8, 2027, the bid price of the Company’s common stock closes at $1.00 per share or more for a minimum of 10 consecutive business days, the Staff will provide written confirmation that the Company has achieved compliance. If the Company chooses to implement a reverse stock split to regain compliance, it must complete the split no later than ten business days prior to June 8, 2027. In the event the Company does not regain compliance, the Company may be eligible for additional time. To qualify, the Company will be required to meet the continued listing requirement for market value of publicly held shares and all other initial listing standards for The Nasdaq Capital Market, with the exception of the bid price requirement, and will need to provide written notice of its intention to cure the deficiency during the second compliance period, by effecting a reverse stock split, if necessary. If the Company meets these requirements, the Staff will inform the Company that it has been granted an additional 180 calendar days. However, if it appears to Staff that the Company will not be able to cure the deficiency, or if the Company is otherwise not eligible, the Staff will provide notice that its securities will be subject to delisting. If the Company does not regain compliance by June 8, 2027, the Nasdaq Staff will provide written notice to the Company that its securities are subject to delisting. At that time, the Company may appeal any such delisting determination to a Nasdaq hearings panel. The Company intends to actively monitor the closing bid price for the Company’s common stock between now and June 8, 2027 and may, if appropriate, evaluate available options to resolve the deficiency and regain compliance with the Minimum Bid Price Requirement. While the Company is exercising diligent efforts to maintain the listing of its common stock on Nasdaq, there can be no assurance that the Company will be able to regain or maintain compliance with Nasdaq listing standards. The Company, by filing this Form 8-K, discloses its receipt of the Nasdaq Deficiency Letter regarding the Minimum Bid Price Requirement in accordance with Nasdaq Listing Rule 5810(b). Forward Looking Statements Certain information contained in this report consists of forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks, uncertainties and assumptions that are difficult to predict. Words such as “will,” “would,” “may,” “intends,” “potential,” and similar expressions, or the use of future tense, identify forward-looking statements, but their absence does not mean that a statement is not forward-looking. Such forward-looking statements are not guarantees of performance and actual actions or events could differ materially from those contained in such statements. For example, there can be no assurance that the Company will regain compliance with the Rule during any compliance period or in the future, or otherwise meet Nasdaq compliance standards, that the Company will be eligible for a second compliance period, or that Nasdaq will grant the Company any relief from delisting as necessary or that the Company can ultimately meet applicable Nasdaq requirements for any such relief. The forward-looking statements contained in this report speak only as of the date of this report and the Company undertakes no obligation to publicly update any forward-looking statements to reflect changes in information, events or circumstances after the date of this report, unless required by law.",
+    "chars_total": 4601,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326008009/cnet-20261210.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326008009/cnet-20261210_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1376321/000117184326008009/cnet-20261210_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,75 @@
+{
+ "accession_no": "0001493152-26-044551",
+ "cik": "1011060",
+ "company": "Nordicus Partners Corp",
+ "form": "10-Q",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/form10-q.htm",
+  "chars_total": 125088,
+  "going_concern": [
+   "after December 15, 2026, and interim periods within fiscal years beginning after December 15, 2027. The requirements will be applied prospectively with the option for retrospective application. Early adoption is permitted. The Company is currently evaluating the impact of these accounting standard updates on its financial statements. The Company does not believe that there are any other new accounting pronouncements that have been issued that might have a material impact on its financial position or results of operations. NOTE 3 - GOING CONCERN The Company’s condensed consolidated financial statements have been prepared on a going concern basis, which assumes the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future. The Company has recognized nominal revenue and has incurred losses since inception resulting in an accumulated deficit of $ 53,245,739 and held cash of $ 5,784 as of June 30, 2026. As a result, the Company’s current funds will not be sufficient to meet its needs for more than twelve months from the date of issuance of these condensed consolidated financial statements. Accordingly, there is substantial doubt about the ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company’s recent acquisitions, its generating profitable operations in the future and/or obtaining the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management intends to finance operating costs over the next twelve months with existing cash on hand and through private placements of Common Stock. The consolidated financial statements of the Company do not include any adjustments that may result from the outcome of these uncertainties. 14 NOTE 4 - INVESTMENTS On June 20, 2023, the Company and GK Partners ApS entered into a Stock Purchase and Sale Agreement, under which GK Partners ApS sold to the Company 5,000,000 restricted shares of common stock of Mag Mile Capital. The shares were restricted in that they were subject to a registration statement being filed on Form S-1 by Mag Mile on September 6, 2023. The Form S-1 became effective on July 5, 2024, removing the restriction on the shares. In exchange, the Company issued 250,000 restricted shares of its Common Stock to",
+   "certain private investor for a total of 45,000 restricted shares of its common stock, par value $0.001 per share. The price per share was $2.75 for gross and net proceeds of $123,750. On June 9, 2026, the Company entered into an additional demand promissory note with the same lender, Reddington, under substantially identical terms, pursuant to which the Company borrowed an additional $22,000. During the three months ended June 30, 2025, we received $409,970 from financing activities primarily related to proceeds from the issuance of common stock. The Company’s condensed consolidated financial statements have been prepared on a going concern basis, which assumes the Company will be able to realize its assets and discharge its liabilities in the normal course of business for the foreseeable future. The Company has recognized nominal revenue and has incurred losses since inception resulting in an accumulated deficit of $53,062,836 and held cash of $5,784 as of June 30, 2026. As a result, the Company’s current funds will not be sufficient to meet its needs for more than twelve months from the date of issuance of these condensed consolidated financial statements. Accordingly, there is substantial doubt about the ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company’s recent acquisitions, its generating profitable operations in the future and/or obtaining the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management intends to finance operating costs over the next twelve months with existing cash on hand and through private placements of Common Stock. The consolidated financial statements of the Company do not include any adjustments that may result from the outcome of these uncertainties. Critical Accounting Estimates Our management’s discussion and analysis of our financial condition and results of our operations is based on our consolidated financial statements and accompanying notes, which have been prepared in accordance with accounting principles generally accepted in the United States (“U.S. GAAP”). Certain amounts included in or affecting the consolidated financial statements presented in this Form 10-Q and related disclosure must be estimated, requiring management to make assumptions with respect to values or condi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/ex99-1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-99.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/ex99-2.htm",
+   "description": "EX-99.2"
+  },
+  {
+   "type": "EX-99.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/ex99-3.htm",
+   "description": "EX-99.3"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/nord-20260630.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/nord-20260630_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/nord-20260630_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/nord-20260630_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1011060/000149315226044551/nord-20260630_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

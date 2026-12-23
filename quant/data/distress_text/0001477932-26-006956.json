@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001477932-26-006956",
+ "cik": "1429393",
+ "company": "Trutankless, Inc.",
+ "form": "10-Q",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-23T16:04:41Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls_10q.htm",
+  "chars_total": 121445,
+  "going_concern": [
+   "maturities. The Company’s notes payable approximates the fair value of such instrument based upon management’s best estimate of terms that would be available to the Company for similar financial arrangements at September 30, 2026 and December 31, 2025. Recently Issued Accounting Pronouncements From time to time, new accounting pronouncements are issued by FASB that are adopted by the Company as of the specified effective date. If not discussed, management believes that the impact of recently issued standards, which are not yet effective, will not have a material impact on the Company’s financial statements upon adoption. NOTE 2 - GOING CONCERN The accompanying condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. Management evaluated all relevant conditions and events that are reasonably known or reasonably knowable, in the aggregate, as of the date the condensed consolidated financial statements are issued and determined that substantial doubt exists about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent on the Company’s ability to generate revenues and raise capital. The Company has begun generating significant revenues from product sales but still not enough to provide sufficient cash flows to enable the Company to finance its operations internally. As of September 30, 2026, the Company had $ 3,980 cash on hand. On September 30, 2026, the Company has an accumulated deficit of $ 98,874,259 . For the nine months ended September 30, 2026, the Company had a net loss of $ 17,021,580 , and cash used in operations of $ 786,768 . These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date of filing. 10 Table of Contents Over the next twelve months management plans to raise additional capital and to invest its working capital resources in sales and marketing in order to increase the distribution and demand for its products. However, there is no guarantee the Company will generate sufficient revenues or raise capital to continue operations. If the Company fails to generate su",
+   "creased by $10,872,884 to ($11,694,292) in the nine months ended September 30, 2026 from other expenses of ($721,408) in the nine months ended September 30, 2025. The increase was due to the loss on extinguishment of debt of $1,418,518, financing incentive expense of $2,000,000 and change in fair value of stock payable liabilities of $7,492,193 in the current year. Net Loss In the nine months ended September 30, 2026, we generated a net loss of $17,021,580, an increase of $13,262,868 from net loss of $3,758,712 for the nine months ended September 30, 2025. This increase was attributable to the overall expenditures discussed above. Going Concern The accompanying condensed consolidated financial statements have been prepared in accordance with accounting principles generally accepted in the United States of America on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities and commitments in the normal course of business. Management evaluated all relevant conditions and events that are reasonably known or reasonably knowable, in the aggregate, as of the date the condensed consolidated financial statements are issued and determined that substantial doubt exists about the Company’s ability to continue as a going concern. The Company’s ability to continue as a going concern is dependent on the Company’s ability to generate revenues and raise capital. The Company has not generated sufficient revenues from product sales to provide sufficient cash flows to enable the Company to finance its operations internally. As of September 30, 2026, the Company had $3,980 cash on hand. On September 30, 2026, the Company had an accumulated deficit of $98,874,259. For the nine months ended September 30, 2026, the Company had a net loss of $17,021,580, and cash used in operations of $786,768. These factors raise substantial doubt about the Company’s ability to continue as a going concern within one year from the date of filing. 31 Table of Contents Over the next twelve months management plans to raise additional capital and to invest its working capital resources in sales and marketing in order to increase the distribution and demand for its products. However, there is no guarantee the Company will generate sufficient revenues or raise capital to continue operations. If the Company fails to generate sufficient revenue and obtain addi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls_ex311.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls_ex312.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls_ex321.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls_ex322.htm",
+   "description": "CERTIFICATION"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls-20260930.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls-20260930_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls-20260930_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls-20260930_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1429393/000147793226006956/tkls-20260930_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": []
+}
