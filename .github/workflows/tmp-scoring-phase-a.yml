@@ -30,8 +30,20 @@ jobs:
           echo "MODE=$MODE SINCE=$SINCE UNTIL=$UNTIL LIMIT=$LIMIT"
           rc=0
           if [ "$MODE" != "enrich-only" ]; then
-            python quant/scripts/fetch_distress_filings.py --since "$SINCE" --until "$UNTIL" \
-              --report quant/research/phase_a/fetch_report.json 2>&1 | tee quant/research/phase_a/fetch.log | tail -80 || rc=$?
+            : > quant/research/phase_a/fetch_runs.txt
+            for w in $WINDOWS; do
+              s=${w%%:*}; u=${w##*:}
+              for try in 1 2 3; do
+                r=0
+                python quant/scripts/fetch_distress_filings.py --since "$s" --until "$u" \
+                  --report "quant/research/phase_a/fetch_$s.json" > /tmp/fetch.out 2>&1 || r=$?
+                tail -4 /tmp/fetch.out
+                echo "$s $u try=$try rc=$r" >> quant/research/phase_a/fetch_runs.txt
+                [ $r -eq 0 ] && break
+                sleep 60
+              done
+              [ $r -ne 0 ] && rc=$r
+            done
           fi
           if [ $rc -eq 0 ]; then
             python quant/scripts/enrich_distress_filings.py $EXTRA ${LIMIT:+--limit $LIMIT} --max-minutes "${MAXMIN:-90}" \
