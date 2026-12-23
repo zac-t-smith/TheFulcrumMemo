@@ -68,6 +68,7 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1721056,HOOPS SCOUTING USA,HSCT,7374,yes,9.0,4,4,going_concern;nt_10k;nt_10q,2,early_stage_going_concern,2026-09-29,2026-11-17,yes,4,2026-11-17,
 1622345,"Polar Power, Inc.",POLA,3690,yes,9.0,4,4,8k_3.01;going_concern;nt_10q,3,early_stage_going_concern,2026-10-23,2026-12-09,yes,4,2026-12-09,484000
 1663038,Quantum Genesis AI Corp.,QGAI,2860,yes,9.0,4,4,going_concern;nt_10k;nt_10q,2,early_stage_going_concern,2026-10-27,2026-12-16,yes,4,2026-12-16,251209
+1414382,Concrete Leveling Systems Inc,CLEV,3590,yes,9.0,4,4,going_concern;nt_10k;nt_10q,2,early_stage_going_concern,2026-10-30,2026-12-23,yes,4,2026-12-23,194139
 1989788,Guru App Factory Corp,GAFC,7371,yes,9.0,4,4,going_concern;nt_10k;nt_10q,2,early_stage_going_concern,2026-10-30,2026-12-21,yes,4,2026-12-21,
 1707910,"Reborn Coffee, Inc.",REBN,5812,yes,9.0,4,4,8k_3.01;going_concern;nt_10q,3,early_stage_going_concern,2026-09-22,2026-12-11,yes,4,2026-12-11,510089
 1839140,Revium Rx.,RVRC,2834,yes,9.0,4,4,8k_4.02;going_concern;nt_10q,2,early_stage_going_concern,2026-11-16,2026-11-23,yes,4,2026-11-23,1000
@@ -81,7 +82,6 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 878932,"EQUUS TOTAL RETURN, INC.",EQS,,yes,8.5,3,3,8k_3.01;going_concern;nt_10q,2,bid_price_only,2026-10-13,2026-11-20,yes,3,2026-11-20,2123000
 1482554,"Hartford Creative Group, Inc.",HFUS,7374,yes,8.5,3,3,going_concern;nt_10k;nt_10q,2,early_stage_going_concern,2026-10-28,2026-12-15,yes,3,2026-12-15,
 2111846,Game Your Game Inc.,GYGY,7372,yes,8.5,3,3,8k_3.01;going_concern;nt_10q,2,early_stage_going_concern,2026-10-30,2026-11-19,yes,3,2026-11-19,701299
-1414382,Concrete Leveling Systems Inc,CLEV,3590,yes,8.5,3,3,going_concern;nt_10k;nt_10q,2,early_stage_going_concern,2026-10-30,2026-12-15,yes,3,2026-12-15,194139
 1823000,CONX Corp.,,6510,yes,8.5,3,3,8k_4.02;going_concern;nt_10q,2,early_stage_going_concern,2026-11-13,2026-11-18,yes,3,2026-11-18,600000
 1698530,"EXICURE, INC.",XCUR,2834,yes,8.5,3,3,8k_3.01;going_concern;nt_10q,2,early_stage_going_concern,2026-11-16,2026-11-30,yes,3,2026-11-30,
 1380106,"RAPID MICRO BIOSYSTEMS, INC.",RPID,3826,yes,8.5,3,3,8k_3.01;going_concern;nt_10q,2,acquired_delisting,2026-11-16,2026-12-09,yes,3,2026-12-09,19221000
