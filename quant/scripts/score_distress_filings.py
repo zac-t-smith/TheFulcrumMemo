@@ -40,7 +40,7 @@ REPO = Path(__file__).resolve().parents[2]
 FEED_CSV = REPO / "quant" / "data" / "distress_filings.csv"
 SCORES_CSV = REPO / "quant" / "data" / "distress_scores.csv"
 
-DEFAULT_MODEL = "claude-haiku-5-5"
+DEFAULT_MODEL = "claude-opus-5-6"   # Zac chose Opus 5.6 on Dec 22 2026
 BATCH_OVER = 100            # above this many rows, use the Batches API
 MAX_TOKENS = 2000           # room for brief thinking plus a ~100-token JSON answer
 BATCH_POLL_SECONDS = 30

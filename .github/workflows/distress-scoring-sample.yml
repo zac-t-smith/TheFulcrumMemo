@@ -1,0 +1,32 @@
+# TEMPORARY: 50-row scoring sample on the branch. Removed before merge.
+name: Distress scoring sample (temp)
+on:
+  push:
+    branches: [distress-scoring]
+    paths: ['.github/workflows/distress-scoring-sample.yml']
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q -r quant/requirements-scoring.txt
+      - name: Check the key exists
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::ANTHROPIC_API_KEY secret is not set"; exit 3; fi
+      - name: Score sample
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python quant/scripts/score_distress_filings.py --limit 50
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quant/data/distress_scores.csv
+          git commit -m "data: 50-row scoring sample" && git push
