@@ -2,7 +2,7 @@
 // Source: FRED series DCOILBRENTEU (Brent Crude Spot Price (Europe))
 // Units: percent
 // Coverage: 1987-05-20 → 2026-12-15 (9152 obs)
-// Generated: 2026-12-22T18:06:16.933981Z
+// Generated: 2026-12-23T18:02:17.846628Z
 
 import type { DailyDataPoint } from "./types";
 
