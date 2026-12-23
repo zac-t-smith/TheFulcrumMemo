@@ -1,0 +1,48 @@
+# TEMPORARY: Phase 1 backfill runner. This session cannot reach sec.gov, so the
+# script runs here. Remove before merge; Phase 2 adds the real daily workflow.
+name: Distress filings backfill (temp)
+on:
+  push:
+    branches: [distress-filings]
+    paths: ['.github/workflows/distress-filings-backfill.yml']
+permissions:
+  contents: write
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      SINCE: '2026-12-17'
+      UNTIL: '2026-12-22'
+      COMMIT: 'no'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Fetch
+        run: |
+          python quant/scripts/fetch_distress_filings.py --since "$SINCE" --until "$UNTIL" \
+            --verify-index --report quant/research/distress_feed_backfill.json
+      - name: Show sample
+        run: |
+          python - <<'PY'
+          import csv, json, collections
+          rows = list(csv.DictReader(open('quant/data/distress_filings.csv', encoding='utf-8')))
+          by = collections.defaultdict(list)
+          for r in rows: by[r['signal']].append(r)
+          for s, rs in sorted(by.items()):
+              print(f"\n=== {s}: {len(rs)}")
+              for r in rs[:4]:
+                  print(json.dumps({k: r[k] for k in ('filed_date','company','ticker','form','items','sic','doc_url','snippet')}, ensure_ascii=False))
+          rep = json.load(open('quant/research/distress_feed_backfill.json'))
+          print("\nINDEX CHECK", json.dumps(rep['index_check']))
+          PY
+      - name: Commit
+        if: env.COMMIT == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quant/data/distress_filings.csv src/data/distressRadarFeed.ts quant/research/distress_feed_backfill.json
+          git commit -m "data: distress filings backfill $SINCE to $UNTIL"
+          git push
