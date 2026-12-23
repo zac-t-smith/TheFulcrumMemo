@@ -1,0 +1,15 @@
+name: EDGAR probe (throwaway)
+on:
+  push:
+    branches: [edgar-probe]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - env:
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python quant/scripts/research/edgar_probe.py
