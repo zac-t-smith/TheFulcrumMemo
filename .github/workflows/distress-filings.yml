@@ -1,0 +1,103 @@
+# Daily feed of SEC filings that signal distress.
+#
+# Runs quant/scripts/fetch_distress_filings.py and, when it finds filings not
+# already saved, opens (or updates) one pull request from `distress-radar/auto`.
+# It never pushes to main. No new filings means no pull request.
+# A fetch that keeps failing fails this run, so it shows red in the Actions tab.
+#
+# Not the same as distress-radar-live.yml, which rebuilds the weekly
+# balance-sheet watchlist on Mondays.
+name: Distress filings (daily)
+
+on:
+  schedule:
+    - cron: '20 13 * * 1-5'   # weekdays 13:20 UTC (7:20 AM Central in winter)
+  workflow_dispatch:
+    inputs:
+      since:
+        description: 'First filing date, YYYY-MM-DD (blank = last 3 business days)'
+        required: false
+        default: ''
+      until:
+        description: 'Last filing date, YYYY-MM-DD (blank = today)'
+        required: false
+        default: ''
+  push:   # TEMP: branch test only, removed before merge
+    branches: [distress-filings-action]
+    paths: ['.github/workflows/distress-filings.yml']
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: distress-filings
+  cancel-in-progress: false
+
+env:
+  AUTO_BRANCH: distress-radar/auto
+  BASE: ${{ github.event_name == 'push' && github.ref_name || 'main' }}   # TEMP: main after test
+  SINCE: ${{ inputs.since || (github.event_name == 'push' && '2026-09-21' || '') }}   # TEMP
+  UNTIL: ${{ inputs.until || (github.event_name == 'push' && '2026-09-23' || '') }}   # TEMP
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BASE }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Start from the open pull request if there is one
+        id: branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          OPEN=$(gh pr list --head "$AUTO_BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          echo "open=$OPEN" >> "$GITHUB_OUTPUT"
+          if [ -n "$OPEN" ]; then
+            echo "Pull request #$OPEN is open; adding to it."
+            git fetch origin "$AUTO_BRANCH"
+            git checkout -B "$AUTO_BRANCH" "origin/$AUTO_BRANCH"
+            git merge --no-edit "origin/$BASE"
+          else
+            git checkout -B "$AUTO_BRANCH" "origin/$BASE"
+          fi
+
+      - name: Fetch filings from EDGAR
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+        run: |
+          ARGS=()
+          [ -n "$SINCE" ] && ARGS+=(--since "$SINCE")
+          [ -n "$UNTIL" ] && ARGS+=(--until "$UNTIL")
+          python quant/scripts/fetch_distress_filings.py "${ARGS[@]}" --report "$RUNNER_TEMP/report.json" | tee "$RUNNER_TEMP/run.log"
+
+      - name: Commit and open or update the pull request
+        run: |
+          git add quant/data/distress_filings.csv src/data/distressRadarFeed.ts
+          if git diff --cached --quiet; then
+            echo "No new filings. No pull request opened." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git show "origin/$BASE:quant/data/distress_filings.csv" > "$RUNNER_TEMP/base.csv" 2>/dev/null || : > "$RUNNER_TEMP/base.csv"
+          python quant/scripts/distress_filings_pr.py --base-csv "$RUNNER_TEMP/base.csv" \
+            --title-out "$RUNNER_TEMP/title.txt" --body-out "$RUNNER_TEMP/body.md"
+          TITLE=$(cat "$RUNNER_TEMP/title.txt")
+          git commit -m "data: $TITLE"
+          git push --force origin "$AUTO_BRANCH"
+          OPEN="${{ steps.branch.outputs.open }}"
+          if [ -n "$OPEN" ]; then
+            gh pr edit "$OPEN" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md"
+            URL=$(gh pr view "$OPEN" --json url --jq .url)
+          else
+            URL=$(gh pr create --base "$BASE" --head "$AUTO_BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md")
+          fi
+          echo "$TITLE: $URL" | tee -a "$GITHUB_STEP_SUMMARY"

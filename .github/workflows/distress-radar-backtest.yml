@@ -84,7 +84,7 @@ jobs:
 
       - name: Fetch SEC bulk zips
         env:
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
         run: |
           if [[ -z "$SEC_USER_AGENT" ]]; then
             echo "::error::SEC_USER_AGENT repo variable is empty. Set it at Settings → Variables → Actions."
@@ -97,7 +97,7 @@ jobs:
 
       - name: Refresh Chapter 11 label set
         env:
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
         run: |
           python quant/scripts/fetch_ch11_filings.py \
             --start "${{ inputs.ch11_start || '2015-01-01' }}" \
