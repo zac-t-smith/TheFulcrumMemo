@@ -44,7 +44,8 @@ SEC fair access:
 
 Usage:
     export SEC_USER_AGENT="Your Name your.email@example.com"
-    python quant/scripts/fetch_distress_filings.py                 # last 3 business days
+    python quant/scripts/fetch_distress_filings.py                 # last 3 business days, or back
+                                                                   # to the newest saved filing
     python quant/scripts/fetch_distress_filings.py --since 2026-09-24 --until 2026-12-22
 """
 
@@ -509,7 +510,15 @@ def main() -> int:
 
     today = datetime.now(timezone.utc).date()
     until = date.fromisoformat(a.until) if a.until else today
-    since = date.fromisoformat(a.since) if a.since else last_business_days(3, until)
+    if a.since:
+        since = date.fromisoformat(a.since)
+    else:
+        since = last_business_days(3, until)
+        # Catch up after missed runs: reach back to the newest filing already saved,
+        # but never more than 30 days (use --since for anything longer).
+        saved = [r["filed_date"] for r in read_csv() if r["filed_date"] <= until.isoformat()]
+        if saved:
+            since = max(min(since, date.fromisoformat(max(saved))), until - timedelta(days=30))
     if since > until:
         print("ERROR: --since is after --until", file=sys.stderr)
         return 2

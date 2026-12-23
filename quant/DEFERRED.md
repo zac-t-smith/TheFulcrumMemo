@@ -182,3 +182,10 @@ when that build starts.
 - *T-3 and NT snippets.* T-3 rows carry no snippet. NT 10-K / NT 10-Q
   snippets are the text that follows the Part III narrative heading of
   Form 12b-25, and are blank when the form is laid out differently.
+
+**Daily workflow notes** (`.github/workflows/distress-filings.yml`):
+runs weekdays 13:20 UTC, opens or updates one pull request from
+`distress-radar/auto`, never pushes to main. Left for later: a heads-up
+(email or issue) when the run fails, beyond the red mark GitHub already
+shows; and auto-merging the pull request once the scoring step exists
+and the feed is trusted.
