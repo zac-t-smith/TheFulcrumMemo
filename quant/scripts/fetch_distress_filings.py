@@ -125,7 +125,7 @@ class Http:
         self.by_host: Counter = Counter()
         self._last = 0.0
 
-    def get(self, url: str, ok_missing: bool = False) -> bytes | None:
+    def get(self, url: str, ok_missing: bool = False, missing: tuple = (404,)) -> bytes | None:
         host = url.split("/")[2]
         last_err = ""
         for attempt in range(MAX_ATTEMPTS):
@@ -143,7 +143,7 @@ class Http:
                         body = gzip.decompress(body) if len(body) <= MAX_DOC_BYTES else body
                     return body
             except HTTPError as e:
-                if e.code == 404 and ok_missing:
+                if ok_missing and e.code in missing:
                     return None
                 last_err = f"HTTP {e.code}"
                 if e.code not in (429, 500, 502, 503, 504):
@@ -382,7 +382,10 @@ def index_counts(http: Http, since: date, until: date) -> dict[str, dict[str, in
     while d <= until:
         if d.weekday() < 5:
             q = (d.month - 1) // 3 + 1
-            raw = http.get(f"{ARCHIVES}/daily-index/{d.year}/QTR{q}/form.{d:%Y%m%d}.idx", ok_missing=True)
+            # A day with no index (holiday, or not posted yet: it lands about 10 PM
+            # Eastern) answers 403 on this path, not 404.
+            raw = http.get(f"{ARCHIVES}/daily-index/{d.year}/QTR{q}/form.{d:%Y%m%d}.idx",
+                           ok_missing=True, missing=(403, 404))
             if raw:
                 seen: dict[str, set] = {}
                 for line in raw.decode("latin-1").splitlines():
