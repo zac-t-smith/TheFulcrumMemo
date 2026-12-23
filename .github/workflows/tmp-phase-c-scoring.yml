@@ -1,0 +1,48 @@
+# TEMPORARY: runs the Phase C backlog scoring on this branch. Removed before the pull request.
+name: TEMP Phase C scoring
+on:
+  push:
+    branches: [scoring-phase-c]
+    paths: ['.github/tmp-phase-c-run.txt']
+permissions:
+  contents: write
+concurrency:
+  group: tmp-phase-c
+  cancel-in-progress: false
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r quant/requirements-scoring.txt
+      - name: Smoke test, 12 filings
+        run: |
+          set -o pipefail
+          python quant/scripts/score_distress_filings.py --batch --limit 12 --total-budget 40 --max-minutes 60 \
+            --report quant/research/phase_c_smoke.json 2>&1 | tee quant/research/phase_c_smoke.out
+          python - <<'PY'
+          import csv, sys
+          n = sum(1 for _ in csv.DictReader(open("quant/data/distress_scores.csv")))
+          print("rows after smoke test:", n)
+          sys.exit(0 if n >= 10 else 1)
+          PY
+      - name: Backlog, total cap $40
+        run: |
+          set -o pipefail
+          python quant/scripts/score_distress_filings.py --batch --total-budget 40 --max-minutes 270 \
+            --report quant/research/phase_c_run.json 2>&1 | tee quant/research/phase_c_run.out
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quant/data/distress_scores.csv quant/research/phase_c_*.json quant/research/phase_c_*.out 2>/dev/null || true
+          git commit -m "Phase C scoring run output" || exit 0
+          git pull --rebase origin scoring-phase-c
+          git push origin HEAD:scoring-phase-c
