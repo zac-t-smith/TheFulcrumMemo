@@ -37,8 +37,8 @@ concurrency:
 env:
   AUTO_BRANCH: distress-radar/auto
   BASE: ${{ github.event_name == 'push' && github.ref_name || 'main' }}   # TEMP: main after test
-  SINCE: ${{ inputs.since || (github.event_name == 'push' && '2026-09-21' || '') }}   # TEMP
-  UNTIL: ${{ inputs.until || (github.event_name == 'push' && '2026-09-23' || '') }}   # TEMP
+  SINCE: ${{ inputs.since || (github.event_name == 'push' && '2026-09-17' || '') }}   # TEMP
+  UNTIL: ${{ inputs.until || (github.event_name == 'push' && '2026-09-18' || '') }}   # TEMP
   GH_TOKEN: ${{ github.token }}
 
 jobs:
