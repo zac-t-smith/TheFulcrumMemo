@@ -532,12 +532,20 @@ def write_ts(rows: list[dict]) -> int:
         "// SEC filings that signal distress, newest first, last 180 days.",
         "// Full history: quant/data/distress_filings.csv. Source: SEC EDGAR.",
         "",
-        "import type { DistressFiling } from './types';",
+        "// Scores are stored once per filing and joined onto the rows below; one array literal holding",
+        "// both is more than the TypeScript checker will take.",
+        "",
+        "import type { DistressFiling, DistressScore } from './types';",
         "",
         f"export const distressRadarFeedGeneratedAt = {json.dumps(generated)};",
         "",
-        "export const distressRadarFeed: DistressFiling[] = [",
+        "// Claude's verdict per filing, keyed by accession number. See quant/data/distress_scores.csv.",
+        "export const distressRadarScores: Record<string, DistressScore> = {",
     ]
+    for acc in sorted({r["accession_no"] for r in keep}):
+        if acc in scores:
+            lines.append(f"  {json.dumps(acc)}: " + json.dumps(scores[acc], ensure_ascii=False) + ",")
+    lines += ["};", "", "const rows: Omit<DistressFiling, 'score'>[] = ["]
     for r in keep:
         obj = {
             "accessionNo": r["accession_no"], "cik": r["cik"], "company": r["company"],
@@ -549,10 +557,11 @@ def write_ts(rows: list[dict]) -> int:
             "matchIn": r.get("match_in") or "filing",
             "riskFlags": [x for x in (r.get("risk_flags") or "").split(";") if x],
             "tierReason": r.get("tier_reason") or None,
-            "score": scores.get(r["accession_no"]),
         }
         lines.append("  " + json.dumps(obj, ensure_ascii=False) + ",")
-    lines += ["];", ""]
+    lines += ["];", "",
+              "export const distressRadarFeed: DistressFiling[] = rows.map((r) => ({",
+              "  ...r,", "  score: distressRadarScores[r.accessionNo] ?? null,", "}));", ""]
     TS_PATH.write_text("\n".join(lines), encoding="utf-8")
     return len(keep)
 
