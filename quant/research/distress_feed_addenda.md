@@ -69,3 +69,25 @@ The ranking is by signal count and tier, not by size. It is led by small caps wi
 | Kartoon Studios, Inc. | 2026-12-11 | none before | 0 | n/a | 85 |
 | Greenlane Holdings, Inc. | 2026-10-07 | none before | 0 | n/a | 20 |
 | CUMULUS MEDIA INC | 2026-10-16 | none before | 0 | n/a | 29 |
+
+## 4. Why the unrestricted-subsidiary detector found only one filing
+
+Probe: `quant/scripts/research/probe_unrestricted_sub.py`, run against EDGAR for 2026-09-17 to 2026-12-23. Raw output with every snippet: `quant/research/unrestricted_sub_probe.json`. No search failed.
+
+**The suspicion is correct: the detector reads only the 8-K's own text.** Here is what sits in the places it does not read.
+
+| Where the phrase appears | Documents | With designation or transfer wording | What they are |
+|---|---:|---:|---|
+| 8-K, own text | 23 | 1 filing | Silgan (lenders consent to designate MetalCo). The one row in the feed. |
+| 8-K, EX-99 (press releases, lender decks, plan documents) | 12 | 7 | Mostly descriptions of an existing structure: Optimum's disclosure of its July and November 2025 designations, Liberty Global, Liberty Latin America, Iron Mountain. No new move announced. |
+| 8-K, EX-10 and EX-4 (credit agreements, indentures) | 220 | 148 | Contract terms: the definition of "Unrestricted Subsidiary" and the mechanics for designating one. Every modern credit agreement has them. Not events. |
+| 10-Q / 10-K, own text | 192 | 33 | About 20 are covenant or guarantor-release boilerplate. About 13 state a real designation as a fact: Carvana (ADESA, March 2023), Bausch Health (2022), Uniti (Kinetic ABS Parent), Nexstar (The CW), Turning Point Brands, EchoStar, CoreCivic, California Resources, Cinemark, Optimum, Liberty Latin America, Iron Mountain. |
+| 10-Q / 10-K, EX-10 and EX-4 | 35 | 25 | Contract terms again. |
+
+None of the 10-Q or 10-K hits sat under a subsequent-events heading.
+
+**What this means.**
+
+- Reading 8-K exhibits would add about 150 rows of contract boilerplate and no new events. Not worth doing.
+- 10-Q and 10-K notes are where designations are actually disclosed, but as a standing fact about the capital structure, usually dated a year or more back, not as a new event in the quarter. EDGAR text gives no reliable way to catch the designation when it happens.
+- The useful version is an **issuer attribute, not a filing signal**: "this company has unrestricted subsidiaries holding real assets" (Carvana, Bausch, Optimum, Uniti, EchoStar are exactly the names where that matters). It would come from one 10-Q / 10-K search per quarter and attach to the issuer roll-up. That is not built; it is listed in `quant/DEFERRED.md`.
