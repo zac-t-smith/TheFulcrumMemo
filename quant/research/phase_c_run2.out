@@ -1,0 +1,83 @@
+Total budget $40.00; $33.67 already recorded in distress_scores.csv; $6.33 left for this run.
+3207 filings in the feed, 2927 already scored with claude-opus-5-6 / prompt c1, 280 to score, budget $6.33, batch requests
+chunk 1: 213 filings, projected $6.31, $0.00 spent so far
+  batch msgbatch_018bZBdZ45pLKqg3JutPS7ip (pass 1, 213 filings): 213 requests submitted
+  batch msgbatch_018bZBdZ45pLKqg3JutPS7ip done: 213/213 answered, $2.35 this batch, $2.35 of $6.33 spent
+  batch msgbatch_01Pcao9sPoGhtxK4cCz3VAj5 (pass 2, 7 filings): 7 requests submitted
+  batch msgbatch_01Pcao9sPoGhtxK4cCz3VAj5 done: 7/7 answered, $0.29 this batch, $2.64 of $6.33 spent
+  213 scored, 67 to go, $2.64 of $6.33 spent
+chunk 2: 67 filings, projected $0.63, $2.64 spent so far
+  batch msgbatch_01PQj3r3MyyXuXffmFs1VKLD (pass 1, 67 filings): 67 requests submitted
+  batch msgbatch_01PQj3r3MyyXuXffmFs1VKLD done: 67/67 answered, $0.71 this batch, $3.35 of $6.33 spent
+  batch msgbatch_01ACSD15Z5JU5v9wuhtyCEYW (pass 2, 1 filings): 1 requests submitted
+  batch msgbatch_01ACSD15Z5JU5v9wuhtyCEYW done: 1/1 answered, $0.01 this batch, $3.36 of $6.33 spent
+  280 scored, 0 to go, $3.36 of $6.33 spent
+{
+  "model": "claude-opus-5-6",
+  "prompt_version": "c1",
+  "sent_as": "batch",
+  "scored": 280,
+  "left_unscored": 0,
+  "budget_usd": 6.32582,
+  "spent_usd": 3.3573,
+  "spent_before_this_run_usd": 33.6742,
+  "total_budget_usd": 40.0,
+  "budget_hit": false,
+  "stopped_on_slow_batch": false,
+  "tokens": {
+    "input": 664936,
+    "output": 179750,
+    "cache_read": 1056520,
+    "cache_write": 7432
+  },
+  "errors": [],
+  "error_count": 0,
+  "batches": [
+    {
+      "id": "msgbatch_018bZBdZ45pLKqg3JutPS7ip",
+      "what": "pass 1, 213 filings",
+      "requests": 213,
+      "succeeded": 213,
+      "minutes": 1.5,
+      "cost_usd": 2.3493,
+      "spent_after_usd": 2.3493
+    },
+    {
+      "id": "msgbatch_01Pcao9sPoGhtxK4cCz3VAj5",
+      "what": "pass 2, 7 filings",
+      "requests": 7,
+      "succeeded": 7,
+      "minutes": 1.5,
+      "cost_usd": 0.2914,
+      "spent_after_usd": 2.6407
+    },
+    {
+      "id": "msgbatch_01PQj3r3MyyXuXffmFs1VKLD",
+      "what": "pass 1, 67 filings",
+      "requests": 67,
+      "succeeded": 67,
+      "minutes": 1.5,
+      "cost_usd": 0.7101,
+      "spent_after_usd": 3.3507
+    },
+    {
+      "id": "msgbatch_01ACSD15Z5JU5v9wuhtyCEYW",
+      "what": "pass 2, 1 filings",
+      "requests": 1,
+      "succeeded": 1,
+      "minutes": 1.5,
+      "cost_usd": 0.0065,
+      "spent_after_usd": 3.3573
+    }
+  ],
+  "verdicts": {
+    "likely_false_alarm": 251,
+    "watch": 21,
+    "lme_or_restructuring_move": 6,
+    "real_distress": 1,
+    "unclear": 1
+  },
+  "second_pass_run": 8,
+  "quote_retries": 0,
+  "quote_unverified": 0
+}
