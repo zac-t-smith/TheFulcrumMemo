@@ -23,6 +23,9 @@ Runs after fetch_distress_filings.py. No model calls.
      routine_amendment          credit-agreement change with no waiver, forbearance,
                                 default, pricing step-up, maturity or collateral change
      exhibit_only_mention       the signal's phrase is only in an exhibit
+     abs_vehicle                asset-backed issuer: SIC 6189 or a securitization-trust name
+     fund_or_bdc                BDC, closed-end or interval fund, by name (these carry no SIC code)
+     etf                        exchange-traded fund or commodity/crypto trust, by name
 
 3. Issuer roll-up. quant/data/distress_issuers.csv groups rows by company and
    marks a cluster when an issuer has 2+ signals inside 90 days.
@@ -89,6 +92,32 @@ NONROUTINE_RE = re.compile(
     r"|(reduc\w+|decreas\w+).{0,60}(commitment|borrowing base)", re.I)
 
 
+# Issuer types whose filings use distress vocabulary as routine contract language.
+ABS_NAME_RE = re.compile(
+    r"\bTrust,? 20\d\d\b|\b20\d\d-[A-Z0-9]{1,6}\b|\b(Auto|Equipment|Card|Loan|Lease|Mortgage)\b.{0,30}\b(Trust|Receivables|Funding|Leasing|Depositor)\b"
+    r"|\bReceivables\b.{0,20}\b(LLC|Corp|Co)\b|\bSecuritization\b|\bMaster (Note|Owner) Trust\b", re.I)
+ETF_NAME_RE = re.compile(r"\bETFs?\b|\bExchange[- ]Traded\b|\biShares\b|\bSPDR\b|\bProShares\b|\b(Bitcoin|Ethereum|Ether|Gold|Silver) (Trust|Fund)\b", re.I)
+FUND_STRONG_RE = re.compile(
+    r"\bBDC\b|\bPrivate Credit\b|\bLending Fund\b|\bInterval Fund\b|\bClosed[- ]End\b|\bCredit (Income|Solutions|Fund|Opportunities)\b"
+    r"|\b(Income|Investment|Credit|Capital|Opportunities|Lending|Infrastructure|Equity) Fund\b|\bFund [IVX]+\b|\bFund,? (LLC|L\.?P\.?|Inc)\b"
+    r"|\bMiddle Market (Credit|Lending)\b|\bSpecialty Lending\b|\bDirect Lending\b|\bCapital Trust\b", re.I)
+FUND_WEAK_RE = re.compile(
+    r"\b(Capital|Investment|Credit|Lending) (Corp|Corporation|Co|Company|Ltd|Solutions)\b|\bInvestors Corp\b|\bIncome (Corp|Trust)\b"
+    r"|\bVenture Credit\b|\bEvergreen Credit\b|\bTotal Return\b|\bStrategic Lending\b", re.I)
+
+
+def issuer_type_flags(r: dict) -> list[str]:
+    name, sic = r["company"], r["sic"]
+    if ETF_NAME_RE.search(name):
+        return ["etf"]
+    if sic == "6189" or (ABS_NAME_RE.search(name) and not re.search(r"\b(Inc|Corp|Corporation)\.?$", name, re.I)):
+        return ["abs_vehicle"]
+    # BDCs and registered funds carry no SIC code (or 6726); operating companies almost always have one.
+    if FUND_STRONG_RE.search(name) or (sic in ("", "6726") and FUND_WEAK_RE.search(name)):
+        return ["fund_or_bdc"]
+    return []
+
+
 # ----------------------------------------------------------------- funded debt lookup
 
 def recent_instants(today: date, n: int = 4) -> list[str]:
@@ -140,6 +169,7 @@ def row_flags(r: dict, entry: dict | None, shell_ciks: set, debt: dict, xbrl: se
     items = set(r["items"].split(",")) if r["items"] else set()
     if r["sic"] == "6770" or r["cik"] in shell_ciks:
         flags.append("spac_or_shell")
+    flags.extend(issuer_type_flags(r))
     if r.get("match_in") and r["match_in"] != "filing":
         flags.append("exhibit_only_mention")
     if sig == "8k_3.01":
@@ -204,6 +234,8 @@ def rollup(rows: list[dict], debt: dict, newest: str) -> list[dict]:
             "active": "yes" if (date.fromisoformat(newest) - date.fromisoformat(win[-1]["filed_date"])).days <= CLUSTER_DAYS else "no",
             "total_signals": len(rs), "last_filed": latest["filed_date"],
             "funded_debt_usd": f"{d['debt']:.0f}" if d else "",
+            "first_signal": rs[0]["signal"], "first_signal_date": rs[0]["filed_date"],
+            "bankruptcy_8k_date": next((r["filed_date"] for r in rs if r["signal"] == "8k_1.03"), ""),
         })
     out.sort(key=lambda x: (x["cluster"] == "yes", float(x["cluster_strength"]), x["signals_in_window"]), reverse=True)
     return out
