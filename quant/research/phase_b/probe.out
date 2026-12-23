@@ -1,2 +1,42 @@
-ERROR: giving up on https://efts.sec.gov/LATEST/search-index?forms=10-Q%2C10-K&dateRange=custom&startdt=2026-10-29&enddt=2026-11-11&q=%22non-guarantor+subsidiary%22 after 7 attempt(s): HTTP 500
-probe rc=1
+{
+ "8-K": {
+  "searches_that_failed": [],
+  "documents_with_phrase": 260,
+  "filings_with_phrase": 202,
+  "documents_by_type": {
+   "EX-10": 150,
+   "EX-4": 70,
+   "the filing's own text": 23,
+   "EX-99": 12,
+   "EX-1": 4,
+   "EX-2": 1
+  },
+  "documents_read": 260,
+  "documents_read_by_type": {
+   "EX-10": 150,
+   "EX-4": 70,
+   "the filing's own text": 23,
+   "EX-99": 12,
+   "EX-1": 4,
+   "EX-2": 1
+  },
+  "filings_with_action_wording": 149
+ },
+ "10-Q / 10-K": {
+  "searches_that_failed": [],
+  "documents_with_phrase": 227,
+  "filings_with_phrase": 217,
+  "documents_by_type": {
+   "the filing's own text": 192,
+   "EX-10": 34,
+   "EX-4": 1
+  },
+  "documents_read": 227,
+  "documents_read_by_type": {
+   "the filing's own text": 192,
+   "EX-10": 34,
+   "EX-4": 1
+  },
+  "filings_with_action_wording": 58
+ }
+}
