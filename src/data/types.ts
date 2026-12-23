@@ -45,7 +45,46 @@ export type DistressRiskFlag =
   | 'abs_vehicle'                // asset-backed issuer: SIC 6189 or a securitization-trust name
   | 'fund_or_bdc'                // BDC, closed-end or interval fund, matched by name
   | 'etf'                        // exchange-traded fund or commodity/crypto trust, matched by name
-  | 'exhibit_only_mention';      // the signal's phrase is only in an exhibit, not the 8-K's own text
+  | 'exhibit_only_mention'       // the signal's phrase is only in an exhibit, not the 8-K's own text
+  | 'going_concern_negated'      // the filing says substantial doubt does not exist or was alleviated
+  | 'regained_compliance'        // Item 3.01 reporting that a listing deficiency was cured
+  | 'voluntary_listing_transfer' // Item 3.01 for a chosen move between exchanges or listing tiers
+  | 'holder_count_only'          // Item 3.01 about a minimum-holders rule and nothing else
+  | 'disputed_default'           // the company contests the default or acceleration it is reporting
+  | 'existing_case_update';      // Item 1.03 for a step in a case that already existed, not a new petition
+
+// Claude's read of a filing. One verdict per filing (accession number); every
+// signal row from that filing carries the same score. Written by
+// quant/scripts/score_distress_filings.py into quant/data/distress_scores.csv.
+// 'likely_false_alarm' is a label, never a removal: the row stays in the feed.
+export type DistressVerdict =
+  | 'real_distress'              // distress now: default, missed payment, bankruptcy, real going-concern doubt
+  | 'lme_or_restructuring_move'  // a liability-management or restructuring step shown in the filing
+  | 'watch'                      // stress signs short of distress, or an early-stage funding-runway doubt
+  | 'likely_false_alarm'         // the signal fired on routine language or an ordinary event
+  | 'unclear';                   // the text does not settle it, or the key quote failed its check
+
+// Tagged only when the filing's own text shows the tactic happening.
+export type DistressPlaybookTag =
+  | 'drop_down' | 'uptier_priming' | 'double_dip' | 'pari_plus' | 'non_pro_rata_exchange'
+  | 'distressed_exchange' | 'amend_and_extend' | 'forbearance' | 'rsa' | 'dip_or_chapter11'
+  | 'cro_appointment' | 'missed_coupon' | 'covenant_breach_or_waiver' | 'sponsor_new_money'
+  | 'asset_sale_for_liquidity' | 'going_concern';
+
+export interface DistressScore {
+  verdict: DistressVerdict;
+  confidence: 'high' | 'medium' | 'low';
+  playbookTags: DistressPlaybookTag[];
+  reason: string;             // one or two sentences
+  keyQuote: string;           // copied from the filing, 40 words at most
+  keyQuoteSource: string;     // section or exhibit the quote came from, e.g. '8-K Item 2.04'
+  quoteVerified: boolean;     // true when a program found the quote verbatim in the cached filing text
+  nextCheck: string;          // the most useful thing to look at next
+  passesRun: 1 | 2;           // 2 when the filing got the deeper second read with exhibits
+  model: string;              // e.g. 'claude-opus-5-6'
+  promptVersion: string;      // scoring prompt version, e.g. 'c1'
+  scoredAt: string;           // ISO timestamp
+}
 
 export interface DistressFiling {
   accessionNo: string;        // EDGAR accession number, dashed
@@ -64,4 +103,6 @@ export interface DistressFiling {
   fetchedAt: string;          // ISO timestamp of the run that first saw it
   matchIn: string;            // 'filing', or the exhibit type (e.g. 'EX-99.1') that carried the match
   riskFlags: DistressRiskFlag[]; // empty when no false-alarm rule fired
+  tierReason: string | null;  // 'bankruptcy_warning' when a Tier 3 row was raised to Tier 2 because its text warns of a filing
+  score: DistressScore | null; // null until the filing has been scored
 }

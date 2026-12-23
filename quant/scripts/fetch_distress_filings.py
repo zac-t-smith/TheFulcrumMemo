@@ -88,6 +88,7 @@ from distress_text import ARCHIVES, MAX_DOC_BYTES, FetchError, Http, split_items
 
 REPO = Path(__file__).resolve().parents[2]
 CSV_PATH = REPO / "quant" / "data" / "distress_filings.csv"
+SCORES_PATH = CSV_PATH.parent / "distress_scores.csv"
 CHECKED_PATH = REPO / "quant" / "data" / "distress_text" / "_checked_8k.txt"
 TS_PATH = REPO / "src" / "data" / "distressRadarFeed.ts"
 
@@ -497,10 +498,29 @@ def write_checked(checked: set) -> None:
     CHECKED_PATH.write_text("\n".join(sorted(checked)) + "\n", encoding="utf-8")
 
 
+def load_scores() -> dict[str, dict]:
+    """Latest score per accession number from quant/data/distress_scores.csv, shaped for the site feed."""
+    if not SCORES_PATH.exists():
+        return {}
+    out: dict[str, dict] = {}
+    with SCORES_PATH.open(newline="", encoding="utf-8") as f:
+        for r in sorted(csv.DictReader(f), key=lambda r: r.get("scored_at", "")):
+            out[r["accession_no"]] = {
+                "verdict": r["verdict"], "confidence": r["confidence"],
+                "playbookTags": [x for x in r["playbook_tags"].split(";") if x],
+                "reason": r["reason"], "keyQuote": r["key_quote"], "keyQuoteSource": r["key_quote_source"],
+                "quoteVerified": r["quote_verified"] == "yes", "nextCheck": r["next_check"],
+                "passesRun": int(r["passes_run"] or 1), "model": r["model"],
+                "promptVersion": r["prompt_version"], "scoredAt": r["scored_at"],
+            }
+    return out
+
+
 def write_ts(rows: list[dict]) -> int:
     """Rewrite the site feed from the CSV: the 180 days up to the newest filing."""
     if not rows:
         return 0
+    scores = load_scores()
     newest = max(r["filed_date"] for r in rows)
     cutoff = (date.fromisoformat(newest) - timedelta(days=TS_WINDOW_DAYS)).isoformat()
     keep = sorted((r for r in rows if r["filed_date"] > cutoff),
@@ -529,6 +549,7 @@ def write_ts(rows: list[dict]) -> int:
             "matchIn": r.get("match_in") or "filing",
             "riskFlags": [x for x in (r.get("risk_flags") or "").split(";") if x],
             "tierReason": r.get("tier_reason") or None,
+            "score": scores.get(r["accession_no"]),
         }
         lines.append("  " + json.dumps(obj, ensure_ascii=False) + ",")
     lines += ["];", ""]
