@@ -127,3 +127,58 @@ carried into the next BAA observation date.
 **Why deferred:** cosmetic. Current truncation handles the case
 correctly; the page just shows "as of N-3" instead of "as of N." Not
 worth a pipeline change today.
+
+---
+
+## Distress filings feed (daily EDGAR pull): what is not built yet
+
+The feed (`quant/scripts/fetch_distress_filings.py` →
+`quant/data/distress_filings.csv` + `src/data/distressRadarFeed.ts`) is a
+data layer only. Deliberately left out:
+
+**Wiring the feed into the Distress Radar page.** No component imports
+`distressRadarFeed.ts` yet, so it adds nothing to the site bundle. The
+page still shows only the weekly balance-sheet watchlist.
+
+**Claude API scoring.** Planned: score each row for how real the distress
+is. The feed is shaped for it: `(accession_no, signal)` is a stable key,
+`doc_url` points at the one document to read, and `snippet` is a 300-char
+excerpt so a first pass can score without opening the filing. Scores
+should live in a separate file keyed on that pair, not in the feed.
+Token use: score the snippet first and only fetch the document for rows
+the snippet cannot settle; never re-score a key that already has a score.
+
+**Second-opinion review (ChatGPT, or the tool Zac called "OpenAI
+Astra").** Same key, separate file. Name of the product to be confirmed
+when that build starts.
+
+**Signals the endpoint cannot detect reliably:**
+
+- *SC TO-I for debt.* Form type alone does not say whether a tender is
+  for debt or equity, and in a 90-day sample every SC TO-I checked was an
+  interval or closed-end fund repurchasing its own shares. Needs either a
+  fund filter plus a read of the offer document, or the scoring step.
+- *8-K 1.01 / 2.03 mentioning "waiver".* The word appears in thousands of
+  routine 8-Ks (6,497 matches in 90 days together with the other terms).
+  Not a usable signal without reading the text.
+- *8-K 1.01 / 2.03 "credit agreement amendment".* Most are routine
+  refinancings and extensions. Telling a distressed amendment from a
+  healthy one needs the text read, which is the scoring step's job.
+- *Going concern, confirmed.* The feed catches 10-K/10-Qs that contain
+  both "substantial doubt" and "going concern". It cannot tell "raise
+  substantial doubt" from "substantial doubt has been alleviated", and
+  it is dominated by shell companies. Rows are kept with the snippet for
+  the scoring step to judge.
+- *Forbearance or RSA mentioned only in an exhibit.* The feed keeps an
+  8-K only when its own text uses the term. Exhibit-only matches were
+  mostly boilerplate ("forbearance or detention of money" in usury
+  clauses, intercreditor language), so they are dropped and counted in
+  the run report. A real forbearance described only in an exhibit would
+  be missed.
+- *Item 3.01 from a completed acquisition.* An 8-K with Item 3.01 plus
+  Item 5.01 (change in control) and no Item 1.03 is treated as a company
+  delisting because it was bought, and is skipped. Counted in the run
+  report.
+- *T-3 and NT snippets.* T-3 rows carry no snippet. NT 10-K / NT 10-Q
+  snippets are the text that follows the Part III narrative heading of
+  Form 12b-25, and are blank when the form is laid out differently.
