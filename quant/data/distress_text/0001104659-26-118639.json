@@ -1,0 +1,78 @@
+{
+ "accession_no": "0001104659-26-118639",
+ "cik": "69733",
+ "company": "NATHANS FAMOUS, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-26",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/69733/000110465926118639/tm2628126d1_8k.htm",
+  "chars_total": 12622,
+  "items": {
+   "1.02": {
+    "text": "Item 1.02. Termination of a Material Definitive Agreement. The information set forth in the Introductory Note of this Current Report on Form 8-K is incorporated by reference into this Item 1.02. In connection with the consummation of the Merger, on the Closing Date, the Company terminated the Credit Agreement (the “ Company Credit Agreement ”), dated as of July 10, 2024, by and among the Company, as borrower, the subsidiaries of the Company party thereto, as guarantors, the lenders from time to time party thereto and Citibank, N.A., as administrative agent, swingline lender, issuing lender and a lender, and all outstanding commitments, including commitments to issue letters of credit, under the Credit Agreement. In connection with the termination of the Company Credit Agreement, all outstanding obligations for principal, interest and fees under the Company Credit Agreement were paid in full and all guarantees related thereto were released and terminated.",
+    "chars_total": 968,
+    "truncated": false
+   },
+   "2.01": {
+    "text": "Item 2.01. On October 26, 2026, the Company completed the transactions contemplated by the Merger Agreement. Pursuant to the Merger Agreement, Merger Sub merged with and into the Company, with the Company continuing as the surviving corporation in the Merger and a wholly-owned subsidiary of Parent. Pursuant to the Merger Agreement, at the Effective Time, each: (i) issued and outstanding share of Common Stock (other than shares of Common Stock to be cancelled in accordance with the terms of the Merger Agreement and shares of Common Stock owned by holders that have exercised their appraisal rights under the General Corporation Law of the State of Delaware) was converted into the right to receive the Merger Consideration, and all shares of Common Stock converted into the right to receive the Merger Consideration were automatically canceled and ceased to exist; (ii) outstanding option to purchase shares of Common Stock outstanding under a Company Stock Plan (as defined in the Merger Agreement) (each, a “ Company Stock Option ”), whether or not vested and exercisable, was, by virtue of the Merger, automatically and without any action on the part of the Company, Parent or the holder thereof, converted into the right to receive from Parent or the Surviving Corporation an amount in cash equal to the product obtained by multiplying (A) the excess, if any, of the Merger Consideration over the per share exercise price of such Company Stock Option, by (B) the aggregate number of shares of Common Stock that were issuable upon exercise of such Company Stock Option immediately prior to the Effective Time; and 2 (iii) outstanding award of restricted stock units with respect to Common Stock issued under a Company Stock Plan (each, a “ Company RSU ”) was, by virtue of the Merger, automatically and without any action on the part of the Company, Parent or the holder thereof, deemed to have been earned and became fully vested (in the case of any performance based award, with the applicable performance metrics at the target level), was not continued, assumed or substituted by Parent, Merger Sub or the Surviving Corporation in the Merger and was canceled and extinguished as of the Effective Time and, in exchange therefor, each former holder of any such Company RSUs became entitled to receive from Parent or the Surviving Corporation an amount in cash equal to the product obtained by multiplying (A) the number of shares of Common Stock subject to such Company RSUs by (B) the Merger Consideration. Any dividend equivalents earned prior to the Effective Time will be paid in cash as soon as administratively practicable following settlement of the Company RSUs. The foregoing description of the Merger Agreement and the transactions contemplated thereby contained in this Item 2.01, including the Merger, does not purport to be complete and is subject to and qualified in its entirety by reference to the Merger Agreement, a copy of which is filed as Exhibit 2.1 hereto and is incorporated by reference herein.",
+    "chars_total": 3028,
+    "truncated": false
+   },
+   "3.01": {
+    "text": "Item 3.01. On October 26, 2026, the Company (i) notified The Nasdaq Stock Market LLC (“ Nasdaq ”) of the consummation of the Merger and (ii) requested that Nasdaq suspend trading of the Common Stock and file a Form 25 Notification of Removal from Listing and/or Registration with the Securities and Exchange Commission (the “ SEC ”) to remove the Common Stock from listing on Nasdaq and deregister the Common Stock pursuant to Section 12(b) of the Securities Exchange Act of 1934, as amended (the “ Exchange Act ”). The Company also intends to file with the SEC a Certification and Notice of Termination on Form 15 to terminate the registration of the Common Stock under the Exchange Act and suspend the Company’s reporting obligations under Section 12(g) of the Exchange Act and Section 13 and Section 15(d) of the Exchange Act.",
+    "chars_total": 829,
+    "truncated": false
+   },
+   "3.03": {
+    "text": "Item 3.03 Material Modification to Rights of Security Holders. The information set forth in the Introductory Note and under Items 2.01, 3.01, 5.01 and 5.03 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 229,
+    "truncated": false
+   },
+   "5.01": {
+    "text": "Item 5.01 Changes in Control of Registrant. The information set forth in the Introductory Note and under Items 2.01, 3.01, 3.03, 5.02 and 5.03 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 216,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02. At the Effective Time, pursuant to the Merger Agreement, Robert J. Eide, Eric Gatoff, Brian S. Genson, Barry Leistner, Andrew M. Levine, Howard M. Lorber, Wayne Norbitz, Attilio F. Petrocelli, Joanne Podell and Charles Raich, each of whom was a director of the Company as of immediately prior to the Effective Time, ceased to be a director of the Company and a member of any committee of the Company's board of directors. At the Effective Time, C. Shane Smith, the sole director of Merger Sub immediately prior to the Effective Time, became the sole director of the Surviving Corporation.",
+    "chars_total": 599,
+    "truncated": false
+   },
+   "5.03": {
+    "text": "Item 5.03. Pursuant to the Merger Agreement, at the Effective Time, the Company’s certificate of incorporation and by-laws were amended and restated in their entirety. The Amended and Restated Certificate of Incorporation and Amended and Restated By-Laws of the Company are attached hereto as Exhibit 3.1 and Exhibit 3.2 , respectively, and are incorporated herein by reference.",
+    "chars_total": 378,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/69733/000110465926118639/tm2628126d1_ex3-1.htm",
+   "description": "EXHIBIT 3.1"
+  },
+  {
+   "type": "EX-3.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/69733/000110465926118639/tm2628126d1_ex3-2.htm",
+   "description": "EXHIBIT 3.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/69733/000110465926118639/nath-20261026.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/69733/000110465926118639/nath-20261026_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/69733/000110465926118639/nath-20261026_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

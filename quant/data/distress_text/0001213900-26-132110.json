@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-132110",
+ "cik": "1860657",
+ "company": "Allarity Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-23",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/ea0316365-8k_allarity.htm",
+  "chars_total": 3281,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 22, 2026, Allarity Therapeutics, Inc. (the “Company”) received a written notice (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that the Company was not in compliance with the $1.00 minimum bid price requirement for continued listing on The Nasdaq Capital Market under Nasdaq Listing Rule 5550(a)(2). The Notice stated that the closing bid price of the Company’s common stock, par value $0.0001 per share (the “Common Stock”), had been below $1.00 per share for 30 consecutive business days. The Company intends to address the deficiency through a reverse stock split of the Common Stock, subject to stockholder approval. As previously disclosed, the Company is seeking stockholder approval of the reverse stock split at its special meeting of stockholders scheduled for January 4, 2027. 1",
+    "chars_total": 975,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/allr-20261222.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/allr-20261222_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/allr-20261222_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

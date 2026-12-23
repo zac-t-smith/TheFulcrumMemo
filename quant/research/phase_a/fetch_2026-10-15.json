@@ -1,0 +1,114 @@
+{
+  "window": [
+    "2026-10-15",
+    "2026-10-28"
+  ],
+  "found": 265,
+  "new": 105,
+  "new_by_tier": {
+    "1": 0,
+    "2": 10,
+    "3": 95
+  },
+  "new_by_signal": {
+    "8k_credit_amendment": 57,
+    "8k_forbearance": 32,
+    "8k_3.01": 7,
+    "8k_consent_solicitation": 2,
+    "8k_rsa": 2,
+    "8k_unrestricted_sub": 1,
+    "8k_missed_payment": 1,
+    "8k_restructuring_advisor": 1,
+    "8k_cro": 1,
+    "8k_supplemental_indenture": 1
+  },
+  "new_with_ticker": 88,
+  "top_companies": [
+    {
+      "company": "AMERICAS CARMART INC",
+      "ticker": "CRMT",
+      "rows": 3
+    },
+    {
+      "company": "INTEGRA LIFESCIENCES HOLDINGS CORP",
+      "ticker": "IART",
+      "rows": 3
+    },
+    {
+      "company": "Getty Images Holdings, Inc.",
+      "ticker": "GETY",
+      "rows": 3
+    },
+    {
+      "company": "Norwegian Cruise Line Holdings Ltd.",
+      "ticker": "NCLH",
+      "rows": 2
+    },
+    {
+      "company": "CONDUENT Inc",
+      "ticker": "CNDT",
+      "rows": 2
+    },
+    {
+      "company": "26North BDC, Inc.",
+      "ticker": "",
+      "rows": 2
+    },
+    {
+      "company": "KIMBERLY CLARK CORP",
+      "ticker": "KMB",
+      "rows": 2
+    },
+    {
+      "company": "Phoenix Energy One, LLC",
+      "ticker": "PHXE-P",
+      "rows": 2
+    },
+    {
+      "company": "HOST HOTELS & RESORTS, INC.",
+      "ticker": "HST",
+      "rows": 2
+    },
+    {
+      "company": "TECHPRECISION CORP",
+      "ticker": "TPCS",
+      "rows": 2
+    }
+  ],
+  "listed": {
+    "8-K filings": 2549,
+    "NT 10-K / NT 10-Q / T-3 filings": 12,
+    "8k_forbearance: 8-K filings matching the phrase": 45,
+    "8k_rsa: 8-K filings matching the phrase": 4,
+    "8k_missed_payment: 8-K filings matching the phrase": 51,
+    "8k_cro: 8-K filings matching the phrase": 1,
+    "8k_restructuring_advisor: 8-K filings matching the phrase": 1,
+    "8k_unrestricted_sub: 8-K filings matching the phrase": 18,
+    "8k_consent_solicitation: 8-K filings matching the phrase": 14,
+    "8k_supplemental_indenture: 8-K filings matching the phrase": 44,
+    "10-K / 10-Q filings with both phrases": 77,
+    "8-K Item 1.01 / 2.03 filings read for credit-agreement changes": 419
+  },
+  "skipped": {
+    "8k_forbearance: phrase present, 8-K lacks the required item": 10,
+    "8k_missed_payment: phrase only in an exhibit type that is boilerplate for this signal": 49,
+    "8k_missed_payment: phrase present, 8-K lacks the required item": 1,
+    "8k_unrestricted_sub: phrase only in an exhibit type that is boilerplate for this signal": 15,
+    "8k_consent_solicitation: phrase only in an exhibit type that is boilerplate for this signal": 9,
+    "8k_supplemental_indenture: phrase only in an exhibit type that is boilerplate for this signal": 30,
+    "8k_unrestricted_sub: phrase present, confirming pattern absent": 2,
+    "8k_consent_solicitation: phrase present, confirming pattern absent": 3,
+    "8k_supplemental_indenture: phrase present, confirming pattern absent": 13
+  },
+  "no_snippet": {},
+  "requests": 543,
+  "requests_by_host": {
+    "efts.sec.gov": 84,
+    "www.sec.gov": 459
+  },
+  "retries": 37,
+  "runtime_seconds": 247.1,
+  "csv_rows_total": 2881,
+  "ts_rows": 2881,
+  "index_check": {}
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0000764065-26-000129",
+ "cik": "764065",
+ "company": "CLEVELAND-CLIFFS INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/clf-20261217.htm",
+  "chars_total": 5259,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. On December 17, 2026, Cleveland-Cliffs Inc., an Ohio corporation (the “Company”), entered into the Amended and Restated Asset-Based Revolving Credit Agreement (the “Credit Agreement”), by and among the Company, Stelco Inc., a Canadian corporation (“Stelco”), the lenders party thereto and Bank of America, N.A., as administrative agent (the “Agent”). The Credit Agreement amends and restates the Asset-Based Revolving Credit Agreement, dated as of March 13, 2020 (as amended, the “Existing Credit Agreement”), by and among the Company, Stelco, the lenders from time to time party thereto and Bank of America, N.A., as administrative agent. The Credit Agreement, among other things, (1) provides for a $3,925 million tranche of revolving commitments available to be borrowed by the Company and certain U.S. subsidiaries of the Company that are designated as borrowers from time to time (the “U.S. Commitments”) and a $400 million tranche of revolving commitments available to be borrowed by Stelco and certain other Canadian subsidiaries of the Company that are designated as borrowers from time to time (the “Multicurrency Commitments” and, together with the U.S. Commitments, the “Revolving Commitments”), (2) increases the size of certain negative covenant baskets and (3) makes certain other amendments to the Existing Credit Agreement. The Revolving Commitments mature upon the earlier of December 17, 2031, and 91 days prior to the maturity of certain other material debt of the Company. Borrowings under the Credit Agreement bear interest at a per annum rate equal to (i) an applicable margin plus (ii)(a) for U.S. dollar denominated loans, Term SOFR, the Base Rate or the Canadian Base Rate (each as defined in the Credit Agreement), and (b) for Canadian dollar denominated loans, Term CORRA or the Canadian Prime Rate (each as defined in the Credit Agreement). The applicable margin is based on the Company’s average daily excess availability and ranges from 1.25% to 1.50% (or, in the case of Base Rate, Canadian Base Rate and Canadian Prime Rate-based loans, 0.25% to 0.50%). If the Company’s consolidated total leverage ratio does not exceed 3.50 to 1.00 as at the end of any fiscal quarter, the applicable margin will be reduced by 0.25%. The borrowing base criteria, advance rates, financial covenant, affirmative and negative covenants and events of default under the Credit Agreement are substantially consistent with those applicable to the Existing Credit Agreement and customary for a facility of this type.",
+    "chars_total": 2579,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The terms of the Credit Agreement are summarized in Item 1.01 of this Current Report on Form 8-K and are incorporated by reference into this",
+    "chars_total": 265,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/clf-20261217.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/clf-20261217_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/clf-20261217_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

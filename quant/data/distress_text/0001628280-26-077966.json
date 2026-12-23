@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001628280-26-077966",
+ "cik": "1533615",
+ "company": "Chiron Real Estate Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204.htm",
+  "chars_total": 10692,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. On December 4, 2026, Chiron Real Estate Inc. (the “Company”), as guarantor, Chiron Real Estate LP (the “Operating Partnership”), as borrower, certain subsidiaries of the Operating Partnership, as guarantors, JPMorgan Chase Bank, N.A., as administrative agent, and the lenders party thereto entered into Amendment No. 2 (the “Accordion Amendment”) to the Third Amended and Restated Credit Agreement, dated as of October 8, 2025, as previously amended (the “Existing Credit Agreement,” and, as amended by the Accordion Amendment, the “Credit Agreement”). The Accordion Amendment, which became effective on December 4, 2026, among other things: • increases the aggregate revolving credit commitments by $200 million, from $400 million to $600 million, as the first and partial exercise of the Operating Partnership’s right to request incremental commitments under the Existing Credit Agreement, leaving $300 million of incremental term loan and revolving credit commitments available to be requested under the Credit Agreement; • amends the minimum fixed charge coverage ratio and minimum unsecured interest coverage ratio covenants to permit each minimum ratio to be reduced to 1.25 to 1.00 (from 1.50 to 1.00) beginning with the first fiscal quarter ending on or after March 31, 2027 in which the applicable ratio is less than 1.50 to 1.00, with the reduced minimum ratio continuing until the earlier of July 1, 2028 and the end of the first fiscal quarter commencing after that initial quarter in which the applicable ratio is at least 1.50 to 1.00, after which the minimum ratio of 1.50 to 1.00 will again apply; • revises certain financial definitions by (i) removing the prior $10 million limit on cash and cash equivalents included in Total Asset Value, (ii) eliminating the deduction of up to $10 million of unrestricted cash and cash equivalents from Total Indebtedness and (iii) permitting interest income earned on cash, cash equivalents and other investments to be included in EBITDA solely for purposes of calculating the fixed charge coverage ratio while the reduced minimum ratio described above applies; and • adds references to the Term Loan Agreement described below, including in the definition of Unencumbered Property, and releases certain existing subsidiary guarantors and adds certain new subsidiary guarantors. Also on December 4, 2026, the Operating Partnership, as borrower, the Company and certain subsidiaries, as guarantors, the lenders from time to time party thereto and JPMorgan Chase Bank, N.A., as administrative agent, entered into a Term Loan Agreement (the “Term Loan Agreement”) providing for a term loan facility with aggregate commitments of $130 million (the “Term Loan”). The Term Loan Agreement provides that: • the Term Loan matures on March 4, 2027, subject to three successive three-month extension options that, if exercised, would extend maturity to June 4, 2027, September 3, 2027 and December 3, 2027, respectively. Each extension is subject to notice, payment of an extension fee equal to 0.085% of the outstanding principal amount of the Term Loan and satisfaction of specified conditions; • borrowings bear interest, at the Operating Partnership’s election, at a rate equal to Term SOFR or Daily Effective SOFR, in each case plus 2.20% per annum, or the base rate plus 1.20% per annum; • the Operating Partnership may voluntarily prepay the Term Loan and must prepay the Term Loan with 100% of the net cash proceeds of specified asset sales and debt issuances and 25% of the net cash proceeds of specified equity issuances, in each case subject to the exceptions; • the Term Loan Agreement includes financial covenants, including a maximum consolidated leverage ratio of 0.60 to 1.00 (subject to increases following material acquisitions), minimum tangible net worth and minimum fixed charge coverage and unsecured interest coverage ratios of 1.50 to 1.00 (subject to the temporary reduction to 1.25 to 1.00 described above); and • the obligations are guaranteed by the Company and each wholly owned subsidiary of the Operating Partnership that owns an unencumbered property. The Term Loan Agreement also contains representations and warranties, affirmative and negative covenants and events of default, including payment defaults, covenant defaults, cross-defaults to certain other indebtedness, certain judgments, a change of control and certain bankruptcy and insolvency events. The foregoing descriptions of the Accordion Amendment and the Term Loan Agreement do not purport to be complete and are qualified in their entirety by reference to the full text of the Accordion Amendment and the Term Loan Agreement, copies of which the Company intends to file as exhibits to its Annual Report on Form 10-K for the year ending December 31, 2026.",
+    "chars_total": 4849,
+    "truncated": false
+   },
+   "2.01": {
+    "text": "Item 2.01 Completion of Acquisition or Disposition of Assets. The Harmony Portfolio – Nashville, Tennessee On December 7, 2026, the Company, through one or more subsidiaries, closed on the acquisition of a portfolio of three purpose-built senior living communities located in the Nashville, Tennessee metropolitan area (collectively, the “Harmony Portfolio”) for an aggregate purchase price of $365 million, subject to customary prorations and adjustments. As previously reported in the Company’s Current Report on Form 8-K filed with the United States Securities and Exchange Commission on December 1, 2026, the Company had entered into a purchase contract (the “Purchase Agreement”) with KRE Brentwood Propco LLC, KRE Bellevue Propco LLC, KRE Juliet Propco LLC, Brentwood Opco Tenant LLC, Bellevue Opco Tenant LLC and Juliet Opco Tenant LLC to acquire the Harmony Portfolio. The Harmony Portfolio consists of: (i) Harmony at Brentwood, a 191-unit community located in Brentwood, Tennessee, delivered in 2019; (ii) Harmony at Bellevue, a 180-unit community located in Nashville, Tennessee, delivered in 2021; and (iii) Harmony at Mt. Juliet, a 190-unit community located in Mt. Juliet, Tennessee, delivered in 2021, representing in total 561 units and approximately 588,000 gross square feet across independent living, assisted living, and memory care unit types. The acquisition of the Harmony Portfolio was funded using a combination of (a) cash on hand and (b) borrowings under the Existing Credit Agreement and the Term Loan, each as further described in Items 1.01 and 2.03 of this Current Report on Form 8-K. In connection with the acquisition, the Company expects to operate the Harmony Portfolio as seniors housing operating property (“SHOP”) assets and entered into a new management agreement with its current operator, Harmony Senior Services, LLC (“Harmony”), a third-party operator, pursuant to which Harmony will continue to manage the day-to-day operations of the Harmony Portfolio. There is no material relationship between the Company or any of its directors or officers, or any associate thereof, and the sellers or Harmony, other than in respect of the Purchase Agreement and the new management agreement.",
+    "chars_total": 2224,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information disclosed above in Item 1.01 is incorporated herein by reference. In connection with the closing of the acquisition of the Harmony Portfolio, the Company, through the Operating Partnership, incurred approximately $365 million of additional indebtedness under the Existing Credit Agreement and the Term Loan Agreement.",
+    "chars_total": 458,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

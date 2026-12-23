@@ -1,0 +1,73 @@
+{
+ "accession_no": "0001437749-26-031662",
+ "cik": "1881592",
+ "company": "NSTS Bancorp, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-01",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1881592/000143774926031662/nsts20260930_8k.htm",
+  "chars_total": 9491,
+  "items": {
+   "2.01": {
+    "text": "Item 2.01. Completion of Acquisition or Disposition of Assets. As of the Effective Time, the Company merged with Merger Sub, with the Company as the surviving corporation (the “ Merger ”), and immediately thereafter merged with and into Brookfield, with Brookfield as the surviving corporation (the “ Second Merger ,” and together with the Merger, the “ Mergers ”). Following the Second Merger, the separate existence of the Company ceased. Following the Second Merger, the Bank has become a wholly owned subsidiary of Brookfield, and will continue to operate under its existing name and federal savings association charter as a subsidiary of Brookfield. Pursuant to the terms of the Merger Agreement, all of the shares of common stock, par value $0.01 per share, of the Company (“ Common Stock ”) issued and outstanding at the Effective Time were converted into the right to receive $14.31 per share of outstanding Common Stock (the “ Per Share Merger Consideration ”). In addition, each share of restricted stock of the Company granted under the NSTS Bancorp, Inc. 2023 Equity Incentive Plan (the “ Plan ”), whether or not vested, vested at the Effective Time and was converted into the right to receive the Per Share Merger Consideration. Each stock option granted under the Plan, whether or not vested, vested at the Effective Time and was converted into the right to receive a cash payment equal to the difference between the option’s exercise price and the Per Share Merger Consideration. The aggregate merger consideration to be paid to holders of Common Stock, restricted stock of the Company and stock options is $73,662,000 (the “ Merger Consideration ”). The foregoing references to the Mergers and the Merger Agreement do not purport to be complete and are qualified in their entirety by reference to the Merger Agreement, which was filed as Exhibit 2.1 to the Current Report on Form 8-K filed by the Company on May 12, 2026, and is incorporated herein by reference.",
+    "chars_total": 1978,
+    "truncated": false
+   },
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On September 30, 2026, the Company notified the Nasdaq Capital Market (“ Nasdaq ”) of the impending consummation of the Mergers and requested that Nasdaq (i) suspend trading of the Common Stock on Nasdaq after the end of regular trading hours on Nasdaq on September 30, 2026, and (ii) file with the Securities and Exchange Commission (the “ SEC ”) on Form 25 a notification of delisting of the Common Stock and deregistration under Section 12(b) of the Securities Exchange Act of 1934, as amended (the “ Exchange Act ”). As a result, the Common Stock will no longer be listed or traded on Nasdaq. Additionally, Brookfield, as successor to the Company, intends to file with the SEC a certification on Form 15 under the Exchange Act requesting the deregistration of the Common Stock under Section 12(g) of the Exchange Act and the suspension of the Company’s reporting obligations under Section 15(d) of the Exchange Act. The information set forth under the Introductory Note and Item 2.01 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 1173,
+    "truncated": false
+   },
+   "3.03": {
+    "text": "Item 3.03. Material Modification to Rights of Security Holders. As of the Effective Time, each holder of a certificate or book-entry share representing any shares of the Common Stock ceased to have any rights with respect thereto, except the right to receive the Merger Consideration as described above and subject to the terms and conditions set forth in the Merger Agreement. The information set forth under the Introductory Note and Items 2.01, 3.01 and 5.03 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 535,
+    "truncated": false
+   },
+   "5.01": {
+    "text": "Item 5.01. Changes in Control of Registrant. As a result of the Mergers, a change in control of the Company occurred. The information set forth under the Introductory Note and Items 2.01 and 5.02 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 269,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers. As of the Effective Time, the Company ceased to exist as a separate entity, and the Company’s directors and executive officers ceased to be directors and executive officers of the Company. In accordance with the Merger Agreement, the Bank’s President and Chief Executive Officer, Stephen G. Lear, and Apolonio Arenas, a former director of the Company and a director of the Bank, will remain on the Bank’s board of directors. In addition, Amy Avakian, Chief Lending Officer of the Bank, was appointed to the Bank’s board of directors immediately following the consummation of the Mergers.",
+    "chars_total": 698,
+    "truncated": false
+   },
+   "5.03": {
+    "text": "Item 5.03. Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year. As of the Effective Time, the Certificate of Incorporation and Bylaws, as amended, of the Company ceased to be in effect by operation of law.",
+    "chars_total": 226,
+    "truncated": false
+   },
+   "5.07": {
+    "text": "Item 5.07 Submission of Matters to a Vote of Security Holders. A special meeting of stockholders (the “ Special Meeting ”) of the Company was held on September 29, 2026. A total of 3,765,965 shares of the Company’s stock were present or represented by proxy at the Special Meeting. This represented 71.69% of the Company’s shares of Common Stock that were outstanding and entitled to vote at the Special Meeting. Two proposals were presented to the Company’s stockholders at the Special Meeting, which are described in detail in the definitive merger proxy statement filed with the SEC on August 31, 2026. The final results of the stockholder vote on each of the proposals presented at the Special Meeting are as follows: 3 Proposal 1 – Approval of the Merger Agreement and Merger The proposal to approve the Merger Agreement and the Merger received the following votes: FOR AGAINST ABSTAIN BROKER NON-VOTES 3,762,060 3,905 0 0 Proposal 2 – Adjournment Proposal The proposal to adjourn or postpone the Special Meeting, if necessary or appropriate, to solicit additional proxies in favor of the Merger Agreement and the Merger received the following votes, but such an adjournment was not necessary in light of the approval of Proposal 1: FOR AGAINST ABSTAIN BROKER NON-VOTES 3,751,947 14,018 0 0",
+    "chars_total": 1295,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1881592/000143774926031662/nsts-20260929.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1881592/000143774926031662/nsts-20260929_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1881592/000143774926031662/nsts-20260929_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1881592/000143774926031662/nsts-20260929_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

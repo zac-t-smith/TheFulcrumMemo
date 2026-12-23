@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-057943",
+ "cik": "1880343",
+ "company": "AMAZE HOLDINGS, INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-23",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/form8-k.htm",
+  "chars_total": 4729,
+  "items": {
+   "1.03": {
+    "text": "Item 1.03. Bankruptcy or Receivership. On December 18, 2026 (the “Petition Date”), Amaze Software, Inc. (“Amaze Software”) and its wholly owned subsidiary, Amaze Holding Company LLC (together with Amaze Software, the “Debtors”), each a subsidiary of Amaze Holdings, Inc. (the “Company”), filed voluntary petitions (the “Chapter 7 Cases”) for relief under Chapter 7 of Title 11 of the United States Code (the “Bankruptcy Code”) in the United States Bankruptcy Court for the Eastern District of Texas (the “Court”), Case Nos. 4:26-bk-44479 and 4:26-bk-44478, respectively. On the Petition Date, Mark A. Weisbart was appointed by the Office of the United States Trustee as the Chapter 7 trustee (the “Trustee”) to administer the Debtors’ estates. The Company does not expect the Chapter 7 Cases to interrupt its ongoing operations. Based on management’s current estimates, the Debtors hold approximately 70% of the Company’s consolidated third-party liabilities. Cautionary Note Regarding Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements, including statements regarding management’s estimate of the portion of the Company’s consolidated third-party liabilities held by the Debtors, the expected duration and outcome of the Chapter 7 Cases, and the effect of the Chapter 7 Cases on the Company’s business, financial condition and financial statements. Words such as “expect,” “anticipate,” “intend,” “plan,” “believe,” “will,” “may” and similar expressions are intended to identify forward-looking statements. These statements are based on management’s current expectations and are subject to risks and uncertainties that could cause actual results to differ materially from those expressed or implied, including the possibility that the amount of the Debtors’ liabilities differs from management’s current estimates, decisions of the Trustee and the Court, claims that creditors of the Debtors may assert against the Company, including claims seeking to hold the Company liable for obligations of the Debtors, the Company’s ability to maintain relationships with vendors and other counterparties, and the other risks described in the Company’s filings with the Securities and Exchange Commission. Readers are cautioned not to place undue reliance on these statements, which speak only as of the date of this report. The Company undertakes no obligation to update any forward-looking statement, except as required by law.",
+    "chars_total": 2463,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/amze-20261218.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/amze-20261218_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/amze-20261218_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

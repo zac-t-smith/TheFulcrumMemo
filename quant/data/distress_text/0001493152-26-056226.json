@@ -1,0 +1,80 @@
+{
+ "accession_no": "0001493152-26-056226",
+ "cik": "752642",
+ "company": "UMH PROPERTIES, INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-10",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/form8-k.htm",
+  "chars_total": 4139,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. On December 9, 2026, UMH Properties, Inc. (“UMH” or the “Company”) announced that it amended its existing unsecured revolving credit facility (the “Facility”) to add Bank of America and expanded the Facility from $260 million in available borrowings to $340 million in available borrowings with a $260 million accordion feature, bringing the total potential availability up to $600 million, subject to certain conditions. The Facility is now syndicated with four banks, BMO Capital Markets Corp. (“BMO”), JPMorgan Chase Bank, N.A. (“JPMorgan”), Wells Fargo Bank, N.A. (“Wells Fargo”) and BofA Securities, Inc. (“BofA Securities”) as joint arrangers and joint book runners, with Bank of Montreal as administrative agent. The Commitment Amount Increase Request is attached hereto as Exhibit 10.1. A copy of the press release announcing the above transaction is attached as Exhibit 99.1 hereto and incorporated herein by reference.",
+    "chars_total": 982,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information provided in Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 236,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 Regulation FD Disclosure On December 9, 2026, the Company issued a press release announcing that it expanded its existing unsecured revolving credit facility.",
+    "chars_total": 168,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/ex10-1.htm",
+   "description": "EX-10.1"
+  },
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/ex99-1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/umh-20261209.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/umh-20261209_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/umh-20261209_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/umh-20261209_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/ex10-1.htm",
+   "description": "EX-10.1",
+   "text": "EX-10.1 2 ex10-1.htm EX-10.1 Exhibit 10.1 Commitment Amount Increase Request December 9, 2026 To: BMO Bank N.A., as Administrative Agent for the Lenders parties to the Third Amended and Restated Credit Agreement dated as of May 7, 2026 (as amended, restated, supplemented or otherwise modified from time to time, the “Credit Agreement” ), among UMH Properties, Inc., as Borrower, the Guarantors from time to time party thereto, certain Lenders party thereto, and BMO Bank N.A., as Administrative Agent Ladies and Gentlemen: The undersigned, UMH Properties, Inc. (the “Borrower” ) hereby refers to the Credit Agreement and requests that the Administrative Agent consent to an increase in the aggregate Commitments (the “Commitment Amount Increase” ), in accordance with Section 1.15 of the Credit Agreement, to be effected by the addition of Bank of America, N.A. (the “New Lender” ) as a Lender under the terms of the Credit Agreement. Capitalized terms used herein without definition shall have the same meanings herein as such terms have in the Credit Agreement. After giving effect to such Commitment Amount Increase, (i) the Commitment of the New Lender shall be $80,000,000.00; (ii) BofA Securities, Inc. shall be a Joint Lead Arranger and Joint Bookrunner for all purposes of the Credit Agreement; and (iii) Schedule 1 to the Credit Agreement shall be hereby amended and restated to read as set forth on Schedule 1 attached hereto. 1. The New Lender hereby confirms that it has received a copy of the Loan Documents and the exhibits related thereto, together with copies of the documents which were required to be delivered under the Credit Agreement as a condition to the making of the Loans and other extensions of credit thereunder. The New Lender acknowledges and agrees that it has made and will continue to make, independently and without reliance upon the Administrative Agent or any other Lender and based on such documents and information as it has deemed appropriate, its own credit analysis and decisions relating to the Credit Agreement. The New Lender further acknowledges and agrees that the Administrative Agent has not made any representations or warranties about the credit worthiness of the Borrower or any other party to the Credit Agreement or any other Loan Document or with respect to the legality, validity, sufficiency or enforceability of the Credit Agreement or any other Loan Document or the value of any security therefor. 2. Except as otherwise provided in the Credit Agreement, effective as of the date of acceptance hereof by the Administrative Agent, the New Lender (i) shall be deemed automatically to have become a party to the Credit Agreement and have all the rights and obligations of a “Lender” under the Credit Agreement as if it were an original signatory thereto and (ii) agrees to be bound by the terms and conditions set forth in the Credit Agreement as if it were an original signatory thereto. 3. The New Lender shall deliver to the Administrative Agent an Administrative Questionnaire. This Agreement shall be deemed to be a contractual obligation under, and shall be governed by and construed in accordance with, the internal laws of the state of Illinois. The Commitment Amount Increase shall be effective when the executed consent of the Administrative Agent is received or otherwise in accordance with Section 1.15 of the Credit Agreement, but not in any case prior to December 9, 2026. It shall be a condition to the effectiveness of the Commitment Amount Increase that all expenses referred to in Section 1.15 of the Credit Agreement shall have been paid. The Borrower hereby certifies that no Default or Event of Default has occurred and is continuing. 1 Please indicate the Administrative Agent’s consent to such Commitment Amount Increase by signing the enclosed copy of this letter in the space provided below. Very truly yours, UMH PROPERTIES, INC. By: /s/ Craig Koster Name: Craig Koster Title: General Counsel [ Signature Pages continue on following pages.] 2 INCREASING LENDER: BANK OF AMERICA, N.A. By: /s/ Cheryl Sneor Name: Cheryl Sneor Title: Senior Vice President [ Signature Pages continue on following pages.] 3 The undersigned hereby consents on the date first set forth above to the above-requested Commitment Amount Increase. BMO BANK N.A., as Administrative Agent By: /s/ Darin Mainquist Name: Darin Mainquist Title: Managing Director 4 Schedule 1 Commitments Lender Commitment BMO Bank N.A. $ 100,000,000.00 JPMorgan Chase Bank, N.A. $ 80,000,000.00 Wells Fargo Bank, N.A. $ 80,000,000.00 Bank of America, N.A. $ 80,000,000.00 Total: $ 340,000,000.00 5",
+   "chars_total": 4630,
+   "truncated": false
+  },
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/ex99-1.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 3 ex99-1.htm EX-99.1 Exhibit 99.1 UPDATED: UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPACITY FREEHOLD, NJ, December 9, 2026 ..........UMH Properties, Inc. (NYSE: UMH; TASE: UMH), announced today that it has entered into a Fourth Amendment to its Amended and Restated Credit Agreement (the “Amendment”) to add Bank of America and expand its existing unsecured revolving credit facility (the “Facility”). The Facility is now syndicated with four banks, BMO Capital Markets Corp. (“BMO”), JPMorgan Chase Bank, N.A. (“JPMorgan”), Wells Fargo Bank, N.A. (“Wells Fargo”) and BofA Securities, Inc, (“BofA Securities”) as joint arrangers and joint book runners, with Bank of Montreal as administrative agent. The Amendment provides for an increase from $260 million in available borrowings to $340 million in available borrowings with a $260 million accordion feature, bringing the total potential availability up to $600 million, subject to certain conditions. Samuel A. Landy, President and Chief Executive Officer commented, “The expansion of our credit facility reflects the confidence that our lending partners share in our long-term strategy and outlook and will further enhance our liquidity and strengthen the financial flexibility and balance sheet of our Company as we continue to execute our growth strategy. We are pleased to continue our long-term relationship with BMO, JPMorgan and Wells Fargo and appreciate their continued support. We would also like to welcome Bank of America into this Facility. We look forward to continued success with our partners.” UMH Properties, Inc., which was organized in 1968, is a public equity REIT that currently owns and operates 145 manufactured home communities, containing approximately 27,300 developed homesites, of which 11,400 contain rental homes, and over 1,000 self-storage units. These communities are located in New Jersey, New York, Ohio, Pennsylvania, Tennessee, Indiana, Maryland, Michigan, Alabama, South Carolina, Florida and Georgia. Included in the 145 communities are two communities in Florida, containing 363 sites, and one community in Pennsylvania, containing 113 sites, that UMH has an ownership interest in and operates through its joint ventures with Nuveen Real Estate. Certain statements included in this press release, which are not historical facts, may be deemed forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Any such forward-looking statements are based on the Company’s current expectations and involve various risks and uncertainties. Although the Company believes the expectations reflected in any forward-looking statements are based on reasonable assumptions, the Company can provide no assurance those expectations will be achieved. The risks and uncertainties that could cause actual results or events to differ materially from expectations are contained in the Company’s annual report on Form 10-K and described from time to time in the Company’s other filings with the Securities and Exchange Commission. The Company undertakes no obligation to publicly update or revise any forward-looking statements whether as a result of new information, future events, or otherwise. Contact: Nelli Madden 732-577-9997",
+   "chars_total": 3322,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,81 @@
+{
+ "accession_no": "0001628280-26-080461",
+ "cik": "1835856",
+ "company": "Better Home & Finance Holding Co",
+ "form": "8-K",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/betr-20261216.htm",
+  "chars_total": 7270,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement On December 16, 2026, Better Home & Finance Holding Company (the “Company”) and its subsidiary, Better Finance, Ltd (collectively, the “Sellers”) entered into a definitive share purchase agreement (the “Share Purchase Agreement”) with B Singh Capital Ltd (the “Purchaser”). Under the Share Purchase Agreement, the Sellers agreed to sell, and the Purchaser agreed to acquire, all of the issued shares of Birmingham Bank Limited (“Birmingham Bank”), a wholly owned UK bank subsidiary of the Company. Gross consideration is equal to 0.95 times Birmingham Bank’s tangible net asset value as of the closing date, as determined under the Share Purchase Agreement. Birmingham Bank’s tangible net asset value was approximately £56 million (approximately $74 million) as of September 30, 2026. As previously announced, the buyer consortium funded £10 million into escrow in October 2026 in connection with the proposed transaction. Completion of the transaction is subject to receipt of required regulatory approvals, including approval from the UK Prudential Regulation Authority, and satisfaction of other customary closing conditions. The Company expects the transaction to close in the first quarter of 2027. The foregoing description of the Share Purchase Agreement is qualified in its entirety by reference to the full text of the Share Purchase Agreement, filed as Exhibit 2.1 to this Current Report on Form 8-K and incorporated herein by reference.",
+    "chars_total": 1500,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01. Regulation FD Disclosure. On December 16, 2026, the Company issued a press release announcing the execution of the Share Purchase Agreement. A copy of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K. The information in this Item 7.01, including Exhibit 99.1, is furnished and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended, or otherwise subject to the liabilities of that section, nor shall it be incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Securities Exchange Act of 1934, as amended, except as expressly set forth by specific reference in such a filing. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements regarding the expected timing and completion of the transaction. Actual results may differ materially due to factors including delays in or failure to obtain regulatory approvals or satisfy other closing conditions and the risks described in the Company’s filings with the Securities and Exchange Commission (the “SEC”).",
+    "chars_total": 1126,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01. Other Events. Update to Options Program Disclosure As previously reported in the Current Reports on Form 8-K filed by the Company with the SEC on November 13, 2026 and November 16, 2026 (together, the \"Prior 8-Ks\"), on November 11, 2026, the Board of Directors of the Company (the \"Board\") authorized a program (the \"Program\") under which the Company may purchase call options and sell put options on its Class A common stock as part of the Company's capital allocation strategy. The following description of the Program's expenditure limit supersedes the description in the Prior 8-Ks. The Program operates within the Company's previously approved $30 million stock repurchase authorization. The Program is initially subject to a $1.0 million aggregate net option premium limit, calculated as cumulative option premiums paid by the Company less cumulative option premiums received by the Company under the Program. This limit excludes cash deposited or maintained as collateral and amounts payable upon exercise, assignment or settlement of options. Accordingly, the Program may involve cash commitments and share-purchase payments exceeding $1.0 million. The Company is not obligated to enter into any transactions and may modify, suspend or discontinue the Program at any time, subject to existing contractual obligations. Mizuho Bank, Ltd. Warehouse Facility Extension On December 18, 2026, Better Mortgage Corporation, a wholly owned subsidiary of the Company, amended its existing warehouse financing facility with Mizuho Bank, Ltd. to extend the facility’s term through December 17, 2027. The facility size remains unchanged at $350 million.",
+    "chars_total": 1659,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-2.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/projectcatalyst-sharepur.htm",
+   "description": "EX-2.1"
+  },
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/prexecutionofsharepurchase.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/betr-20261216.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/betr-20261216_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/betr-20261216_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/betr-20261216_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/prexecutionofsharepurchase.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 3 prexecutionofsharepurchase.htm EX-99.1 Document Better and B Singh Capital Sign Agreement for Sale of Birmingham Bank; PRA Approval Process Underway Completes the sale process for Better’s UK bank subsidiary; expected to close in the first quarter of 2027, subject to PRA approvals NEW YORK, NY — December 16, 2026 — Better Home & Finance Holding Company (NASDAQ: BETR; BETRW) (“Better” or the “Company”) today announced that it has entered into a definitive share purchase agreement to sell 100% of Birmingham Bank Limited (\"Birmingham Bank\"), Better's UK bank subsidiary, to B Singh Capital Limited, a UK-based investment vehicle backed by a group of international investors, subject to regulatory approval. The initial PRA approval process began last week. B Singh Capital funded £10 million in October 2026 for Tier 2 capital as part of the transaction which was previously approved by the PRA. \"Signing this agreement is another Better 2.0 commitment delivered. Selling Birmingham Bank strengthens the balance sheet we need to reach breakeven and sharpens our focus on the US market,\" said Vishal Garg, Founder and Head of Product, Platform and Innovation at Better. \"Birmingham Bank has served borrowers for seven decades. The Better team did a great job making it an AI-enabled lending institution. We see a strong platform to build on and look forward to working with its team and the PRA to support its next chapter,\" said Mr. Singh of B Singh Capital. Better will sell 100% of its interests in Birmingham Bank for a gross consideration of 0.95x Tangible Net Asset Value as of the closing date of the sale. The Tangible Net Asset Value of Birmingham Bank as of September 30, 2026, was approximately £56 million, or approximately $74 million. Completion is subject to regulatory approvals, and to other customary closing conditions. The transaction is expected to be completed in the first quarter of 2027. Upon completion, Better will focus fully on its US business and growing its AI-native mortgage and home equity platform. There will be no immediate changes for Birmingham Bank’s customers, whose savings accounts and loans will continue as normal. Birmingham Bank will continue to operate as a PRA-authorized bank, and Better and the buyer will work together to ensure a smooth transition for colleagues and customers. FT Partners is acting as exclusive financial advisor to Better. Orrick, Herrington & Sutcliffe LLP is acting as legal counsel to Better. Leadership will host a conference call and webcast to discuss the Birmingham Bank transaction details on Wednesday, December 16 at 9:00 am ET. Details to register for the live webcast and to listen to the call by phone will be available on the Company’s investor relations website located at investors.better.com and are included below. Please join the webcast at least 10 minutes prior to the start time. A replay will be available on the Company’s investor relations website shortly after the call ends. Webcast Details: Event Title: Better 2.0 Update: Birmingham Bank Transaction Event Date: December 16, 2026 9:00 AM (GMT-04:00) Eastern Time (US and Canada) Attendee Registration Link: https://app.webinar.net/leYna9R8gwK Local: International Toll: 1-646-357-8785 North American Toll Free: 1-800-836-8184 About Better Better Home & Finance Holding Company (NASDAQ: BETR) is the first AI-native mortgage and home equity finance platform, and first fintech to fund more than $115 billion in loan volume. Better has leveraged its industry-leading AI platform, Tinman®, to achieve its singular mission of making homeownership cheaper, faster, and easier for all Americans. Tinman® allows customers to see their rate options in seconds, get pre-approved in minutes, lock in rates, and close their loan in as little as three weeks. In addition, Betsy™, the first AI loan agent built exclusively for the mortgage industry, revolutionizes the homebuying journey by answering questions, delivering approvals, comparing products, processing rate locks, and moving their loan application along to closing 24/7/365. Better’s mortgage offerings include GSE-conforming mortgage loans, FHA and VA loans, and jumbo mortgage and home equity loans. Better serves customers in all 50 US states [and the United Kingdom]. For more information, follow @betrmortgage on X and @betterdotcom on Instagram and TikTok. Forward-looking Statements This press release contains certain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. All statements in this press release that are not historical facts should be considered forward-looking statements, including, without limitation, statements and expectations regarding the proposed sale of Birmingham Bank, including the receipt of PRA approval, the satisfaction of other closing conditions, the expected timing of completion, and the Company’s cash position. In some cases, you can identify forward-looking statements by terminology such as “believe,” “may,” “will,” “estimate,” “potential,” “continue,” “anticipate,” “intend,” “expect,” “could,” “would,” “project,” “plan,” “target,” or the negatives of these terms or variations of them or similar terminology. Forward-looking statements are inherently subject to risks and uncertainties which could cause actual future events to differ materially from those expressed or implied by the forward-looking statements in this communication. These risks and uncertainties include those risks discussed in the section entitled “Risk Factors” in the Company’s Annual Report on Form 10-K for the year ended December 31, 2025 and the Company’s Quarterly Reports on Form 10-Q for the quarters ended March 31, 2026, June 30, 2026 [and September 30, 2026], as any such factors may be updated from time to time in the Company’s other filings with the SEC. New risks and uncertainties arise from time to time, and it is impossible for Better to predict these events or how they may affect us. You are cautioned not to place undue reliance upon any forward-looking statements, which speak only as of the date made. Better undertakes no obligation, except as required by law, to update or revise the forward-looking statements, whether as a result of new information, changes in expectations, future events or otherwise. Media Contacts Better Home & Finance comms@better.com Investor Contacts Better Home & Finance ir@better.com",
+   "chars_total": 6423,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0,
+ "matched": {
+  "8k_forbearance": {
+   "type": "EX-2.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1835856/000162828026080461/projectcatalyst-sharepur.htm",
+   "offset": 244111,
+   "chars_total": 310262,
+   "text": "cordance with the relevant servicing specifications and was not in material default of the relevant servicing agreement; and (b) performed the obligations of the mortgagee, as lender of such Mortgage Loan, in accordance with all Applicable Laws and the applicable Mortgage Loan Agreement. 20.13 Each Mortgage Loan was originated by the relevant Originator in the ordinary course of business. 20.14 Each Mortgage Loan is either a fixed interest rate loan for a specified period before reverting to a floating interest rate referable to an industry accepted benchmark rate, or it is a floating rate loan with the interest rate referable to an industry accepted benchmark rate or is subject to such other rate as agreed in writing from time to time between the relevant Originator and the Borrower. 20.15 Each Organic Mortgage Loan was made on materially the same terms as are set out in the Birmingham Bank Standard Documentation or, where there have been any changes to those terms, those changes are of the sort referred to in paragraphs (a) to (b) below or would otherwise have been acceptable to a Prudent Mortgage Lender at the time the relevant Organic Mortgage Loan was approved: (a) any deal-specific and borrower-specific amendments to the terms and conditions of any Organic Mortgage Loan including variations of interest rates, payment profiles and maturity dates; and (b) any modification or variation made pursuant to the Company’s usual administration practices, including in relation to forbearance and payment arrangements. 20.16 Each Landbay Mortgage Loan was made on the same terms as are set out in the Landbay Standard Documentation or, where there have been any changes to those terms, those changes are of the sort referred to in paragraphs (a) and (b) below or would otherwise have 104 4150-9413-6687.10 been acceptable to a Prudent Mortgage Lender at the time the relevant Landbay Mortgage Loan was approved: (a) any deal-specific and borrower-specific amendments to the terms and conditions of any Landbay Mortgage Loan including variations of interest rates, payment profiles and maturity dates; and (b) any modification or variation made pursuant to Landbay’s usual administration practices, including in relation to forbearance and payment arrangements. 20.17 Each West One Mortgage Loan was made on the same terms as are set out in the West One Standard Documentation or, where there have been any changes to those terms, those changes are of the sort referred to in paragraphs (a) or (b) below or would otherwise have been acceptable to a Prudent Mortgage Lender at the time the relevant West One Mortgage Loan was approved: (a) any deal-specific and borrower-specific amendments to the terms and conditions of any West One Mortgage Loan including variations of interest rates, payment profiles and maturity dates; and (b) any modification or variation made pursuant to West One’s usual administration practices, including in relation to forbearance and payment arrangemen"
+  }
+ }
+}

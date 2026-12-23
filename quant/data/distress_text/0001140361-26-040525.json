@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001140361-26-040525",
+ "cik": "1133062",
+ "company": "JANEL CORP",
+ "form": "8-K",
+ "filed_date": "2026-10-22",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1133062/000114036126040525/ef20084224_8k.htm",
+  "chars_total": 7900,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement Purchase Agreement On October 20, 2026, Janel Corporation, a Nevada corporation (the “Company”), through its wholly owned subsidiary Antibodies Incorporated, a California corporation (“Antibodies Inc.”), entered into a Purchase Agreement (the “Purchase Agreement”) with EnCor Biotechnology Inc., a Florida Corporation (“EnCor”), whereby Antibodies Inc. acquired 100% of the issued and outstanding shares of common stock of EnCor (the “EnCor Acquisition”), a biotechnology entity based in Gainesville, Florida that develops, manufactures, and distributes a wide portfolio of antibodies and reagents used in the research and treatment of various neurological diseases and conditions. In accordance with the terms of the Purchase Agreement, Antibodies Inc. paid a closing cash consideration of $11,960,000 and issued a subordinated promissory note, dated October 20, 2026, with a principal amount of $5,040,000. The foregoing description of certain provisions of the Purchase Agreement does not purport to be complete and is qualified in its entirety by reference to the full text of the Purchase Agreement, a copy of which is attached hereto as Exhibit 2.1 and is incorporated herein by reference. This acquisition was funded with cash provided by operations, borrowings under the Senior Credit Facility (as defined below), and the issuance of the subordinated promissory note. Amended Loan Agreement - Commitment Increase and Joinder Under Senior Credit Facility As previously disclosed, on December 29, 2025 (the “Closing Date”), the Company, Janel Group LLC and certain other subsidiaries of the Company, as borrowers (collectively, the “Borrowers”) and guarantors (together with the Company, the “Guarantors” and together with the Borrowers, the “Janel Obligors”), entered into that certain senior secured credit agreement (the “Senior Credit Agreement”) with Santander Bank, N.A., as administrative agent (the “Administrative Agent”), Santander Bank, N.A., as joint lead arranger, First Merchants Bank, as joint lead arranger, and the lenders party thereto (the “Lenders”), providing for revolving, term loan and acquisition credit facilities aggregating a principal amount up to $59,120,000 (as amended from time to time, the “Senior Credit Facility”). On October 16, 2026, the Janel Obligors, the Administrative Agent and the Lenders party thereto entered into that certain Waiver, Consent, Joinder, and Second Amendment to Credit Agreement (the “Second Amendment”) pursuant to which, among other changes, (i) the Borrowers exercised an increase in the acquisition facility commitments thereunder in the principal amount of $15,000,000 (the “Second Amendment Incremental Commitment”), $11,000,000 of which was immediately funded by the Lenders and used by the Company as cash consideration for the EnCor Acquisition on October 20, 2026, (ii) an excess cash flow mandatory prepayment provision was added to the Senior Credit Agreement, (iii) the Administrative Agent and the Lenders waived certain provisions that would have restricted the EnCor Acquisition under the Senior Credit Facility and otherwise consented to the EnCor Acquisition and (iv) EnCor was joined as a Borrower under the Senior Credit Facility contemporaneously with the EnCor Acquisition. The full text of the Second Amendment will be filed as an Exhibit to the Company’s Quarterly Report on Form 10-Q for the period ended December 31, 2026.",
+    "chars_total": 3468,
+    "truncated": false
+   },
+   "2.01": {
+    "text": "Item 2.01. Completion of Acquisition or Disposition of Assets The information set forth under the heading “Purchase Agreement” in Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 213,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant The information set forth under the heading “Amended Loan Agreement – Commitment Increase and Joinder Under Senior Credit Facility” in Item 1.01 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 343,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-2.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1133062/000114036126040525/ef20084224_ex2-1.htm",
+   "description": "EXHIBIT 2.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1133062/000114036126040525/janl-20261016.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1133062/000114036126040525/janl-20261016_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1133062/000114036126040525/janl-20261016_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

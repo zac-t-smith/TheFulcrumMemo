@@ -1,0 +1,43 @@
+{
+ "accession_no": "0000070502-26-000819",
+ "cik": "70502",
+ "company": "NATIONAL RURAL UTILITIES COOPERATIVE FINANCE CORP /DC/",
+ "form": "8-K",
+ "filed_date": "2026-12-02",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/70502/000007050226000819/nru-20261130.htm",
+  "chars_total": 4195,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry Into a Material Definitive Agreement. On November 30, 2026, National Rural Utilities Cooperative Finance Corporation (the “Company”) (i) exercised an extension of its three-year revolving credit agreement to extend the maturity date of the three-year revolving credit agreement to November 28, 2029 and (ii) amended its five-year revolving credit agreement to extend the maturity date of the five-year revolving credit agreement to November 28, 2031 and increase commitments by $50 million. Under the three-year revolving credit agreement, commitments of $50 million will continue to expire at the prior maturity date of November 28, 2027 and commitments of $75 million will continue to expire at the prior maturity date of November 28, 2028. Commitments of $75 million will continue to expire at the prior maturity date of November 28, 2029 under the five-year revolving credit agreement. As of the date hereof, the total commitment amounts under the three-year facility and the five-year facility are $1,745 million and $1,805 million, respectively, with the total commitment amount under the two facilities being $3,550 million of which $3,548 million is available due to letter of credit issuances. The foregoing summary is qualified in its entirety by reference to the full text of the amendment and consent, each of which will be filed as exhibits to the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended November 30, 2026.",
+    "chars_total": 1464,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/70502/000007050226000819/nru-20261130.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/70502/000007050226000819/nru-20261130_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/70502/000007050226000819/nru-20261130_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/70502/000007050226000819/nru-20261130_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0000950157-26-001036",
+ "cik": "1632127",
+ "company": "Cable One, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-22",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001036/form8-k.htm",
+  "chars_total": 3334,
+  "items": {
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. On September 17, 2026 and September 18, 2026, Cable One, Inc., a Delaware corporation (the “Company”), borrowed $700.0 million under the $1.25 billion revolving credit facility (the “Revolving Credit Facility”) provided for under the Company’s previously disclosed Fourth Amended and Restated Credit Agreement dated as of February 22, 2023 (as amended from time to time, the “Credit Agreement”). The Company borrowed the funds to increase cash on hand and preserve financial flexibility. The Company may, at its option, elect to repay all or a portion of these borrowings prior to the final scheduled maturity of the Revolving Credit Facility in February 2028. The terms of the borrowing are governed by the Credit Agreement.",
+    "chars_total": 850,
+    "truncated": false
+   },
+   "8.01": {
+    "text": "Item 8.01 Other Events. The information set forth in Item 2.03 of this Current Report on Form 8-K is incorporated by reference into this",
+    "chars_total": 136,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001036/cabo-20260917.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001036/cabo-20260917_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001036/cabo-20260917_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

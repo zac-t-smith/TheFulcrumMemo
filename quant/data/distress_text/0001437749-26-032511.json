@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001437749-26-032511",
+ "cik": "1061069",
+ "company": "AVALON HOLDINGS CORP",
+ "form": "8-K",
+ "filed_date": "2026-10-13",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/awx20261013_8k.htm",
+  "chars_total": 3754,
+  "items": {
+   "1.01": {
+    "text": "ITEM 1.01 Entry into a Material Definitive Agreement On July 28, 2026 Avalon Holdings Corporation and certain wholly-owned subsidiaries entered into a Change in Terms Agreement with Wesbanco Bank, Inc. (formerly known as Premier Bank) (the “Lender”) which amended its existing Business Loan and Promissory Note Agreements (collectively the “Line of Credit Agreement”) dated September 24, 2025. The Change in Terms Agreement extends the maturity date of the Line of Credit Agreement from July 31, 2027 to July 31, 2028. At July 28, 2026, $3,200,000 was drawn under the Line of Credit Agreement. The forgoing description of the Change in Terms Agreement does not purport to be complete and is qualified in its entirety by reference to the full text of the Change in Terms Agreement, which is filed with this report as Exhibit 10.1 and is incorporated herein by reference. The other material terms of the Line of Credit Agreement, dated September 24, 2025 with the Lender are described in the Current Reports on Form 8-K filed with the Securities and Exchange Commission on September 24, 2025 of which are incorporated herein by reference.",
+    "chars_total": 1136,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/ex_1025147.htm",
+   "description": "EXHIBIT 10.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/awx-20260728.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/awx-20260728_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/awx-20260728_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/awx-20260728_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-10.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1061069/000143774926032511/ex_1025147.htm",
+   "description": "EXHIBIT 10.1",
+   "text": "EX-10.1 2 ex_1025147.htm EXHIBIT 10.1 ex_1025147.htm Exhibit 10.1",
+   "chars_total": 65,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

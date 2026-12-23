@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001163609-26-000027",
+ "cik": "1163609",
+ "company": "SOUTH DAKOTA SOYBEAN PROCESSORS LLC",
+ "form": "8-K",
+ "filed_date": "2026-11-23",
+ "extracted_at": "2026-12-23T17:49:40Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1163609/000116360926000027/sdsp-20261119.htm",
+  "chars_total": 2908,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. On November 19, 2026, South Dakota Soybean Processors, LLC (the \"Company\") entered into Amended and Restated Revolving Credit Promissory Note (the \"Restated Note\") with our lender, CoBank, ACB, which amends and restates our existing Revolving Credit Promissory Note dated March 17, 2025.",
+    "chars_total": 341,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. On November 19, 2026, we entered into the Restated Note with our lender, CoBank, ACB. Under the Restated Note, the principal available under the Company's seasonal loan decreases from $45 million to $30 million, and the maturity date is extended to December 1, 2027. All other material items and conditions under the Credit Agreement dated March 17, 2025, and subsequent amendments to such agreement, remain the same following the Restated Note. The Restated Note will be filed as an exhibit in our next periodic report.",
+    "chars_total": 645,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163609/000116360926000027/sdsp-20261119.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163609/000116360926000027/sdsp-20261119_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163609/000116360926000027/sdsp-20261119_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
