@@ -13,9 +13,9 @@ jobs:
     timeout-minutes: 60
     env:
       SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
-      SINCE: '2026-12-17'
+      SINCE: '2026-09-24'
       UNTIL: '2026-12-22'
-      COMMIT: 'no'
+      COMMIT: 'yes'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,4 +46,3 @@ jobs:
           git add quant/data/distress_filings.csv src/data/distressRadarFeed.ts quant/research/distress_feed_backfill.json
           git commit -m "data: distress filings backfill $SINCE to $UNTIL"
           git push
-# rerun 3

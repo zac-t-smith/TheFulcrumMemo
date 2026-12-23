@@ -23,9 +23,9 @@ Signals (see quant/DEFERRED.md for the ones left out and why):
                            and "going concern" (text match, NOT a judgement
                            that doubt exists; read the snippet)
   Tier 3  8k_2.06          8-K Item 2.06, material impairment
-          8k_forbearance   8-K with Item 1.01 or 2.03 mentioning forbearance
-          8k_rsa           8-K with Item 1.01 or 2.03 mentioning a
-                           restructuring support agreement
+          8k_forbearance   8-K with Item 1.01 or 2.03 whose own text (not just
+                           an exhibit) mentions forbearance
+          8k_rsa           same, mentioning a restructuring support agreement
 
 How it finds them (verified against the live endpoint, Dec 2026):
   - Item-based 8-K signals come from listing EVERY 8-K in the window with
@@ -262,10 +262,15 @@ def clip(text: str, start: int) -> str:
     return s
 
 
+_XREF_RE = re.compile(r"^[.:]?\s*(of|above|below|is|are|and|or|hereof|herein|in)\b|^\s*[,)”\"]", re.I)
+
+
 def snippet_item(text: str, item: str) -> str:
-    m = re.search(r"(?i)\bitem\s*" + re.escape(item) + r"\b", text)
-    if not m:
+    """Text under the 'Item X.XX' heading, skipping cross-references to it."""
+    ms = list(re.finditer(r"(?i)\bitem\s*" + re.escape(item) + r"\b", text))
+    if not ms:
         return ""
+    m = next((x for x in ms if not _XREF_RE.match(text[x.end():x.end() + 12])), ms[0])
     s = text[m.start():m.start() + SNIPPET_MAX].strip()
     return s[:SNIPPET_MAX - 1].rstrip() + "…" if len(text) > m.start() + SNIPPET_MAX else s
 
@@ -292,7 +297,9 @@ _NT_RE = (r"(unable to|not able to|could not|cannot|was not able to|will not be 
 
 def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
     """All signal rows for the window, with snippets. Returns (rows, stats)."""
-    stats: dict = {"window": [since.isoformat(), until.isoformat()], "listed": {}, "no_snippet": Counter()}
+    stats: dict = {"window": [since.isoformat(), until.isoformat()], "listed": {},
+                   "no_snippet": Counter(), "skipped": Counter()}
+    per_day: Counter = Counter()
     found: dict[tuple[str, str], dict] = {}      # (accession, signal) -> row
     need_doc: list[tuple[tuple[str, str], str, str]] = []   # (key, kind, arg)
 
@@ -314,10 +321,17 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
     eightk = by_filing(search(http, since, until, "8-K"))
     stats["listed"]["8-K filings"] = len(eightk)
     for p in eightk.values():
+        per_day[p["filed_date"]] += 1
         for item in p["items"]:
             if item in ITEM_SIGNALS:
+                # Item 3.01 filed with Item 5.01 (change in control) and no 1.03 is a
+                # company delisting because it was acquired, not a listing failure.
+                if item == "3.01" and "5.01" in p["items"] and "1.03" not in p["items"]:
+                    stats["skipped"]["8k_3.01 filed with a change in control (acquired)"] += 1
+                    continue
                 sig, tier = ITEM_SIGNALS[item]
                 add(p, sig, tier, "item", item)
+    stats["search_8k_by_day"] = dict(per_day)
 
     # 2. Late-filing notices and T-3, by form type.
     forms = by_filing(search(http, since, until, "NT 10-K,NT 10-Q,T-3"))
@@ -335,10 +349,15 @@ def collect(http: Http, since: date, until: date) -> tuple[list[dict], dict]:
         for acc, p in hits.items():
             tagged = eightk.get(acc, p)
             if TEXT_8K_ITEMS & set(tagged["items"]):
+                # Keep only when the 8-K itself uses the term. A match that sits
+                # only in an attached exhibit is usually credit-agreement boilerplate.
+                if not p["is_primary"]:
+                    stats["skipped"][f"{sig} term only in an exhibit"] += 1
+                    continue
                 kept += 1
                 add(dict(p, items=tagged["items"]), sig, 3, "regex", pattern)
         stats["listed"][f"8-K filings matching {q}"] = len(hits)
-        stats["listed"][f"8-K filings matching {q} with Item 1.01 or 2.03"] = kept
+        stats["listed"][f"8-K filings matching {q} with Item 1.01 or 2.03, term in the 8-K itself"] = kept
 
     # 4. Going-concern language in annual and quarterly reports.
     gc = by_filing(search(http, since, until, "10-K,10-Q", '"substantial doubt" "going concern"'))
@@ -519,15 +538,19 @@ def main() -> int:
         "new_by_signal": dict(signals.most_common()),
         "new_with_ticker": sum(1 for r in new if r["ticker"]),
         "top_companies": [{"company": c, "ticker": t, "rows": n} for (c, t), n in companies.most_common(10)],
-        "listed": stats["listed"], "no_snippet": dict(stats["no_snippet"]),
+        "listed": stats["listed"], "skipped": dict(stats["skipped"]), "no_snippet": dict(stats["no_snippet"]),
         "requests": http.count, "requests_by_host": dict(http.by_host), "retries": http.retries,
         "runtime_seconds": runtime, "csv_rows_total": len(existing) + (0 if a.dry_run else len(new)),
         "ts_rows": ts_rows, "index_check": index,
     }
     if a.verify_index and index:
-        n8k = sum(d.get("8-K", 0) + d.get("8-K/A", 0) for d in index.values())
-        report["index_8k_total"] = n8k
-        report["search_8k_total"] = stats["listed"]["8-K filings"]
+        mine = stats["search_8k_by_day"]
+        diffs = {d: {"index": c.get("8-K", 0) + c.get("8-K/A", 0), "search": mine.get(d, 0)}
+                 for d, c in index.items() if c.get("8-K", 0) + c.get("8-K/A", 0) != mine.get(d, 0)}
+        report["index_days_checked"] = len(index)
+        report["index_8k_total"] = sum(c.get("8-K", 0) + c.get("8-K/A", 0) for c in index.values())
+        report["search_8k_total_same_days"] = sum(mine.get(d, 0) for d in index)
+        report["index_days_that_disagree"] = diffs
     print(json.dumps({k: v for k, v in report.items() if k != "index_check"}, indent=2, ensure_ascii=False))
     if a.report:
         Path(a.report).parent.mkdir(parents=True, exist_ok=True)

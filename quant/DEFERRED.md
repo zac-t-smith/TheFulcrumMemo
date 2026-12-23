@@ -169,3 +169,16 @@ when that build starts.
   substantial doubt" from "substantial doubt has been alleviated", and
   it is dominated by shell companies. Rows are kept with the snippet for
   the scoring step to judge.
+- *Forbearance or RSA mentioned only in an exhibit.* The feed keeps an
+  8-K only when its own text uses the term. Exhibit-only matches were
+  mostly boilerplate ("forbearance or detention of money" in usury
+  clauses, intercreditor language), so they are dropped and counted in
+  the run report. A real forbearance described only in an exhibit would
+  be missed.
+- *Item 3.01 from a completed acquisition.* An 8-K with Item 3.01 plus
+  Item 5.01 (change in control) and no Item 1.03 is treated as a company
+  delisting because it was bought, and is skipped. Counted in the run
+  report.
+- *T-3 and NT snippets.* T-3 rows carry no snippet. NT 10-K / NT 10-Q
+  snippets are a best-effort grab of the "unable to file" sentence and
+  are blank when the form words it differently.
