@@ -161,27 +161,83 @@ when that build starts.
 - *8-K 1.01 / 2.03 mentioning "waiver".* The word appears in thousands of
   routine 8-Ks (6,497 matches in 90 days together with the other terms).
   Not a usable signal without reading the text.
-- *8-K 1.01 / 2.03 "credit agreement amendment".* Most are routine
-  refinancings and extensions. Telling a distressed amendment from a
-  healthy one needs the text read, which is the scoring step's job.
 - *Going concern, confirmed.* The feed catches 10-K/10-Qs that contain
   both "substantial doubt" and "going concern". It cannot tell "raise
   substantial doubt" from "substantial doubt has been alleviated", and
   it is dominated by shell companies. Rows are kept with the snippet for
   the scoring step to judge.
-- *Forbearance or RSA mentioned only in an exhibit.* The feed keeps an
-  8-K only when its own text uses the term. Exhibit-only matches were
-  mostly boilerplate ("forbearance or detention of money" in usury
-  clauses, intercreditor language), so they are dropped and counted in
-  the run report. A real forbearance described only in an exhibit would
-  be missed.
-- *Item 3.01 from a completed acquisition.* An 8-K with Item 3.01 plus
-  Item 5.01 (change in control) and no Item 1.03 is treated as a company
-  delisting because it was bought, and is skipped. Counted in the run
-  report.
 - *T-3 and NT snippets.* T-3 rows carry no snippet. NT 10-K / NT 10-Q
   snippets are the text that follows the Part III narrative heading of
   Form 12b-25, and are blank when the form is laid out differently.
+
+**Scoring build, Phase A (Dec 2026): what was added, and what stayed out.**
+
+Added: full-text cache (`quant/data/distress_text/`, one JSON per filing),
+seven new 8-K signals, false-alarm risk flags, and an issuer roll-up
+(`quant/data/distress_issuers.csv`). Rule from Zac: a filing is never
+dropped because it looks like a false alarm. It gets a flag and stays.
+The two old skip rules (Item 3.01 with a change in control; forbearance
+or RSA mentioned only in an exhibit) are gone: those rows are back in the
+feed with `acquired_delisting` and `exhibit_only_mention`.
+
+Still out of scope, by Zac's instruction: the Distress Radar page UI, the
+ChatGPT / "Astra" second review, and alerts or email.
+
+Signals and flags that are weaker than their names suggest:
+
+- *Unrestricted-subsidiary designations and drop-downs
+  (`8k_unrestricted_sub`).* EDGAR 8-K text does not support this well.
+  202 8-Ks in the 98-day backfill contain the phrase; almost all are the
+  covenant list every indenture summary carries ("limits the ability to
+  ... designate unrestricted subsidiaries"). A looser pattern returned 7
+  rows, 6 of them that boilerplate. The pattern now requires an actual
+  designation or transfer and returns 1 row (Silgan, a lender consent to
+  designate a subsidiary). Real drop-downs are rarely announced in these
+  words in an 8-K; they surface in 10-Q footnotes, lender litigation and
+  press coverage. Treat an empty result as "not visible here", not "not
+  happening".
+- *Consent solicitations and supplemental indentures.* The matches are
+  real, but most are investment-grade exchange offers tied to mergers
+  (acquirer swaps the target's notes into its own). The feed cannot tell
+  those from a coercive exit consent; that is the scoring step's job.
+- *Chief Restructuring Officer (`8k_cro`).* Item 5.02 plus the phrase.
+  Catches appointments and departures, but also biographies of new
+  directors who once held the title elsewhere.
+- *Restructuring advisors (`8k_restructuring_advisor`).* Low volume (6).
+  Includes definitions inside plan documents and one company denying a
+  press report. Companies rarely disclose an advisor engagement before
+  filing.
+- *Missed payment (`8k_missed_payment`).* 433 further 8-Ks contain
+  "grace period" language only inside credit agreements and indentures
+  (exhibits other than EX-99). Those are contract terms, not events, and
+  are not made into rows. They are counted in the fetch report.
+- *Credit agreement amendments (`8k_credit_amendment`).* Every 8-K with
+  Item 1.01 or 2.03 is read once (3,076 in the backfill; the list of
+  those already read is `quant/data/distress_text/_checked_8k.txt`). 468
+  matched. `routine_amendment` marks the 125 with no waiver, default,
+  forbearance, pricing step-up, maturity or collateral wording. It is a
+  keyword test on the 8-K's own summary, so an amendment whose real terms
+  sit only in the exhibit can be flagged routine wrongly.
+- *`early_stage_going_concern`.* "No funded debt" means under $1M across
+  18 us-gaap debt tags in the last four calendar-quarter XBRL frames.
+  Related-party loans and leases are not counted. A company that tags
+  debt with a custom element, or whose fiscal quarter-end falls outside
+  the frame window, can be flagged wrongly: 166 of the 698 flagged
+  non-shell rows mention a note, lender or credit facility in the
+  going-concern passage itself (mostly small convertible or promissory
+  notes).
+- *`bid_price_only`.* Fires when the Item 3.01 text mentions the bid
+  price rule and none of the other deficiency types. A later-stage
+  notice (delisting determination, panel hearing) about the same bid
+  price problem is still flagged.
+- *`impairment_only`.* Looks at the whole 8-K, not just Item 2.06, for
+  debt or liquidity words.
+- *SC TO-I.* Still not in the feed, for the reason above.
+- *Text caps.* 8-K item sections are capped at 8,000 characters, exhibits
+  at 15,000, six exhibits per filing (EX-10 and EX-4 first). 209 item
+  sections and 1,211 of 1,804 stored exhibits were cut; 204 exhibits were
+  over the per-filing limit and not fetched. Each cache entry records
+  the original length and whether it was cut.
 
 **Daily workflow notes** (`.github/workflows/distress-filings.yml`):
 runs weekdays 13:20 UTC, opens or updates one pull request from

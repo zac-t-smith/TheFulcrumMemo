@@ -458,7 +458,6 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1454938,Teads Holding Co.,TEAD,7370,yes,4.0,2,2,8k_3.01;8k_forbearance,1,exhibit_only_mention,2026-10-05,2026-12-11,yes,2,2026-12-11,657181000
 2076192,Westin Acquisition Corp,WSTN,8011,yes,3.5,5,5,going_concern,0,early_stage_going_concern;spac_or_shell,2026-09-28,2026-12-16,yes,5,2026-12-16,
 2079013,Hall Chadwick Acquisition Corp,HCAC,3341,yes,3.5,5,5,going_concern,0,early_stage_going_concern;spac_or_shell,2026-09-23,2026-11-16,yes,5,2026-11-16,
-1529864,"Enova International, Inc.",ENVA,6141,yes,3.5,5,5,8k_credit_amendment;8k_unrestricted_sub,1,routine_amendment,2026-09-17,2026-11-24,yes,5,2026-11-24,5376881000
 1597033,Sabre Corp,SABR,7370,yes,3.5,4,1,8k_consent_solicitation;8k_credit_amendment;8k_forbearance;8k_supplemental_indenture,3,exhibit_only_mention,2026-09-28,2026-09-28,yes,4,2026-09-28,4532032000
 1377149,CareView Communications Inc,CRVW,3663,yes,3.5,3,3,8k_credit_amendment;going_concern,2,early_stage_going_concern,2026-10-06,2026-11-12,yes,3,2026-11-12,
 51434,INTERNATIONAL PAPER CO /NEW/,IP,2621,yes,3.5,3,3,8k_2.06;8k_consent_solicitation;8k_credit_amendment,2,impairment_only,2026-11-30,2026-12-11,yes,3,2026-12-11,9699000000
@@ -550,7 +549,6 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1921603,WhiteHawk Minerals Corp.,WHK,1311,yes,2.5,6,4,8k_credit_amendment;8k_forbearance,0,exhibit_only_mention;routine_amendment,2026-09-25,2026-12-11,yes,6,2026-12-11,227985000
 1889106,ALPHATIME ACQUISITION CORP,,6770,yes,2.5,3,3,going_concern,0,spac_or_shell,2026-11-10,2026-11-12,yes,3,2026-11-12,1262500
 883902,"Cornerstone Building Brands, Inc.",,3448,yes,2.5,3,1,8k_credit_amendment;8k_forbearance;8k_rsa,2,exhibit_only_mention,2026-12-21,2026-12-21,yes,3,2026-12-21,5352389000
-917520,INTEGRA LIFESCIENCES HOLDINGS CORP,IART,3841,yes,2.5,3,1,8k_credit_amendment;8k_forbearance;8k_unrestricted_sub,2,exhibit_only_mention,2026-10-19,2026-10-19,yes,3,2026-10-19,726563000
 1345126,Compass Diversified Holdings,CODI,2510,yes,2.5,3,2,8k_consent_solicitation;8k_supplemental_indenture,3,,2026-11-04,2026-11-18,yes,3,2026-11-18,1890682000
 797468,OCCIDENTAL PETROLEUM CORP /DE/,OXY,1311,yes,2.5,3,2,8k_consent_solicitation;8k_supplemental_indenture,2,exhibit_only_mention,2026-11-18,2026-12-04,yes,3,2026-12-04,21397000000
 1507605,"MARA Holdings, Inc.",MARA,6199,yes,2.5,3,1,8k_consent_solicitation;8k_forbearance;8k_supplemental_indenture,2,exhibit_only_mention,2026-11-30,2026-11-30,yes,3,2026-11-30,3648077000
@@ -568,6 +566,7 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 703604,"Distribution Solutions Group, Inc.",DSGR,5080,yes,2.5,2,1,8k_3.01;8k_credit_amendment,1,acquired_delisting,2026-12-01,2026-12-01,yes,2,2026-12-01,762962000
 1057060,MARINEMAX INC,HZO,5531,yes,2.5,2,1,8k_3.01;8k_credit_amendment,1,acquired_delisting,2026-12-01,2026-12-01,yes,2,2026-12-01,702719000
 1654238,"EFCAR, LLC",,6189,yes,2.0,4,4,8k_forbearance,0,exhibit_only_mention,2026-09-24,2026-12-16,yes,4,2026-12-16,
+1529864,"Enova International, Inc.",ENVA,6141,yes,2.0,4,4,8k_credit_amendment,0,routine_amendment,2026-09-17,2026-11-24,yes,4,2026-11-24,5376881000
 1377936,SARATOGA INVESTMENT CORP.,SAJ,,yes,2.0,4,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention;routine_amendment,2026-10-09,2026-12-18,yes,4,2026-12-18,902375000
 1950803,Stepstone Private Credit Fund LLC,,,yes,2.0,3,2,8k_credit_amendment;8k_forbearance,2,exhibit_only_mention,2026-10-16,2026-12-22,yes,4,2026-12-22,1088053000
 885550,CREDIT ACCEPTANCE CORP,CACC,6141,yes,2.0,3,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-09-21,2026-12-01,yes,3,2026-12-01,6387900000
@@ -622,17 +621,14 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1287750,ARES CAPITAL CORP,ARCC,,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-11-20,2026-12-15,yes,2,2026-12-15,16012000000
 1534504,PBF Energy Inc.,PBF,2911,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-09-17,2026-10-01,yes,2,2026-10-01,2851600000
 1812554,Blue Owl Credit Income Corp.,,,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-09-22,2026-11-24,yes,2,2026-11-24,17172907000
-1116942,TTM TECHNOLOGIES INC,TTMI,3672,yes,2.0,2,2,8k_credit_amendment;8k_unrestricted_sub,1,routine_amendment,2026-09-24,2026-09-30,yes,2,2026-09-30,1659000000
 4127,"SKYWORKS SOLUTIONS, INC.",SWKS,3674,yes,2.0,2,2,8k_consent_solicitation;8k_supplemental_indenture,1,exhibit_only_mention,2026-09-30,2026-10-07,yes,2,2026-10-07,2472800000
 1604028,"ADVANCED DRAINAGE SYSTEMS, INC.",WMS,3086,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-05,2026-11-10,yes,2,2026-11-10,1630251000
-1185348,PRA GROUP INC,PRAA,6153,yes,2.0,2,1,8k_credit_amendment;8k_unrestricted_sub,2,,2026-10-08,2026-10-08,yes,2,2026-10-08,3779167000
 1835632,"Marvell Technology, Inc.",MRVL,3674,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-23,2026-11-02,yes,2,2026-11-02,4999900000
 1083301,TERAWULF INC.,WULF,6199,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-23,2026-11-04,yes,2,2026-11-04,3103758000
 1750,AAR CORP,AIR,3720,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-26,2026-12-22,yes,2,2026-12-22,952700000
 1728951,"ESSENTIAL PROPERTIES REALTY TRUST, INC.",EPRT,6798,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-11-02,2026-12-02,yes,2,2026-12-02,2991000000
 849869,SILGAN HOLDINGS INC,SLGN,3411,yes,2.0,2,1,8k_credit_amendment;8k_unrestricted_sub,2,,2026-11-06,2026-11-06,yes,2,2026-11-06,4848955000
 1838406,BKV Corp,BKV,1311,yes,2.0,2,2,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-12-07,2026-12-21,yes,2,2026-12-21,2006454000
-1771515,Grocery Outlet Holding Corp.,GO,5411,yes,2.0,2,1,8k_credit_amendment;8k_unrestricted_sub,2,,2026-12-21,2026-12-21,yes,2,2026-12-21,506250000
 1823878,"PLAYSTUDIOS, Inc.",MYPS,7372,yes,1.5,3,3,8k_2.06,0,impairment_only,2026-09-23,2026-12-04,yes,3,2026-12-04,
 1803914,"Playboy, Inc.",PLBY,5900,yes,1.5,3,2,8k_credit_amendment;8k_forbearance,0,exhibit_only_mention;routine_amendment,2026-10-28,2026-12-18,yes,3,2026-12-18,174169000
 1720635,nVent Electric plc,NVT,3550,yes,1.5,2,2,8k_credit_amendment,2,,2026-09-17,2026-09-29,yes,2,2026-09-29,2196600000
@@ -644,7 +640,6 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1953366,Star Holdings,STHO,6519,yes,1.5,2,2,8k_credit_amendment,2,,2026-10-02,2026-10-09,yes,2,2026-10-09,268721000
 1913724,TPG Twin Brook Capital Income Fund,,,yes,1.5,2,2,8k_credit_amendment,2,,2026-10-02,2026-12-18,yes,2,2026-12-18,2734040000
 1665918,US Foods Holding Corp.,USFD,5140,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-02,2026-10-02,yes,2,2026-10-02,5223000000
-822818,CLEAN HARBORS INC,CLH,4955,yes,1.5,2,1,8k_forbearance;8k_unrestricted_sub,1,exhibit_only_mention,2026-10-05,2026-10-05,yes,2,2026-10-05,2902950000
 1533615,Chiron Real Estate Inc.,XRN,6798,yes,1.5,2,2,8k_credit_amendment,1,routine_amendment,2026-10-05,2026-12-08,yes,2,2026-12-08,662314000
 1411579,"AMC ENTERTAINMENT HOLDINGS, INC.",AMC,7830,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-06,2026-10-06,yes,2,2026-10-06,4024200000
 1288403,W&T OFFSHORE INC,WTI,1311,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-07,2026-10-07,yes,2,2026-10-07,358800000
@@ -653,6 +648,7 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1513761,Norwegian Cruise Line Holdings Ltd.,NCLH,4400,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-15,2026-10-15,yes,2,2026-10-15,
 1677703,CONDUENT Inc,CNDT,7389,yes,1.5,2,2,8k_credit_amendment,2,,2026-10-15,2026-10-23,yes,2,2026-10-23,691000000
 1950976,"26North BDC, Inc.",,,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-16,2026-10-16,yes,2,2026-10-16,874956000
+917520,INTEGRA LIFESCIENCES HOLDINGS CORP,IART,3841,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-19,2026-10-19,yes,2,2026-10-19,726563000
 1032220,"MAXIMUS, INC.",MMS,7389,yes,1.5,2,2,8k_credit_amendment;8k_forbearance,0,exhibit_only_mention;routine_amendment,2026-10-20,2026-11-19,yes,2,2026-11-19,1653548000
 37785,FMC CORP,FMC,2800,yes,1.5,2,2,8k_credit_amendment,2,,2026-10-21,2026-12-22,yes,2,2026-12-22,4533600000
 1818643,"Phoenix Energy One, LLC",PHXE-P,1311,yes,1.5,2,1,8k_credit_amendment;8k_forbearance,1,exhibit_only_mention,2026-10-22,2026-10-22,yes,2,2026-10-22,1640773000
@@ -1775,8 +1771,6 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 874761,AES CORP,AES,4991,no,1.5,1,1,8k_3.01,0,acquired_delisting,2026-12-02,2026-12-02,yes,1,2026-12-02,
 842023,BIO-TECHNE Corp,TECH,2836,no,1.5,1,1,8k_3.01,0,acquired_delisting,2026-12-02,2026-12-02,yes,1,2026-12-02,200000000
 1821825,Organon & Co.,OGN,2834,no,1.5,1,1,8k_3.01,0,acquired_delisting,2026-12-11,2026-12-11,yes,1,2026-12-11,8644000000
-2130999,"Axiom Solutions International, Inc.",AXM,3672,no,1.5,1,1,8k_missed_payment,0,exhibit_only_mention,2026-12-14,2026-12-14,yes,1,2026-12-14,
-866374,FLEX LTD.,FLEX,3672,no,1.5,1,1,8k_missed_payment,0,exhibit_only_mention,2026-12-14,2026-12-14,yes,1,2026-12-14,5240000000
 2140859,Talawar Tx Inc.,TLWR,2836,no,1.5,1,1,8k_3.01,0,acquired_delisting,2026-12-14,2026-12-14,yes,1,2026-12-14,
 1278021,MARKETAXESS HOLDINGS INC,MKTX,6211,no,1.5,1,1,8k_3.01,0,acquired_delisting,2026-12-18,2026-12-18,yes,1,2026-12-18,228250000
 1571776,Cherry Hill Mortgage Investment Corp,CHMI,6798,no,1.5,1,1,8k_3.01,0,acquired_delisting,2026-12-21,2026-12-21,yes,1,2026-12-21,146250000
@@ -1829,6 +1823,7 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1589526,Blue Bird Corp,BLBD,3713,no,1.0,1,1,8k_credit_amendment,1,,2026-10-06,2026-10-06,yes,1,2026-10-06,90000000
 1013880,"TTEC Holdings, Inc.",TTEC,7363,no,1.0,1,1,8k_credit_amendment,1,,2026-10-07,2026-10-07,yes,1,2026-10-07,905000000
 844965,TETRA TECHNOLOGIES INC,TTI,1311,no,1.0,1,1,8k_credit_amendment,1,,2026-10-08,2026-10-08,yes,1,2026-10-08,190000000
+1185348,PRA GROUP INC,PRAA,6153,no,1.0,1,1,8k_credit_amendment,1,,2026-10-08,2026-10-08,yes,1,2026-10-08,3779167000
 923796,GEO GROUP INC,GEO,1520,no,1.0,1,1,8k_credit_amendment,1,,2026-10-08,2026-10-08,yes,1,2026-10-08,1670869000
 1887944,Shimmick Corp,SHIM,1600,no,1.0,1,1,8k_credit_amendment,1,,2026-10-08,2026-10-08,yes,1,2026-10-08,74538000
 74046,Oil-Dri Corp of America,ODC,3990,no,1.0,1,1,8k_credit_amendment,1,,2026-10-08,2026-10-08,yes,1,2026-10-08,
@@ -1949,6 +1944,7 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1389170,Targa Resources Corp.,TRGP,4922,no,1.0,1,1,8k_credit_amendment,1,,2026-12-21,2026-12-21,yes,1,2026-12-21,19844500000
 1692787,Kinetik Holdings Inc.,KNTK,4922,no,1.0,1,1,8k_credit_amendment,1,,2026-12-21,2026-12-21,yes,1,2026-12-21,3818200000
 1538716,Oportun Financial Corp,OPRT,6199,no,1.0,1,1,8k_credit_amendment,1,,2026-12-21,2026-12-21,yes,1,2026-12-21,268291000
+1771515,Grocery Outlet Holding Corp.,GO,5411,no,1.0,1,1,8k_credit_amendment,1,,2026-12-21,2026-12-21,yes,1,2026-12-21,506250000
 62234,MARCUS CORP,MCS,7830,no,1.0,1,1,8k_credit_amendment,1,,2026-12-22,2026-12-22,yes,1,2026-12-22,175000000
 315374,HURCO COMPANIES INC,HURC,3823,no,1.0,1,1,8k_credit_amendment,1,,2026-12-22,2026-12-22,yes,1,2026-12-22,
 906553,BOYD GAMING CORP,BYD,7011,no,1.0,1,1,8k_credit_amendment,1,,2026-12-22,2026-12-22,yes,1,2026-12-22,2700900000
@@ -1990,11 +1986,13 @@ cik,company,ticker,sic,cluster,cluster_strength,signals_in_window,filings_in_win
 1766478,"Angel Oak Mortgage REIT, Inc.",AOMD,6500,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-09-29,2026-09-29,yes,1,2026-09-29,2528237000
 1016281,CARRIAGE SERVICES INC,CSV,7200,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-09-30,2026-09-30,yes,1,2026-09-30,528335000
 78814,PITNEY BOWES INC /DE/,PBI,3579,no,0.5,1,1,8k_credit_amendment,0,routine_amendment,2026-09-30,2026-09-30,yes,1,2026-09-30,2172675000
+1116942,TTM TECHNOLOGIES INC,TTMI,3672,no,0.5,1,1,8k_credit_amendment,0,routine_amendment,2026-09-30,2026-09-30,yes,1,2026-09-30,1659000000
 1576940,"Century Communities, Inc.",CCS,1531,no,0.5,1,1,8k_credit_amendment,0,routine_amendment,2026-10-01,2026-10-01,yes,1,2026-10-01,1452589000
 2135998,BBCMS Mortgage Trust 2026-5C42,,6189,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-10-01,2026-10-01,yes,1,2026-10-01,
 1798100,NETSTREIT Corp.,NTST,6798,no,0.5,1,1,8k_credit_amendment,0,routine_amendment,2026-10-02,2026-10-02,yes,1,2026-10-02,1406457000
 1591588,"Gold.com, Inc.",GOLD,5094,no,0.5,1,1,8k_credit_amendment,0,routine_amendment,2026-10-02,2026-10-02,yes,1,2026-10-02,300000000
 1640147,Snowflake Inc.,SNOW,7372,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-10-02,2026-10-02,yes,1,2026-10-02,
+822818,CLEAN HARBORS INC,CLH,4955,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-10-05,2026-10-05,yes,1,2026-10-05,2902950000
 1720265,Zcash ETF,ZCSH,6221,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-10-05,2026-10-05,yes,1,2026-10-05,
 2037427,Grayscale XRP Trust ETF,GXRP,6221,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-10-05,2026-10-05,yes,1,2026-10-05,
 2055510,Grayscale Dogecoin Trust ETF,GDOG,6221,no,0.5,1,1,8k_forbearance,0,exhibit_only_mention,2026-10-05,2026-10-05,yes,1,2026-10-05,

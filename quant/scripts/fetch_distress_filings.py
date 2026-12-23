@@ -129,7 +129,8 @@ TEXT_SIGNALS = [
     dict(signal="8k_missed_payment", tier=2, items={"1.01", "2.04", "7.01", "8.01"}, exhibits=r"^EX-99",
          queries=['"grace period" "interest payment"', '"elected not to make"',
                   '"deferred the interest payment"', '"not make the interest payment"'],
-         pattern=(r"(elected|determined|decided|chose|chosen) not to (make|pay)"
+         pattern=(r"(elected|determined|decided|chose|chosen) not to (make|pay)\b[^.]{0,120}"
+                  r"(interest|principal|coupon|payments? (due|on|under)|notes|loans?|debentures)"
                   r"|deferr\w+ (the |its |such )?" + _PAY + r"interest payment"
                   r"|(did|will|would) not (make|pay) (the |its |a |such )?" + _PAY + r"(interest|principal|coupon)"
                   r"|grace period.{0,250}(interest payment|payment of interest)"
@@ -142,8 +143,11 @@ TEXT_SIGNALS = [
     dict(signal="8k_unrestricted_sub", tier=3, items=None, exhibits="",
          queries=['"unrestricted subsidiary"', '"unrestricted subsidiaries"',
                   '"non-guarantor subsidiary"', '"non-guarantor subsidiaries"'],
-         pattern=(r"designat\w+[^.]{0,160}unrestricted subsidiar|unrestricted subsidiar\w+[^.]{0,60}designat"
-                  r"|(transferr?\w*|contribut\w+|assign\w+|invest\w+|conveye?\w*|dropp?\w* down)\b[^.]{0,140}\b(to|into|in) "
+         # An actual designation or transfer, not the covenant list every indenture summary
+         # carries ("the indenture limits the ability to ... designate unrestricted subsidiaries").
+         pattern=(r"(designated|designation of)\b[^.]{0,140}\bas (an? )?[\"“”]?unrestricted subsidiar"
+                  r"|(has|have|was|were|been) designated [^.]{0,60}unrestricted subsidiar"
+                  r"|(transferred|contributed|assigned|conveyed|dropped down)\b[^.]{0,140}\b(to|into) "
                   r"(an? |one or more |certain |the |its |our )?(newly (formed|created) )?(unrestricted|non-guarantor) subsidiar")),
     dict(signal="8k_consent_solicitation", tier=3, items=None, exhibits=r"^EX-99",
          queries=['"consent solicitation"', '"exit consent"', '"exit consents"'],
