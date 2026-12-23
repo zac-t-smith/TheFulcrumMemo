@@ -54,9 +54,15 @@ def main() -> int:
     try:
         for name, forms in (("8-K", "8-K"), ("10-Q / 10-K", "10-Q,10-K")):
             docs: dict[str, dict] = {}          # doc url -> parsed hit
-            for s, e in windows(since, until):
+            failed: list[str] = []
+            for s, e in windows(since, until, 7):
                 for q in QUERIES:
-                    for h in feed.search(http, s, e, forms, q):
+                    try:
+                        found = feed.search(http, s, e, forms, q)
+                    except FetchError as err:
+                        failed.append(f"{forms} {s}..{e} {q}: {str(err)[-40:]}")
+                        continue
+                    for h in found:
                         p = feed.parse_hit(h)
                         if p["doc_url"]:
                             docs.setdefault(p["doc_url"], p)
@@ -79,7 +85,7 @@ def main() -> int:
                                  "url": p["doc_url"], "filing_url": p["filing_url"],
                                  "snippet": " ".join(t[max(0, m.start() - 200):m.end() + 300].split())})
             out["groups"][name] = {
-                "documents_with_phrase": len(docs), "filings_with_phrase": len({p["accession_no"] for p in docs.values()}),
+                "searches_that_failed": failed, "documents_with_phrase": len(docs), "filings_with_phrase": len({p["accession_no"] for p in docs.values()}),
                 "documents_by_type": dict(by_type.most_common()), "documents_read": read,
                 "documents_read_by_type": dict(read_by_type.most_common()),
                 "filings_with_action_wording": len({h["filing_url"] for h in hits}), "action_hits": hits,
