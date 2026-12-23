@@ -55,7 +55,7 @@ PRICES = {
 
 SCORE_FIELDS = [
     "accession_no", "signal", "verdict", "stage", "confidence", "reason",
-    "model", "scored_at", "input_tokens", "output_tokens",
+    "model", "scored_at", "input_tokens", "output_tokens", "cache_read_tokens", "cache_write_tokens",
 ]
 
 SYSTEM = """You review short excerpts from SEC filings for a restructuring research site. \
@@ -136,7 +136,8 @@ def params(r: dict, model: str) -> dict:
     return {
         "model": model,
         "max_tokens": MAX_TOKENS,
-        "system": SYSTEM,
+        # The instructions are identical on every request, so mark them cacheable.
+        "system": [{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
         "messages": [{"role": "user", "content": user_prompt(r)}],
         "output_config": {"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
     }
@@ -156,7 +157,9 @@ def read_csv(path: Path) -> list[dict]:
 def to_score(r: dict, message, model: str, now: str) -> dict:
     """Turn one API message into a score row. A response with no usable JSON is recorded as an error."""
     base = {"accession_no": r["accession_no"], "signal": r["signal"], "model": model, "scored_at": now,
-            "input_tokens": message.usage.input_tokens, "output_tokens": message.usage.output_tokens}
+            "input_tokens": message.usage.input_tokens, "output_tokens": message.usage.output_tokens,
+            "cache_read_tokens": getattr(message.usage, "cache_read_input_tokens", 0) or 0,
+            "cache_write_tokens": getattr(message.usage, "cache_creation_input_tokens", 0) or 0}
     if message.stop_reason != "end_turn":
         return dict(base, verdict="error", stage="none", confidence="low",
                     reason=f"no usable answer (stop_reason={message.stop_reason})")
@@ -179,7 +182,8 @@ def score_sync(client, rows: list[dict], model: str) -> list[dict]:
         except anthropic.BadRequestError as e:
             out.append({"accession_no": r["accession_no"], "signal": r["signal"], "verdict": "error",
                         "stage": "none", "confidence": "low", "reason": f"request rejected: {e.message}"[:300],
-                        "model": model, "scored_at": now, "input_tokens": 0, "output_tokens": 0})
+                        "model": model, "scored_at": now, "input_tokens": 0, "output_tokens": 0,
+                        "cache_read_tokens": 0, "cache_write_tokens": 0})
         if i % 25 == 0:
             print(f"  scored {i}/{len(rows)}", flush=True)
     return out
@@ -246,7 +250,7 @@ def main() -> int:
 
     use_batch = len(todo) > BATCH_OVER and not a.no_batch
     pin, pout = PRICES.get(a.model, (None, None))
-    est_in = sum((len(SYSTEM) + len(user_prompt(r))) / 3.6 + 40 for r in todo)
+    est_in = sum((len(SYSTEM) + len(user_prompt(r))) / 3.6 + 350 for r in todo)   # +350: schema overhead seen in the sample
     est_out = 220 * len(todo)
     print(f"feed rows: {len(feed)} | already scored: {len(done)} | no snippet (skipped): {no_text} | to score: {len(todo)}")
     if pin is not None:
@@ -280,15 +284,21 @@ def main() -> int:
     kept = [s for s in read_csv(SCORES_CSV) if (s["accession_no"], s["signal"]) not in fresh]
     SCORES_CSV.parent.mkdir(parents=True, exist_ok=True)
     with SCORES_CSV.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=SCORE_FIELDS, lineterminator="\n")
+        w = csv.DictWriter(f, fieldnames=SCORE_FIELDS, lineterminator="\n", restval="0")
         w.writeheader()
         w.writerows(kept + scores)
 
     tin = sum(int(s["input_tokens"]) for s in scores)
     tout = sum(int(s["output_tokens"]) for s in scores)
+    tread = sum(int(s["cache_read_tokens"]) for s in scores)
+    twrite = sum(int(s["cache_write_tokens"]) for s in scores)
     print(f"scored {len(scores)} rows | verdicts: {dict(Counter(s['verdict'] for s in scores))}")
-    print(f"actual tokens: {tin:,} input + {tout:,} output"
-          + (f" = ${(tin * pin + tout * pout) / 1e6 * (0.5 if use_batch else 1.0):.2f}" if pin is not None else ""))
+    line = f"actual tokens: {tin:,} input + {tread:,} cache-read + {twrite:,} cache-write + {tout:,} output"
+    if pin is not None:
+        # Cache reads bill at about a tenth of the input rate, cache writes at 1.25x.
+        cost = (tin * pin + tread * pin * 0.1 + twrite * pin * 1.25 + tout * pout) / 1e6
+        line += f" = about ${cost * (0.5 if use_batch else 1.0):.2f}"
+    print(line)
     print(f"SCORED={len(scores)}")
     return 0
 
