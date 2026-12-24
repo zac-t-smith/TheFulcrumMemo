@@ -1,0 +1,233 @@
+{
+ "company": "JELD-WEN Holding, Inc.",
+ "cik": "1674335",
+ "units": "USD millions",
+ "source": "SEC XBRL company concepts (data.sec.gov/api/xbrl/companyconcept/CIK0001674335/us-gaap/<tag>.json), read 2026-12-24 for this mockup. Tags: Assets / LiabilitiesAndStockholdersEquity, AssetsCurrent, LiabilitiesCurrent, Liabilities, RetainedEarningsAccumulatedDeficit, CashAndCashEquivalentsAtCarryingValue, LongTermDebtAndCapitalLeaseObligations, OperatingIncomeLoss, InterestExpense(Nonoperating), DepreciationDepletionAndAmortization, NetCashProvidedByUsedInOperatingActivities, PaymentsToAcquirePropertyPlantAndEquipment, LongTermDebtMaturitiesRepaymentsOfPrincipal*.",
+ "gaps": "Q3 2026 cash, D&A, operating cash flow and capex were not in the copies retrieved, so Q3 2026 leverage and runway are null rather than estimated.",
+ "check": "With FY2025 flows and Q3 2026 balances these facts give Z'' -1.09 and EBIT/interest -6.19, the same as the published Radar row for 2026-12-21.",
+ "quarters": [
+  "2024Q3",
+  "2024Q4",
+  "2025Q1",
+  "2025Q2",
+  "2025Q3",
+  "2025Q4",
+  "2026Q1",
+  "2026Q2",
+  "2026Q3"
+ ],
+ "balance": {
+  "2024Q3": {
+   "end": "2024-09-28",
+   "ta": 2834.72,
+   "ac": 1406.82,
+   "cl": 693.92,
+   "tl": 2114.43,
+   "re": 48.044,
+   "cash": 208.5,
+   "debt": 1179.883
+  },
+  "2024Q4": {
+   "end": "2024-12-31",
+   "ta": 2620.169,
+   "ac": 1199.894,
+   "cl": 624.991,
+   "tl": 2000.107,
+   "re": -20.353,
+   "cash": 150.337,
+   "debt": 1152.449
+  },
+  "2025Q1": {
+   "end": "2025-03-29",
+   "ta": 2418.915,
+   "ac": 1108.578,
+   "cl": 593.377,
+   "tl": 1966.776,
+   "re": -210.491,
+   "cash": 132.469,
+   "debt": 1157.121
+  },
+  "2025Q2": {
+   "end": "2025-06-28",
+   "ta": 2542.944,
+   "ac": 1122.602,
+   "cl": 633.007,
+   "tl": 2065.822,
+   "re": -232.016,
+   "cash": 134.109,
+   "debt": 1155.353
+  },
+  "2025Q3": {
+   "end": "2025-09-27",
+   "ta": 2171.754,
+   "ac": 1098.745,
+   "cl": 625.318,
+   "tl": 2057.815,
+   "re": -599.614,
+   "cash": 106.676,
+   "debt": 1154.899
+  },
+  "2025Q4": {
+   "end": "2025-12-31",
+   "ta": 2102.814,
+   "ac": 1016.744,
+   "cl": 577.944,
+   "tl": 2010.598,
+   "re": -641.562,
+   "cash": 136.103,
+   "debt": 1149.614
+  },
+  "2026Q1": {
+   "end": "2026-03-28",
+   "ta": 2077.268,
+   "ac": 995.701,
+   "cl": 592.067,
+   "tl": 2065.087,
+   "re": -718.406,
+   "cash": 50.361,
+   "debt": 1189.436
+  },
+  "2026Q2": {
+   "end": "2026-06-27",
+   "ta": 2068.353,
+   "ac": 1011.585,
+   "cl": 584.02,
+   "tl": 2092.222,
+   "re": -749.946,
+   "cash": 57.218,
+   "debt": 1225.73
+  },
+  "2026Q3": {
+   "end": "2026-09-26",
+   "ta": 2069.801,
+   "ac": 1047.493,
+   "cl": 576.827,
+   "tl": 2109.993,
+   "re": -767.154,
+   "cash": null,
+   "debt": 1256.875
+  }
+ },
+ "fy": {
+  "2023": {
+   "ebit": 141.6,
+   "interest": 72.258,
+   "da": 140.192,
+   "cfo": 345.188,
+   "capex": 98.332
+  },
+  "2024": {
+   "ebit": -126.446,
+   "interest": 67.237,
+   "da": 125.786,
+   "cfo": 106.214,
+   "capex": 161.906
+  },
+  "2025": {
+   "ebit": -416.044,
+   "interest": 67.182,
+   "da": 112.381,
+   "cfo": -4.861,
+   "capex": 119.759
+  }
+ },
+ "ytd": {
+  "2023Q3": {
+   "ebit": 134.102,
+   "interest": 59.083,
+   "da": 102.704,
+   "cfo": 272.983,
+   "capex": 69.627
+  },
+  "2024Q1": {
+   "ebit": -28.283,
+   "interest": 15.692,
+   "da": 41.429,
+   "cfo": -10.998,
+   "capex": 31.21
+  },
+  "2024Q2": {
+   "ebit": -23.135,
+   "interest": 32.256,
+   "da": 69.678,
+   "cfo": 40.378,
+   "capex": 67.839
+  },
+  "2024Q3": {
+   "ebit": -75.543,
+   "interest": 48.575,
+   "da": 97.552,
+   "cfo": 78.025,
+   "capex": 109.806
+  },
+  "2025Q1": {
+   "ebit": -184.951,
+   "interest": 14.918,
+   "da": 27.295,
+   "cfo": -83.494,
+   "capex": 36.763
+  },
+  "2025Q2": {
+   "ebit": -198.875,
+   "interest": 31.405,
+   "da": 54.725,
+   "cfo": -48.931,
+   "capex": 66.023
+  },
+  "2025Q3": {
+   "ebit": -401.399,
+   "interest": 48.834,
+   "da": 83.036,
+   "cfo": -37.7,
+   "capex": 90.336
+  },
+  "2026Q1": {
+   "ebit": -55.222,
+   "interest": 17.203,
+   "da": 29.37,
+   "cfo": -91.215,
+   "capex": 25.096
+  },
+  "2026Q2": {
+   "ebit": -60.317,
+   "interest": 35.569,
+   "da": 58.339,
+   "cfo": -100.21,
+   "capex": 40.89
+  },
+  "2026Q3": {
+   "ebit": -51.541,
+   "interest": 55.045,
+   "da": null,
+   "cfo": null,
+   "capex": null
+  }
+ },
+ "maturities": {
+  "asOf": "2025-12-31",
+  "filed": "2026-02-23",
+  "rows": [
+   [
+    "2026",
+    24.103
+   ],
+   [
+    "2027",
+    417.238
+   ],
+   [
+    "2028",
+    376.874
+   ],
+   [
+    "2029",
+    6.112
+   ],
+   [
+    "2030",
+    3.707
+   ]
+  ],
+  "later": null
+ }
+}
