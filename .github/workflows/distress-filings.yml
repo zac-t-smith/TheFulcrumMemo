@@ -3,6 +3,9 @@
 # Runs quant/scripts/fetch_distress_filings.py and, when it finds filings not
 # already saved, opens (or updates) one pull request from `distress-radar/auto`.
 # It never pushes to main. No new filings means no pull request.
+# After the fetch, Claude scores the new filings (quant/scripts/score_distress_filings.py)
+# under a $1.00 daily spend cap; filings over the cap stay unscored, the pull
+# request says so, and the next run picks them up.
 # A fetch that keeps failing fails this run, so it shows red in the Actions tab.
 #
 # Not the same as distress-radar-live.yml, which rebuilds the weekly
@@ -22,6 +25,10 @@ on:
         description: 'Last filing date, YYYY-MM-DD (blank = today)'
         required: false
         default: ''
+      base:
+        description: 'Branch to read from and open the pull request against (leave as main; other values are for testing)'
+        required: false
+        default: 'main'
 permissions:
   contents: write
   pull-requests: write
@@ -31,8 +38,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  AUTO_BRANCH: distress-radar/auto
-  BASE: main
+  # A test run against another base uses its own branch, so it can never overwrite the real pull request.
+  AUTO_BRANCH: ${{ (inputs.base || 'main') == 'main' && 'distress-radar/auto' || 'distress-radar/test' }}
+  BASE: ${{ inputs.base || 'main' }}
   SINCE: ${{ inputs.since }}
   UNTIL: ${{ inputs.until }}
   GH_TOKEN: ${{ github.token }}
@@ -40,7 +48,7 @@ env:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
@@ -81,9 +89,19 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
         run: python quant/scripts/enrich_distress_filings.py --max-minutes 25
 
+      - name: Score new filings with Claude (daily cap $1.00)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        # A scoring failure must not block the filings themselves: the pull request lists them as not scored.
+        continue-on-error: true
+        run: |
+          pip install -q -r quant/requirements-scoring.txt
+          python quant/scripts/score_distress_filings.py --batch --daily-budget 1.00 --max-minutes 25 \
+            --refresh-feed --report "$RUNNER_TEMP/score.json"
+
       - name: Commit and open or update the pull request
         run: |
-          git add quant/data/distress_filings.csv src/data/distressRadarFeed.ts \
+          git add quant/data/distress_filings.csv src/data/distressRadarFeed.ts quant/data/distress_scores.csv \
             quant/data/distress_text quant/data/distress_issuers.csv quant/data/distress_debt_lookup.json
           if git diff --cached --quiet; then
             echo "No new filings. No pull request opened." | tee -a "$GITHUB_STEP_SUMMARY"
@@ -91,6 +109,7 @@ jobs:
           fi
           git show "origin/$BASE:quant/data/distress_filings.csv" > "$RUNNER_TEMP/base.csv" 2>/dev/null || : > "$RUNNER_TEMP/base.csv"
           python quant/scripts/distress_filings_pr.py --base-csv "$RUNNER_TEMP/base.csv" \
+            --score-report "$RUNNER_TEMP/score.json" \
             --title-out "$RUNNER_TEMP/title.txt" --body-out "$RUNNER_TEMP/body.md"
           TITLE=$(cat "$RUNNER_TEMP/title.txt")
           git commit -m "data: $TITLE"
