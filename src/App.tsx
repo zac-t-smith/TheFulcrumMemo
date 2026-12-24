@@ -20,7 +20,10 @@ import RebuildMemo from "./pages/memos/RebuildMemo";
 import FieldNotesIndex from "./pages/field-notes/FieldNotesIndex";
 import TrackersIndex from "./pages/trackers/TrackersIndex";
 import DataCenterTracker from "./pages/trackers/DataCenterTracker";
-import DistressRadar from "./pages/trackers/DistressRadar";
+import RadarToday from "./pages/trackers/radar/RadarToday";
+import RadarExplore from "./pages/trackers/radar/RadarExplore";
+import RadarCompany from "./pages/trackers/radar/RadarCompany";
+import RadarMethod from "./pages/trackers/radar/RadarMethod";
 import CreditCycleGauge from "./pages/trackers/CreditCycleGauge";
 import HormuzTracker from "./pages/trackers/HormuzTracker";
 import FieldNoteDay from "./pages/field-notes/FieldNoteDay";
@@ -68,7 +71,10 @@ const App = () => (
             <Route path="/fulcrum-index" element={<FulcrumIndexPage />} />
             <Route path="/trackers" element={<TrackersIndex />} />
             <Route path="/trackers/data-centers" element={<DataCenterTracker />} />
-            <Route path="/trackers/distress-radar" element={<DistressRadar />} />
+            <Route path="/trackers/distress-radar" element={<RadarToday />} />
+            <Route path="/trackers/distress-radar/explore" element={<RadarExplore />} />
+            <Route path="/trackers/distress-radar/company/:cik" element={<RadarCompany />} />
+            <Route path="/trackers/distress-radar/method" element={<RadarMethod />} />
             <Route path="/trackers/credit-cycle" element={<CreditCycleGauge />} />
             <Route path="/trackers/hormuz" element={<HormuzTracker />} />
             <Route path="/about" element={<About />} />

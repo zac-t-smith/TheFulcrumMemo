@@ -63,3 +63,6 @@ public/pdfs/*.pdf
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Distress Radar JSON, rebuilt from quant/data before every dev and build run
+public/radar/

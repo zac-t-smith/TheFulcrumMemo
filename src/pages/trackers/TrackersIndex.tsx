@@ -25,11 +25,11 @@ const gauge = (() => {
 
 const TRACKERS = [
   {
-    kicker: 'SEC EDGAR · weekly',
+    kicker: 'SEC EDGAR · filings daily, ratios weekly',
     title: 'Distress Radar',
-    summary: 'Every non-financial US filer with $250m+ of debt, scored each week on Altman Z\u2033, interest coverage and net leverage from its own filings. The top tenth is the watchlist, and every new bankruptcy is checked against it.',
+    summary: 'Every non-financial US filer with $250m+ of debt, scored each week on Altman Z\u2033, interest coverage and net leverage from its own filings. The top tenth is the watchlist. New distress filings are read and tagged daily, with a page for every company.',
     to: '/trackers/distress-radar',
-    cta: 'Open the watchlist →',
+    cta: 'Open the Radar →',
   },
   {
     kicker: `FRED + EDGAR · monthly · ${gauge.band} (${gauge.p}%) in ${gauge.asOf}`,
