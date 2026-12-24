@@ -180,9 +180,33 @@ w("\n**Most-named firms:** " + ", ".join(f"{f} ({n})" for f, n in by_firm.most_c
 LEVELS = {1: "Watch", 2: "Elevated", 3: "Acute"}
 SOUTHEAST = ["AL", "FL", "GA", "MS", "TN", "SC", "NC", "LA", "KY", "VA", "AR"]
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
-MAT_RE = re.compile(rf"(?i)(matur\w*|due(?: and payable)?|payable|repaid|repayment)[^.;]{{0,60}}?\b((?:{MONTHS})\s+\d{{1,2}},\s+20\d\d)")
-PAST_RE = re.compile(r"(?i)past due|past its maturity|matured and (?:remains?|is|are) (?:unpaid|outstanding)|in default|event of default has occurred|"
-                     r"failed to (?:make|pay)|did not (?:make|pay) the|notice of default|notice of acceleration")
+MAT_RE = re.compile(rf"(?i)\b(matur\w*)[^.;]{{0,60}}?\b((?:{MONTHS})\s+\d{{1,2}},\s+20\d\d)")
+PAST_RE = re.compile(r"(?i)(?<!no )(?<!not )(?<!any )(?<!that )\b(?:(?:is|are|was|were|remains?|currently) (?:past due|in default)|past its maturity|"
+                     r"matured and (?:remains?|is|are) (?:unpaid|outstanding)|failed to (?:make|pay)|did not (?:make|pay) the|"
+                     r"received (?:a |written )?notice of (?:default|acceleration)|notes? (?:are|is) past due|in default and accruing)")
+MONTH_SET = set(MONTHS.split("|"))
+
+
+def clean_name(n):
+    """Tidy a name read from a signature page; return '' when it is clearly not a name."""
+    if not n:
+        return ""
+    note = " (from the text, not the signature page)" if "(from the text" in n else ""
+    words = n.split(" (from")[0].split()
+    while words and (words[-1] in MONTH_SET or words[-1] in {"Dated", "General", "Date", "Its", "By", "Vice", "Senior", "Executive"}):
+        words.pop()
+    if len(words) > 2 and words[-1].lower() == words[0].lower():
+        words.pop()
+    if len(words) < 2 or {"Related", "Parties", "Risk", "Our", "Company", "Factors", "The", "Audit", "Committee", "Board"} & set(words):
+        return ""
+    return " ".join(w.title() if w.isupper() and len(w) > 2 and w not in ("III", "II", "IV") else w for w in words) + note
+
+
+def primary_text(acc):
+    e = json.load(open(f"quant/data/distress_text/{acc}.json"))
+    return " ".join(t for src, t in texts(e) if not src.startswith("Exhibit"))
+
+
 companies = json.loads(Path("public/radar/companies.json").read_text())
 raw_path = Path("quant/research/opportunity_raw.json")
 raw = json.loads(raw_path.read_text())["companies"] if raw_path.exists() else {}
@@ -207,7 +231,7 @@ def maturity_notes(cik):
     for s in sorted(by_cik[cik], key=lambda s: s["filed_date"], reverse=True):
         if s["verdict"] == "likely_false_alarm":
             continue
-        t = all_text(s["accession_no"])
+        t = primary_text(s["accession_no"])
         for m in MAT_RE.finditer(t):
             try:
                 dt = datetime.strptime(re.sub(r"\s+", " ", m.group(2)).title(), "%B %d, %Y").date()
@@ -261,23 +285,25 @@ w(f"**Filter, step by step.** {sum(1 for c in companies if c['lv'] in LEVELS):,}
 w("**How to read the columns.**\n")
 w("- **Level** is the site's rule-based level, not a rating. **Debt** is funded debt from XBRL in $M (the feed's figure, else the ratio watchlist's).")
 w("- **Revenue** is trailing twelve months from XBRL company facts; \"FY\" marks the cases where only the last fiscal year could be built.")
+w("- **Worst model verdict** is the most severe verdict the model gave any of the company's filings in the last 90 days. It read the text; the streak next to it did not.")
 w("- **GC streak** counts the latest consecutive 10-K and 10-Q filings whose text contains \"substantial doubt\" (EDGAR full-text search), with the "
   "date the streak began. It is a phrase match, so it also counts filings that say doubt was raised and then alleviated. EDGAR lists only "
   "recent filings per company in one request, so a very long streak can be undercounted.")
 w("- **Due within 12 months (XBRL)** is debt the latest balance sheet classifies as current, in $M. It includes debt reclassified to current "
   "after a covenant breach, so it is not always a contractual maturity.")
-w("- **Maturity or past-due language** comes from the cached text of the company's scored filings: dated maturities from about 200 days ago to 12 months "
-  "ahead, and default or past-due wording. Blank means not found in the cached text, not that none exists.")
+w("- **Maturity or past-due language** comes from the cached text of the company's scored filings (8-K items and the going-concern passages of "
+  "10-Ks and 10-Qs, not exhibits): a date within 60 characters after the word maturity, from about 200 days ago to 12 months ahead, and wording such "
+  "as past due, in default or notice of default. The full debt footnote is not in the cache, so most rows are blank. Blank means not found in the cached text, not that none exists.")
 w("- **CEO / CFO** are read from the signature page of the latest 10-K. Blank means the parser could not read it. Check before using a name.")
 w(f"- **Sort:** Southeast first ({', '.join(SOUTHEAST)}), then companies with past-due or default language, then by nearest dated maturity, "
   "then by the share of debt classified as current.\n")
-w("| # | Company | Ticker | HQ | Level | Debt $M | Band | Revenue $M | GC streak | Due ≤12m $M (XBRL) | Maturity or past-due language | CEO | CFO | Industry | Latest filing |\n"
-  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+w("| # | Company | Ticker | HQ | Level | Debt $M | Band | Revenue $M | Worst model verdict, 90 days | GC streak | Due ≤12m $M (XBRL) | Maturity or past-due language | CEO | CFO | Industry | Latest filing |\n"
+  "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
 for n, r in enumerate(t2, 1):
     c, x = r["c"], r["x"]
     st = x.get("state") or "?"
     hq = f"{(x.get('city') or '').title()}, {st}" + (" ★" if st in SOUTHEAST else "")
-    rev = f"{r['rev']['value'] / 1e6:,.1f}" + (" (FY)" if r["rev"]["basis"].startswith("last fiscal year only") else "")
+    rev = f"{r['rev']['value'] / 1e6:,.1f}" + (" (suspect: likely a unit error in XBRL)" if r['rev']['value'] > 2e10 else "") + (" (FY)" if r["rev"]["basis"].startswith("last fiscal year only") else "")
     gc = r["gc"]
     streak = f"{gc['consecutive_latest']} (since {gc['streak_from']})" if gc.get("consecutive_latest") else ("0" if gc else "n/a")
     cur = r["cd"].get("current_debt")
@@ -287,17 +313,21 @@ for n, r in enumerate(t2, 1):
         bits.append("**Default / past-due wording:** …" + esc(r["past"])[:200] + "…")
     for dt in sorted(r["dates"])[:2]:
         bits.append(f"**{dt.isoformat()}:** …" + esc(r["dates"][dt])[:170] + "…")
+    ceo, cfo = clean_name(r['k'].get('ceo')), clean_name(r['k'].get('cfo'))
+    if ceo and ceo == cfo:
+        cfo = ceo + ' (same name read for both; verify)'
     last = max(by_cik[c["c"]], key=lambda s: s["filed_date"]) if by_cik[c["c"]] else None
     lk = link(feed[last["accession_no"]][0]["filing_url"], f"{last['form']} {last['filed_date']}") if last else ""
-    w(f"| {n} | {esc(c['n'])} | {c.get('tk') or ''} | {hq} | {LEVELS[c['lv']]} | {c['debt']:,.1f} | {band(c['debt'])} | {rev} | {streak} | {cur} | "
-      f"{' '.join(bits)} | {esc(r['k'].get('ceo'))} | {esc(r['k'].get('cfo'))} | {esc(c['ind'])} | {lk} |")
+    w(f"| {n} | {esc(c['n'])} | {c.get('tk') or ''} | {hq} | {LEVELS[c['lv']]} | {c['debt']:,.1f} | {band(c['debt'])} | {rev} | {(c.get('worst') or 'none').replace('_', ' ')} | {streak} | {cur} | "
+      f"{' '.join(bits)} | {esc(ceo)} | {esc(cfo)} | {esc(c['ind'])} | {lk} |")
 se = [r for r in t2 if r["x"].get("state") in SOUTHEAST]
 w(f"\n{len(se)} of the {len(t2)} are headquartered in the Southeast. By band: " +
   ", ".join(f"{b} {sum(1 for r in t2 if band(r['c']['debt']) == b)}" for b in ("<$25M", "$25–100M", "$100–500M")) +
-  f". CEO name read for {sum(1 for r in t2 if r['k'].get('ceo'))}, CFO for {sum(1 for r in t2 if r['k'].get('cfo'))}.\n")
+  f". CEO name read for {sum(1 for r in t2 if clean_name(r['k'].get('ceo')))}, CFO for {sum(1 for r in t2 if clean_name(r['k'].get('cfo')))}.\n")
 if no_rev:
     w(f"**No usable revenue tag in XBRL ({len(no_rev)}), so not tested against the $5M floor:** " + ", ".join(sorted(no_rev)) + ".\n")
-w("**Known data problems that touch this table.** Funded debt comes from the highest of several XBRL debt tags over four quarters and has unit "
+w("**Known data problems that touch this table.** A few large companies appear because the feed's debt figure for them is too low "
+  "(Sylvamo shows $41M of debt against $3.3B of revenue). Funded debt comes from the highest of several XBRL debt tags over four quarters and has unit "
   "errors for a few small names (NEXGEL and Healthcare Triangle look mis-scaled). 383 companies at these levels have no debt figure at all "
   "and are not in the pool. The ratio watchlist scores coverage from the last full fiscal year.\n")
 
