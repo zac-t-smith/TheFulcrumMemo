@@ -4,8 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "data:radar": "node scripts/build-radar-data.mjs",
+    "predev": "npm run data:radar",
     "dev": "vite",
+    "prebuild": "npm run data:radar",
     "build": "vite build",
+    "prebuild:dev": "npm run data:radar",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
