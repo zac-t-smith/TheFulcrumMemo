@@ -70,7 +70,14 @@ jobs:
             echo "Pull request #$OPEN is open; adding to it."
             git fetch origin "$AUTO_BRANCH"
             git checkout -B "$AUTO_BRANCH" "origin/$AUTO_BRANCH"
-            git merge --no-edit "origin/$BASE"
+            # The data files are regenerated every run, so a conflict with the base (its data changed some
+            # other way) is settled by starting again from the base. The fetch then catches up from the
+            # newest filing the base has, and the pull request stays open with the rebuilt branch.
+            if ! git merge --no-edit "origin/$BASE"; then
+              echo "The open pull request conflicts with $BASE. Rebuilding its branch from $BASE." | tee -a "$GITHUB_STEP_SUMMARY"
+              git merge --abort
+              git checkout -B "$AUTO_BRANCH" "origin/$BASE"
+            fi
           else
             git checkout -B "$AUTO_BRANCH" "origin/$BASE"
           fi
