@@ -602,6 +602,11 @@ def main() -> int:
     ap.add_argument("--total-budget", type=float,
                     help="hard limit on this run plus every cost already recorded in the scores file, USD "
                          "(overrides --budget; use for a backlog that takes several runs)")
+    ap.add_argument("--daily-budget", type=float,
+                    help="hard limit on this run plus every cost recorded today (UTC) in the scores file, USD "
+                         "(overrides --budget; use for the daily workflow)")
+    ap.add_argument("--refresh-feed", action="store_true",
+                    help="rewrite src/data/distressRadarFeed.ts with the scores when done")
     ap.add_argument("--max-minutes", type=float, help="send nothing new after this many minutes")
     ap.add_argument("--batch", action="store_true", help="use the Message Batches API (half price, slower)")
     ap.add_argument("--model", default=os.environ.get("DISTRESS_SCORING_MODEL") or DEFAULT_MODEL)
@@ -634,7 +639,22 @@ def main() -> int:
     todo.sort(key=lambda acc: priority(by_acc[acc], issuers))
     if a.limit:
         todo = todo[:a.limit]
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    spent_today = sum(float(r.get("cost_usd") or 0) for r in existing if (r.get("scored_at") or "").startswith(today))
+    if a.daily_budget is not None:
+        a.budget = max(0.0, a.daily_budget - spent_today)
+        print(f"Daily budget ${a.daily_budget:.2f}; ${spent_today:.2f} already recorded today; ${a.budget:.2f} left.")
     spend = Spend(a.model, a.budget, BATCH_DISCOUNT if a.batch else 1.0)
+
+    def finish(summary: dict) -> None:
+        print(json.dumps(summary, indent=2))
+        if a.report:
+            Path(a.report).parent.mkdir(parents=True, exist_ok=True)
+            Path(a.report).write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+        if a.refresh_feed:
+            import fetch_distress_filings as feed_mod
+            print(f"feed rewritten with scores: {feed_mod.write_ts(feed_mod.read_csv())} rows")
+
     print(f"{len(by_acc)} filings in the feed, {len(done)} already scored with {a.model} / prompt {PROMPT_VERSION}, "
           f"{len(todo)} to score, budget ${a.budget:.2f}, {'batch' if a.batch else 'direct'} requests")
     if a.estimate:
@@ -644,10 +664,16 @@ def main() -> int:
         groups = Counter(priority(by_acc[acc], issuers)[0] for acc in todo)
         print(f"Order: {groups[0]} Tier 1 filings, {groups[1]} from clustered issuers, {groups[2]} others.")
         return 0
+    base_summary = {"model": a.model, "prompt_version": PROMPT_VERSION, "sent_as": "batch" if a.batch else "direct",
+                    "daily_budget_usd": a.daily_budget, "spent_today_before_usd": round(spent_today, 4)}
     if not todo:
+        finish(dict(base_summary, scored=0, left_unscored=0, spent_usd=0, budget_usd=a.budget, budget_hit=False,
+                    key_missing=False, errors=[], error_count=0))
         return 0
     if not os.environ.get("ANTHROPIC_API_KEY"):
         print("ERROR: ANTHROPIC_API_KEY is not set.", file=sys.stderr)
+        finish(dict(base_summary, scored=0, left_unscored=len(todo), spent_usd=0, budget_usd=a.budget,
+                    budget_hit=False, key_missing=True, errors=["ANTHROPIC_API_KEY is not set"], error_count=1))
         return 2
 
     import anthropic
@@ -696,11 +722,12 @@ def main() -> int:
 
     left = len(todo)
     summary = {
-        "model": a.model, "prompt_version": PROMPT_VERSION, "sent_as": "batch" if a.batch else "direct",
+        **base_summary,
         "scored": len(scored), "left_unscored": left,
         "budget_usd": a.budget, "spent_usd": round(spend.total, 4),
         "spent_before_this_run_usd": round(already_spent, 4), "total_budget_usd": a.total_budget,
-        "budget_hit": bool(left) and not sender.stop and not sender.errors or spend.exhausted(),
+        "budget_hit": (bool(left) and not sender.stop and not sender.errors) or spend.exhausted(),
+        "key_missing": False,
         "stopped_on_slow_batch": sender.stop,
         "tokens": dict(spend.tokens), "errors": sender.errors[:20], "error_count": len(sender.errors),
         "batches": sender.batches,
@@ -709,10 +736,7 @@ def main() -> int:
         "quote_retries": sum(int(r["quote_retries"]) for r in scored),
         "quote_unverified": sum(1 for r in scored if r["quote_verified"] == "no"),
     }
-    print(json.dumps(summary, indent=2))
-    if a.report:
-        Path(a.report).parent.mkdir(parents=True, exist_ok=True)
-        Path(a.report).write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    finish(summary)
     if left:
         print(f"{left} filings left unscored (${spend.total:.2f} of ${a.budget:.2f} spent); rerun to continue.")
     return 1 if sender.errors and not scored else 0
