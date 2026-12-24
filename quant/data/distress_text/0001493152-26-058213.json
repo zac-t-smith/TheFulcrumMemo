@@ -1,0 +1,66 @@
+{
+ "accession_no": "0001493152-26-058213",
+ "cik": "2096362",
+ "company": "AIAI Holdings Corp",
+ "form": "10-Q",
+ "filed_date": "2026-12-23",
+ "extracted_at": "2026-12-24T01:19:08Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/form10-q.htm",
+  "chars_total": 320245,
+  "going_concern": [
+   "uisition and operating strategy; ● the increased expenses and operational demands associated with being a public company; ● our ability to meet expectations regarding revenue, cost of revenue, operating expenses, liquidity, and future profitability; ● our ability to establish and maintain collaborations, strategic relationships, and key customer relationships; ● adverse global or regional economic and social conditions, including changes in U.S. trade policy and the impact of tariffs or trade restrictions, and our responsive actions thereto; ● disruptions to our operations or our supply chain, including damage or disruption to our operations or to those of our suppliers; ● our ability to attract and retain key employees; ● compromise, damage or interruption from cybersecurity incidents or other data or system security risks; ● the competitive environment, including actions by our competitors and the impact of competitive pricing; ● risks associated with cost saving initiatives, restructurings, acquisitions, divestitures, mergers, joint ventures and our strategic relationships; ● changes to our relationships with key customers; ● our level of debt and other financial obligations; ● substantial doubt about our ability to continue as a going concern, including our ability to access capital markets and additional financing, obtain additional bonding for CCCI, continue to rely on financing from our Founder, and realize the benefits of our agreements with M42, in light of the decline in the price of our Class A common stock, our expected continuing operating losses and negative operating cash flows, and the risk that we may be required to significantly reduce, restructure or cease operations or seek protection under the federal bankruptcy laws; ● changes in tax laws or unanticipated tax liabilities; ● risks associated with compliance with changing legal and regulatory requirements and the outcome of legal proceedings; our compliance with the Nasdaq listing rules; our ability to remediate our identified material weaknesses; ● changes in our leadership team, including our chief executive officer; and ● the other factors set forth under “Risk Factors” in our Registration Statement on Form S-1/A (File No. 333-292963), as filed with the Securities and Exchange Commission on May 1, 2026. The forward-looking statements made in this Quarterly Report on Form 10-Q relate on",
+   "owing capacity under existing credit facilities, financial support from our Founder, John P. Rochon, and access to capital markets. Following the completion of the Acquisitions on May 6, 2026, the Company’s liquidity position is principally driven by the operating activities and cash-generating capabilities of the acquired Portfolio Companies, as well as incremental general and administrative costs associated with operating as a public company, acquisition funding, capital expenditures, and research and development investments. Prior to the Closing Date, the Company did not conduct substantive operating activities, and its liquidity requirements primarily related to transaction advisory costs incurred in connection with the Direct Listing and acquisition process. 10 The accompanying condensed consolidated financial statements have been prepared assuming the Company will continue as a going concern, which contemplates the continuity of operations, realization of assets, and the satisfaction of liabilities and commitments in the normal course of business. U.S. GAAP requires an evaluation by management of whether there are conditions or events, considered in the aggregate, that raise substantial doubt about an entity’s ability to continue as a going concern within one year after the date the financial statements are issued. This evaluation initially does not consider the potential mitigating effect of management’s plans that have not been fully implemented. When substantial doubt exists, management evaluates the mitigating effect of its plans to the extent it is probable that (1) the plans will be effectively implemented within one year after the date the financial statements are issued, and (2) when implemented, the plans will mitigate the relevant conditions or events that raise substantial doubt about the entity’s ability to continue as a going concern within one year after the date the financial statements are issued. As of September 30, 2026, and through the issuance date of these financial statements, the Company’s operations and projected acquisition activity have been adversely affected by a number of reasons, the primary of which is the substantial decline in the price of the shares of the Company’s stock. The Company’s operating results have also been significantly impacted by macroeconomic factors, including increases in interest rates by the Federal",
+   "pany is pursuing bonding restructuring with a third-party provider; however there is a risk that additional bonding for CCCI may not be available. Additionally, the Company has furloughed certain staff from Constellation to reduce operating costs and is evaluating hiring plans, transformation activities, supply chain prioritization and other operating costs to mitigate the current liquidity challenges as well as pursuing other cost cutting measures. The Company is exploring a combination of insourcing and outsourcing technology development and implementation to reduce cost while fully supporting the needs of the organization. To the extent M42 acquisition and sales activity increases, income and cash to the Company will increase through the recently signed Services Agreement (Note 19). If we are not able to consummate transactions, and if M42’s projected transactions are not consummated or do not perform as projected, there is a risk that the Company’s business would be materially and adversely affected. The Company continues to have access to financing from the Founder. The Company has evaluated whether the plans described above and actions to date are sufficient to alleviate the substantial doubt about the Company’s ability to continue as a going concern. Under this evaluation, the Company has assessed whether it is probable that (1) the plans will be effectively implemented within one year after the date the financial statements are issued, and (2) when implemented, the plans will mitigate the relevant conditions or events that raise substantial doubt. The Company has determined that, while the plans described above are intended to improve the Company’s liquidity and operating results, certain elements of these plans have not been fully implemented and are dependent upon factors outside the Company’s control, including the availability of additional bonding, the volume of M42 transactions, and the availability of Founder financing. Accordingly, the Company has concluded that it is not probable that its plans will alleviate the substantial doubt. There can be no assurance that the Company will be able to generate the level of operating revenue or reduce operating expenses to levels to achieve profitability and generate cash or ensure the availability of strategic alternatives on acceptable terms, if at all. Without obtaining additional sources of financing"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-32.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/ex32-2.htm",
+   "description": "EX-32.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/aiai-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/aiai-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/aiai-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/aiai-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/aiai-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}
