@@ -347,3 +347,35 @@ Still open after Phase C:
 
 Out of scope, unchanged: the Distress Radar page UI, wiring the ChatGPT
 review in as an automatic step, alerts or email.
+
+## Phase E, step 1: Codex as the second reader (Dec 24, 2026)
+
+**What was tested.** PR #22 carries `AGENTS.md` (review rules) and
+`quant/research/codex_e1/second_read_request.md` (eight filings to read blind from
+`quant/data/distress_text/`, with the answer format). One comment, `@codex review for the second-read
+request ...`, was posted on the PR at about 8:00 AM Central.
+
+**Result.** No reaction, comment or review from Codex in the seven minutes watched. A working Codex
+review acknowledges the comment with an eyes reaction first. So the request did not reach Codex.
+
+**Needs Zac, in ChatGPT settings (not doable from this repo):**
+
+- Open chatgpt.com/settings/code-review, choose `zac-t-smith/TheFulcrumMemo`, and switch on
+  "Automatic review" under "Review code". This is what makes Codex answer `@codex review` on a pull
+  request. Then comment `@codex review` on PR #22 again (or ask Claude to).
+
+**Open questions the test could not answer until that is on:**
+
+- Whether Codex returns the JSON array a second read needs, or only code-review findings. In GitHub it
+  is documented to report P0 and P1 issues only, so it may answer "no issues" and ignore the format.
+- Whether Codex answers a comment posted by the workflow's bot account. The test comment was posted
+  under Zac's own login. If bot comments are ignored, the daily workflow cannot trigger it unattended.
+- Whether the read is blind. A review of the daily filings PR sees Claude's verdicts in the diff and the
+  PR body. The test request file keeps them out, but `quant/data/distress_scores.csv` is in the repo
+  and only an instruction stops Codex opening it.
+- A community report says `@codex` mentions outside of `@codex review` stopped working around
+  Dec 14, 2026, with no official reply. Only the review trigger is relied on here.
+
+**Not built.** The compare script, adjudication pass, `distress_reviews.csv` and
+`review_agreement.csv` from the Phase E spec wait on a second reader that returns verdicts, from
+Codex or from the OpenAI API (needs the `OPENAI_API_KEY` secret and a model choice).
