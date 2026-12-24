@@ -117,7 +117,7 @@ STOP = {"Chief", "President", "Director", "Chairman", "Principal", "Executive", 
 
 def officers(text: str) -> dict:
     """CEO and CFO from the 10-K signature page: the name after '/s/' whose title follows it."""
-    tail = text[-40000:]
+    tail = text[-150000:]
     out = {}
     hits = list(SIG_RE.finditer(tail))
     for i, m in enumerate(hits):
@@ -130,6 +130,8 @@ def officers(text: str) -> dict:
             if words[k:] == words[:len(words) - k]:
                 words = words[:k]
                 break
+        if words and words[0].isupper() and len(words[0]) > 2:   # "/s/ JANE DOE Jane Doe": keep the capitals run
+            words = [x for i, x in enumerate(words) if all(y.isupper() or len(y.strip(".")) == 1 for y in words[:i + 1])]
         if len(words) < 2:
             continue
         name = " ".join(words[:4])
@@ -139,6 +141,14 @@ def officers(text: str) -> dict:
             out["ceo"] = name
         if "cfo" not in out and CFO_RE.search(after):
             out["cfo"] = name
+    if "ceo" not in out or "cfo" not in out:          # fallback: a sentence in the body that names the officer
+        for key, title in (("ceo", r"Chief\s+Executive\s+Officer"), ("cfo", r"Chief\s+Financial\s+Officer")):
+            if key in out:
+                continue
+            m = re.search(r"\b([A-Z][a-z]+(?:\s+[A-Z]\.)?\s+[A-Z][a-zA-Z’'\-]+),?\s+(?:\d{2},?\s+)?(?:has\s+served\s+as|serves\s+as|is|was\s+appointed(?:\s+as)?)?"
+                          r"\s*(?:our|the\s+Company[’']s)?\s*(?:(?:President|Chairman|Founder|Chair)(?:,|\s+and)?\s+){0,3}" + title, text)
+            if m and m.group(1).split()[0] not in STOP | {"The", "Our", "Former", "Interim", "New", "Acting"}:
+                out[key] = m.group(1) + " (from the text, not the signature page)"
     return out
 
 
@@ -165,6 +175,7 @@ def main() -> int:
     http = Http(ua)
     today = date.today().isoformat()
     out, errors = {}, []
+    prev = json.loads(OUT.read_text())["companies"] if OUT.exists() else {}   # reuse full-text search results from an earlier run
     ciks = json.loads(CANDS.read_text())
     for n, cik in enumerate(ciks, 1):
         cik10 = cik.zfill(10)
@@ -172,7 +183,7 @@ def main() -> int:
         try:
             sub = http.json(f"https://data.sec.gov/submissions/CIK{cik10}.json", ok_missing=True) or {}
             biz = (sub.get("addresses") or {}).get("business") or {}
-            rec.update(name=sub.get("name"), state=biz.get("stateOrProvince"), city=biz.get("city"),
+            rec.update(name=sub.get("name"), state=biz.get("stateOrCountry"), state_description=biz.get("stateOrCountryDescription"), city=biz.get("city"),
                        sic_description=sub.get("sicDescription"), state_of_incorporation=sub.get("stateOfIncorporation"))
             rf = (sub.get("filings") or {}).get("recent") or {}
             periodic = [{"form": f, "acc": a, "filed": dt, "doc": doc}
@@ -186,13 +197,14 @@ def main() -> int:
             rec["revenue"] = ttm(facts)
             rec["current_debt"] = current_debt(facts)
             if rec["revenue"] and rec["revenue"]["value"] >= MIN_REVENUE:
-                hits = gc_hits(http, cik10, today)
+                old = (prev.get(cik) or {}).get("going_concern")
+                hits = gc_hits(http, cik10, today) if not old else set()
                 streak = []
                 for p in periodic:                      # newest first
                     if p["acc"] not in hits:
                         break
                     streak.append(p)
-                rec["going_concern"] = {
+                rec["going_concern"] = old or {
                     "filings_with_phrase": sum(1 for p in periodic if p["acc"] in hits),
                     "consecutive_latest": len(streak),
                     "streak_from": streak[-1]["filed"] if streak else None,
