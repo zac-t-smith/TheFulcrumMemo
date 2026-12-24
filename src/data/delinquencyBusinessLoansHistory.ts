@@ -2,7 +2,7 @@
 // Source: FRED series DRBLACBS (Delinquency rate on business loans, all commercial banks (quarterly))
 // Units: percent
 // Coverage: 1987-01-01 → 2026-07-01 (159 obs)
-// Generated: 2026-12-23T18:02:25.780162Z
+// Generated: 2026-12-24T17:52:16.190278Z
 
 import type { DailyDataPoint } from "./types";
 
