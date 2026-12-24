@@ -1,0 +1,174 @@
+Total budget $40.00; $0.65 already recorded in distress_scores.csv; $39.35 left for this run.
+3207 filings in the feed, 12 already scored with claude-opus-5-6 / prompt c1, 3195 to score, budget $39.35, batch requests
+chunk 1: 250 filings, projected $6.58, $0.00 spent so far
+  batch msgbatch_0178kLJNJpeo9XKHF7tdkp18 (pass 1, 250 filings): 250 requests submitted
+  batch msgbatch_0178kLJNJpeo9XKHF7tdkp18 done: 250/250 answered, $2.55 this batch, $2.55 of $39.35 spent
+  batch msgbatch_018ysi53qfHKoYmGoZL3hfYX (pass 1, 250 filings, quote re-run): 3 requests submitted
+  batch msgbatch_018ysi53qfHKoYmGoZL3hfYX done: 3/3 answered, $0.01 this batch, $2.56 of $39.35 spent
+  batch msgbatch_01RfEt4VQ1uEWnbcsrQvPVyr (pass 2, 44 filings): 44 requests submitted
+  batch msgbatch_01RfEt4VQ1uEWnbcsrQvPVyr done: 44/44 answered, $0.83 this batch, $3.39 of $39.35 spent
+  batch msgbatch_012JEXaRSnaJ84mwhq1Pamwc (pass 2, 44 filings, quote re-run): 3 requests submitted
+  batch msgbatch_012JEXaRSnaJ84mwhq1Pamwc done: 3/3 answered, $0.02 this batch, $3.41 of $39.35 spent
+  250/3195 scored, $3.41 of $39.35 spent
+chunk 2: 1500 filings, projected $15.81, $3.41 spent so far
+  batch msgbatch_01R4cyDhNFnLuoRABRsUVW3b (pass 1, 1500 filings): 1500 requests submitted
+  batch msgbatch_01R4cyDhNFnLuoRABRsUVW3b done: 1500/1500 answered, $14.40 this batch, $17.81 of $39.35 spent
+  batch msgbatch_019PCoV6LqpFXrmAKThWDeLP (pass 1, 1500 filings, quote re-run): 1 requests submitted
+  batch msgbatch_019PCoV6LqpFXrmAKThWDeLP done: 1/1 answered, $0.00 this batch, $17.81 of $39.35 spent
+  batch msgbatch_01DY6nuFwyoqQoevsUDcc9Qs (pass 2, 239 filings): 239 requests submitted
+  batch msgbatch_01DY6nuFwyoqQoevsUDcc9Qs done: 239/239 answered, $3.56 this batch, $21.37 of $39.35 spent
+  batch msgbatch_01FLxW4jYJuB5HkbgB7ZzWQt (pass 2, 239 filings, quote re-run): 1 requests submitted
+  batch msgbatch_01FLxW4jYJuB5HkbgB7ZzWQt done: 1/1 answered, $0.01 this batch, $21.38 of $39.35 spent
+  1750/3195 scored, $21.38 of $39.35 spent
+chunk 3: 1445 filings, projected $16.67, $21.38 spent so far
+  batch msgbatch_015rqUs3qPPkWANiZ2id8gA7 (pass 1, 1445 filings): 1165 requests submitted
+  batch msgbatch_015rqUs3qPPkWANiZ2id8gA7 done: 1165/1165 answered, $10.78 this batch, $32.16 of $39.35 spent
+  batch msgbatch_013Yo4n1N8sZ2YZGvayeSGmj (pass 1, 1445 filings, quote re-run): 4 requests submitted
+  batch msgbatch_013Yo4n1N8sZ2YZGvayeSGmj done: 4/4 answered, $0.03 this batch, $32.19 of $39.35 spent
+  batch msgbatch_0129U9ea7oAndaaP3ykDqgbD (pass 2, 67 filings): 67 requests submitted
+  batch msgbatch_0129U9ea7oAndaaP3ykDqgbD done: 67/67 answered, $0.82 this batch, $33.01 of $39.35 spent
+  batch msgbatch_01TzpFiYzp4CQ4acheM71QbH (pass 2, 67 filings, quote re-run): 3 requests submitted
+  batch msgbatch_01TzpFiYzp4CQ4acheM71QbH done: 3/3 answered, $0.02 this batch, $33.02 of $39.35 spent
+  2915/3195 scored, $33.02 of $39.35 spent
+{
+  "model": "claude-opus-5-6",
+  "prompt_version": "c1",
+  "sent_as": "batch",
+  "scored": 2915,
+  "left_unscored": 280,
+  "budget_usd": 39.348349999999996,
+  "spent_usd": 33.0243,
+  "spent_before_this_run_usd": 0.6517,
+  "total_budget_usd": 40.0,
+  "budget_hit": true,
+  "stopped_on_slow_batch": false,
+  "tokens": {
+    "input": 6307673,
+    "output": 1794025,
+    "cache_read": 12110859,
+    "cache_write": 18603
+  },
+  "errors": [],
+  "error_count": 0,
+  "batches": [
+    {
+      "id": "msgbatch_0178kLJNJpeo9XKHF7tdkp18",
+      "what": "pass 1, 250 filings",
+      "requests": 250,
+      "succeeded": 250,
+      "minutes": 1.5,
+      "cost_usd": 2.5504,
+      "spent_after_usd": 2.5504
+    },
+    {
+      "id": "msgbatch_018ysi53qfHKoYmGoZL3hfYX",
+      "what": "pass 1, 250 filings, quote re-run",
+      "requests": 3,
+      "succeeded": 3,
+      "minutes": 1.5,
+      "cost_usd": 0.0134,
+      "spent_after_usd": 2.5639
+    },
+    {
+      "id": "msgbatch_01RfEt4VQ1uEWnbcsrQvPVyr",
+      "what": "pass 2, 44 filings",
+      "requests": 44,
+      "succeeded": 44,
+      "minutes": 1.5,
+      "cost_usd": 0.8277,
+      "spent_after_usd": 3.3916
+    },
+    {
+      "id": "msgbatch_012JEXaRSnaJ84mwhq1Pamwc",
+      "what": "pass 2, 44 filings, quote re-run",
+      "requests": 3,
+      "succeeded": 3,
+      "minutes": 1.5,
+      "cost_usd": 0.0174,
+      "spent_after_usd": 3.409
+    },
+    {
+      "id": "msgbatch_01R4cyDhNFnLuoRABRsUVW3b",
+      "what": "pass 1, 1500 filings",
+      "requests": 1500,
+      "succeeded": 1500,
+      "minutes": 2.5,
+      "cost_usd": 14.3962,
+      "spent_after_usd": 17.8052
+    },
+    {
+      "id": "msgbatch_019PCoV6LqpFXrmAKThWDeLP",
+      "what": "pass 1, 1500 filings, quote re-run",
+      "requests": 1,
+      "succeeded": 1,
+      "minutes": 1.5,
+      "cost_usd": 0.0044,
+      "spent_after_usd": 17.8096
+    },
+    {
+      "id": "msgbatch_01DY6nuFwyoqQoevsUDcc9Qs",
+      "what": "pass 2, 239 filings",
+      "requests": 239,
+      "succeeded": 239,
+      "minutes": 2.5,
+      "cost_usd": 3.5623,
+      "spent_after_usd": 21.3719
+    },
+    {
+      "id": "msgbatch_01FLxW4jYJuB5HkbgB7ZzWQt",
+      "what": "pass 2, 239 filings, quote re-run",
+      "requests": 1,
+      "succeeded": 1,
+      "minutes": 1.0,
+      "cost_usd": 0.0054,
+      "spent_after_usd": 21.3773
+    },
+    {
+      "id": "msgbatch_015rqUs3qPPkWANiZ2id8gA7",
+      "what": "pass 1, 1445 filings",
+      "requests": 1165,
+      "succeeded": 1165,
+      "minutes": 2.5,
+      "cost_usd": 10.7828,
+      "spent_after_usd": 32.1601
+    },
+    {
+      "id": "msgbatch_013Yo4n1N8sZ2YZGvayeSGmj",
+      "what": "pass 1, 1445 filings, quote re-run",
+      "requests": 4,
+      "succeeded": 4,
+      "minutes": 1.5,
+      "cost_usd": 0.0264,
+      "spent_after_usd": 32.1864
+    },
+    {
+      "id": "msgbatch_0129U9ea7oAndaaP3ykDqgbD",
+      "what": "pass 2, 67 filings",
+      "requests": 67,
+      "succeeded": 67,
+      "minutes": 1.5,
+      "cost_usd": 0.8217,
+      "spent_after_usd": 33.0081
+    },
+    {
+      "id": "msgbatch_01TzpFiYzp4CQ4acheM71QbH",
+      "what": "pass 2, 67 filings, quote re-run",
+      "requests": 3,
+      "succeeded": 3,
+      "minutes": 1.5,
+      "cost_usd": 0.0161,
+      "spent_after_usd": 33.0243
+    }
+  ],
+  "verdicts": {
+    "real_distress": 548,
+    "watch": 1210,
+    "lme_or_restructuring_move": 62,
+    "unclear": 60,
+    "likely_false_alarm": 1035
+  },
+  "second_pass_run": 350,
+  "quote_retries": 15,
+  "quote_unverified": 7
+}
+280 filings left unscored ($33.02 of $39.35 spent); rerun to continue.

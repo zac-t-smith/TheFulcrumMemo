@@ -88,6 +88,7 @@ from distress_text import ARCHIVES, MAX_DOC_BYTES, FetchError, Http, split_items
 
 REPO = Path(__file__).resolve().parents[2]
 CSV_PATH = REPO / "quant" / "data" / "distress_filings.csv"
+SCORES_PATH = CSV_PATH.parent / "distress_scores.csv"
 CHECKED_PATH = REPO / "quant" / "data" / "distress_text" / "_checked_8k.txt"
 TS_PATH = REPO / "src" / "data" / "distressRadarFeed.ts"
 
@@ -100,7 +101,7 @@ TS_WINDOW_DAYS = 180
 FIELDS = [
     "accession_no", "cik", "company", "ticker", "form", "items", "signal",
     "severity_tier", "filed_date", "filing_url", "doc_url", "sic", "snippet",
-    "fetched_at", "match_in", "risk_flags",
+    "fetched_at", "match_in", "risk_flags", "tier_reason",
 ]
 
 ITEM_SIGNALS = {            # 8-K item -> (signal, tier)
@@ -323,7 +324,7 @@ def collect(http: Http, since: date, until: date, have: set, checked: set) -> tu
             "ticker": p["ticker"], "form": p["form"], "items": ",".join(p["items"]),
             "signal": signal, "severity_tier": tier, "filed_date": p["filed_date"],
             "filing_url": p["filing_url"], "doc_url": p["doc_url"], "sic": p["sic"],
-            "snippet": "", "fetched_at": "", "match_in": match_in, "risk_flags": "",
+            "snippet": "", "fetched_at": "", "match_in": match_in, "risk_flags": "", "tier_reason": "",
         }
         if kind and p["doc_url"] and key not in have:
             need_doc.append((key, kind, arg))
@@ -497,10 +498,29 @@ def write_checked(checked: set) -> None:
     CHECKED_PATH.write_text("\n".join(sorted(checked)) + "\n", encoding="utf-8")
 
 
+def load_scores() -> dict[str, dict]:
+    """Latest score per accession number from quant/data/distress_scores.csv, shaped for the site feed."""
+    if not SCORES_PATH.exists():
+        return {}
+    out: dict[str, dict] = {}
+    with SCORES_PATH.open(newline="", encoding="utf-8") as f:
+        for r in sorted(csv.DictReader(f), key=lambda r: r.get("scored_at", "")):
+            out[r["accession_no"]] = {
+                "verdict": r["verdict"], "confidence": r["confidence"],
+                "playbookTags": [x for x in r["playbook_tags"].split(";") if x],
+                "reason": r["reason"], "keyQuote": r["key_quote"], "keyQuoteSource": r["key_quote_source"],
+                "quoteVerified": r["quote_verified"] == "yes", "nextCheck": r["next_check"],
+                "passesRun": int(r["passes_run"] or 1), "model": r["model"],
+                "promptVersion": r["prompt_version"], "scoredAt": r["scored_at"],
+            }
+    return out
+
+
 def write_ts(rows: list[dict]) -> int:
     """Rewrite the site feed from the CSV: the 180 days up to the newest filing."""
     if not rows:
         return 0
+    scores = load_scores()
     newest = max(r["filed_date"] for r in rows)
     cutoff = (date.fromisoformat(newest) - timedelta(days=TS_WINDOW_DAYS)).isoformat()
     keep = sorted((r for r in rows if r["filed_date"] > cutoff),
@@ -512,12 +532,20 @@ def write_ts(rows: list[dict]) -> int:
         "// SEC filings that signal distress, newest first, last 180 days.",
         "// Full history: quant/data/distress_filings.csv. Source: SEC EDGAR.",
         "",
-        "import type { DistressFiling } from './types';",
+        "// Scores are stored once per filing and joined onto the rows below; one array literal holding",
+        "// both is more than the TypeScript checker will take.",
+        "",
+        "import type { DistressFiling, DistressScore } from './types';",
         "",
         f"export const distressRadarFeedGeneratedAt = {json.dumps(generated)};",
         "",
-        "export const distressRadarFeed: DistressFiling[] = [",
+        "// Claude's verdict per filing, keyed by accession number. See quant/data/distress_scores.csv.",
+        "export const distressRadarScores: Record<string, DistressScore> = {",
     ]
+    for acc in sorted({r["accession_no"] for r in keep}):
+        if acc in scores:
+            lines.append(f"  {json.dumps(acc)}: " + json.dumps(scores[acc], ensure_ascii=False) + ",")
+    lines += ["};", "", "const rows: Omit<DistressFiling, 'score'>[] = ["]
     for r in keep:
         obj = {
             "accessionNo": r["accession_no"], "cik": r["cik"], "company": r["company"],
@@ -528,9 +556,12 @@ def write_ts(rows: list[dict]) -> int:
             "sic": r["sic"] or None, "snippet": r["snippet"], "fetchedAt": r["fetched_at"],
             "matchIn": r.get("match_in") or "filing",
             "riskFlags": [x for x in (r.get("risk_flags") or "").split(";") if x],
+            "tierReason": r.get("tier_reason") or None,
         }
         lines.append("  " + json.dumps(obj, ensure_ascii=False) + ",")
-    lines += ["];", ""]
+    lines += ["];", "",
+              "export const distressRadarFeed: DistressFiling[] = rows.map((r) => ({",
+              "  ...r,", "  score: distressRadarScores[r.accessionNo] ?? null,", "}));", ""]
     TS_PATH.write_text("\n".join(lines), encoding="utf-8")
     return len(keep)
 

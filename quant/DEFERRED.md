@@ -287,3 +287,63 @@ runs weekdays 13:20 UTC, opens or updates one pull request from
 (email or issue) when the run fails, beyond the red mark GitHub already
 shows; and auto-merging the pull request once the scoring step exists
 and the feed is trusted.
+
+**Scoring build, Phase C (Dec 2026): backlog scored, second-reviewer fixes, open items.**
+
+Report: `quant/research/distress_scoring_phase_c.md`. Scorer changes
+(prompt version c1): pass 1 sees the issuer's other signals; pass 2 runs
+only on unclear, low confidence, or a distress/LME verdict on a filing
+that carries a false-alarm flag; the backlog goes through the Message
+Batches API in priority order with a cumulative `--total-budget`.
+
+A second reviewer (ChatGPT) checked the first automatic pull request
+against the filings. All five of its points held up when re-read against
+the cached text, and each is now handled:
+
+- *Old filings listed as new.* The pull-request body now has "Filed in
+  the last 5 business days" and a collapsed "Newly ingested, older
+  filings".
+- *Item 1.03 for a case that already existed.* `existing_case_update`
+  flags an Item 1.03 8-K whose petition date is more than 7 days before
+  the 8-K, that reports a plan confirmation or effective date, or that
+  follows an earlier Item 1.03 8-K from the same issuer.
+  `distress_issuers.csv` has a `new_petition_8k_date` column. Limits:
+  the petition date is read with a pattern; a subsidiary-only or foreign
+  proceeding (Kartoon Studios' Canadian subsidiary, Greenlane's
+  subsidiaries' assignments) counts as a new event for the parent.
+- *Negating language.* `going_concern_negated`, `regained_compliance`,
+  `voluntary_listing_transfer`, `holder_count_only`. Keyword tests on the
+  cached text; a filing can say doubt was alleviated about a prior period
+  and still raise it now, which is why these are flags and not drops.
+- *Bankruptcy warning.* A Tier 3 row whose own text says the company may
+  seek protection under bankruptcy or insolvency law is raised to Tier 2
+  (`tier_reason = bankruptcy_warning`). Only America's Car-Mart's ten
+  forbearance and amendment rows matched in the backfill. The phrase sits
+  in the forward-looking-statements paragraph, so it raises the tier but
+  the scorer is told not to use it as the key quote.
+- *Disputed defaults.* `disputed_default` on Item 2.04 and missed-payment
+  rows where the company contests the notice (7 rows).
+
+Still open after Phase C:
+
+- *Strength halving and the new flags.* The issuer roll-up halves a
+  signal type's weight when every row of that type carries a flag. That
+  now applies to `existing_case_update` and `disputed_default` too, which
+  is arguable for an issuer that really is in chapter 11.
+- *Cache-read price.* Spend is computed from token usage with the cache
+  read price set on the high side, so recorded spend is an upper bound.
+- *Feed file size.* `src/data/distressRadarFeed.ts` now holds one score
+  per filing in `distressRadarScores` and joins it onto the rows, and is
+  about 6.5 MB. Fine while no page imports it; when the page is built,
+  load it lazily or ship a trimmed file.
+- *Seven 10-Qs with no extracted text* are "unclear" with an unverified
+  quote (American Resources x3, Q/C Technologies, KRAKacquisition, Beyond
+  Air, Norris Industries). The text cache found no going-concern passage
+  to store for them; they need a re-extract, not a re-score.
+- *No liquidity-section extract for 10-Q / 10-K / NT filings* (carried
+  over from Phase B): pass 2 has little extra text for those forms.
+- *Phase D (daily scoring step, $1.00 a day cap, verdict-ordered pull
+  request body) is not built.* Waiting on sign-off of Phase C.
+
+Out of scope, unchanged: the Distress Radar page UI, wiring the ChatGPT
+review in as an automatic step, alerts or email.

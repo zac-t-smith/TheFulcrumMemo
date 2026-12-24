@@ -92,6 +92,103 @@ NONROUTINE_RE = re.compile(
     r"|(reduc\w+|decreas\w+).{0,60}(commitment|borrowing base)", re.I)
 
 
+# Second-reviewer additions (Dec 23): language that negates or qualifies the signal. Flags only.
+GC_NEGATED_RE = re.compile(
+    r"substantial doubt[^.]{0,250}(does not exist|did not exist|no longer exists?"
+    r"|(?<!not )(?<!not yet )(has|have) been (alleviated|mitigated|resolved)|(?<!not )(is|was|were) (alleviated|mitigated|resolved))"
+    r"|conditions that (previously )?raised substantial doubt[^.]{0,200}no longer exist"
+    r"|(do|does|did) not (raise|believe there is|have) substantial doubt|no substantial doubt (exists|existed|about|regarding)"
+    r"|substantial doubt[^.]{0,120}(is|was|has been) not (raised|present)", re.I)
+REGAINED_RE = re.compile(
+    r"(has|have|had) (now )?regained compliance|\bregained compliance with"
+    r"|(company|trust|fund) (is|was) (now |back )in compliance|matter (is|has been) (now )?closed", re.I)
+# "…until Nasdaq determines that the Company has regained compliance" describes the cure, not a cure that happened.
+REGAIN_HYPOTHETICAL_RE = re.compile(
+    r"(determin(e|es|ing) (that|whether|if)|\b(if|until|unless|once|whether|would|will|must|may|can|to|not|fails?)\b)[^.]{0,60}$", re.I)
+
+
+def regained(text: str) -> bool:
+    return any(not REGAIN_HYPOTHETICAL_RE.search(text[max(0, m.start() - 90):m.start()])
+               for m in REGAINED_RE.finditer(text))
+
+
+TRANSFER_RE = re.compile(
+    r"voluntar(y|ily)[^.]{0,80}(withdraw|delist|transfer)\w*[^.]{0,120}(listing|common stock|securities|shares|units|warrants)"
+    r"|(intends?|determined|approved|authorized|elected|decided)[^.]{0,80}to (transfer|move|switch)[^.]{0,60}listing"
+    r"|(approved|granted)[^.]{0,80}(application|request) to transfer"
+    r"|transfer(red)? (the |its )?listing[^.]{0,120}(became|will become|was) effective", re.I)
+HOLDER_RE = re.compile(
+    r"5550\(a\)\(3\)|5450\(a\)\(2\)|5450\(b\)\(1\)\(B\)|total holders|round lot holders|public holders"
+    r"|minimum (number of )?(public |round lot |total )?(share|stock)holders (requirement|rule)|beneficial holders"
+    r"|(300|400) (public|round lot|total|beneficial) (share|stock)?holders|802\.01A|1003\(b\)", re.I)
+HOLDER_OTHER_RE = re.compile(
+    r"bid price|5550\(a\)\(2\)|stockholders.{0,2} equity|shareholders.{0,2} equity|market value of (listed|publicly held)"
+    r"|MVLS|MVPHS|5550\(b\)|periodic (financial )?reports?|delinquen|5250\(c\)|timely fil|audit committee"
+    r"|going concern|bankrupt|chapter 11|public interest", re.I)
+DISPUTED_RE = re.compile(
+    r"(disputes?|disputed|contests?|denies|rejects?|disagrees? with|does not (agree|believe))[^.]{0,200}"
+    r"(events? of default|\bdefaults?\b|accelerat\w+|notice|assert\w+|claims?|amounts? demanded)"
+    r"|(events? of default|\bdefaults?\b|accelerat\w+)[^.]{0,200}(which|that) the (company|registrant|borrower) (disputes|contests|denies)"
+    r"|(purport\w+|alleg\w+)[^.]{0,120}(events? of default|\bdefault|accelerat)"
+    r"|vigorously (contest|defend|dispute)", re.I)
+# A filing that says the company may have to file: Tier 3 rows are raised to Tier 2.
+BK_WARNING_RE = re.compile(
+    r"seek(ing)? (protection|relief) under[^.]{0,100}(bankruptcy|insolvency|chapter (7|11))"
+    r"|(may|could|might|would) (be (required|forced)|have|need) to[^.]{0,80}(file for|seek)[^.]{0,60}(bankruptcy|chapter (7|11)|insolvency)", re.I)
+
+# Item 1.03 rows: a new petition, or an update in a case that already exists?
+MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                      "september", "october", "november", "december"], 1)}
+DATE_PAT = r"([A-Z][a-z]+ \d{1,2}, 20\d\d)"
+PETITION_DEF_RE = re.compile(r"[Oo]n " + DATE_PAT + r"\s*\((?:the )?[“\"]\s*Petition Date\s*[”\"]\)")
+NO_YEAR = r"(?:(?!\b20\d\d\b).)"     # stay inside one dated statement
+PETITION_RE = re.compile(
+    r"[Oo]n " + DATE_PAT + r",?" + NO_YEAR + r"{0,400}?(?:(?:filed|commenced)" + NO_YEAR + r"{0,250}?"
+    r"(?:voluntary petitions?|voluntary cases?|chapter (?:11|7))"
+    r"|(?:executed|entered into)" + NO_YEAR + r"{0,200}?assignments? for the benefit of creditors)", re.I | re.S)
+CASE_END_RE = re.compile(
+    r"confirmation order|order confirming|confirmed the[^.]{0,80}plan|plan[^.]{0,60}(became|went) effective"
+    r"|effective date of the plan|emerg\w+ from (chapter 11|bankruptcy)|on the effective date, in accordance with the plan", re.I)
+NEW_PETITION_DAYS = 7     # an 8-K is due four business days after the event
+
+
+def parse_date(s: str):
+    m = re.match(r"([A-Za-z]+) (\d{1,2}), (20\d\d)", s)
+    if not m or m.group(1).lower() not in MONTHS:
+        return None
+    try:
+        return date(int(m.group(3)), MONTHS[m.group(1).lower()], int(m.group(2)))
+    except ValueError:
+        return None
+
+
+def petition_date(text: str):
+    """Earliest date the filing gives for the petition (or assignment / receivership), if it gives one."""
+    hits = [parse_date(m.group(1)) for m in PETITION_DEF_RE.finditer(text)]
+    if not any(hits):
+        hits = [parse_date(m.group(1)) for m in PETITION_RE.finditer(text)]
+    hits = [h for h in hits if h]
+    return min(hits) if hits else None
+
+
+def case_status(r: dict, entry: dict | None, earlier_103: bool) -> tuple[str, str]:
+    """('new' | 'update' | 'unknown', why) for an 8-K Item 1.03 row."""
+    if not entry:
+        return "unknown", "no text"
+    t = entry_text(entry)
+    filed = date.fromisoformat(r["filed_date"])
+    pd = petition_date(t)
+    if earlier_103:
+        return "update", "follows an earlier Item 1.03 8-K from the same issuer"
+    if pd and 0 <= (filed - pd).days <= NEW_PETITION_DAYS:
+        return "new", f"petition {pd.isoformat()}"
+    if pd and (filed - pd).days > NEW_PETITION_DAYS:
+        return "update", f"petition {pd.isoformat()}, {(filed - pd).days} days before the 8-K"
+    if CASE_END_RE.search(t):
+        return "update", "plan confirmation or effective date"
+    return "new", "no earlier petition date found"
+
+
 # Issuer types whose filings use distress vocabulary as routine contract language.
 ABS_NAME_RE = re.compile(
     r"\bTrust,? 20\d\d\b|\b20\d\d-[A-Z0-9]{1,6}\b|\b(Auto|Equipment|Card|Loan|Lease|Mortgage)\b.{0,30}\b(Trust|Receivables|Funding|Leasing|Depositor)\b"
@@ -163,7 +260,8 @@ def load_debt(http: Http, today: date, force: bool = False) -> dict:
 
 # ----------------------------------------------------------------- risk flags
 
-def row_flags(r: dict, entry: dict | None, shell_ciks: set, debt: dict, xbrl: set) -> list[str]:
+def row_flags(r: dict, entry: dict | None, shell_ciks: set, debt: dict, xbrl: set,
+              earlier_103: bool = False) -> list[str]:
     flags = []
     sig = r["signal"]
     items = set(r["items"].split(",")) if r["items"] else set()
@@ -180,6 +278,21 @@ def row_flags(r: dict, entry: dict | None, shell_ciks: set, debt: dict, xbrl: se
             flags.append("acquired_delisting")
         if entry and BID_RE.search(t) and not OTHER_DEFICIENCY_RE.search(t):
             flags.append("bid_price_only")
+        if entry and HOLDER_RE.search(t) and not HOLDER_OTHER_RE.search(t):
+            flags.append("holder_count_only")
+        if entry and regained(t):
+            flags.append("regained_compliance")
+        if entry and TRANSFER_RE.search(t):
+            flags.append("voluntary_listing_transfer")
+    if sig == "going_concern" and entry:
+        if any(GC_NEGATED_RE.search(w) for w in gc_windows(entry)):
+            flags.append("going_concern_negated")
+    if sig in ("8k_2.04", "8k_missed_payment") and entry:
+        if DISPUTED_RE.search(entry_text(entry)):
+            flags.append("disputed_default")
+    if sig == "8k_1.03":
+        if case_status(r, entry, earlier_103)[0] == "update":
+            flags.append("existing_case_update")
     if sig == "8k_2.06" and entry:
         if not DEBT_LIQUIDITY_RE.search(entry_text(entry)):
             flags.append("impairment_only")
@@ -191,6 +304,14 @@ def row_flags(r: dict, entry: dict | None, shell_ciks: set, debt: dict, xbrl: se
         if not NONROUTINE_RE.search(t):
             flags.append("routine_amendment")
     return flags
+
+
+def gc_windows(entry: dict) -> list[str]:
+    return [w["text"] if isinstance(w, dict) else str(w) for w in (entry.get("primary", {}).get("going_concern") or [])]
+
+
+def bankruptcy_warning(entry: dict | None) -> bool:
+    return bool(entry and BK_WARNING_RE.search(entry_text(entry)))
 
 
 # ----------------------------------------------------------------- issuer roll-up
@@ -236,6 +357,9 @@ def rollup(rows: list[dict], debt: dict, newest: str) -> list[dict]:
             "funded_debt_usd": f"{d['debt']:.0f}" if d else "",
             "first_signal": rs[0]["signal"], "first_signal_date": rs[0]["filed_date"],
             "bankruptcy_8k_date": next((r["filed_date"] for r in rs if r["signal"] == "8k_1.03"), ""),
+            # First Item 1.03 8-K that reports a new petition, not an update in a case that already existed.
+            "new_petition_8k_date": next((r["filed_date"] for r in rs if r["signal"] == "8k_1.03"
+                                          and "existing_case_update" not in r["risk_flags"].split(";")), ""),
         })
     out.sort(key=lambda x: (x["cluster"] == "yes", float(x["cluster_strength"]), x["signals_in_window"]), reverse=True)
     return out
@@ -313,10 +437,22 @@ def main() -> int:
     entries = {acc: load_cache(acc) for acc in by_acc}
     shell_ciks = {e["cik"] for e in entries.values() if e and e.get("primary", {}).get("shell_company") == "true"}
     counts: Counter = Counter()
+    first_103: dict[str, str] = {}
     for r in rows:
-        flags = row_flags(r, entries[r["accession_no"]], shell_ciks, debt, xbrl)
+        if r["signal"] == "8k_1.03":
+            first_103[r["cik"]] = min(first_103.get(r["cik"], r["filed_date"]), r["filed_date"])
+    raised = 0
+    for r in rows:
+        e = entries[r["accession_no"]]
+        flags = row_flags(r, e, shell_ciks, debt, xbrl,
+                          earlier_103=r["signal"] == "8k_1.03" and first_103[r["cik"]] < r["filed_date"])
         r["risk_flags"] = ";".join(flags)
         counts.update(flags)
+        # Tier 3 rows whose own text warns of a possible bankruptcy filing move to Tier 2.
+        if str(r["severity_tier"]) == "3" and bankruptcy_warning(e):
+            r["severity_tier"], r["tier_reason"] = "2", "bankruptcy_warning"
+        r.setdefault("tier_reason", "")
+        raised += r["tier_reason"] == "bankruptcy_warning"
     feed.write_csv(rows)
     feed.write_ts(rows)
 
@@ -345,6 +481,7 @@ def main() -> int:
         "rows_by_signal": dict(Counter(r["signal"] for r in rows).most_common()),
         "rows_by_tier": dict(sorted(Counter(str(r["severity_tier"]) for r in rows).items())),
         "risk_flag_rows": dict(counts.most_common()),
+        "rows_raised_to_tier2_bankruptcy_warning": raised,
         "rows_with_any_flag": sum(1 for r in rows if r["risk_flags"]),
         "issuers": len(issuers), "clusters": sum(1 for i in issuers if i["cluster"] == "yes"),
         "shell_ciks_from_cover_page": len(shell_ciks),
