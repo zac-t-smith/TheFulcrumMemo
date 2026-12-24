@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001104659-26-140611",
+ "cik": "1235912",
+ "company": "CVRx, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-23",
+ "extracted_at": "2026-12-24T01:19:08Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/tm2632626d1_8k.htm",
+  "chars_total": 4810,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 21, 2026, CVRx, Inc. (the “Company”) received a letter (the “Notice”) from the Listing Qualifications Department (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”) notifying the Company that, for the previous 30 consecutive business days, the bid price for the Company’s common stock had closed below the minimum $1.00 per share requirement for continued listing on The Nasdaq Global Select Market as required by Nasdaq Listing Rule 5450(a)(1) (the “Bid Price Requirement”). The Notice has no immediate effect on the Company’s common stock, which continues to trade on The Nasdaq Global Select Market under the symbol “CVRX.” In accordance with Nasdaq Listing Rule 5810(c)(3)(A), the Company has been provided an initial period of 180 calendar days, or until June 21, 2027 (the “Compliance Date”), to regain compliance with the Bid Price Requirement. If, at any time before the Compliance Date, the bid price for the Company’s common stock closes at $1.00 or more for at least 10 consecutive business days, the Staff will provide written notification to the Company that it has regained compliance with the Bid Price Requirement, unless the Staff exercises its discretion to extend the 10-day period as discussed in Nasdaq Listing Rule 5810(c)(3)(H). If the Company does not regain compliance with the Bid Price Requirement by the Compliance Date, the Staff will provide written notification to the Company that its common stock will be subject to delisting. At that time, the Company may appeal the Staff’s delisting determination to a Nasdaq Hearings Panel (the “Panel”). However, there can be no assurance that if the Company receives a delisting notice and appeals the delisting determination to the Panel, such appeal would be successful. The Company intends to monitor the closing bid price of the Company’s common stock and will consider various options available to it if the Company’s common stock does not trade at a level to regain compliance with the Bid Price Requirement. These options include potentially seeking stockholder approval for, and effecting, a reverse stock split. There can be no assurance that a reverse stock split will be approved or consummated, that it will achieve its intended effects, or that the Company will regain compliance with the Bid Price Requirement or maintain compliance with any other Nasdaq listing requirements.",
+    "chars_total": 2490,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/cvrx-20261221.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/cvrx-20261221_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1235912/000110465926140611/cvrx-20261221_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

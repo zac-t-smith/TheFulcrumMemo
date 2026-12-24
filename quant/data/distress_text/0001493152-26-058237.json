@@ -1,0 +1,60 @@
+{
+ "accession_no": "0001493152-26-058237",
+ "cik": "318299",
+ "company": "SPARTA COMMERCIAL SERVICES, INC.",
+ "form": "10-Q",
+ "filed_date": "2026-12-23",
+ "extracted_at": "2026-12-24T01:19:08Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/form10-q.htm",
+  "chars_total": 93700,
+  "going_concern": [
+   "understand how changes in accounting principles will affect a company’s financial performance and position. Other accounting standards and amendments to existing accounting standards that have been issued and have future effective dates are not applicable or are not expected to have a significant impact on the Company’s consolidated financial statements. 11 NOTE B – GOING CONCERN MATTERS The accompanying consolidated financial statements have been prepared on a going-concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. The accompanying consolidated financial statements show that the Company has incurred recurring losses and generated negative cash flows from operating activities since inception. As of October 31, 2026, the Company had an accumulated deficit of $ 72,708,488 and a working capital deficit (total current liabilities exceeded total current assets) of $ 12,283,444 . The Company’s cash balance and revenues generated are not currently sufficient and cannot be projected to cover its operating expenses for the next twelve months from the filing date of this report. These factors among others raise substantial doubt about the Company’s ability to continue as a going concern for a period of one year from the issuance of these financial statements. The Company’s existence is dependent upon management’s ability to develop profitable operations. Management is devoting substantially all its efforts to developing its business and raising capital and there can be no assurance that the Company’s efforts will be successful. No assurance can be given that management’s actions will result in profitable operations or the resolution of its liquidity problems. The accompanying consolidated financial statements do not include any adjustments that might result should the Company be unable to continue as a going concern. To improve the Company’s liquidity, the Company’s management is actively pursuing additional equity financing through discussions with investment bankers, private equity groups, and private investors. There can be no assurance that the Company will be successful in its effort to secure additional equity financing. NOTE C – NOTES PAYABLE AND DERIVATIVES The Company has outstanding numerous notes payable to various parties. The notes bear interest at rates of 5 % - 20 % per yea",
+   "curities may have rights, preferences or privileges that are senior to those of our existing common or preferred stock. Furthermore, debt financing, if available, will require payment of interest and may involve restrictive covenants that could impose limitations on our operating flexibility. However, if we are not successful in generating sufficient liquidity from operations or in raising sufficient capital resources, on terms acceptable to us, this could have a material adverse effect on our business, results of operations, liquidity and financial condition, and we will have to adjust our planned operations and development on a more limited scale. The effect of inflation on our revenue and operating results was not significant. Our operations are located in North America and there are no seasonal aspects that would have a material effect on our financial condition or results of operations. AUDITOR’S OPINION EXPRESSES DOUBT ABOUT THE COMPANY’S ABILITY TO CONTINUE AS A “GOING CONCERN” The independent auditors report on our April 30, 2026, and 2025 financial statements included in the Company’s Annual Report states that the Company’s historical losses and the lack of revenues raise substantial doubts about the Company’s ability to continue as a going concern due to the losses incurred and its lack of significant operations. If we are unable to develop our business, we have to discontinue operations or cease to exist, which would be detrimental to the value of the Company’s common stock. We can make no assurances that our business operations will develop and provide us with significant cash to continue operations. In order to improve the Company’s liquidity, the Company’s management is actively pursuing additional financing through discussions with investment bankers, financial institutions and private investors. There can be no assurance that the Company will be successful in its effort to secure additional financing. We continue to experience net operating losses. Our ability to continue as a going concern is subject to our ability to develop profitable operations. We are devoting substantially all of our efforts to developing our business and raising capital. Our net operating losses increase the difficulty in meeting such goals and there can be no assurances that such methods will prove successful. Acquisition or Disposition of Plant and Equipment We do no"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/srco-20261031.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/srco-20261031_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/srco-20261031_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/srco-20261031_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/srco-20261031_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}
