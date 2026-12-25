@@ -7,7 +7,7 @@ verdicts are in this file on purpose. Please do not open `quant/data/distress_sc
 
 ## What to read
 
-For each accession number below, read `quant/data/distress_text/<accession_no>.json`. It holds the text that
+For each accession number below, read `quant/research/codex_e1/text/<accession_no>.json`. It holds the text that
 was extracted from the filing (8-K item sections under `primary.items`, exhibits under `exhibits`, passages
 under `primary.going_concern`, the Form 12b-25 narrative under `primary.nt_narrative`). Do not fetch anything
 from sec.gov. The matching rows in `quant/data/distress_filings.csv` give the signals and risk flags.

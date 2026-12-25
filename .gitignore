@@ -66,3 +66,6 @@ __pycache__/
 
 # Distress Radar JSON, rebuilt from quant/data before every dev and build run
 public/radar/
+
+# Filing text lives in the Oracle bucket (quant/ORACLE_STORAGE.md)
+quant/data/distress_text/*.json

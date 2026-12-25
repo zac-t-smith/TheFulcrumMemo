@@ -1,13 +1,15 @@
 """
 oracle_store.py: copy the Distress Radar's data to the private Oracle bucket.
 
+    python quant/scripts/oracle_store.py pull      write the filing text to quant/data/distress_text/
     python quant/scripts/oracle_store.py push      upload what is new or changed
-    python quant/scripts/oracle_store.py verify    download it and compare with this checkout
-    python quant/scripts/oracle_store.py pull      rebuild quant/data/distress_text/ from the bucket
+    python quant/scripts/oracle_store.py verify    check the bucket against this checkout
+
+The bucket holds the only full copy of the filing text; quant/data/distress_text/*.json is not in git.
 
 What goes where (all gzipped):
     filings/text/YYYY-MM.jsonl.gz     cached filing text, one line per filing, by month filed
-    filings/checked_8k.txt.gz         8-Ks already read, so the fetch does not read them twice
+    filings/checked_8k.txt.gz         backup of _checked_8k.txt, which stays in git
     scores/filings/YYYY-MM.csv.gz     Claude's verdicts; the month's last copy is kept for good
     scores/watchlist/YYYY-MM-DD.json.gz   weekly balance-sheet watchlist, kept for good
     snapshots/YYYY-MM-DD/...          daily copy of the pipeline tables (the bucket deletes these
@@ -26,6 +28,7 @@ secret key), ORACLE_S3_ENDPOINT, ORACLE_S3_REGION, ORACLE_BUCKET.
 from __future__ import annotations
 
 import argparse
+import csv
 import gzip
 import json
 import os
@@ -41,6 +44,7 @@ CHECKED = TEXT_DIR / "_checked_8k.txt"
 CHECKED_KEY = "filings/checked_8k.txt.gz"
 TEXT_PREFIX = "filings/text/"
 DATA = REPO / "quant" / "data"
+FEED = DATA / "distress_filings.csv"
 SCORES = DATA / "distress_scores.csv"
 WATCHLIST = REPO / "src" / "data" / "distressRadar.json"
 SNAPSHOT_FILES = ["distress_filings.csv", "distress_scores.csv", "distress_issuers.csv",
@@ -161,17 +165,23 @@ def push(store: Store) -> int:
 
 
 def verify(store: Store) -> int:
-    """Every filing in this checkout must be in the bucket, word for word or as a later extraction."""
-    bad: list[str] = []
-    total = 0
-    for month, local in sorted(local_months().items()):
-        remote = from_jsonl(store.get(f"{TEXT_PREFIX}{month}.jsonl.gz"))
-        wrong = [acc for acc, e in local.items()
-                 if remote.get(acc) != e
-                 and remote.get(acc, {}).get("extracted_at", "") <= e.get("extracted_at", "")]
-        total += len(local)
-        bad += wrong
-        print(f"  {month}: {len(local)} here, {len(remote)} in the bucket, {len(wrong)} missing or different")
+    """Every filing in the feed must have its text in the bucket, and any text in this checkout must be
+    there word for word or as a later extraction."""
+    local = {acc: e for m in local_months().values() for acc, e in m.items()}
+    with FEED.open(encoding="utf-8", newline="") as f:
+        feed = {r["accession_no"] for r in csv.DictReader(f)}
+    remote: dict[str, dict] = {}
+    for key in sorted(k for k in store.sizes if k.startswith(TEXT_PREFIX)):
+        month = from_jsonl(store.get(key))
+        print(f"  {key}: {len(month)} filings")
+        remote.update(month)
+    missing = feed - set(remote)
+    wrong = {acc for acc, e in local.items()
+             if remote.get(acc) != e
+             and remote.get(acc, {}).get("extracted_at", "") <= e.get("extracted_at", "")}
+    bad = sorted(missing | wrong)
+    print(f"  feed: {len(feed)} filings, {len(missing)} without text in the bucket")
+    print(f"  this checkout: {len(local)} filing texts, {len(wrong)} missing from the bucket or different")
     if CHECKED.exists():
         lost = checked_set(CHECKED.read_bytes()) - checked_set(store.get(CHECKED_KEY))
         if lost:
@@ -180,7 +190,7 @@ def verify(store: Store) -> int:
     if bad:
         print(f"::error::Oracle copy does not match: {len(bad)} problem(s), first {bad[:5]}")
         return 1
-    print(f"Verified {total} filings against the bucket.")
+    print(f"Verified: the bucket has the text of all {len(feed)} filings in the feed.")
     return 0
 
 
@@ -194,11 +204,11 @@ def pull(store: Store) -> int:
             if merge({acc: e}, {acc: local[acc]} if acc in local else {})[acc] != local.get(acc):
                 save_cache(e)
                 written += 1
-    remote_checked = checked_set(store.get(CHECKED_KEY))
-    if remote_checked:
-        ids = remote_checked | (checked_set(CHECKED.read_bytes()) if CHECKED.exists() else set())
-        TEXT_DIR.mkdir(parents=True, exist_ok=True)
-        CHECKED.write_text("\n".join(sorted(ids)) + "\n", encoding="utf-8")
+    # _checked_8k.txt is left alone. It must match the feed CSV on the same branch: marking an 8-K as read
+    # when its rows were on a branch that was thrown away would skip that filing for good.
+    if not any(k.startswith(TEXT_PREFIX) for k in store.sizes):
+        print("::error::The bucket has no filing text.")
+        return 1
     print(f"{written} filing(s) written to {TEXT_DIR.relative_to(REPO)}.")
     return 0
 

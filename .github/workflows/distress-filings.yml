@@ -86,6 +86,17 @@ jobs:
             git checkout -B "$AUTO_BRANCH" "origin/$BASE"
           fi
 
+      # The text of filings already read lives in the Oracle bucket, not in git. Without it the enrich step
+      # would lose every filing's risk flags and re-read thousands of filings from SEC, so the run stops
+      # here if the bucket cannot be read. Nothing is lost: the next run catches up.
+      - name: Get stored filing text from Oracle
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        run: |
+          pip install -q -r quant/requirements-storage.txt
+          python quant/scripts/oracle_store.py pull
+
       - name: Fetch filings from EDGAR
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
@@ -113,7 +124,9 @@ jobs:
       - name: Commit and open or update the pull request
         run: |
           git add quant/data/distress_filings.csv src/data/distressRadarFeed.ts quant/data/distress_scores.csv \
-            quant/data/distress_text quant/data/distress_issuers.csv quant/data/distress_debt_lookup.json
+            quant/data/distress_text/_checked_8k.txt quant/data/distress_issuers.csv quant/data/distress_debt_lookup.json
+          # A pull request opened before filing text moved to Oracle may still carry text files.
+          git rm -r -q --cached --ignore-unmatch 'quant/data/distress_text/*.json'
           if git diff --cached --quiet; then
             echo "No new filings. No pull request opened." | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
@@ -134,18 +147,12 @@ jobs:
           fi
           echo "$TITLE: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
 
-      # Copies, not the source of truth yet: everything uploaded here is also committed above, so a
-      # storage failure must not fail the day's filings. Test runs against another base upload nothing.
-      - name: Copy to Oracle Object Storage
+      # Last on purpose: the pull request must exist before a storage problem can fail the run. If this step
+      # fails, the next run reads the missing filings from SEC again. Test runs against another base upload
+      # nothing.
+      - name: Save new filing text to Oracle
         if: env.BASE == 'main'
-        continue-on-error: true
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-        run: |
-          if [ -z "$AWS_ACCESS_KEY_ID" ]; then
-            echo "::warning::No Oracle key in the repo secrets, so nothing was copied."
-            exit 0
-          fi
-          pip install -q -r quant/requirements-storage.txt
-          python quant/scripts/oracle_store.py push
+        run: python quant/scripts/oracle_store.py push
