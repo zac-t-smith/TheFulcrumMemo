@@ -338,7 +338,8 @@ AUD_FIRM_EVENT_RE = re.compile(
     r"(ceas|discontinu)\w+ (its |their )?(operations|audit(ing)? (services|practice)|providing audit)|"
     r"joined [A-Z][^.]{0,60}(LLP|LLC|P\.?C\.?|PLLC)|deregister|no longer registered with the PCAOB|"
     r"(SEC|Commission|PCAOB)[^.]{0,80}(barr|suspend|revok|order)", re.I)
-AUD_STRESS_SIGNALS = {"nt_10k", "nt_10q", "8k_4.02", "going_concern", "8k_1.03", "8k_2.04", "8k_missed_payment"}
+# Going-concern language is in about half the feed, so it gets its own, weaker reason.
+AUD_STRESS_SIGNALS = {"nt_10k", "nt_10q", "8k_4.02", "8k_1.03", "8k_2.04", "8k_missed_payment"}
 AUD_STRESS_DAYS = 90
 AUD_REPEAT_DAYS = 365
 AUD_SAME_EVENT_DAYS = 14     # an 8-K/A or follow-up 8-K about the same change is not a second change
@@ -370,6 +371,8 @@ def auditor_reasons(r: dict, entry: dict | None, issuer_rows: list[dict]) -> tup
             reasons.append("auditor_second_change")
         if o["signal"] in AUD_STRESS_SIGNALS and abs(gap) <= AUD_STRESS_DAYS:
             reasons.append("auditor_change_near_stress")
+        if o["signal"] == "going_concern" and abs(gap) <= AUD_STRESS_DAYS:
+            reasons.append("auditor_change_near_going_concern")
     reasons = sorted(set(reasons))
     if t and not reasons and "auditor_firm_event" not in flags:
         flags.append("routine_auditor_rotation")
