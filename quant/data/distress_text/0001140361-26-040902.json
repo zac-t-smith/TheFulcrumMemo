@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001140361-26-040902",
+ "cik": "2067627",
+ "company": "Terra Innovatum Global N.V.",
+ "form": "8-K",
+ "filed_date": "2026-10-27",
+ "extracted_at": "2026-12-25T02:16:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126040902/ef20084402_8k.htm",
+  "chars_total": 4047,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. Engagement of New Independent Registered Public Accounting Firm On October 23, 2026, Terra Innovatum Global N.V. (the “Company”) formally engaged MaloneBailey, LLP (“MaloneBailey”) as its independent registered public accounting firm for the fiscal year ending December 31, 2026. MaloneBailey previously served as the Company’s independent registered public accounting firm from April 29, 2025 to January 15, 2026. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through October 23, 2026, neither the Company nor anyone acting on its behalf consulted with MaloneBailey regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report nor oral advice was provided to the Company that MaloneBailey concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue; or (ii) any matter that was either the subject of a disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K) or a reportable event (as defined in Item 304(a)(1)(v) of Regulation S-K), in each case other than in connection with MaloneBailey’s prior engagement as the independent registered public accounting firm of the Company from April 29, 2025 to January 15, 2026, or as the independent auditor of Terra Innovatum S.R.L. and Xit Corp. (formerly GSR III Acquisition Corp.), each a wholly-owned subsidiary of the Company, as previously reported.",
+    "chars_total": 1663,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126040902/nklr-20261023.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126040902/nklr-20261023_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126040902/nklr-20261023_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

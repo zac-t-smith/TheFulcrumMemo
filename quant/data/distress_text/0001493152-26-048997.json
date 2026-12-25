@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001493152-26-048997",
+ "cik": "1889106",
+ "company": "ALPHATIME ACQUISITION CORP",
+ "form": "8-K",
+ "filed_date": "2026-10-28",
+ "extracted_at": "2026-12-25T02:16:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/form8-k.htm",
+  "chars_total": 6366,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. Dismissal of UHY LLP On September 22, 2026, the board of directors (the “Board”) of AlphaTime Acquisition Corp (the “Company”) approved the dismissal of UHY LLP (“UHY”) as the Company’s independent registered public accounting firm, and on October 14, 2026, the Company notified UHY of its dismissal, effective as of October 14, 2026. The audit committee of the Board (the “Audit Committee”) approved the dismissal on September 22, 2026. UHY’s report dated April 15, 2025 on the Company’s financial statements as of and for the fiscal years ended December 31, 2024 and 2023 did not contain an adverse opinion or a disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles, except that the report contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through the date of UHY’s dismissal, there were no “disagreements” (as that term is used in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and UHY on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of UHY, would have caused UHY to make reference to the subject matter of the disagreements in connection with its reports on the Company’s financial statements. As disclosed in the Company’s Quarterly Report on Form 10-Q for the quarter ended September 30, 2025, management identified a material weakness in the Company’s internal control over financial reporting relating to insufficient review of related party transactions. The Audit Committee discussed this material weakness with UHY, and the Company has authorized UHY to respond fully to inquiries of the Company’s successor independent registered public accounting firm concerning this material weakness. The Company has provided UHY with a copy of the disclosures contained in this Current Report on Form 8-K prior to its filing with the Securities and Exchange Commission (the “SEC”) and has requested that UHY furnish the Company with a letter addressed to the SEC stating whether it agrees with the statements made in this Item 4.01 and, if not, the respects in which it disagrees. A copy of UHY’s letter, dated October 19, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. Engagement of Inbergo CPA LLP On September 22, 2026, the Company engaged Inbergo CPA LLP (“Inbergo”) as its new independent registered public accounting firm. The Board approved the appointment on September 22, 2026. The Audit Committee approved the appointment on September 22, 2026. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period prior to the engagement of Inbergo, neither the Company nor anyone acting on its behalf consulted with Inbergo regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, or (ii) any matter that was the subject of a disagreement, as that term is described in Item 304(a)(1)(iv) of Regulation S-K and the related instructions, or a reportable event, as that term is described in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 3469,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/atmc-20260922.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/atmc-20260922_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/atmc-20260922_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1889106/000149315226048997/atmc-20260922_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
