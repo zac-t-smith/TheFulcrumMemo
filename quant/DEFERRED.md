@@ -389,8 +389,10 @@ before building (Sept 25 to Dec 24, 2026, EDGAR full-text search item tags): 105
 The tier never moves. `enrich_distress_filings.py` writes the reasons a change needs attention into
 `tier_reason` (joined by `;`): `auditor_resigned`, `auditor_reportable_event`,
 `auditor_letter_pending`, `auditor_second_change` (another 4.01 in the prior 12 months, ignoring
-follow-ups within 14 days), `auditor_change_near_stress` (a late-filing notice, 4.02, going concern,
-1.03, 2.04 or missed payment within 90 days). Rows with none of these get the risk flag
+follow-ups within 14 days), `auditor_change_near_stress` (a late-filing notice, 4.02, 1.03, 2.04 or
+missed payment within 90 days), `auditor_change_near_going_concern` (going-concern language within
+90 days, kept separate because it is in about half the feed: in the first test window it alone
+marked 18 of 26 changes). Rows with none of these get the risk flag
 `routine_auditor_rotation`; a change caused by the audit firm's own merger, closure or bar gets
 `auditor_firm_event`. No row is dropped.
 
