@@ -1,0 +1,51 @@
+# Copies the Distress Radar data on main to the private Oracle bucket, then downloads it again and
+# compares every filing. Run it by hand for the first upload and any time you want the copy checked.
+# It also runs after the weekly watchlist rebuild, so each week's watchlist is kept.
+#
+# The daily filings run does its own upload (last step of distress-filings.yml).
+# What is stored and why: quant/ORACLE_STORAGE.md
+name: Oracle storage (copy and verify)
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Distress Radar (live watchlist)"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+# Same group as the daily filings run: two uploads at once could overwrite each other's month.
+concurrency:
+  group: distress-filings
+  cancel-in-progress: false
+
+jobs:
+  copy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      ORACLE_S3_ENDPOINT: https://idawswxpzk9u.compat.objectstorage.us-ashburn-1.oci.customer-oci.com
+      ORACLE_S3_REGION: us-ashburn-1
+      ORACLE_BUCKET: distress-radar
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install
+        run: pip install -q -r quant/requirements-storage.txt
+
+      - name: Upload what is new or changed
+        run: python quant/scripts/oracle_store.py push
+
+      - name: Download it and compare
+        run: python quant/scripts/oracle_store.py verify
