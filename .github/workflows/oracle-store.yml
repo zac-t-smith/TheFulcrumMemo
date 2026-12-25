@@ -1,5 +1,5 @@
-# Copies the Distress Radar data on main to the private Oracle bucket, then downloads it again and
-# compares every filing. Run it by hand for the first upload and any time you want the copy checked.
+# Copies the Distress Radar tables on main to the private Oracle bucket, then checks that the bucket has
+# the text of every filing in the feed. Run it by hand any time you want that checked.
 # It also runs after the weekly watchlist rebuild, so each week's watchlist is kept.
 #
 # The daily filings run does its own upload (last step of distress-filings.yml).
@@ -47,5 +47,5 @@ jobs:
       - name: Upload what is new or changed
         run: python quant/scripts/oracle_store.py push
 
-      - name: Download it and compare
+      - name: Check every filing in the feed has its text
         run: python quant/scripts/oracle_store.py verify

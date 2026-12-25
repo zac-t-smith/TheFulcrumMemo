@@ -7,8 +7,8 @@ does, from the tables committed in this repo.
 
 | Data | Size (Dec 25, 2026) | GitHub | Oracle |
 |---|---|---|---|
-| Cached filing text, `quant/data/distress_text/` | 52 MB, 3,240 files | yes, until the cutover below | `filings/text/YYYY-MM.jsonl.gz`, 11 MB zipped |
-| List of 8-Ks already read | small | yes, until the cutover | `filings/checked_8k.txt.gz` |
+| Cached filing text, `quant/data/distress_text/` | 52 MB, 3,240 files | no (removed Dec 2026) | `filings/text/YYYY-MM.jsonl.gz`, 10 MB zipped. **The only full copy.** |
+| List of 8-Ks already read | small | **yes**: it must match the feed on the same branch | backup in `filings/checked_8k.txt.gz` |
 | Filings, scores, issuers, debt tables | 8 MB | **yes**: the site build reads them and the daily pull request shows them | daily copy in `snapshots/YYYY-MM-DD/`, deleted after 365 days |
 | Claude's verdicts, last copy of each month | 5 MB | current version only | `scores/filings/YYYY-MM.csv.gz`, kept |
 | Weekly watchlist, `src/data/distressRadar.json` | small | current version only | `scores/watchlist/YYYY-MM-DD.json.gz`, kept |
@@ -28,21 +28,22 @@ A paid Oracle account gets 10 GB of Standard storage and 50,000 requests a month
 ## Commands
 
     pip install -r quant/requirements-storage.txt
+    python quant/scripts/oracle_store.py pull      # write filing text to quant/data/distress_text/
     python quant/scripts/oracle_store.py push      # upload what is new or changed
-    python quant/scripts/oracle_store.py verify    # download and compare with this checkout
-    python quant/scripts/oracle_store.py pull      # rebuild quant/data/distress_text/
+    python quant/scripts/oracle_store.py verify    # check the bucket against this checkout
 
 They need `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` (an Oracle customer secret key; the names are
 what S3 tools expect) plus `ORACLE_S3_ENDPOINT`, `ORACLE_S3_REGION` and `ORACLE_BUCKET`, whose values
 are in `.github/workflows/oracle-store.yml`.
 
-## Cutover, after the copy is verified
+## Working with filing text
 
-1. In `distress-filings.yml`, run `pull` before the fetch, stop committing `quant/data/distress_text`,
-   and make a failed upload fail the run, since Oracle then holds the only copy.
-2. Remove `quant/data/distress_text/` from git and add it to `.gitignore`.
-3. Update `AGENTS.md`: Codex reads filing text from the repo today and has no key for the bucket, so a
-   second-read request has to include the text of the filings it lists.
+Run `pull` before anything that reads filing text: `enrich_distress_filings.py`,
+`score_distress_filings.py` and the research scripts that load it. The daily workflow does this itself,
+and stops if the bucket cannot be read.
 
-Old commits keep the 52 MB already in git history. The cutover stops the growth; it does not shrink
-the history.
+Agents without a key, such as Codex, cannot read the bucket. A second-read request includes the text of
+the filings it lists; see `quant/research/codex_e1/`.
+
+If the bucket were ever lost, the text up to December 24, 2026 is in git history (commit `c9acbf3`), and
+later filings can be read from SEC again.

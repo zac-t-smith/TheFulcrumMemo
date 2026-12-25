@@ -4,7 +4,8 @@ distress_text.py: shared pieces for the distress filings pipeline.
   - Http: the one throttle and retry policy for every SEC request.
   - Text extraction: 8-K item sections, going-concern passages, the Form
     12b-25 narrative, and exhibit lists from a filing's index page.
-  - The full-text cache under quant/data/distress_text/, one JSON file per
+  - The full-text cache under quant/data/distress_text/ (kept in the Oracle bucket, not in git; run
+    `oracle_store.py pull` to fill it), one JSON file per
     accession number, so a filing's text is fetched from EDGAR once.
 
 Standard library only. No model calls.
