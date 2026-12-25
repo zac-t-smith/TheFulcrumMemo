@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001520138-26-000591",
+ "cik": "1681769",
+ "company": "ORIGIN TEA INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/bnev-20261210.htm",
+  "chars_total": 6023,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant ’ s Certifying Accountant. (a) Resignation of Former Independent Registered Public Accounting Firm. On December 10, 2026, TQ International, PLLC (“TQI”) notified Origin Tea Inc. (the “Company”) of it’s resignation as the Company’s independent registered public accounting firm, effective December 10, 2026. The Company’s Board of Directors, which performs the functions of the audit committee, acknowledged the resignation and approved the change in accountants. TQI’s report dated November 13, 2026 on the Company’s consolidated financial statements for the fiscal year ended July 31, 2026, included in the Company’s Annual Report on Form 10-K filed November 16, 2026 and its Amendment No. 1 on Form 10-K/A filed November 30, 2026, contained neither an adverse opinion nor a disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles, except for explanatory language concerning substantial doubt about the Company’s ability to continue as a going concern. TQI also expressed an opinion on the adjustments to the fiscal 2025 financial statements to retrospectively reflect the one-for-eight reverse stock split; it did not express an opinion on the fiscal 2025 financial statements as a whole. During the fiscal years ended July 31, 2026 and 2025 and the subsequent interim period through December 10, 2026, there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K) between the Company and TQI on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure that, if not resolved to TQI’s satisfaction, would have caused TQI to make reference to the subject matter of the disagreement in connection with its report. TQI was not engaged as the Company's independent accountant during the fiscal year ended July 31, 2025. The foregoing statement relates solely to disagreements between the Company and TQI. During the same periods, there were no reportable events within the meaning of Item 304(a)(1)(v) of Regulation S-K. The Company previously disclosed management’s identified material weaknesses in internal control over financial reporting in Item 9A of its Form 10-K. The Company has authorized TQI to respond fully to inquiries of Shah Teelani & Associates concerning the Company. The Company has provided TQI with a copy of the disclosures in this Item 4.01 and requested a letter addressed to the Securities and Exchange Commission stating whether TQI agrees with the statements made herein. A copy of TQI’s letter dated December 15, 2026 is filed as Exhibit 16.1 to this report in accordance with Item 304(a)(3) of Regulation S-K. (b) Engagement of Independent Registered Public Accounting Firm for Interim Review. On December 10, 2026, the Company, with the approval of its Board of Directors, engaged Shah Teelani & Associates (“Shah Teelani”), PCAOB Registration No. 7161, to review the Company’s interim financial statements for the three months ended October 31, 2026 in accordance with PCAOB standards, including AS 4105. As of the date of this report, the executed engagement letter covers only the interim review and does not constitute an engagement to audit the Company’s annual financial statements for the fiscal year ending July 31, 2027. During the fiscal years ended July 31, 2026 and 2025 and the subsequent interim period through December 10, 2026, neither the Company nor anyone acting on its behalf consulted Shah Teelani regarding the matters described in Item 304(a)(2)(i) or (ii) of Regulation S-K. 2",
+    "chars_total": 3591,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/d12102026ex16.htm",
+   "description": "EXHIBIT 16"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/bnev-20261210.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/bnev-20261210_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000591/bnev-20261210_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

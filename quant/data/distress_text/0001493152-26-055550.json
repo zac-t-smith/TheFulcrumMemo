@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-055550",
+ "cik": "1575858",
+ "company": "Purebase Corp",
+ "form": "8-K",
+ "filed_date": "2026-12-07",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/form8-k.htm",
+  "chars_total": 6737,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant Effective as of November 23, 2026, Purebase Corporation (the “Company”) dismissed Turner, Stone & Company, L.L.P. (“Turner Stone”) as the Company’s independent registered public accounting firm engaged to audit the financial statements of the Company. The decision to dismiss Turner Stone was approved by the Audit Committee of the Board of Directors of the Company (the “Audit Committee”). Also on such date, the Audit Committee approved the engagement of M&K CPAs, PLLC (“M&K”), to serve as the Company’s independent registered public accounting firm to review its Quarterly Reports on Form 10-Q for the quarters ended May 31, 2026 and August 31, 2026 and for the fiscal year ending November 30, 2026. The reports of Turner Stone on the financial statements of the Company for the fiscal years ended November 30, 2025 and November 30, 2024, did not contain any adverse opinion or disclaimer of opinion and were not qualified or modified as to uncertainty, audit scope or accounting principles, except that such reports included an explanatory paragraph with respect to the Company’s ability to continue as a going concern. During the years ended November 30, 2025 and November 30, 2024, and the subsequent interim periods through the date of this report, there were no (a) disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with Turner Stone on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, which disagreements, if not resolved to Turner Stone’s satisfaction, would have caused Turner Stone to make reference to the subject matter thereof in connection with its reports for such years; or (b) reportable events, as defined in Item 304(a)(1)(v) of Regulation S-K, except for the material weaknesses in the Company’s internal control over financial reporting that existed as of November 30, 2025 and November 30, 2024, as disclosed in Part II, Item 9A of the Company’s Annual Report on Form 10-K for the fiscal years ended November 30, 2025 and November 30, 2024 and in the Company’s Quarterly Report on Form 10-Q for the quarter ended February 28, 2026. The material weaknesses related to an inadequate segregation of duties consistent with control objectives and the lack of risk assessment procedures on internal controls to detect financial reporting risks in a timely manner. Also, on July 20, 2026, Turner Stone became aware of a material weakness in internal controls resulting from the Company’s failure to maintain effective controls to ensure the timely preparation, review and completion of financial statements and related disclosures required for SEC reporting. In addition, on November 16, 2026 Turner Stone advised the Company of another material weakness upon the Company identifying deficiencies in the documentation and transfer of certain accounting and financial reporting control activities upon a transition in the Company’s chief financial officer position. During the fiscal years ended November 30, 2025 and November 30, 2024, and through the date of this report, neither the Company nor anyone on its behalf has previously consulted with M&K regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report nor oral advice was provided to the Company that M&K concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issue; or (ii) any matter that was either the subject of a disagreement (as defined in paragraph 304(a)(1)(iv) of Regulation S-K and the related instructions thereto) or a reportable event (as described in paragraph 304(a)(1)(v)) of Regulation S-K). The Company provided Turner Stone with a copy of the disclosures it is making in this Current Report on Form 8-K prior to its filing with the Securities and Exchange Commission (the “SEC”) and requested that Turner Stone furnish the Company with a letter addressed to the SEC indicating whether it agrees with such disclosures. A copy of Turner Stone’s letter is filed as Exhibit 16.1 to the Current Report on Form 8-K.",
+    "chars_total": 4328,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/pubc-20261123.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/pubc-20261123_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1575858/000149315226055550/pubc-20261123_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001213900-26-130533",
+ "cik": "1074871",
+ "company": "Modular Medical, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-17",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/ea0315908-8k_modular.htm",
+  "chars_total": 5808,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Resignation of Previous Independent Registered Public Accounting Firm Effective December 16, 2026, Farber Hass Hurley LLP (“FHH”) resigned as the independent registered public accounting firm of Modular Medical, Inc. (the “Company”), in connection with FHH’s transition of its accounting practice to WithumSmith+Brown, PC (“Withum”). The Audit Committee of the Board of Directors of the Company accepted FHH’s resignation. The audit reports of FHH on the Company’s consolidated financial statements as of and for the fiscal years ended March 31, 2025 and 2026 contained no adverse opinion or disclaimer of opinion and were not qualified or modified as to uncertainty, audit scope or accounting principles, except that such audit reports included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. During the Company’s two most recent fiscal years ended March 31, 2025 and 2026, and the subsequent interim period through December 16, 2026, there were (i) no “disagreements” within the meaning of Item 304(a)(1)(iv) of Regulation S-K between the Company and FHH on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of FHH, would have caused it to make reference in connection with its opinion to the subject matter of the disagreements, and (ii) no “reportable events,” as that term is defined in Item 304(a)(1)(v) of Regulation S-K and the instructions related thereto. In accordance with Item 304(a)(3) of Regulation S-K, the Company furnished FHH with a copy of this Current Report on Form 8-K and requested that FHH furnish the Company with a letter addressed to the Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made by the Company herein in response to Item 304(a) of Regulation S-K and, if not, stating the respects in which it does not agree. A copy of FHH’s letter, dated December 17, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Appointment of New Independent Registered Public Accounting Firm On December 16, 2026, the Audit Committee of the Board of Directors of the Company approved the engagement of Withum as the Company’s new independent registered public accounting firm, effective immediately, for the fiscal year ending March 31, 2027. During the Company’s two most recent fiscal years ended March 31, 2025 and 2026, and the subsequent interim period through December 16, 2026, prior to the engagement of Withum, neither the Company nor anyone on its behalf consulted Withum regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements, and neither a written report nor oral advice was provided to the Company that Withum concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue; or (ii) any matter that was either the subject of a disagreement as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions or a reportable event as described in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 3374,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/ea031590801ex16-1.htm",
+   "description": "LETTER OF FARBER HASS HURLEY LLP TO THE SECURITIES AND EXCHANGE COMMISSION, DATE"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/modd-20261216.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/modd-20261216_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/modd-20261216_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
