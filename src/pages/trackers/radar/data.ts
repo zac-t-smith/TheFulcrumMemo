@@ -55,14 +55,14 @@ export const TAG: Record<string, string> = {
 };
 export const SIGNAL: Record<string, string> = {
   going_concern: 'Going concern language', '8k_credit_amendment': 'Credit amendment', '8k_3.01': 'Listing notice (3.01)', '8k_forbearance': 'Forbearance',
-  nt_10q: 'Late 10-Q', nt_10k: 'Late 10-K', '8k_consent_solicitation': 'Consent solicitation', '8k_4.02': 'Restatement (4.02)',
+  nt_10q: 'Late 10-Q', nt_10k: 'Late 10-K', '8k_consent_solicitation': 'Consent solicitation', '8k_4.02': 'Restatement (4.02)', auditor_change: 'Auditor change',
   '8k_2.04': 'Default or acceleration (2.04)', '8k_1.03': 'Bankruptcy (1.03)', '8k_supplemental_indenture': 'Supplemental indenture',
   '8k_2.06': 'Impairment (2.06)', '8k_rsa': 'RSA', '8k_missed_payment': 'Missed payment', '8k_cro': 'CRO mention',
   '8k_restructuring_advisor': 'Restructuring adviser', t3: 'T-3 indenture', '8k_unrestricted_sub': 'Unrestricted subsidiary',
 };
 export const FLAG: Record<string, string> = {
   early_stage_going_concern: 'Going concern, little debt', spac_or_shell: 'SPAC or shell', exhibit_only_mention: 'Phrase only in an exhibit',
-  routine_amendment: 'Routine amendment', going_concern_negated: 'Doubt was alleviated', fund_or_bdc: 'Fund or BDC', bid_price_only: 'Bid price only',
+  routine_amendment: 'Routine amendment', routine_auditor_rotation: 'Routine auditor rotation', auditor_firm_event: 'Audit firm event', going_concern_negated: 'Doubt was alleviated', fund_or_bdc: 'Fund or BDC', bid_price_only: 'Bid price only',
   acquired_delisting: 'Delisted after a merger', abs_vehicle: 'ABS vehicle', voluntary_listing_transfer: 'Chose to move exchange',
   regained_compliance: 'Regained compliance', impairment_only: 'Impairment only', existing_case_update: 'Update to an existing case', etf: 'ETF',
   holder_count_only: 'Holder count only', disputed_default: 'Default is disputed',

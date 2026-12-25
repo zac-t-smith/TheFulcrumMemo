@@ -379,3 +379,26 @@ review acknowledges the comment with an eyes reaction first. So the request did 
 **Not built.** The compare script, adjudication pass, `distress_reviews.csv` and
 `review_agreement.csv` from the Phase E spec wait on a second reader that returns verdicts, from
 Codex or from the OpenAI API (needs the `OPENAI_API_KEY` secret and a model choice).
+
+## Auditor changes (8-K Item 4.01), added Dec 24, 2026
+
+Signal `auditor_change`, Tier 2, from the 8-K item tags (exact, not a text match). A 90-day count
+before building (Sept 25 to Dec 24, 2026, EDGAR full-text search item tags): 105 filings market-wide,
+75 of them at issuers already in the feed, about 6 a week.
+
+The tier never moves. `enrich_distress_filings.py` writes the reasons a change needs attention into
+`tier_reason` (joined by `;`): `auditor_resigned`, `auditor_reportable_event`,
+`auditor_letter_pending`, `auditor_second_change` (another 4.01 in the prior 12 months, ignoring
+follow-ups within 14 days), `auditor_change_near_stress` (a late-filing notice, 4.02, going concern,
+1.03, 2.04 or missed payment within 90 days). Rows with none of these get the risk flag
+`routine_auditor_rotation`; a change caused by the audit firm's own merger, closure or bar gets
+`auditor_firm_event`. No row is dropped.
+
+**Left out on purpose**
+- The scoring prompt is unchanged (still `c1`). Changing it would re-score every filing in the feed.
+  The scorer sees the reasons through the existing "Tier note" line. Auditor-specific fields (former
+  and new firm, who decided, prior-report qualifications) wait for the next prompt version.
+- The "reportable event" rule is sentence-level pattern matching. It will miss an event described
+  without the words "reportable event" or "disagreement", and it reads only the 8-K's own text, not
+  the Exhibit 16.1 letter.
+- The 90-day count was not reconciled against the EDGAR daily index.
