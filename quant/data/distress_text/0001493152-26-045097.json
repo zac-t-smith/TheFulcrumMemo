@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001493152-26-045097",
+ "cik": "1973056",
+ "company": "Bowen Acquisition Corp",
+ "form": "8-K/A",
+ "filed_date": "2026-09-30",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/form8-ka.htm",
+  "chars_total": 6879,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. On September 9, 2026, Bowen Acquisition Corp (the “Company”) notified UHY LLP (“UHY”) that the Board of Directors of the Company (the “Board”) had determined to dismiss UHY as the Company’s independent registered public accounting firm. On August 31, 2026, the Audit Committee of the Board (the “Audit Committee”) had previously approved the engagement of INBERGO CPA LLP (“INBERGO”) as the Company’s new independent registered public accounting firm. UHY has not issued an audit report on the Company’s financial statements for the fiscal year ended December 31, 2025. UHY’s audit reports on the Company’s consolidated financial statements for the fiscal years ended December 31, 2024 and December 31, 2023 did not contain an adverse opinion or a disclaimer of opinion and were not qualified or modified as to audit scope or accounting principles. UHY’s reports included explanatory paragraphs regarding substantial doubt about the Company’s ability to continue as a going concern; UHY’s opinions were not modified with respect to that matter. During the fiscal years ended December 31, 2025 and December 31, 2024 and the subsequent interim period through September 9, 2026, there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K) between the Company and UHY on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to UHY’s satisfaction, would have caused UHY to make reference to the subject matter of the disagreements in connection with its reports on the Company’s financial statements. During the same period, there were no reportable events (as defined in Item 304(a)(1)(v) of Regulation S-K), except for the material weakness in the Company’s internal control over financial reporting related to the Company’s lack of a qualified SEC reporting professional that was previously disclosed in the Company’s filings with the Securities and Exchange Commission. During the fiscal years ended December 31, 2025 and December 31, 2024 and the subsequent interim period through August 31, 2026, neither the Company nor anyone acting on its behalf consulted INBERGO regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report nor oral advice was provided to the Company that INBERGO concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was either the subject of a disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K) or a reportable event (as defined in Item 304(a)(1)(v) of Regulation S-K). The Company has provided UHY with a copy of the disclosures in this Item 4.01 and has requested that UHY furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether or not UHY agrees with the statements made herein and, if not, stating the respects in which it does not agree. A copy of UHY’s letter, dated September 30, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K.",
+    "chars_total": 3301,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/bown-20260831.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/bown-20260831_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/bown-20260831_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1973056/000149315226045097/bown-20260831_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

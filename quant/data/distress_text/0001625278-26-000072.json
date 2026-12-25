@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001625278-26-000072",
+ "cik": "1625278",
+ "company": "NERDWALLET, INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-23",
+ "extracted_at": "2026-12-25T02:52:34Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/nrds-20261217.htm",
+  "chars_total": 5237,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm On December 17, 2026, the Audit Committee (the Audit Committee) of the Board of Directors of NerdWallet, Inc. (the Company) approved the dismissal of Deloitte & Touche LLP (Deloitte) as the Company’s independent registered public accounting firm. The dismissal will be effective upon the later of (i) the issuance of Deloitte’s reports on the Company’s consolidated financial statements as of and for the fiscal year ending December 31, 2026 and on the effectiveness of the Company's internal control over financial reporting as of December 31, 2026, and (ii) the filing of the Company’s Annual Report on Form 10-K for such fiscal year. The audit reports of Deloitte on the Company’s consolidated financial statements as of and for the fiscal years ended December 31, 2025 and 2024 did not contain an adverse opinion or a disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope, or accounting principles. During the Company’s fiscal years ended December 31, 2025 and 2024, and the subsequent interim period through the date of this Current Report, there were no (i) “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and Deloitte on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, which, if not resolved to the satisfaction of Deloitte, would have caused Deloitte to make reference to the subject matter of the disagreement in connection with its reports on the Company’s consolidated financial statements for such years, or (ii) “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K). In accordance with Item 304(a)(3) of Regulation S-K, the Company has provided Deloitte with a copy of the foregoing disclosures and has requested that Deloitte furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether Deloitte agrees with the statements made by the Company set forth above. A copy of Deloitte’s letter, dated December 23, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. The dismissal follows a competitive request-for-proposal process overseen by the Audit Committee. As of the date of this Current Report, the Company has not engaged a new independent registered public accounting firm. The Company will disclose the engagement of a new independent registered public accounting firm in accordance with",
+    "chars_total": 2570,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/exhibit161-auditorletter.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/nrds-20261217.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/nrds-20261217_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625278/000162527826000072/nrds-20261217_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

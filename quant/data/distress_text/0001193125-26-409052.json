@@ -1,0 +1,28 @@
+{
+ "accession_no": "0001193125-26-409052",
+ "cik": "1808898",
+ "company": "Benitec Biopharma Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-30",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526409052/bntc-20260929.htm",
+  "chars_total": 3045,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. New Independent Registered Public Accounting Firm As previously disclosed on a Current Report on Form 8-K with the Securities and Exchange Commission that Benitec Biopharma Inc. (the “Company”) filed on September 24, 2026, the Company reported the approval of the engagement of Ernst & Young LLP (“EY”) as the Company’s independent registered public accounting firm for the fiscal year ending June 30, 2027. The engagement was subject to EY completing its client acceptance process. On September 28, 2026, EY completed its client acceptance procedures. On September 29, 2026, the Company and EY executed an engagement letter to engage EY as the Company’s independent registered public accounting firm.",
+    "chars_total": 758,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1808898/000119312526409052/bntc-20260929.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

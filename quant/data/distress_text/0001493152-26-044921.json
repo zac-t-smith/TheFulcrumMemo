@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-044921",
+ "cik": "1568385",
+ "company": "Bright Mountain Media, Inc.",
+ "form": "8-K/A",
+ "filed_date": "2026-09-29",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226044921/form8-ka.htm",
+  "chars_total": 7072,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Company’s Certifying Accountant Dismissal of WithumSmith+Brown, PC On September 21, 2026, Bright Mountain Media, Inc. (the “Company”) notified WithumSmith+Brown, PC (“Withum”) that it will no longer be retaining Withum as its independent registered public accounting firm to audit the Company’s financial statements, effective immediately. The dismissal of Withum was approved by the Audit Committee of the Company’s Board of Directors (the “Audit Committee”). Withum’s audit report on the Company’s financial statements for each of the fiscal years ended December 31, 2025 and 2024 did not contain an adverse opinion or a disclaimer of opinion, nor was it qualified or modified as to uncertainty, audit scope, or accounting principles except that each of such reports contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. During the Company’s two most recent fiscal years and the subsequent interim periods through September 21, 2026, there were no (i) disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K under the Exchange Act and the related instructions to that Item) with Withum on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreement, if not resolved to the satisfaction of Withum would have caused it to make reference to the subject matter of the disagreement in connection with its report, or (ii) “reportable events” as that term is defined in Item 304(a)(1)(v) of Regulation S-K under the Exchange Act. In accordance with Item 304(a)(3) of Regulation S-K under the Securities Exchange Act of 1934, as amended, the Company provided Withum with a copy of the disclosures set forth in this",
+    "chars_total": 1782,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226044921/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226044921/bmtm-20260921.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226044921/bmtm-20260921_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226044921/bmtm-20260921_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

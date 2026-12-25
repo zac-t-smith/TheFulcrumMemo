@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001079973-26-001389",
+ "cik": "96664",
+ "company": "American Fusion, Inc.",
+ "form": "8-K/A",
+ "filed_date": "2026-10-22",
+ "extracted_at": "2026-12-25T02:12:29Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001389/amfn_8k.htm",
+  "chars_total": 6703,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Resignation of Independent Registered Public Accounting Firm. On October 1, 2026, JV CPA INC. (“JV CPA”) notified the Company that it resigned as the Company’s independent registered public accounting firm, effective October 1, 2026. JV CPA’s resignation applies to all further audit and review services, including the review of the Company’s interim financial information for the quarter ended September 30, 2026 and the audit of the Company’s financial statements for the year ending December 31, 2026. JV CPA’s report on the Company’s consolidated financial statements as of and for the years ended December 31, 2025 and 2024 did not contain an adverse opinion or a disclaimer of opinion, and was not qualified or modified as to uncertainty, audit scope or accounting principles, except that such report contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. During the Company’s fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through October 1, 2026, there were (i) no “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with JV CPA on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of JV CPA, would have caused JV CPA to make reference to the subject matter of the disagreements in connection with its reports, and (ii) no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K). The Company provided JV CPA with a copy of the disclosures contained in the Original Report and requested that JV CPA furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether it agrees with the statements made therein. A copy of JV CPA’s letter, dated October 6, 2026, was filed as Exhibit 16.1 to the Original Report. (b) Engagement of New Independent Registered Public Accounting Firm. On October 20, 2026, the Company engaged MBP Global LLP (“MBP Global”) as its new independent registered public accounting firm to audit the Company’s consolidated financial statements for the year ending December 31, 2026 and review its interim financial statements for the quarter ended September 30, 2026. During the Company’s fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through October 20, 2026, neither the Company nor anyone acting on its behalf consulted with MBP Global regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report nor oral advice was provided to the Company that MBP Global concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was the subject of a “disagreement” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions); (iii) or any “reportable event” (as defined in Item 304(a)(1)(v) of Regulation S-K).",
+    "chars_total": 3244,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001389/amfn-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001389/amfn-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001389/amfn-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

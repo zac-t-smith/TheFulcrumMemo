@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001193125-26-468852",
+ "cik": "1728328",
+ "company": "Mentari Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/d163854d8k.htm",
+  "chars_total": 9109,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firms CBIZ CBIZ CPAs P.C. (“CBIZ”) served as the independent registered public accounting firm of InMed prior to the consummation of the Merger. On November 17, 2026, CBIZ was dismissed as the independent registered public accounting firm of the Company. The decision to dismiss CBIZ was approved by the Audit Committee of the Company’s Board of Directors (the “Audit Committee”). Except for an explanatory paragraph stating that substantial doubt exists about InMed’s ability to continue as a going concern, the reports of CBIZ on the consolidated financial statements of InMed for the fiscal years ended June 30, 2026 and 2025 did not contain an adverse opinion or disclaimer of opinion and were not qualified or modified as to uncertainty, audit scope or accounting principles. During InMed’s fiscal years ended June 30, 2026 and 2025 and the subsequent interim period through November 17, 2026, (i) there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with CBIZ on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to CBIZ’s satisfaction, would have caused CBIZ to make reference thereto in its reports on InMed’s financial statements for such periods, and (ii) there were no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K). The Company provided CBIZ with a copy of the disclosures made in this Item 4.01 and requested CBIZ to furnish the Company with a letter addressed to the U.S. Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made by the Company and, if not, stating the respects in which it does not agree. A copy of CBIZ’s letter to the SEC dated November 19, 2026 regarding these statements is filed as Exhibit 16.1 to this Current Report on Form 8-K. EY Ernst & Young LLP (“EY”) served as the independent registered public accounting firm of Mentari prior to the consummation of the Merger. On November 17, 2026, EY was dismissed as the independent registered public accounting firm of the Company with respect to the financial statements of Mentari. The decision to dismiss EY was approved by the Audit Committee. Except for an explanatory paragraph stating that substantial doubt exists about Mentari’s ability to continue as a going concern, the report of EY on the financial statements of Mentari as of December 31, 2025 and for the period from June 13, 2025 (inception) to December 31, 2025 did not contain an adverse opinion or disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles. During the period from June 13, 2025 (inception) to December 31, 2025 and the subsequent interim period through November 17, 2026, (i) there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with EY on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to EY’s satisfaction, would have caused EY to make reference thereto in its report on Mentari’s financial statements for such period, and (ii) there were no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K). The Company provided EY with a copy of the disclosures made in this Item 4.01 and requested EY to furnish the Company with a letter addressed to the SEC stating whether it agrees with the statements made by the Company and, if not, stating the respects in which it does not agree. A copy of EY’s letter to the SEC dated November 19, 2026 regarding these statements is filed as Exhibit 16.2 to this Current Report on Form 8-K. (b) Engagement of New Independent Registered Public Accounting Firm On November 19, 2026, the Company engaged Deloitte & Touche LLP (“Deloitte”) as the Company’s independent registered public accounting firm for the fiscal year ending December 31, 2026. The engagement of Deloitte was approved by the Audit Committee. During InMed’s fiscal years ended June 30, 2026 and 2025, the period from June 13, 2025 (inception) to December 31, 2025 and the subsequent interim period through November 17, 2026, none of InMed, Mentari, the Company or anyone on their behalf consulted with Deloitte regarding either (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the financial statements of InMed, Mentari or the Company, and neither a written report nor oral advice was provided to InMed, Mentari or the Company that Deloitte concluded was an important factor considered by InMed, Mentari or the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was the subject of a disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a reportable event (as defined in Item 304(a)(1)(v) of Regulation S-K).",
+    "chars_total": 5166,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/d163854dex161.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-16.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/d163854dex162.htm",
+   "description": "EX-16.2"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/mtri-20261117.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/mtri-20261117_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1728328/000119312526468852/mtri-20261117_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001520138-26-000399",
+ "cik": "1681769",
+ "company": "BRILLIANT N.E.V. CORP.",
+ "form": "8-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000399/bnev-20260928_8k.htm",
+  "chars_total": 5786,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Dismissal of Former Independent Registered Public Accounting Firm. On September 22, 2026, the Board of Directors of Origin Tea Inc. (the “Company”), which performs the functions of the Company’s audit committee, approved the dismissal of Boladale Lawal & Co. (Chartered Accountants) (“Boladale”) as the Company’s independent registered public accounting firm, effective September 22, 2026. Boladale’s report on the Company’s financial statements as of July 31, 2025 and 2024 and for the years then ended did not contain an adverse opinion or disclaimer of opinion and was not qualified or modified as to audit scope or accounting principles. The report included explanatory language regarding substantial doubt about the Company’s ability to continue as a going concern. During the fiscal years ended July 31, 2025 and July 31, 2024 and the subsequent interim period through September 22, 2026, there were no disagreements between the Company and Boladale on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure that, if not resolved to Boladale’s satisfaction, would have caused Boladale to make reference to the subject matter of the disagreement in connection with its report. During the same periods, there were no reportable events within the meaning of Item 304(a)(1)(v) of Regulation S-K. The Company has authorized Boladale to respond fully to inquiries of the Company’s successor independent registered public accounting firm concerning the Company. The Company provided Boladale with a copy of the disclosures contained in this",
+    "chars_total": 1659,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000399/bnev-20260928_8kex16z1.htm",
+   "description": "EX-16"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000399/bnev-20260922.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000399/bnev-20260922_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1681769/000152013826000399/bnev-20260922_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

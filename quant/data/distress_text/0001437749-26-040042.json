@@ -1,0 +1,58 @@
+{
+ "accession_no": "0001437749-26-040042",
+ "cik": "719413",
+ "company": "HECLA MINING CO/DE/",
+ "form": "8-K",
+ "filed_date": "2026-12-16",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl20261215_8k.htm",
+  "chars_total": 7629,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant ’ s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm On December 10, 2026, the Audit Committee (the “Audit Committee”) of the Board of Directors of Hecla Mining Company (the “Company”) approved the dismissal of BDO USA, P.C. (“BDO”) as the Company’s independent registered public accounting firm, and the Company notified BDO of that decision. The Audit Committee’s decision followed a competitive process, in which BDO participated, to select the Company’s independent registered public accounting firm for the year ending December 31, 2027. The dismissal will be effective upon the later of (i) BDO’s issuance of its reports on the Company’s consolidated financial statements and on the effectiveness of the Company’s internal control over financial reporting as of and for the year ending December 31, 2026 and (ii) the Company’s filing of its Annual Report on Form 10-K for that year. Until then, BDO will continue to serve as the Company’s independent registered public accounting firm. BDO’s reports on the Company’s consolidated financial statements as of and for the fiscal years ended December 31, 2025 and 2024 did not contain an adverse opinion or a disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope, or accounting principles. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through December 10, 2026, there were (1) no “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with BDO on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to BDO’s satisfaction, would have caused BDO to make reference to the subject matter of the disagreements in connection with its reports, and (2) no “reportable events” (as described in Item 304(a)(1)(v) of Regulation S-K). Because BDO will continue to serve as the Company’s independent registered public accounting firm until its dismissal becomes effective, the Company will file an amendment to this Current Report on Form 8-K within four business days after the effective date to report that date and to update the foregoing disclosure through that date. The Company provided BDO with a copy of the foregoing disclosures before the filing of this Current Report on Form 8-K and requested that BDO furnish a letter addressed to the Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made above and, if not, stating the respects in which it does not agree, as specified by Item 304(a)(3) of Regulation S-K. A copy of BDO’s letter, dated December 16, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Appointment of New Independent Registered Public Accounting Firm On December 10, 2026, following the competitive selection process described above, the Audit Committee selected Deloitte & Touche LLP (“Deloitte”) to serve as the Company's independent registered public accounting firm to audit the Company's consolidated financial statements and the effectiveness of its internal control over financial reporting for the year ending December 31, 2027, and to review the Company's interim financial statements for each quarterly period in 2027, subject to completion of Deloitte's client acceptance and independence procedures and execution of an engagement letter. Deloitte has not yet been formally engaged. The Company will disclose Deloitte's engagement in accordance with Item 4.01 of Form 8-K when that engagement occurs.",
+    "chars_total": 3634,
+    "truncated": false
+   },
+   "5.03": {
+    "text": "Item 5.03 Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year On December 11, 2026, the Board of Directors of the Company (the “Board”) approved amendments to the Bylaws of the Company (the “Amended Bylaws”), which became effective immediately upon adoption. The Amended Bylaws supersede and replace the Company’s prior bylaws in full. The Amended Bylaws amend the prior bylaws as follows: ● Article III, Section 7(C) renames the “Governance and Social Responsibility Committee” to the “Corporate Governance, Nominating and Sustainability Committee” in all places it appears. ● Article III, Section 7(D) renames the “Compensation Committee” to the “Leadership Development and Compensation Committee” in all places it appears. ● Article III, Section 9 moves the fourth regular quarterly Board meeting from November to December (February, May, August, December). 2 Certain other conforming and clarifying revisions were made to the Bylaws which do not materially impact stockholder rights under the Amended Bylaws. The foregoing description of the Amended Bylaws is qualified in its entirety by reference to the full text of the Amended Bylaws, which is filed as Exhibit 3.1 to this Current Report on Form 8-K and is incorporated herein by reference.",
+    "chars_total": 1269,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-3.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/ex_1058929.htm",
+   "description": "EXHIBIT 3.1"
+  },
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/ex_1059185.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl-20261210.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl-20261210_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl-20261210_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774926040042/hl-20261210_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

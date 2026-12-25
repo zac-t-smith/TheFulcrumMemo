@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001213900-26-121407",
+ "cik": "2070542",
+ "company": "AIB Data Centers Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026121407/ea0312425-8k_aibdata.htm",
+  "chars_total": 6734,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Dismissal of Previous Independent Registered Public Accounting Firm On November 11, 2026, the Audit Committee of the Board of Directors of AIB Data Centers Inc. (f/k/a BlockchAIn Digital Infrastructure, Inc.) (the “Company”) determined to dismiss Carr, Riggs & Ingram, L.L.C. (“CRI”) as the Company’s independent registered public accounting firm, effective upon the completion of CRI’s audit of the Company’s financial statements for the fiscal year ending December 31, 2026 and issuance of its audit report. CRI will continue to serve as the Company’s independent registered public accounting firm until such time. CRI’s report on the Company’s consolidated financial statements as of and for the fiscal year ended December 31, 2025 did not contain an adverse opinion or a disclaimer of opinion, and was not qualified or modified as to uncertainty, audit scope or accounting principles. CRI did not audit the Company’s financial statements for the fiscal year ended December 31, 2024. During the Company’s two most recent fiscal years ended December 31, 2025 and 2024, and the subsequent interim period through November 11, 2026, there were no disagreements (as described in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with CRI on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedures which, if not resolved to the satisfaction of CRI, would have caused CRI to make reference to the matter in its reports, and there were no reportable events (as described in Item 304(a)(1)(v) of Regulation S-K and the related instructions), except for the material weaknesses in the Company’s internal control over financial reporting described below. As previously disclosed in the Company’s Quarterly Reports on Form 10-Q for the quarters ended March 31, 2026, June 30, 2026 and September 30, 2026, management identified material weaknesses in the Company’s internal control over financial reporting relating to (i) inadequate segregation of duties within accounting processes due to limited personnel and (ii) insufficient written policies and procedures for accounting, IT, financial reporting and recordkeeping. The Audit Committee has discussed the subject matter of these material weaknesses with CRI, and the Company has authorized CRI to respond fully to the inquiries of the Company’s successor independent registered public accounting firm concerning these matters. The Company provided CRI with a copy of the disclosures in this Current Report on Form 8-K prior to its filing with the Securities and Exchange Commission and requested that CRI furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether it agrees with the statements made herein. A copy of CRI’s letter, dated November 17, 2026, is attached as Exhibit 16.1 to this Current Report on Form 8-K. (b) Engagement of New Independent Registered Public Accounting Firm Contemporaneous with the determination to dismiss CRI, on November 11, 2026, the Audit Committee appointed PricewaterhouseCoopers LLP (“PwC”) as the Company’s independent registered public accounting firm for the December 31, 2027 financial statements, pursuant to an executed engagement letter. During the Company’s two most recent fiscal years ended December 31, 2025 and 2024, and the subsequent interim period through November 11, 2026, neither the Company nor anyone acting on its behalf consulted PwC regarding either (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered with respect to the Company’s financial statements, and no written report or oral advice was provided to the Company by PwC that PwC concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was the subject of a disagreement, as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions thereto, or a reportable event within the meaning set forth in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 4206,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026121407/ea031242501ex16-1.htm",
+   "description": "LETTER OF CARR, RIGGS & INGRAM, L.L.C., DATED NOVEMBER 17, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026121407/aib-20261111.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026121407/aib-20261111_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026121407/aib-20261111_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

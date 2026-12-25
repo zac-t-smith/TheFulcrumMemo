@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001104659-26-118778",
+ "cik": "2053641",
+ "company": "Elite Express Holding Inc.",
+ "form": "8-K/A",
+ "filed_date": "2026-10-26",
+ "extracted_at": "2026-12-25T02:16:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926118778/tm2628149d1_8ka.htm",
+  "chars_total": 4038,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. The first paragraph of Item 4.01 of the Original Form 8-K is hereby amended and restated in its entirety as follows: On November 25, 2025, the board of directors (the “Board”) of the Company approved the change of the Company’s independent registered public accounting firm from Golden Eagle to Audit Alliance LLP (“Audit Alliance”). The audit committee of the Board approved and ratified the change on December 2, 2025. Golden Eagle was notified of its dismissal on December 4, 2025. Accordingly, the Company is amending the Original Form 8-K to reflect December 4, 2025 as the date of dismissal. The Company has provided Golden Eagle with a copy of the above disclosure and requested that Golden Eagle furnish a letter addressed to the U.S. Securities and Exchange Commission (the “Commission”) stating whether or not it agrees with the above statements. A copy of Golden Eagle’s letter is filed hereto as Exhibit 16.1.",
+    "chars_total": 979,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926118778/tm2628149d1_ex16-1.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926118778/ets-20251204.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926118778/ets-20251204_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2053641/000110465926118778/ets-20251204_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

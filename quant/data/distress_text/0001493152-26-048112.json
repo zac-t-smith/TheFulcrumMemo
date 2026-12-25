@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-048112",
+ "cik": "1757499",
+ "company": "Shuttle Pharmaceuticals Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-22",
+ "extracted_at": "2026-12-25T02:12:29Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226048112/form8-k.htm",
+  "chars_total": 7520,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. Dismissal of Independent Registered Public Accounting Firm. On October 16, 2026, the Audit Committee (the “Audit Committee”) of the Board of Directors (the “Board”) of Shuttle Pharmaceuticals Holdings, Inc. (the “Company”), and the full Board, approved the dismissal of Forvis Mazars, LLP (“Forvis Mazars”) as the Company’s independent registered public accounting firm, effective following the filing of the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended September 30, 2026. Forvis Mazars’s reports on the Company’s consolidated financial statements as of and for the fiscal years ended December 31, 2025 and December 31, 2024, did not contain an adverse opinion or a disclaimer of opinion and were not qualified or modified as to uncertainty, audit scope, or accounting principles, except that such reports included an explanatory paragraph relating to substantial doubt about the Company’s ability to continue as a going concern. During the fiscal years ended December 31, 2025 and December 31, 2024, and the subsequent interim period through October 16, 2026, there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and Forvis Mazars on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of Forvis Mazars, would have caused Forvis Mazars to make reference to the subject matter of the disagreements in connection with its reports on the Company’s consolidated financial statements. Additionally, during the fiscal years ended December 31, 2025 and December 31, 2024, and the subsequent interim period through October 16, 2026, there were no reportable events (as defined in Item 304(a)(1)(v) of Regulation S-K), except for the material weaknesses in the Company’s internal control over financial reporting described below. As previously disclosed in Item 4 of the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 30, 2026 and in Item 9A of the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025, the Company identified the following material weaknesses: ● The Company’s written policies and procedures over accounting transaction processing and period end financial close and reporting are limited, which has resulted in ineffective oversight in the establishment of proper monitoring controls over accounting and financial reporting; ● The lack of sufficient review and segregation of duties for certain financial transactions, manual journal entries, and critical financial spreadsheets, such that a proper review had not been performed by someone other than preparer, and that process documentation is lacking for review and monitoring controls over accounting and financial reporting; ● Findings related to overall information technology general controls (“ITGCs”) including issues with super-user access and segregation of duties for systems supporting the Company’s internal control processes and controls; and ● Deficiencies in the Company’s entity level controls specifically related to timely communication of material contracts and other communications for consideration in the Company’s accounting and financial reporting processes. In addition, as previously disclosed in Item 4 of the Company’s Quarterly Report on Form 10-Q for the fiscal quarter ended June 30, 2026, the Company did not maintain personnel with sufficient technical accounting and valuation expertise to identify, evaluate, and appropriately account for complex and non-routine transactions. Although management utilized third-party specialists, controls were not adequately designed or operating effectively to independently assess the reasonableness of the accounting conclusions and valuation analyses provided by those specialists, resulting in a reasonable possibility that material misstatements would not be prevented or detected on a timely basis. The Audit Committee discussed the material weaknesses with Forvis Mazars, and the Company has authorized Forvis Mazars to respond fully to the inquiries of the successor independent registered public accounting firm concerning the subject matter of such material weaknesses. The Company provided Forvis Mazars with a copy of the disclosures made in this",
+    "chars_total": 4423,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226048112/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226048112/shph-20261016.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226048112/shph-20261016_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1757499/000149315226048112/shph-20261016_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

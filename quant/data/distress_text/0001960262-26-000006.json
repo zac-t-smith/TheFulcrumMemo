@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001960262-26-000006",
+ "cik": "1960262",
+ "company": "LUDWIG ENTERPRISES, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-06",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000006/ludg_8k_item401_ascii.htm",
+  "chars_total": 4565,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant's Certifying Accountant. On June 22, 2026, Stephano Slack LLC (\"Stephano Slack\") notified Ludwig Enterprises, Inc. (the \"Company\") that it would cease serving as the Company's independent registered public accounting firm, effective June 22, 2026. Accordingly, Stephano Slack resigned as the Company's independent registered public accounting firm. The Board of Directors of the Company acknowledged Stephano Slack's resignation and approved the change in the Company's independent registered public accounting firm. Stephano Slack's report on the Company's consolidated financial statements for the fiscal year ended December 31, 2025 did not contain an adverse opinion or a disclaimer of opinion and was not qualified or modified as to audit scope or accounting principles. The report contained an explanatory paragraph expressing substantial doubt about the Company's ability to continue as a going concern. During the period from April 18, 2025, when Stephano Slack was appointed as the Company's independent registered public accounting firm, through June 22, 2026, there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and Stephano Slack on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which, if not resolved to Stephano Slack's satisfaction, would have caused Stephano Slack to make reference to the subject matter of the disagreement in connection with its report on the Company's financial statements. During the same period, there were no reportable events within the meaning of Item 304(a)(1)(v) of Regulation S-K. As of the date of this Current Report on Form 8-K, the Company has not engaged a successor independent registered public accounting firm. The Company provided Stephano Slack with a copy of the disclosures set forth in this Item 4.01 and requested that Stephano Slack furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether it agrees with the statements made herein and, if not, stating the respects in which it does not agree. Stephano Slack has provided the requested letter, which is filed as Exhibit 16.1 to this Current Report on Form 8-K.",
+    "chars_total": 2292,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000006/ex16-1.htm",
+   "description": "LETTER FROM STEPHANO SLACK LLC REGARDING CHANGE IN CERTIFYING ACCOUNTANT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000006/ludg-20260622.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000006/ludg-20260622_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABELS LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1960262/000196026226000006/ludg-20260622_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

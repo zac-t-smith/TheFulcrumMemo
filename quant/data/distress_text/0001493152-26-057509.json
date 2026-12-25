@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001493152-26-057509",
+ "cik": "1853070",
+ "company": "SOAR AI, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-18",
+ "extracted_at": "2026-12-25T02:52:34Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/form8-k.htm",
+  "chars_total": 7374,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. As previously reported in the Current Report on Form 8-K filed with the Securities and Exchange Commission (the “SEC”) on April 17, 2026, on April 13, 2026, in connection with the then-pending merger of SOAR AI, Inc. (formerly known as Volato Group, Inc.) (the “Company”) with M2i Global, Inc. (“M2i”), the Company dismissed Elliott Davis, PLLC as its independent registered public accounting firm and engaged TAAD, LLP (“TAAD”), M2i’s independent registered public accounting firm, as the Company’s independent registered public accounting firm. The Company’s merger agreement with M2i was subsequently terminated on June 4, 2026, and on September 11, 2026, the Company completed its previously announced merger with Alignment Engine, Inc., as described in the Current Report on Form 8-K filed with the SEC on September 11, 2026. On December 14, 2026, as a result of the termination of the M2i merger agreement and the completion of the Alignment Engine, Inc. merger, the Company dismissed TAAD as the Company’s independent registered public accounting firm and re-engaged Elliott Davis, LLC (doing business in North Carolina as Elliott Davis, PLLC) (“Elliott Davis”) as the Company’s independent registered public accounting firm, including for the audit of the Company’s financial statements for the fiscal year ending December 31, 2026. The dismissal of TAAD and the engagement of Elliott Davis were each approved by the Audit Committee of the Board of Directors of the Company. In approving the engagement of Elliott Davis, the Audit Committee considered, among other factors, Elliott Davis’s familiarity with the Company from its prior engagement and its experience serving companies in the data center and digital infrastructure industries. Elliott Davis previously served as the Company’s independent registered public accounting firm from April 2, 2025 until its dismissal on April 13, 2026, and audited the Company’s financial statements for the fiscal years ended December 31, 2025. TAAD was engaged on April 13, 2026 and has not issued any audit report on the Company’s financial statements. Accordingly, TAAD has issued no report containing an adverse opinion or a disclaimer of opinion, or a report qualified or modified as to uncertainty, audit scope or accounting principles. During the period from April 13, 2026 through December 14, 2026, there were no “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K under the Securities Exchange Act of 1934, as amended (the “Exchange Act”), and the related instructions) with TAAD on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which, if not resolved to TAAD’s satisfaction, would have caused TAAD to make reference to the subject matter of the disagreement in connection with its reports. During the same period, there were no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K under the Exchange Act), except for the material weaknesses in the Company’s internal control over financial reporting disclosed in Part I, Item 4 of the Company’s Quarterly Reports on Form 10-Q for the quarters ended March 31, June 30 and September 30, 2026. The Audit Committee discussed the subject matter of the material weaknesses with TAAD, and the Company has authorized TAAD to respond fully to the inquiries of Elliott Davis concerning the subject matter of the material weaknesses. The Company provided TAAD with a copy of the disclosures in this Current Report on Form 8-K and requested that TAAD furnish a letter addressed to the SEC stating whether it agrees with these statements and, if not, the respects in which it does not agree. A copy of TAAD’s letter, dated December 18, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through December 10, 2026, neither the Company nor anyone acting on its behalf consulted Elliott Davis regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, where a written report or oral advice was provided that Elliott Davis concluded was an important factor considered by the Company in reaching a decision on any accounting, auditing or financial reporting issue, or (ii) any matter that was the subject of a disagreement or a reportable event (each as defined in Item 304(a)(1) of Regulation S-K), other than in connection with Elliott Davis’s engagement as the Company’s independent registered public accounting firm prior to April 13, 2026.",
+    "chars_total": 4746,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/soar-20261214.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/soar-20261214_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/soar-20261214_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/soar-20261214_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
