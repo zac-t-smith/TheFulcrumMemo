@@ -2,7 +2,7 @@
 // Source: FRED series BAMLC0A4CBBB (ICE BofA BBB OAS (IG floor))
 // Units: bps
 // Coverage: 2023-12-26 → 2026-12-23 (786 obs)
-// Generated: 2026-12-24T17:52:17.381592Z
+// Generated: 2026-12-25T17:53:17.830096Z
 
 import type { DailyDataPoint } from "./types";
 

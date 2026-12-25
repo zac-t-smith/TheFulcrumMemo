@@ -2,7 +2,7 @@
 // Source: Yahoo Finance via yfinance — ticker USO (United States Oil Fund LP)
 // Units: USD (split- and dividend-adjusted close)
 // Coverage: 2006-04-10 → 2026-12-24 (5211 obs)
-// Generated: 2026-12-24T17:52:19.138158Z
+// Generated: 2026-12-25T17:53:19.584471Z
 
 import type { DailyDataPoint } from "./types";
 
@@ -5217,7 +5217,7 @@ export const usoHistory: DailyDataPoint[] = [
   { date: "2026-12-21", value: 137.9400 },
   { date: "2026-12-22", value: 142.5900 },
   { date: "2026-12-23", value: 137.4700 },
-  { date: "2026-12-24", value: 136.3200 },
+  { date: "2026-12-24", value: 136.0200 },
 ];
 
 export const usoHistoryMeta = {

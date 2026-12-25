@@ -2,7 +2,7 @@
 // Source: Yahoo Finance via yfinance — ticker GLD (SPDR Gold Shares)
 // Units: USD (split- and dividend-adjusted close)
 // Coverage: 2004-11-18 → 2026-12-24 (5560 obs)
-// Generated: 2026-12-24T17:52:19.474387Z
+// Generated: 2026-12-25T17:53:19.870352Z
 
 import type { DailyDataPoint } from "./types";
 
@@ -5566,7 +5566,7 @@ export const gldHistory: DailyDataPoint[] = [
   { date: "2026-12-21", value: 331.2900 },
   { date: "2026-12-22", value: 329.6800 },
   { date: "2026-12-23", value: 331.3100 },
-  { date: "2026-12-24", value: 332.3600 },
+  { date: "2026-12-24", value: 332.4400 },
 ];
 
 export const gldHistoryMeta = {
