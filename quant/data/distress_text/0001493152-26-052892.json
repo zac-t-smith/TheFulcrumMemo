@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-052892",
+ "cik": "1414767",
+ "company": "Netcapital Inc.",
+ "form": "8-K/A",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226052892/form8-ka.htm",
+  "chars_total": 5817,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. The disclosure under Item 4.01 of the Original Report is corrected and restated in its entirety as follows: On October 8, 2026, the Audit Committee approved the proposed engagement of Adeptus as the Company’s independent registered public accounting firm, to succeed Fruci & Associates II, PLLC (“Fruci”). Fruci’s resignation, effective August 12, 2026, was previously reported in the Company’s Current Report on Form 8-K filed on August 18, 2026 (the “August 8-K”). The proposed engagement was to cover audits of the Company’s consolidated financial statements as of and for each of the fiscal years ended April 30, 2022 through April 30, 2026, including the opening balance sheet as of April 30, 2021, and reviews of the Company’s unaudited interim financial information for each quarter of the fiscal year ended April 30, 2026. The Company prepared the Original Report based on an engagement prepared by and executed with its then-employed Adeptus partner. The Original Report stated that Adeptus had been engaged. Subsequent to the Original Report, Adeptus notified the Company that the engagement had not been completed within the internal structure of Adeptus by the then-employed, now-former partner. Adeptus did not begin any audit or review work for the Company. Accordingly, Adeptus will not serve as, the Company’s independent registered public accounting firm. Adeptus has verbal refused to honor its contract and complete the process to become the Company’s certifying accountant, and Adeptus did not resign or decline to stand for re-election as, and was not dismissed as, the Company’s independent registered public accounting firm. Adeptus did not issue any report on the Company’s financial statements. Fruci remains the Company’s most recent former independent registered public accounting firm for purposes of Item 304(a), and the disclosures about Fruci were provided in the August 8-K. The Audit Committee has begun a search for a successor independent registered public accounting firm. The Company will report the engagement of a successor firm as required by Item 4.01 of Form 8-K. As previously disclosed in Item 4.02 of the August 8-K, the Company’s previously issued audited financial statements for the fiscal years ended April 30, 2022, 2023, 2024 and 2025, and the related unaudited interim financial statements identified in the August 8-K, should no longer be relied upon. Investors should continue not to rely on those financial statements. The need to engage a successor firm could delay the completion of the re-audits, any required restatement, and the filing of the Company’s Annual Report.",
+    "chars_total": 2685,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226052892/ncpl-20261007.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226052892/ncpl-20261007_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226052892/ncpl-20261007_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226052892/ncpl-20261007_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

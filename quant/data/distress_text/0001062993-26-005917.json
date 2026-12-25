@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001062993-26-005917",
+ "cik": "1790169",
+ "company": "ZeroStack Corp.",
+ "form": "8-K",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/form8k.htm",
+  "chars_total": 5708,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant's Certifying Accountant. On November 5, 2026, ZeroStack Corp. (the “Company”) dismissed Davidson & Company, LLP (“Davidson”) as the Company’s independent registered public accounting firm, effective as of that date. The decision to dismiss Davidson was approved by the audit committee of the Company’s board of directors on November 5, 2026. Davidson had been retained by the Company on October 20, 2020. Davidson's reports on the Company's consolidated financial statements as of and for the fiscal years ended December 31, 2020, December 31, 2021, December 31, 2022, December 31, 2023, December 31, 2024 and December 31, 2025 did not contain any adverse opinion or a disclaimer of opinion, nor were they qualified or modified as to uncertainty, audit scope or accounting principles. From the date Davidson was engaged by the Company through the date of dismissal, there have been no disagreements with the former accountants on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreement, if not resolved to the satisfaction of Davidson, would have caused them to make reference thereto in their report on the financial statements. Davidson informed the Company that a “reportable event” within the meaning of Item 304(a)(1)(v) of Regulation S-K may exist under Item 304(a)(1)(v), on the basis that as of the date of Davidson’s dismissal, Davidson’s interim review procedures remained incomplete, including procedures requiring additional supporting documentation for certain transactions that occurred during the period. The Company provided Davidson with a copy of the foregoing disclosures and requested that Davidson furnish a letter addressed to the Securities and Exchange Commission stating whether it agrees with the statements made above by the Company. A copy of such letter, dated November 12, 2026, is filed herewith as Exhibit 16.1 and incorporated herein by reference. New Independent Accountants On November 6, 2026, L J Soldinger Associates (\"L J Soldinger\"), Certified Public Accountants, were appointed by the Company to review the Company's financial statements for the quarterly period ended September 30, 2026 and to audit the Company's financial statements for the year ended December 31, 2026. During the Company's two most recent fiscal years and the subsequent interim periods preceding their appointment as independent accountants, neither the Company nor anyone on its behalf consulted L J Soldinger regarding either (1) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered of the Company's consolidated financial statements, nor has L J Soldinger provided to the Company a written report or oral advice regarding such principles or audit opinion, or (2) any matter that was either the subject of a disagreement (as defined in paragraph (a)(1)(iv) of Item 304 of Regulation S-K and the related instructions thereto) or a reportable event (as described in paragraph (a)(1)(v) of Item 304 of Regulation S-K).",
+    "chars_total": 3139,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/exhibit16-1.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/zstk-20261105.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/zstk-20261105_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/zstk-20261105_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/zstk-20261105_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326005917/zstk-20261105_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

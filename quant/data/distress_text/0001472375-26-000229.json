@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001472375-26-000229",
+ "cik": "1357878",
+ "company": "REGENEREX PHARMA, INC.",
+ "form": "8-K",
+ "filed_date": "2026-11-16",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1357878/000147237526000229/ixform8k.htm",
+  "chars_total": 2745,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 — Changes in Registrant’s Certifying Accountant On October 28, 2026, the Company’s Board of Directors finalized the approval of the appointment of Rosenfield and Company PLLC CPA of Corinth, Texas, as the Company’s independent registered public accounting firm, as per the engagement letter effective October 26, 2026. The new independent registered public accounting firm is currently preparing the company’s past due Form-10Q filings to bring the company current with its reporting obligations.",
+    "chars_total": 506,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357878/000147237526000229/rgpx-20261116.xsd",
+   "description": "SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357878/000147237526000229/rgpx-20261116_lab.xml",
+   "description": "LABELS LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1357878/000147237526000229/rgpx-20261116_pre.xml",
+   "description": "PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
