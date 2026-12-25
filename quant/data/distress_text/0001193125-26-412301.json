@@ -1,0 +1,33 @@
+{
+ "accession_no": "0001193125-26-412301",
+ "cik": "1643303",
+ "company": "Nano Dimension Ltd.",
+ "form": "8-K",
+ "filed_date": "2026-10-02",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1643303/000119312526412301/nndm-20260928.htm",
+  "chars_total": 6982,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 . Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm On August 26, 2025, Nano Dimension Ltd. (the “Company”) announced on Form 6-K the appointment of KPMG LLP (“KPMG”), as the Company’s independent registered public accounting firm, effective August 19, 2025. On September 28, 2026, the Company dismissed KPMG as the Company’s independent registered public accounting firm. The dismissal was approved by the Audit Committee of the Board of Directors of the Company. During the fiscal year ended December 31, 2025, and the subsequent interim period through September 28, 2026, (i) there were no disagreements, as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions, with KPMG on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedures that, if not resolved to KPMG's satisfaction, would have caused KPMG to make reference to the subject matter of the disagreement in connection with its reports, and (ii) there were no “reportable events” as defined in Item 304(a)(1)(v) of Regulation S-K, except as described below. KPMG’s report on the Company’s consolidated financial statements as of and for the fiscal year ended December 31, 2025 did not contain any adverse opinion or a disclaimer of opinion, nor was it qualified or modified as to uncertainty, audit scope or accounting principles. KPMG’s report on the effectiveness of the Company’s internal control over financial reporting as of December 31, 2025 contained an adverse opinion because of the material weakness disclosed in Item 9A of the Company’s 2025 Annual Report on Form 10-K. KPMG’s report, dated March 31, 2026, indicates that the Company did not maintain sufficient resources with the appropriate level of accounting knowledge, training and experience that resulted in the ineffective design and operation of process‑level controls related to accounting and related disclosures for acquisitions, including controls over the valuation of certain acquired intangible assets and discontinued operations. The Audit Committee discussed the material weakness with KPMG, and the Company has authorized KPMG to respond fully to the inquiries of Kesselman & Kesselman, a member firm of PricewaterhouseCoopers International Limited (“PwC Israel”) and the successor independent registered public accounting firm of the Company, concerning the material weakness. In accordance with Item 304(a)(3) of Regulation S-K, the Company provided KPMG with a copy of this Current Report on Form 8-K prior to its filing with the Securities and Exchange Commission (“SEC”) and requested that KPMG furnish it with a letter addressed to the SEC stating whether it agrees with the above statements. A copy of KPMG’s letter, dated October 2, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Engagement of New Independent Registered Public Accounting Firm On September 28, 2026, the Company engaged PwC Israel as the Company’s new independent registered public accounting firm, beginning with the audit of the Company’s financial statements for the year ending December 31, 2026 and the review of the Company’s unaudited quarterly financial statements for the fiscal quarter ending September 30, 2026. The engagement of PwC Israel was approved by the Audit Committee of the Board of Directors of the Company. During the Company’s two most recent fiscal years, and the subsequent interim period through September 28, 2026, neither the Company nor anyone on its behalf consulted with PwC Israel regarding either (1) the application of accounting principles to any specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, or (2) any matter that was either the subject of a disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K) or a reportable event (as defined in Item 304(a)(1)(v) of Regulation S-K).",
+    "chars_total": 4007,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1643303/000119312526412301/nndm-ex16_1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1643303/000119312526412301/nndm-20260928.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
