@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001477932-26-006156",
+ "cik": "1035422",
+ "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-09",
+ "extracted_at": "2026-12-25T02:12:29Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth_8k.htm",
+  "chars_total": 2633,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. CTT Pharmaceutical Holdings, Inc. (OTCQB:CTTH) is filing a response from the auditor of our last 8-K. The auditor agrees to what CTT Pharma previously filed.",
+    "chars_total": 214,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth_ex161.htm",
+   "description": "LETTER"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth-20261008.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth-20261008_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth-20261008_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth-20261008_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006156/ctth-20261008_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001140361-26-039929",
+ "cik": "2067627",
+ "company": "Terra Innovatum Global N.V.",
+ "form": "8-K",
+ "filed_date": "2026-10-16",
+ "extracted_at": "2026-12-25T02:12:29Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/ef20083892_8k.htm",
+  "chars_total": 5549,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm On October 9, 2026, the Audit Committee of the Board of Directors (the “Audit Committee”) of Terra Innovatum Global N.V. (the “Company”) dismissed KPMG Accountants N.V. (“KPMG”) as the Company’s independent registered public accounting firm, effective as of October 12, 2026. As described below, the change in independent registered public accounting firm is not the result of any disagreement with KPMG. KPMG’s audit report on the Company’s financial statements as of and for the fiscal year ended December 31, 2025 did not contain an adverse opinion or a disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles . During the fiscal year ended December 31, 2025, the only fiscal year for which KPMG served as the Company’s independent registered public accounting firm, as well as the subsequent interim period through October 12, 2026, there were (i) no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K) between the Company and KPMG on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which, if not resolved to KPMG’s satisfaction, would have caused KPMG to make reference thereto in its report on the financial statements for such period, and (ii) no reportable events (as defined in Item 304(a)(1)(v) of Regulation S-K), except for the material weaknesses in the Company’s internal control over financial reporting described in Part II, Item 9A of the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 and Part I, Item 4 of the Company’s Quarterly Report on Form 10-Q for the quarter ended June 30, 2026, filed with the U.S. Securities and Exchange Commission (the “SEC”) on June 16, 2026 and August 14, 2026, respectively. The material weaknesses have not been remediated. The Audit Committee discussed the material weaknesses with KPMG, and the Company will authorize KPMG to respond fully to the inquiries of MaloneBailey, LLP (“MaloneBailey”), the Company’s expected successor independent registered public accounting firm, concerning such material weaknesses. The Company provided KPMG with a copy of the disclosures it is making in this Current Report on Form 8-K and requested that KPMG furnish a letter addressed to the SEC stating whether it agrees with the statements made herein. A copy of KPMG’s letter, dated October 16, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Engagement of New Independent Registered Public Accounting Firm The Audit Committee has approved the engagement of MaloneBailey as the Company’s new independent registered public accounting firm for the fiscal year ending December 31, 2026, and the Company intends to engage MaloneBailey, subject to MaloneBailey’s completion of its standard client acceptance procedures. MaloneBailey previously served as the Company’s independent registered public accounting firm from April 29, 2025 to January 15, 2026.",
+    "chars_total": 3103,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/ef20083892_ex16-1.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/nklr-20261009.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/nklr-20261009_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2067627/000114036126039929/nklr-20261009_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
