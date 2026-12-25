@@ -1,0 +1,62 @@
+{
+ "accession_no": "0001520138-26-000541",
+ "cik": "2137360",
+ "company": "Youmi Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/youmiinc-20261201.htm",
+  "chars_total": 7054,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01. Entry into a Material Definitive Agreement. On December 1, 2026, Youmi Inc. (the “Company”) entered into a Settlement and Mutual Release Agreement (the “Settlement Agreement”) with Wall Street Nasdaq Listing Inc. (the “Consultant”), amending the OTCQB Advisory and Coordination Services Agreement dated March 1, 2026 (the “Original Agreement”). Under the Original Agreement, the Company had previously paid $70,000, had $250,000 in accrued and unpaid milestone fees, and had a further $30,000 contingent milestone fee that had not been earned. Under the Settlement Agreement, the Company is required to pay the Consultant $30,000 immediately upon mutual execution. On December 2, 2026, the Company transferred the $30,000 settlement payment to the Consultant. Upon the Consultant’s receipt of the full payment in cleared funds, all remaining monetary obligations and claims of both parties under the Original Agreement, including the $250,000 accrued fees and the $30,000 contingent fee, will be fully and irrevocably discharged. The Consultant remains obligated to complete its remaining ,000 under the Original Agreement without further compensation or reimbursement from the Company. Except as modified by the Settlement Agreement, the nonmonetary provisions of the Original Agreement remain in effect. The foregoing description is qualified in its entirety by reference to the Settlement Agreement, filed as Exhibit 10.2 to this Current Report on Form 8-K and incorporated herein by reference.",
+    "chars_total": 1508,
+    "truncated": false
+   },
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Former independent registered public accounting firm On December 1, 2026, TQ International, PLLC (formerly Tang Qian & Associates, PLLC) (“TQ”) resigned as the Company’s independent registered public accounting firm, effective on that date. The Board of Directors approved the change of independent registered public accounting firm on December 1, 2026. TQ’s report dated May 20, 2026, on the Company’s financial statements as of April 30, 2026 and for the period from February 24, 2026 (inception) through April 30, 2026 did not contain an adverse opinion or a disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles. The Company had no earlier fiscal year because it was incorporated on February 24, 2026. During the period from February 24, 2026 (inception) through April 30, 2026 and the subsequent interim period through December 1, 2026, there were no disagreements with TQ on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure that, if not resolved to TQ’s satisfaction, would have caused TQ to make reference to the subject matter of the disagreement in its report on the Company’s financial statements. During the same periods, there were no reportable events of the type described in Item 304(a)(1)(v) of Regulation S-K. The Company has provided TQ with a copy of the disclosures contained in this Item 4.01 and has requested that TQ furnish a letter addressed to the Securities and Exchange Commission stating whether it agrees with these disclosures and, if not, identifying the respects in which it disagrees. A copy of TQ’s letter is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) New independent registered public accounting firm On December 1, 2026, the Company engaged Boladale Lawal & Co. (“Boladale”) as its successor independent registered public accounting firm to perform a review of the Company’s unaudited interim financial information for the fiscal quarter ended October 31, 2026, prior to filing the Company’s Quarterly Report on Form 10-Q. The engagement letter, dated November 30, 2026, was accepted by the Company on December 1, 2026. The engagement letter relates to the interim review. During the period from February 24, 2026 (inception) through April 30, 2026 and the subsequent interim period prior to the engagement of Boladale on December 1, 2026, neither the Company nor anyone acting on its behalf consulted Boladale regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, where a written report or oral advice was provided of the type described in Item 304(a)(2)(i) of Regulation S-K, or (ii) any matter that was the subject of a disagreement or reportable event as described in Item 304(a)(1)(iv) or (v) of Regulation S-K. 2",
+    "chars_total": 3008,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/d12012026ex102.htm",
+   "description": "EXHIBIT 10.2"
+  },
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/d12012026ex161.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/youmiinc-20261201.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/youmiinc-20261201_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/youmiinc-20261201_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-10.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/2137360/000152013826000541/d12012026ex102.htm",
+   "description": "EXHIBIT 10.2",
+   "text": "EX-10.2 5 d12012026ex102.htm EXHIBIT 10.2 Exhibit 10.2 SETTLEMENT AND MUTUAL RELEASE AGREEMENT This Settlement and Mutual Release Agreement (this “Settlement Agreement”) is entered into as of the date of the last signature below by and between Youmi Inc., a Nevada corporation (the “Company”), and Wall Street Nasdaq Listing Inc., a New York corporation (the “Consultant,” and together with the Company, the “Parties”). WHEREAS, the Parties entered into an OTCQB Advisory and Coordination Services Agreement dated March 1, 2026 (the “Original Agreement”), under which $70,000 has been paid, $250,000 in milestone fees remains accrued and unpaid, and a further $30,000 contingent milestone fee has not yet been earned; and the Parties desire to settle all remaining financial obligations under the Original Agreement. 1. Settlement Payment. In consideration of the mutual covenants herein, the Company shall pay the Consultant US$30,000 immediately upon mutual execution of this Settlement Agreement, by wire transfer to the Consultant’s verified bank account. This Settlement Agreement constitutes the Consultant’s written payment request; no separate invoice or milestone achievement is required for this payment. 2. Full Satisfaction and Mutual Release. Upon the Consultant’s receipt of the full $30,000 in cleared funds, the payment shall constitute full and final settlement of all remaining fees and financial obligations under the Original Agreement. Each Party irrevocably releases and discharges the other from all monetary claims, debts, liabilities and payment obligations arising out of or relating to the Original Agreement, whether accrued, unaccrued, contingent, known or unknown, including the $250,000 accrued fees, the $30,000 contingent fee, and any related interest, penalties, expenses or refund claims. Neither Party shall owe the other any amount under the Original Agreement thereafter. The release does not impair the right to enforce this Settlement Agreement. 3. Remaining Services. The Consultant shall complete its remaining services under the Original Agreement without further compensation or reimbursement from the Company. Except as modified herein, its nonmonetary provisions remain in effect. This Settlement Agreement does not release obligations owed to independent third parties. 4. General Provisions. Each Party represents that it has authority to execute this Settlement Agreement. The Parties may disclose it to their auditors, counsel and regulatory authorities and as required by law. This Settlement Agreement controls in the event of conflict with the Original Agreement and is governed by Nevada law, with disputes subject to Section 12 of the Original Agreement. It may be executed in counterparts and by electronic signature. IN WITNESS WHEREOF, the Parties have executed this Settlement Agreement. Youmi Inc. Wall Street Nasdaq Listing Inc. By: /s/ Mingxing Sheng By: /s/ Chongyi Yang Name: Mingxing Sheng Name: Chongyi Yang Title: Chief Executive Officer Title: Authorized Representative Date: 12/01/2026 Date: 12/01/2026",
+   "chars_total": 3071,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

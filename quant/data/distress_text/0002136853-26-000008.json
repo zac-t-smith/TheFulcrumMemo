@@ -1,0 +1,43 @@
+{
+ "accession_no": "0002136853-26-000008",
+ "cik": "2136853",
+ "company": "MN8 Energy Holdings LLC",
+ "form": "8-K",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000008/mn8-20261201.htm",
+  "chars_total": 5368,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Dismissal of independent registered public accounting firm. The audit committee of MN8’s board of directors previously approved the engagement of PricewaterhouseCoopers LLP (“PwC”) as MN8’s independent registered public accounting firm. Therefore, at the closing of the Merger on December 1, 2026, MN8’s management informed KPMG LLP (“KPMG”), Greenbacker’s independent registered public accounting firm prior to the Merger, that it was dismissed and replaced by PwC. The audit reports of KPMG on the consolidated financial statements of Greenbacker and subsidiaries as of and for the years ended December 31, 2025 and 2024 did not contain any adverse opinion or disclaimer of opinion, nor were they qualified or modified as to uncertainty, audit scope, or accounting principles. During the years ended December 31, 2025 and 2024, and the subsequent interim period through December 1, 2026, there were no: 1) disagreements, as defined in Item 304(a)(1)(iv) of Regulation S-K, with KPMG on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, that, if not resolved to KPMG’s satisfaction, would have caused KPMG to make reference to the subject matter of the disagreement in connection with its reports, and 2) there were no “reportable events” as defined in Item 304(a)(1)(v) of Regulation S-K. In accordance with Item 304(a)(3) of Regulation S-K, MN8 provided KPMG with a copy of the foregoing disclosures and requested that KPMG furnish it with a letter addressed to the Securities and Exchange Commission stating whether KPMG agrees with the statements set forth above. A copy of KPMG’s letter is attached as Exhibit 16.1 to this Current Report on Form 8-K. (b) Appointment of independent registered public accounting firm. Following the consummation of the Merger, PricewaterhouseCoopers LLP (“PwC”) will continue to serve as MN8’s independent registered public accounting firm. During the years ended December 31, 2025 and 2024 and the subsequent interim period through December 1, 2026, neither Greenbacker nor anyone on its behalf consulted with PwC regarding any of the matters described in Items 304(a)(2)(i) and (ii) of Regulation S-K.",
+    "chars_total": 2267,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000008/exhibit161-signedletterkpmg.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000008/mn8-20261201.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000008/mn8-20261201_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000008/mn8-20261201_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
