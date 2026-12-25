@@ -1,0 +1,2 @@
+# Oracle Object Storage, through its S3-compatible API (scripts/oracle_store.py).
+boto3>=1.40,<2

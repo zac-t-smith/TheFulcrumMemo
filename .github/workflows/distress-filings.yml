@@ -44,6 +44,10 @@ env:
   SINCE: ${{ inputs.since }}
   UNTIL: ${{ inputs.until }}
   GH_TOKEN: ${{ github.token }}
+  # Private Oracle bucket; quant/ORACLE_STORAGE.md explains what goes there.
+  ORACLE_S3_ENDPOINT: https://idawswxpzk9u.compat.objectstorage.us-ashburn-1.oci.customer-oci.com
+  ORACLE_S3_REGION: us-ashburn-1
+  ORACLE_BUCKET: distress-radar
 
 jobs:
   fetch:
@@ -129,3 +133,19 @@ jobs:
             URL=$(gh pr create --base "$BASE" --head "$AUTO_BRANCH" --title "$TITLE" --body-file "$RUNNER_TEMP/body.md")
           fi
           echo "$TITLE: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # Copies, not the source of truth yet: everything uploaded here is also committed above, so a
+      # storage failure must not fail the day's filings. Test runs against another base upload nothing.
+      - name: Copy to Oracle Object Storage
+        if: env.BASE == 'main'
+        continue-on-error: true
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ]; then
+            echo "::warning::No Oracle key in the repo secrets, so nothing was copied."
+            exit 0
+          fi
+          pip install -q -r quant/requirements-storage.txt
+          python quant/scripts/oracle_store.py push
