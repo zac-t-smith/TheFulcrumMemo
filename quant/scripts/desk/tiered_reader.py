@@ -212,8 +212,8 @@ _TENS_RE = re.compile(r"\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety
 _WORD_RE = re.compile(r"\b(" + "|".join(_WORDS) + r")\b")
 _REF = r"[\dIVXLC]+(?:\.\d+)*(?:\([a-z0-9]+\))*"
 _REF_MORE = r"(?:\s*(?:,|,?\s*and|,?\s*or)\s+\d+\.\d{2}(?:\([a-z0-9]+\))*(?![\d.,]*\d|\s*(?:%|:|to\s+1|x\b|per\s*cent)))*"
-# "Section 2.13 or 8.03", "Sections 7.02, 2.16(c)", and a bare "2.01(a)": citations, not figures.
-_SECTION_RE = re.compile(r"(?i)\b(?:sections?|articles?|clauses?|§+)\s*" + _REF + _REF_MORE + r"|(?<![\w.$])\d+\.\d{2}(?:\([a-z0-9]+\))+")
+# "Section 2.13 or 8.03", "Sections 7.02, 2.16(c)", "Schedule 6.23" and a bare "2.01(a)": citations, not figures.
+_SECTION_RE = re.compile(r"(?i)\b(?:sections?|articles?|clauses?|schedules?|exhibits?|annex(?:es)?|§+)\s*" + _REF + _REF_MORE + r"|(?<![\w.$])\d+\.\d{2}(?:\([a-z0-9]+\))+")
 
 
 def _canon(v: Decimal) -> str:

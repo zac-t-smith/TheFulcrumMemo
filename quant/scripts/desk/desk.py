@@ -25,9 +25,21 @@ Mode is the privacy switch. A "public" case may be sent to the Claude API. A "se
 never sent anywhere: read and ask refuse to run on it. Use sealed for anything under an NDA
 until a local-model backend exists.
 
-Routes (--route): cascade (Haiku reads, Opus answers; default), haiku_only (cheapest),
-whole (Opus reads the whole document; dearest), whole_sonnet and whole_haiku (the same single
-request on a cheaper model). Every run has a dollar cap (--budget).
+Routes (--route), with what a test on three credit agreements of about 250,000 tokens each
+showed in December 2026 (quant/research/desk_bakeoff/report.md):
+
+    whole_sonnet  Sonnet reads the whole document in one request. About $0.66 a document, and
+                  as complete as Opus on all 60 test answers. The default for read.
+    haiku_only    Haiku reads the document in parts and answers from the verified ledger.
+                  About $0.06 a document: the route for screening a pile.
+    cascade       Haiku reads in parts, Opus answers from the ledger. $0.33 to $0.66 a document
+                  on the 20-question template; the default for ask, where one question makes a
+                  small ledger.
+    whole         Opus reads the whole document. About $1.28 a document.
+    whole_haiku   Haiku reads the whole document. About $0.15, but a quarter of its answers
+                  came back without a quote that supports them; prefer haiku_only.
+
+Every run has a dollar cap (--budget): work that would break it is not sent, and is listed.
 
 Environment: ANTHROPIC_API_KEY for read and ask; SEC_USER_AGENT for fetch.
 """
@@ -271,7 +283,7 @@ def main(argv: list[str] | None = None) -> int:
         else:
             p.add_argument("--template", type=Path, default=HERE / "credit_agreement_questions.json")
             p.add_argument("--force", action="store_true")
-        p.add_argument("--route", choices=list(ROUTE_LABEL), default="cascade")
+        p.add_argument("--route", choices=list(ROUTE_LABEL), default="whole_sonnet" if name == "read" else "cascade")
         p.add_argument("--budget", type=float, default=1.00 if name == "read" else 0.50, help="dollar cap for this run")
         p.add_argument("--only", action="append", help="document id to limit the run to (repeatable)")
         p.set_defaults(fn=fn)

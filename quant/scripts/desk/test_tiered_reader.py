@@ -250,6 +250,7 @@ def test_section_references_are_not_figures():
     assert tr.missing_numbers("Margin 3.50%; see Section 7.02, 2.75% applies later.", [], quotes) == ["2.75"]
     assert tr.missing_numbers("Margin 3.50% under Section 6.10 or 5.50 to 1.00.", [], quotes) == ["1", "5.5"]
     assert tr.missing_numbers("Margin 3.50%, Section 6.05(h) sweeps 95% within 360 days.", [], quotes) == ["95", "360"]
+    assert tr.missing_numbers("Margin 3.50%. Milestones are in Schedule 6.23 and Exhibit 10.1.", [], quotes) == []
 
 
 def test_whole_document_routes():
@@ -289,19 +290,22 @@ def test_case_folder_read_and_ask():
     try:
         with tempfile.TemporaryDirectory() as d:
             case = _case(Path(d))
-            assert desk.main(["read", str(case), "--template", str(template)]) == 0
+            assert desk.main(["read", str(case), "--template", str(template), "--route", "cascade"]) == 0
             page = (case / "desk" / "answers" / "acme_credit_agreement.mini.cascade.md").read_text()
             assert "**Verified.** It is $350,000,000." in page and "(characters " in page
             assert "**Not found.**" in page and "5 verified, 1 not found, 0 unverified" in page
             ledger = (case / "desk" / "ledger" / "acme_credit_agreement.mini.json").read_text()
             assert "$25,000,000" in ledger
-            assert desk.main(["read", str(case), "--template", str(template)]) == 0      # unchanged: skipped
+            assert desk.main(["read", str(case), "--template", str(template), "--route", "cascade"]) == 0   # unchanged: skipped
             assert not made[-1].calls
-            assert desk.main(["read", str(case), "--template", str(template), "--force"]) == 0
+            assert desk.main(["read", str(case), "--template", str(template), "--route", "cascade", "--force"]) == 0
             assert not made[-1].calls and made[-1].gov.spent == 0.0                      # forced: answered from the cache
             assert desk.main(["ask", str(case), "What is the margin?"]) == 0
             assert len(list((case / "desk" / "asks").glob("*.md"))) == 1
-            assert len((case / "desk" / "spend.jsonl").read_text().splitlines()) == 4
+            assert desk.main(["read", str(case), "--template", str(template)]) == 0      # default route: Sonnet, whole document
+            assert made[-1].calls[0].model == tr.SONNET and made[-1].calls[0].stage == "whole"
+            assert (case / "desk" / "answers" / "acme_credit_agreement.mini.whole_sonnet.md").exists()
+            assert len((case / "desk" / "spend.jsonl").read_text().splitlines()) == 5
             assert desk.main(["status", str(case)]) == 0
     finally:
         desk.make_backend, tr.CHUNK_CHARS = real, old
