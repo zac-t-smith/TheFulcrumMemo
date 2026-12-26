@@ -1,0 +1,71 @@
+name: Desk Reader Bake-off
+
+# Runs the tiered reader (quant/scripts/desk/) on real credit agreements from EDGAR and commits
+# the report back to the branch that asked for it.
+#
+# It spends Claude API money, capped by budget_usd in the request file, so it starts only when
+# quant/research/desk_bakeoff/run_request.json itself changes on a claude/ branch, or by hand.
+# A merge to main never starts it.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['quant/research/desk_bakeoff/run_request.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desk-bakeoff
+  cancel-in-progress: false
+
+jobs:
+  bakeoff:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install the Anthropic SDK
+        run: pip install -q -r quant/requirements-scoring.txt
+
+      - name: Offline tests (no API calls)
+        run: python quant/scripts/desk/test_tiered_reader.py
+
+      - name: Run the bake-off
+        timeout-minutes: 85
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+        run: |
+          set -o pipefail
+          python quant/scripts/desk/bakeoff.py 2>&1 | tee quant/research/desk_bakeoff/run.log
+
+      - name: Show the report
+        if: always()
+        run: |
+          if [ -f quant/research/desk_bakeoff/report.md ]; then
+            head -c 60000 quant/research/desk_bakeoff/report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit the results to the branch
+        if: always() && github.ref_name != github.event.repository.default_branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quant/research/desk_bakeoff
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "data: desk reader bake-off results"
+          for attempt in 1 2 3; do
+            git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          exit 1

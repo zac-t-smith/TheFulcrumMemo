@@ -1,0 +1,6 @@
+{
+  "note": "Run 1: three public credit agreements (a standard credit agreement, a first lien term loan, a DIP ABL), all three arms. Changing this file on a claude/ branch starts a paid run.",
+  "budget_usd": 7.0,
+  "arms": ["cascade", "haiku_only", "whole"],
+  "docs": ["red_robin", "sabre", "childrens_place"]
+}
