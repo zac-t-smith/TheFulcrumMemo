@@ -4,21 +4,21 @@
  "facts": [
   {
    "qid": "parties",
-   "fact": "Red Robin Gourmet Burgers, Inc. signs as Holdings.",
-   "quote": "RED ROBIN GOURMET BURGERS, INC., as Holdings",
-   "where": "Signature pages",
-   "part": 10,
+   "fact": "Texas Capital Bank is Documentation Agent and JPMorgan Chase Bank, N.A. is Administrative Agent and Collateral Agent on the cover page.",
+   "quote": "TEXAS CAPITAL BANK, as Documentation Agent, JPMORGAN CHASE BANK, N.A., as Administrative Agent and Collateral Agent",
+   "where": "Cover page",
+   "part": 1,
    "span": [
-    173,
-    217
+    262,
+    377
    ],
    "n": 1
   },
   {
    "qid": "governing_law",
-   "fact": "The Credit Agreement's governing law is addressed in Section 9.07 Applicable Law; the excerpt does not state the jurisdiction.",
+   "fact": "The Agreement's applicable law is addressed in Section 9.07 (text not in this excerpt).",
    "quote": "Section 9.07 Applicable Law 197",
-   "where": "Table of Contents",
+   "where": "Table of contents",
    "part": 1,
    "span": [
     5386,
@@ -30,7 +30,7 @@
    "qid": "date",
    "fact": "The Credit Agreement is dated as of October 2, 2026.",
    "quote": "CREDIT AGREEMENT, dated as of October 2, 2026 (this \u201cAgreement\u201d)",
-   "where": "Introductory paragraph of the Credit Agreement",
+   "where": "Introductory paragraph",
    "part": 1,
    "span": [
     7663,
@@ -41,44 +41,44 @@
   {
    "qid": "parties",
    "fact": "The Borrower is Red Robin International, Inc., a Nevada corporation.",
-   "quote": "RED ROBIN INTERNATIONAL, INC., a Nevada corporation (the \u201cBorrower\u201d), RED ROBIN GOURMET BURGERS, INC., a Delaware corporation (\u201cHoldings\u201d)",
-   "where": "Introductory paragraph of the Credit Agreement",
+   "quote": "RED ROBIN INTERNATIONAL, INC., a Nevada corporation (the \u201cBorrower\u201d)",
+   "where": "Introductory paragraph",
    "part": 1,
    "span": [
     7735,
-    7873
+    7803
    ],
    "n": 4
   },
   {
    "qid": "parties",
    "fact": "Holdings is Red Robin Gourmet Burgers, Inc., a Delaware corporation.",
-   "quote": "RED ROBIN GOURMET BURGERS, INC., a Delaware corporation (\u201cHoldings\u201d), the LENDERS party hereto from time to time",
-   "where": "Introductory paragraph of the Credit Agreement",
+   "quote": "RED ROBIN GOURMET BURGERS, INC., a Delaware corporation (\u201cHoldings\u201d)",
+   "where": "Introductory paragraph",
    "part": 1,
    "span": [
     7805,
-    7917
+    7873
    ],
    "n": 5
   },
   {
    "qid": "parties",
    "fact": "JPMorgan Chase Bank, N.A. is administrative agent for the Lenders and Collateral Agent for the Secured Parties.",
-   "quote": "JPMORGAN CHASE BANK, N.A., as administrative agent for the Lenders (in such capacity, together with its successors and permitted assigns, the \u201cAdministrative Agent\u201d) and Collateral Agent (as defined below)",
-   "where": "Introductory paragraph of the Credit Agreement; Definition of Collateral Agent",
+   "quote": "JPMORGAN CHASE BANK, N.A., as administrative agent for the Lenders (in such capacity, together with its successors and permitted assigns, the \u201cAdministrative Agent\u201d) and Collateral Agent (as defined below) for the Secured Parties",
+   "where": "Introductory paragraph; Section 1.01 definition of \"Collateral Agent\"",
    "part": 1,
    "span": [
     7972,
-    8177
+    8201
    ],
    "n": 6
   },
   {
    "qid": "pricing",
-   "fact": "The Alternate Base Rate is deemed to be at least 1.00% per annum, and Term SOFR and Daily Simple SOFR are subject to a Floor, with the Benchmark Replacement subject to the Floor.",
+   "fact": "The Alternate Base Rate is subject to a floor of 1.00% per annum.",
    "quote": "if the Alternate Base Rate as determined pursuant to the foregoing would be less than 1.00% per annum, such rate shall be deemed to be 1.00% per annum for purposes of this Agreement.",
-   "where": "Section 1.01 Defined Terms, \u201cAlternate Base Rate\u201d",
+   "where": "Section 1.01 \"Alternate Base Rate\"",
    "part": 1,
    "span": [
     12878,
@@ -88,63 +88,51 @@
   },
   {
    "qid": "pricing",
-   "fact": "Applicable Commitment Fee is 0.45% per annum from the Closing Date until the third Business Day after the first full fiscal quarter Compliance Certificate, thereafter a grid from 0.35% to 0.50% based on Lease-Adjusted Leverage Ratio.",
-   "quote": "from the Closing Date until the third (3rd) Business Day that immediately follows the date on which a Compliance Certificate is delivered pursuant to Section 5.04(c) in respect of the first full fiscal quarter ending after the Closing Date, 0.45% per annum",
-   "where": "Section 1.01 Defined Terms, \u201cApplicable Commitment Fee\u201d",
+   "fact": "Applicable Commitment Fee is 0.45% per annum until the compliance certificate for the first full fiscal quarter after the Closing Date, thereafter stepping from 0.50% to 0.35% by Lease-Adjusted Leverage Ratio.",
+   "quote": "0.45% per annum, and (b) thereafter, the applicable percentage per annum set forth below, as determined by reference to the Lease-Adjusted Leverage Ratio",
+   "where": "Section 1.01 \"Applicable Commitment Fee\"",
    "part": 1,
    "span": [
-    13328,
-    13584
+    13569,
+    13722
    ],
    "n": 8
   },
   {
    "qid": "pricing",
-   "fact": "Applicable Margin for Initial Term Loans and Initial Revolving Facility Loans is 3.25% per annum for SOFR Loans and 2.25% per annum for ABR Loans, subject to later determination under the Pricing Grid after the first Adjustment Date.",
-   "quote": "with respect to any Initial Term Loan, 3.25% per annum in the case of any SOFR Loan and 2.25% per annum in the case of any ABR Loan",
-   "where": "Section 1.01 Defined Terms, \u201cApplicable Margin\u201d",
+   "fact": "Applicable Margin for Initial Term Loans and Initial Revolving Facility Loans is 3.25% per annum for SOFR Loans and 2.25% per annum for ABR Loans, subject to the Pricing Grid after the first Adjustment Date.",
+   "quote": "3.25% per annum in the case of any SOFR Loan and 2.25% per annum in the case of any ABR Loan",
+   "where": "Section 1.01 \"Applicable Margin\"",
    "part": 1,
    "span": [
-    15985,
+    16024,
     16116
    ],
    "n": 9
   },
   {
    "qid": "change_of_control",
-   "fact": "A Change in Control occurs if any person or group acquires 35% or more of the total voting power of outstanding Voting Shares of Holdings or 35% or more of the economic interests of outstanding Equity Interests of Holdings, or if Holdings fails to own directly 100% of the Borrower's Equity Interests.",
-   "quote": "(x) 35% or more of the total voting power of all of the outstanding Voting Shares of Holdings or (y) 35% or more of the economics interests of all of the outstanding Equity Interests of Holdings",
-   "where": "Section 1.01 Defined Terms, \u201cChange in Control\u201d",
+   "fact": "A Change in Control occurs if any person or group acquires 35% or more of the total voting power of Voting Shares of Holdings or 35% or more of the economic interests of Equity Interests of Holdings, or if Holdings fails to own directly 100% of the Borrower's Equity Interests.",
+   "quote": "(x) 35% or more of the total voting power of all of the outstanding Voting Shares of Holdings or (y) 35% or more of the economics interests of all of the outstanding Equity Interests of Holdings;",
+   "where": "Section 1.01 \"Change in Control\" clause (a)",
    "part": 1,
    "span": [
     38613,
-    38807
+    38808
    ],
    "n": 10
   },
   {
-   "qid": "cross_default",
-   "fact": "Within the Change in Control definition, a Change in Control under Material Indebtedness is a trigger; the excerpt does not state the cross-default dollar threshold here.",
-   "quote": "(b) a \u201cChange in Control\u201d (as defined in any indenture, credit agreement or other governing document in respect of any Indebtedness constituting Material Indebtedness) shall have occurred",
-   "where": "Section 1.01 Defined Terms, \u201cChange in Control\u201d",
-   "part": 1,
-   "span": [
-    38809,
-    38996
-   ],
-   "n": 11
-  },
-  {
    "qid": "change_of_control",
-   "fact": "Holdings must own directly 100% of the issued and outstanding Equity Interests of the Borrower, failing which a Change in Control occurs.",
+   "fact": "A Change in Control also occurs if Holdings fails to own directly 100% of the Borrower's issued Equity Interests.",
    "quote": "(c) Holdings shall fail to own directly 100% of the issued and outstanding Equity Interests of the Borrower.",
-   "where": "Section 1.01 Defined Terms, \u201cChange in Control\u201d",
+   "where": "Section 1.01 \"Change in Control\" clause (c)",
    "part": 1,
    "span": [
     39004,
     39112
    ],
-   "n": 12
+   "n": 11
   },
   {
    "qid": "date",
@@ -156,61 +144,73 @@
     41983,
     42024
    ],
-   "n": 13
+   "n": 12
   },
   {
    "qid": "collateral",
-   "fact": "Collateral includes Mortgaged Properties and property subject to Liens in favor of the Administrative Agent or Collateral Agent under Security Documents, securing the Secured Parties; the Pledge and Security Agreement covers Equity Interests and intercompany Indebtedness of Loan Parties.",
-   "quote": "all other property that is subject to (or required or intended to be subject to) any Lien in favor of the Administrative Agent, the Collateral Agent or any Subagent for the benefit of the Secured Parties pursuant to any Security Document.",
-   "where": "Section 1.01 Defined Terms, \u201cCollateral\u201d",
+   "fact": "Collateral includes property subject to Liens in favor of the Administrative Agent or Collateral Agent under any Security Document for the benefit of the Secured Parties, and the Collateral and Guarantee Requirement covers Pledge and Security Agreement and Guarantee Agreement.",
+   "quote": "Collateral\u201d shall mean all the \u201cCollateral\u201d (or equivalent term) as defined in any Security Document and shall also include any Mortgaged Properties",
+   "where": "Section 1.01 \"Collateral\"",
    "part": 1,
    "span": [
-    42959,
-    43197
+    42806,
+    42954
    ],
-   "n": 14
+   "n": 13
   },
   {
    "qid": "guarantors",
-   "fact": "Each Guarantor must deliver a counterpart of the Guarantee Agreement on the Closing Date as part of the Collateral and Guarantee Requirement.",
+   "fact": "Each Guarantor must deliver a counterpart of the Guarantee Agreement, and Holdings, the Borrower and each Loan Party deliver Security Agreements.",
    "quote": "(ii) from each Guarantor, a counterpart of the Guarantee Agreement, in each case duly executed and delivered on behalf of such person",
-   "where": "Section 1.01 Defined Terms, \u201cCollateral and Guarantee Requirement\u201d, clause (a)",
+   "where": "Section 1.01 \"Collateral and Guarantee Requirement\" clause (a)",
    "part": 1,
    "span": [
     43906,
     44039
    ],
+   "n": 14
+  },
+  {
+   "qid": "collateral",
+   "fact": "Mortgages must create a valid enforceable first ranking Lien subject to Permitted Liens in favor of the Collateral Agent.",
+   "quote": "in order to create a valid enforceable first ranking Lien (subject to Permitted Liens) subject to no other Liens except Permitted Liens",
+   "where": "Section 1.01 \"Collateral and Guarantee Requirement\" clause (f)",
+   "part": 1,
+   "span": [
+    47640,
+    47775
+   ],
    "n": 15
   },
   {
-   "qid": "facilities",
-   "fact": "The agreement provides Initial Term Loans, Initial Revolving Facility Loans, Swingline Loans, Letters of Credit and Incremental Commitments; Commitments consist of Revolving Facility Commitment and Term Loan Commitment.",
-   "quote": "Commitments\u201d shall mean, with respect to any Lender, such Lender\u2019s Revolving Facility Commitment and Term Loan Commitment.",
-   "where": "Section 1.01 Defined Terms; Table of Contents Sections 2.01, 2.21, 2.22",
+   "qid": "financial_covenants",
+   "fact": "Consolidated EBITDA is deemed to equal specified amounts for four quarters, including $13,110,404 for the fiscal quarter ended July 12, 2026.",
+   "quote": "(a) $13,110,404 for the fiscal quarter ended July 12, 2026, (b) $19,323,978 for the fiscal quarter ended April 19, 2026, (c) $8,651,466 for the fiscal quarter ended December 28, 2025, and (d) $4,900,917 for the fiscal quarter ended October 5, 2025",
+   "where": "Section 1.01 \"Consolidated EBITDA\"",
    "part": 1,
    "span": [
-    51460,
-    51582
+    64859,
+    65106
    ],
    "n": 16
   },
   {
-   "qid": "financial_covenants",
-   "fact": "Consolidated EBITDA is deemed to equal specified amounts for the quarters ended July 12, 2026, April 19, 2026, December 28, 2025 and October 5, 2025, and Consolidated EBITDA add-backs for restructuring and similar items are capped at 25% of Consolidated EBITDA.",
-   "quote": "Consolidated EBITDA shall be deemed to equal (a) $13,110,404 for the fiscal quarter ended July 12, 2026",
-   "where": "Section 1.01 Defined Terms, \u201cConsolidated EBITDA\u201d",
+   "qid": "pricing",
+   "fact": "Daily Simple SOFR and Benchmark Replacements are subject to a Floor, with the Floor applied as a minimum rate.",
+   "quote": "if Daily Simple SOFR as so determined shall be less than the Floor, Daily Simple SOFR shall be deemed to be the Floor for all purposes hereunder.",
+   "where": "Section 1.01 \"Daily Simple SOFR\"",
    "part": 1,
    "span": [
-    64814,
-    64917
+    78726,
+    78871
    ],
    "n": 17
   },
   {
    "qid": "parties",
-   "fact": "Documentation Agent is Texas Capital Bank, as co-documentation agent for the credit facilities.",
+   "fact": "JPMCB, JPMorgan Chase Bank, N.A., is an Issuing Bank; Joint Bookrunners and Joint Lead Arrangers are JPMorgan Chase Bank, N.A. and U.S. Bank National Association; Texas Capital Bank is co-documentation agent.",
    "quote": "Documentation Agent\u201d shall mean Texas Capital Bank, in its capacity as co-documentation agent for the credit facilities evidenced by this Agreement.",
-   "where": "Definition of \"Documentation Agent\"",
+   "where": "Documentation Agent definition",
    "part": 2,
    "span": [
     89129,
@@ -220,9 +220,9 @@
   },
   {
    "qid": "ecf_sweep",
-   "fact": "Excess Cash Flow Period means each fiscal year of Holdings, commencing with the fiscal year ending December 26, 2027.",
+   "fact": "Excess Cash Flow is defined by reference to Consolidated EBITDA less Consolidated Debt Service and other deductions; Excess Cash Flow Periods are each fiscal year of Holdings commencing with the fiscal year ending December 26, 2027.",
    "quote": "Excess Cash Flow Period\u201d shall mean each fiscal year of Holdings, commencing with the fiscal year of Holdings ending on December 26, 2027.",
-   "where": "Definition of \"Excess Cash Flow Period\"",
+   "where": "Excess Cash Flow Period definition",
    "part": 2,
    "span": [
     103591,
@@ -231,98 +231,98 @@
    "n": 19
   },
   {
-   "qid": "parties",
-   "fact": "Existing Debt Arrangements were under a Credit Agreement dated March 4, 2022 with Fortress Credit Corp. as administrative agent and collateral agent; this is not the current agent.",
-   "quote": "Fortress Credit Corp., as administrative agent and collateral agent",
-   "where": "Definition of \"Existing Debt Arrangements\"",
+   "qid": "unrestricted_subs",
+   "fact": "Liquor License Subsidiaries are excluded from being Guarantors, and the Excluded Subsidiary definition includes each Liquor License Subsidiary.",
+   "quote": "(h) each Liquor License Subsidiary.",
+   "where": "Excluded Subsidiary definition",
    "part": 2,
    "span": [
-    113158,
-    113225
+    109981,
+    110016
    ],
    "n": 20
   },
   {
-   "qid": "facilities",
-   "fact": "As of the Closing Date there are two Facilities: the Initial Term Facility and the Revolving Facility Commitments established on the Closing Date.",
-   "quote": "it being understood that, as of the Closing Date there are two Facilities (i.e., the Initial Term Facility and the Revolving Facility Commitments established on the Closing Date",
-   "where": "Definition of \"Facility\"",
+   "qid": "parties",
+   "fact": "Fortress Credit Corp. was administrative agent and collateral agent under the Existing Debt Arrangements dated March 4, 2022, which is distinct from this Agreement.",
+   "quote": "Fortress Credit Corp., as administrative agent and collateral agent and the other parties from time to time party thereto",
+   "where": "Existing Debt Arrangements definition",
    "part": 2,
    "span": [
-    114830,
-    115007
+    113158,
+    113279
    ],
    "n": 21
   },
   {
+   "qid": "facilities",
+   "fact": "As of the Closing Date there are two Facilities, the Initial Term Facility and the Revolving Facility Commitments.",
+   "quote": "it being understood that, as of the Closing Date there are two Facilities (i.e., the Initial Term Facility and the Revolving Facility Commitments established on the Closing Date and the extensions of credit thereunder)",
+   "where": "Facility definition",
+   "part": 2,
+   "span": [
+    114830,
+    115048
+   ],
+   "n": 22
+  },
+  {
    "qid": "financial_covenants",
-   "fact": "Financial Covenants means the financial covenants of the Borrower set forth in Section 6.11(a) and Section 6.11(b).",
+   "fact": "The Financial Covenants are the financial covenants of the Borrower in Section 6.11(a) and Section 6.11(b).",
    "quote": "Financial Covenants\u201d shall mean the financial covenants of the Borrower set forth in Section 6.11(a) and Section 6.11(b).",
-   "where": "Definition of \"Financial Covenants\"",
+   "where": "Financial Covenants definition",
    "part": 2,
    "span": [
     116203,
     116324
    ],
-   "n": 22
-  },
-  {
-   "qid": "required_lenders",
-   "fact": "First Lien/First Lien Intercreditor Agreement and First Lien/Second Lien Intercreditor Agreement may be in other customary forms reasonably acceptable to the Required Lenders and the Borrower.",
-   "quote": "or such other customary form reasonably acceptable to the Required Lenders and the Borrower",
-   "where": "Definitions of \"First Lien/First Lien Intercreditor Agreement\" and \"First Lien/Second Lien Intercreditor Agreement\"",
-   "part": 2,
-   "span": [
-    116677,
-    116768
-   ],
    "n": 23
   },
   {
-   "qid": "pricing",
-   "fact": "The Floor is a rate of interest equal to 0.00%.",
-   "quote": "Floor\u201d shall mean a rate of interest equal to 0.00%.",
-   "where": "Definition of \"Floor\"",
+   "qid": "guarantors",
+   "fact": "The Guarantee Agreement is dated as of the Closing Date and is between each Guarantor and the Administrative Agent.",
+   "quote": "Guarantee Agreement\u201d shall mean the Guarantee Agreement, dated as of the Closing Date, substantially in the form attached hereto as Exhibit M, and as it may be amended, restated, amended and restated, supplemented, replaced, or otherwise modified from time to time, between each Guarantor and the Administrative Agent.",
+   "where": "Guarantee Agreement definition",
    "part": 2,
    "span": [
-    120329,
-    120381
+    124915,
+    125233
    ],
    "n": 24
   },
   {
    "qid": "guarantors",
-   "fact": "Guarantee Agreement is dated as of the Closing Date and is between each Guarantor and the Administrative Agent.",
-   "quote": "Guarantee Agreement\u201d shall mean the Guarantee Agreement, dated as of the Closing Date, substantially in the form attached hereto as Exhibit M",
-   "where": "Definition of \"Guarantee Agreement\"",
-   "part": 2,
-   "span": [
-    124915,
-    125056
-   ],
-   "n": 25
-  },
-  {
-   "qid": "guarantors",
    "fact": "Guarantors means Holdings and each Subsidiary Loan Party.",
    "quote": "Guarantors\u201d shall mean Holdings and each Subsidiary Loan Party.",
-   "where": "Definition of \"Guarantors\"",
+   "where": "Guarantors definition",
    "part": 2,
    "span": [
     125335,
     125398
    ],
+   "n": 25
+  },
+  {
+   "qid": "incremental",
+   "fact": "The Incremental Amount is $20,000,000 less the aggregate outstanding principal of Incremental Term Loans and Incremental Revolving Facility Commitments incurred or established after the Closing Date.",
+   "quote": "Incremental Amount\u201d shall mean (a) $20,000,000 less (b) the aggregate outstanding principal amount of all Incremental Term Loans and Incremental Revolving Facility Commitments, in each case incurred or established after the Closing Date and outstanding at such time pursuant to Section 2.19.",
+   "where": "Incremental Amount definition",
+   "part": 2,
+   "span": [
+    128407,
+    128698
+   ],
    "n": 26
   },
   {
    "qid": "incremental",
-   "fact": "The Incremental Amount is $20,000,000 less the aggregate outstanding principal amount of all Incremental Term Loans and Incremental Revolving Facility Commitments incurred or established after the Closing Date.",
-   "quote": "Incremental Amount\u201d shall mean (a) $20,000,000 less (b) the aggregate outstanding principal amount of all Incremental Term Loans and Incremental Revolving Facility Commitments",
-   "where": "Definition of \"Incremental Amount\"",
+   "fact": "Incremental Revolving Facility Commitments constitute an increase to the outstanding Revolving Facility Commitments and not a separate tranche.",
+   "quote": "which shall constitute an increase to the outstanding Revolving Facility Commitments and not the creation of a separate tranche of Revolving Facility Commitments.",
+   "where": "Incremental Revolving Facility Commitment definition",
    "part": 2,
    "span": [
-    128407,
-    128582
+    129710,
+    129872
    ],
    "n": 27
   },
@@ -330,7 +330,7 @@
    "qid": "maturity",
    "fact": "The Initial Term Facility Maturity Date is October 2, 2031.",
    "quote": "Initial Term Facility Maturity Date\u201d shall mean October 2, 2031.",
-   "where": "Definition of \"Initial Term Facility Maturity Date\"",
+   "where": "Initial Term Facility Maturity Date definition",
    "part": 2,
    "span": [
     136409,
@@ -340,9 +340,9 @@
   },
   {
    "qid": "facilities",
-   "fact": "The aggregate amount of the Initial Term Loan Commitments as of the Closing Date is $90,000,000.",
+   "fact": "The Initial Term Loan Commitments in the aggregate as of the Closing Date are $90,000,000.",
    "quote": "The aggregate amount of the Initial Term Loan Commitments as of the Closing Date is $90,000,000.",
-   "where": "Definition of \"Initial Term Loan Commitment\"",
+   "where": "Initial Term Loan Commitment definition",
    "part": 2,
    "span": [
     136806,
@@ -351,128 +351,92 @@
    "n": 29
   },
   {
-   "qid": "collateral",
-   "fact": "Intercreditor Agreement includes any Permitted Pari Passu Intercreditor Agreement, any Permitted Junior Intercreditor Agreement or, with the consent of the Required Lenders, another reasonably acceptable intercreditor agreement.",
-   "quote": "Intercreditor Agreement\u201d shall any Permitted Pari Passu Intercreditor Agreement, any Permitted Junior Intercreditor Agreement or, with the consent of the Required Lenders",
-   "where": "Definition of \"Intercreditor Agreement\"",
+   "qid": "required_lenders",
+   "fact": "The Intercreditor Agreement may, with the consent of the Required Lenders, be another intercreditor agreement reasonably acceptable to the Required Lenders.",
+   "quote": "or, with the consent of the Required Lenders, any other intercreditor agreement with the Collateral Agent or other representatives of the holders of Indebtedness that is to be secured by a Lien on the Collateral that is reasonably acceptable to the Required Lenders",
+   "where": "Intercreditor Agreement definition",
    "part": 2,
    "span": [
-    139329,
-    139499
+    139455,
+    139720
    ],
    "n": 30
   },
   {
-   "qid": "parties",
-   "fact": "Issuing Bank includes JPMCB (JPMorgan Chase Bank, N.A.) and each other Issuing Bank designated under Section 2.21(l).",
-   "quote": "Issuing Bank\u201d shall mean JPMCB (or any of its designated branch offices or affiliates) and each other Issuing Bank designated pursuant to Section 2.21(l)",
-   "where": "Definition of \"Issuing Bank\"",
-   "part": 2,
-   "span": [
-    143606,
-    143759
-   ],
-   "n": 31
-  },
-  {
    "qid": "collateral",
-   "fact": "Junior Liens are Liens on the Collateral junior to the Liens securing the Initial Term Facility pursuant to a Permitted Junior Intercreditor Agreement.",
+   "fact": "Junior Liens are Liens on the Collateral junior to the Liens securing the Initial Term Facility under a Permitted Junior Intercreditor Agreement.",
    "quote": "Junior Liens\u201d shall mean Liens on the Collateral that are junior to the Liens thereon securing the Initial Term Facility pursuant to a Permitted Junior Intercreditor Agreement",
-   "where": "Definition of \"Junior Liens\"",
+   "where": "Junior Liens definition",
    "part": 2,
    "span": [
     145489,
     145664
    ],
-   "n": 32
-  },
-  {
-   "qid": "financial_covenants",
-   "fact": "Lease-Adjusted Leverage Ratio is calculated as Consolidated Debt plus eight times Consolidated Rental Expense, divided by Consolidated EBITDAR for the Test Period.",
-   "quote": "the product of Consolidated Rental Expense for such Test Period paid or payable in cash multiplied by eight (8), to (B) Consolidated EBITDAR for such Test Period",
-   "where": "Definition of \"Lease-Adjusted Leverage Ratio\"",
-   "part": 2,
-   "span": [
-    147297,
-    147458
-   ],
-   "n": 33
+   "n": 31
   },
   {
    "qid": "facilities",
    "fact": "The Letter of Credit Sublimit is $25,000,000, or such larger amount not to exceed the Revolving Facility Commitment as the Administrative Agent and the applicable Issuing Banks may agree.",
-   "quote": "in an aggregate amount not to exceed $25,000,000 or such larger amount not to exceed the Revolving Facility Commitment as the Administrative Agent and the applicable Issuing Banks may agree.",
-   "where": "Definition of \"Letter of Credit Sublimit\"",
+   "quote": "Letter of Credit Sublimit\u201d shall mean the aggregate Letter of Credit Commitments of the Issuing Banks, in an aggregate amount not to exceed $25,000,000 or such larger amount not to exceed the Revolving Facility Commitment as the Administrative Agent and the applicable Issuing Banks may agree.",
+   "where": "Letter of Credit Sublimit definition",
    "part": 2,
    "span": [
-    148576,
+    148473,
     148766
    ],
-   "n": 34
-  },
-  {
-   "qid": "unrestricted_subs",
-   "fact": "Excluded Property and Excluded Subsidiary definitions reference Section 5.09(g) and clause (h) Liquor License Subsidiary; Liquor License Subsidiaries are listed as special purpose subsidiaries holding liquor licenses.",
-   "quote": "Liquor License Subsidiary\u201d shall mean, collectively, Red Robin of Anne Arundel, Inc., Red Robin of Baltimore County, Inc.",
-   "where": "Definition of \"Liquor License Subsidiary\"",
-   "part": 2,
-   "span": [
-    149325,
-    149446
-   ],
-   "n": 35
+   "n": 32
   },
   {
    "qid": "cross_default",
-   "fact": "Material Indebtedness is Indebtedness (other than Loans) of Holdings or any Subsidiary in an aggregate principal amount exceeding $10,000,000.",
+   "fact": "Material Indebtedness means Indebtedness (other than Loans) of Holdings or any Subsidiary exceeding $10,000,000 in aggregate principal amount.",
    "quote": "Material Indebtedness\u201d shall mean Indebtedness (other than Loans) of any one or more of Holdings or any Subsidiary in an aggregate principal amount exceeding $10,000,000.",
-   "where": "Definition of \"Material Indebtedness\"",
+   "where": "Material Indebtedness definition",
    "part": 2,
    "span": [
     151948,
     152118
    ],
-   "n": 36
-  },
-  {
-   "qid": "maturity",
-   "fact": "Maturity Date means the Revolving Facility Maturity Date or the Term Facility Maturity Date, as applicable.",
-   "quote": "Maturity Date\u201d means the Revolving Facility Maturity Date or the Term Facility Maturity Date, as applicable.",
-   "where": "Definition of \"Maturity Date\"",
-   "part": 2,
-   "span": [
-    153432,
-    153540
-   ],
-   "n": 37
+   "n": 33
   },
   {
    "qid": "asset_sale_sweep",
-   "fact": "Net Proceeds include 100% of cash proceeds from Asset Sales and Sale and Lease-Back Transactions, net of specified deductions, and the Borrower may reinvest such proceeds within 360 days of receipt, with no Net Proceeds unless they exceed $2,500,000 in any fiscal year.",
-   "quote": "within 360 days of such receipt, to acquire, maintain, develop, construct, improve, upgrade or repair assets useful in the business of Holdings and its Subsidiaries",
+   "fact": "Net Proceeds include 100% of cash proceeds from Asset Sales under Section 6.05(g) or 6.05(h) or Sale and Lease-Back Transactions under Section 6.03, net of specified deductions, with a 360-day reinvestment right (not applicable to Section 6.05(h) Asset Sales) if no Event of Default exists and a Responsible Officer certificate is delivered.",
+   "quote": "100% of the cash proceeds actually received by Holdings or any Subsidiary (including any cash payments received by way of deferred payment of principal pursuant to a note or installment receivable or purchase price adjustment receivable or otherwise and including casualty insurance settlements and condemnation awards, but only as and when received) from any Asset Sale under any of Section 6.05(g) or Section 6.05(h) or from any Sale and Lease-Back Transactions under Section 6.03",
+   "where": "Definition of Net Proceeds, clause (a)",
+   "part": 3,
+   "span": [
+    156055,
+    156537
+   ],
+   "n": 34
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Reinvestment right: proceeds may be used within 360 days of receipt to acquire, maintain, develop, construct, improve, upgrade or repair assets useful in the business, and net cash proceeds only constitute Net Proceeds if they exceed $2,500,000 in any fiscal year.",
+   "quote": "within 360 days of such receipt, to acquire, maintain, develop, construct, improve, upgrade or repair assets useful in the business of Holdings and its Subsidiaries, then such portion of such proceeds shall not constitute Net Proceeds except to the extent not, within 360 days of such receipt, so used; provided, further, that, no net cash proceeds calculated in accordance with the foregoing shall constitute Net Proceeds unless such net cash proceeds shall exceed $2,500,000 in any fiscal year",
    "where": "Definition of Net Proceeds, clause (a)",
    "part": 3,
    "span": [
     158618,
-    158782
+    159113
    ],
-   "n": 38
+   "n": 35
   },
   {
    "qid": "asset_sale_sweep",
-   "fact": "Net Proceeds also include 100% of cash proceeds from the incurrence, issuance or sale of Indebtedness (other than Excluded Indebtedness), net of taxes, fees and expenses.",
-   "quote": "(b) 100% of the cash proceeds from the incurrence, issuance or sale by Holdings or any Subsidiary of any Indebtedness (other than Excluded Indebtedness)",
+   "fact": "Net Proceeds also include 100% of cash proceeds from incurrence, issuance or sale of Indebtedness other than Excluded Indebtedness, net of taxes, fees and expenses.",
+   "quote": "100% of the cash proceeds from the incurrence, issuance or sale by Holdings or any Subsidiary of any Indebtedness (other than Excluded Indebtedness), net of all taxes and fees (including investment banking fees), commissions, costs and other expenses",
    "where": "Definition of Net Proceeds, clause (b)",
    "part": 3,
    "span": [
-    159230,
-    159382
+    159234,
+    159484
    ],
-   "n": 39
+   "n": 36
   },
   {
    "qid": "collateral",
-   "fact": "Other First Liens are Liens on the Collateral pari passu with the Facilities under a Permitted Pari Passu Intercreditor Agreement, and Permitted Junior Intercreditor Agreements govern junior Liens.",
+   "fact": "Other First Liens are Liens on the Collateral pari passu with the Facilities pursuant to a Permitted Pari Passu Intercreditor Agreement; Permitted Junior Intercreditor Agreement covers junior Liens.",
    "quote": "Other First Liens\u201d shall mean Liens on the Collateral that are pari passu with the Liens thereon securing the Facilities",
    "where": "Definition of Other First Liens",
    "part": 3,
@@ -480,71 +444,71 @@
     163892,
     164012
    ],
-   "n": 40
+   "n": 37
   },
   {
    "qid": "financial_covenants",
-   "fact": "Financial covenants include a Lease-Adjusted Leverage Ratio and a Lease-Adjusted Fixed Charge Coverage Ratio tested under Section 6.11; the Permitted Business Acquisition test requires Lease-Adjusted Leverage Ratio not exceeding the Section 6.11(a) maximum minus 0.50:1.00.",
-   "quote": "a certificate of a Financial Officer of the Borrower demonstrating that the Lease-Adjusted Leverage Ratio does not exceed the maximum Lease-Adjusted Leverage Ratio then permitted pursuant to Section 6.11(a), minus 0.50:1.00",
+   "fact": "Permitted Business Acquisition requires Lease-Adjusted Leverage Ratio not exceeding the maximum under Section 6.11(a) minus 0.50:1.00 on a Pro Forma Basis.",
+   "quote": "minus 0.50:1.00, calculated on a Pro Forma Basis for the then most recently ended Test Period",
    "where": "Definition of Permitted Business Acquisition, clause (i)(c)",
    "part": 3,
    "span": [
-    169202,
-    169425
+    169410,
+    169503
    ],
-   "n": 41
+   "n": 38
   },
   {
-   "qid": "equity_cure",
-   "fact": "Permitted Cure Securities are equity securities of Holdings or any Parent Entity issued pursuant to the Cure Right other than Disqualified Stock.",
-   "quote": "Permitted Cure Securities\u201d shall mean any equity securities of Holdings or any Parent Entity issued pursuant to the Cure Right other than Disqualified Stock.",
-   "where": "Definition of Permitted Cure Securities",
-   "part": 3,
-   "span": [
-    171690,
-    171847
-   ],
-   "n": 42
-  },
-  {
-   "qid": "governing_law",
-   "fact": "The Pledge and Security Agreement is governed by New York law, and the Uniform Commercial Code refers to the State of New York.",
-   "quote": "a pledge and security agreement, governed by New York law, dated as of the Closing Date",
+   "qid": "collateral",
+   "fact": "Pledge and Security Agreement is governed by New York law, among each Loan Party and the Collateral Agent; Security Documents include Mortgages, Security Agreements and Account Control Agreements.",
+   "quote": "Pledge and Security Agreement\u201d shall mean a pledge and security agreement, governed by New York law, dated as of the Closing Date, among each Loan Party and the Collateral Agent",
    "where": "Definition of Pledge and Security Agreement",
    "part": 3,
    "span": [
-    180373,
-    180460
+    180331,
+    180508
    ],
-   "n": 43
+   "n": 39
   },
   {
    "qid": "pricing",
-   "fact": "For Initial Term Loans, the Applicable Margin is 3.50% for SOFR Loans and 2.50% for ABR Loans when the Lease-Adjusted Leverage Ratio is greater than or equal to 5.50 to 1.00, stepping down to 2.75% SOFR and 1.75% ABR when below 4.50 to 1.00.",
-   "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 % Less than 5.50 to 1.00 and greater than or equal to 5.00 to 1.00 2.25 % 3.25 %",
+   "fact": "Initial Term Loans Applicable Margin grid by Lease-Adjusted Leverage Ratio: \u22655.50x 2.50% ABR / 3.50% SOFR; <5.50x and \u22655.00x 2.25% / 3.25%; <5.00x and \u22654.50x 2.00% / 3.00%; <4.50x 1.75% / 2.75%.",
+   "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 %",
    "where": "Definition of Pricing Grid (Initial Term Loans)",
    "part": 3,
    "span": [
     181655,
-    181785
+    181706
    ],
-   "n": 44
+   "n": 40
   },
   {
    "qid": "pricing",
-   "fact": "For Initial Revolving Facility Loans, the Applicable Margin is 3.50% for SOFR Loans and 2.50% for ABR Loans at a Lease-Adjusted Leverage Ratio of 5.50 to 1.00 or more, stepping down to 2.75% SOFR and 1.75% ABR below 4.50 to 1.00.",
-   "quote": "Pricing Grid Initial Revolving Facility Loans Lease-Adjusted Leverage Ratio Applicable Margin ABR Loans SOFR Loans",
+   "fact": "Initial Revolving Facility Loans Applicable Margin grid by Lease-Adjusted Leverage Ratio, same levels: \u22655.50x 2.50% ABR / 3.50% SOFR; <5.50x and \u22655.00x 2.25% / 3.25%; <5.00x and \u22654.50x 2.00% / 3.00%; <4.50x 1.75% / 2.75%.",
+   "quote": "Less than 4.50 to 1.00 1.75 % 2.75 %",
    "where": "Definition of Pricing Grid (Initial Revolving Facility Loans)",
    "part": 3,
    "span": [
-    181905,
-    182019
+    181865,
+    181901
    ],
-   "n": 45
+   "n": 41
+  },
+  {
+   "qid": "pricing",
+   "fact": "Margin changes take effect three Business Days after delivery of financial statements; if statements are late, the highest pricing level applies until the third Business Day after delivery.",
+   "quote": "shall become effective on the date (the \u201cAdjustment Date\u201d) that is three (3) Business Days after the date on which the relevant financial statements are delivered",
+   "where": "Pricing Grid paragraph following tables",
+   "part": 3,
+   "span": [
+    182398,
+    182560
+   ],
+   "n": 42
   },
   {
    "qid": "required_lenders",
-   "fact": "Required Lenders means Lenders holding more than 50% of the sum of outstanding Loans (other than Swingline Loans), Revolving L/C Exposures, Swingline Exposures and Available Unused Commitments, with at least two unaffiliated Lenders required when there are two or more unaffiliated Lenders.",
+   "fact": "Required Lenders means Lenders holding more than 50% of the sum of outstanding Loans (other than Swingline Loans), Revolving L/C Exposures, Swingline Exposures and Available Unused Commitments; at least two unaffiliated Lenders required if there are two or more unaffiliated Lenders.",
    "quote": "that, taken together, represent more than 50% of the sum of (w) all Loans (other than Swingline Loans) outstanding",
    "where": "Definition of Required Lenders",
    "part": 3,
@@ -552,23 +516,35 @@
     195781,
     195895
    ],
-   "n": 46
+   "n": 43
   },
   {
    "qid": "ecf_sweep",
-   "fact": "The Required Percentage for an Excess Cash Flow Period is 50%, reduced to 25% when the Lease-Adjusted Leverage Ratio is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, and to 0% when it is less than or equal to 4.50 to 1.00.",
-   "quote": "shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%",
+   "fact": "The Required Percentage for an Excess Cash Flow Period is 50%, reduced to 25% if the Lease-Adjusted Leverage Ratio at period end is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, and 0% if it is less than or equal to 4.50 to 1.00.",
+   "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
    "where": "Definition of Required Percentage",
    "part": 3,
    "span": [
-    196555,
-    196810
+    196534,
+    196985
    ],
-   "n": 47
+   "n": 44
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Revolving Facility Lenders means Revolving Facility Lenders holding more than 50% of revolving exposure and commitments.",
+   "quote": "Required Revolving Facility Lenders shall include at least two (2) unaffiliated Revolving Facility Lenders.",
+   "where": "Definition of Required Revolving Facility Lenders",
+   "part": 3,
+   "span": [
+    198427,
+    198534
+   ],
+   "n": 45
   },
   {
    "qid": "restricted_payments",
-   "fact": "Restricted Payments are defined by reference to Section 6.06, and the fair market value rule applies to non-cash Restricted Payments; the basket amounts are not stated in this excerpt.",
+   "fact": "Restricted Payments have the meaning in Section 6.06, valued at fair market value if not cash.",
    "quote": "Restricted Payments\u201d shall have the meaning assigned to such term in Section 6.06.",
    "where": "Definition of Restricted Payments",
    "part": 3,
@@ -576,11 +552,11 @@
     199547,
     199629
    ],
-   "n": 48
+   "n": 46
   },
   {
    "qid": "facilities",
-   "fact": "The aggregate amount of the Lenders' Revolving Facility Commitments as of the Closing Date is $25,000,000.",
+   "fact": "The aggregate Revolving Facility Commitments as of the Closing Date are $25,000,000, and may be increased after the Closing Date under Section 2.19(a) and Incremental Assumption Agreements.",
    "quote": "The aggregate amount of the Lenders\u2019 Revolving Facility Commitments as of (and immediately after giving effect to) the Closing Date is $25,000,000.",
    "where": "Definition of Revolving Facility Commitment",
    "part": 3,
@@ -588,47 +564,35 @@
     201125,
     201272
    ],
-   "n": 49
+   "n": 47
+  },
+  {
+   "qid": "incremental",
+   "fact": "Revolving Facility Commitments may be increased after the Closing Date subject to Section 2.19(a) and Incremental Assumption Agreements.",
+   "quote": "After the Closing Date, the Revolving Facility Commitments may be increased subject to the terms and conditions set forth in Section 2.19(a) and pursuant to Incremental Assumption Agreements.",
+   "where": "Definition of Revolving Facility Commitment",
+   "part": 3,
+   "span": [
+    201273,
+    201464
+   ],
+   "n": 48
   },
   {
    "qid": "maturity",
    "fact": "The Revolving Facility Maturity Date is October 2, 2031.",
    "quote": "Revolving Facility Maturity Date\u201d shall mean, October 2, 2031.",
-   "where": "Section 1.01 definition of Revolving Facility Maturity Date",
+   "where": "Definition of Revolving Facility Maturity Date",
    "part": 3,
    "span": [
     202709,
     202771
    ],
-   "n": 50
-  },
-  {
-   "qid": "parties",
-   "fact": "The Secured Parties include the Administrative Agent and the Collateral Agent, as separately defined parties to the agreement.",
-   "quote": "Secured Parties\u201d shall mean, collectively, the Administrative Agent, the Collateral Agent, each Lender",
-   "where": "Definition of Secured Parties",
-   "part": 3,
-   "span": [
-    205355,
-    205457
-   ],
-   "n": 51
-  },
-  {
-   "qid": "collateral",
-   "fact": "Security Documents include the Mortgages, the Security Agreements (including the Pledge and Security Agreement among each Loan Party and the Collateral Agent), and the Account Control Agreements.",
-   "quote": "Security Documents\u201d shall mean the Mortgages, the Security Agreements, the Account Control Agreements",
-   "where": "Definition of Security Documents",
-   "part": 3,
-   "span": [
-    206467,
-    206568
-   ],
-   "n": 52
+   "n": 49
   },
   {
    "qid": "guarantors",
-   "fact": "Subsidiary Loan Party includes each Wholly Owned Subsidiary of Holdings organized in the United States that is not an Excluded Subsidiary (other than the Borrower), and such subsidiaries guarantee the Obligations.",
+   "fact": "Subsidiary Loan Parties include each Wholly Owned Subsidiary of Holdings organized in the United States that is not an Excluded Subsidiary (other than the Borrower); schedule 1.01(A) lists them as of Closing Date.",
    "quote": "each Wholly Owned Subsidiary of Holdings that is organized in the United States and is not an Excluded Subsidiary (other than the Borrower)",
    "where": "Definition of Subsidiary Loan Party",
    "part": 3,
@@ -636,23 +600,23 @@
     210559,
     210698
    ],
-   "n": 53
+   "n": 50
   },
   {
    "qid": "unrestricted_subs",
-   "fact": "Subsidiary Loan Parties may be designated by the Borrower in its sole discretion, and once designated may not cease to be a Subsidiary Loan Party unless the Subsidiary constitutes an Immaterial Subsidiary on a Pro Forma Basis.",
-   "quote": "once any Subsidiary has been designated by the Borrower as a Subsidiary Loan Party pursuant to this clause (b), such Subsidiary may not cease to be a Subsidiary Loan Party unless such Subsidiary constitutes an Immaterial Subsidiary on a Pro Forma Basis.",
+   "fact": "Subsidiary Loan Party includes any other Subsidiary designated by the Borrower as a guarantor, which may not cease to be a Subsidiary Loan Party unless it is an Immaterial Subsidiary on a Pro Forma Basis.",
+   "quote": "such Subsidiary may not cease to be a Subsidiary Loan Party unless such Subsidiary constitutes an Immaterial Subsidiary on a Pro Forma Basis.",
    "where": "Definition of Subsidiary Loan Party",
    "part": 3,
    "span": [
-    211803,
+    211915,
     212056
    ],
-   "n": 54
+   "n": 51
   },
   {
-   "qid": "parties",
-   "fact": "JPMCB is the Swingline Lender and also acts as Administrative Agent or Issuing Bank in some capacities.",
+   "qid": "facilities",
+   "fact": "Swingline Lender is JPMCB; Specified L/C Sublimit is set per Issuing Bank on Schedule 1.01(F).",
    "quote": "Swingline Lender\u201d means JPMCB (or any of its designated branch offices or affiliates), in its capacity as lender of Swingline Loans hereunder.",
    "where": "Definition of Swingline Lender",
    "part": 3,
@@ -660,43 +624,55 @@
     214201,
     214343
    ],
+   "n": 52
+  },
+  {
+   "qid": "maturity",
+   "fact": "Term Facility Maturity Date for the Initial Term Facility is the Initial Term Facility Maturity Date.",
+   "quote": "(a) with respect to the Initial Term Facility in effect on the Closing Date, the Initial Term Facility Maturity Date",
+   "where": "Definition of Term Facility Maturity Date",
+   "part": 3,
+   "span": [
+    215854,
+    215970
+   ],
+   "n": 53
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "The Lease-Adjusted Leverage Ratio and Lease-Adjusted Fixed Charge Coverage Ratio are maintained under Section 6.11; Test Period before first delivery is the four fiscal quarter period ended July 12, 2026.",
+   "quote": "the four fiscal quarter period ended July 12, 2026",
+   "where": "Definition of Test Period",
+   "part": 3,
+   "span": [
+    218896,
+    218946
+   ],
+   "n": 54
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The excerpt refers to Delaware Law only in the context of divisions; no governing law clause appears in this excerpt.",
+   "quote": "in connection with any division or plan of division under Delaware Law",
+   "where": "Section 1.07",
+   "part": 4,
+   "span": [
+    232418,
+    232488
+   ],
    "n": 55
   },
   {
-   "qid": "pricing",
-   "fact": "Term SOFR is deemed to be the Floor if the Term SOFR as determined is less than the Floor; the amount of the Floor is not stated in this excerpt.",
-   "quote": "provided further that if Term SOFR as so determined shall ever be less than the Floor, then Term SOFR shall be deemed to be the Floor.",
-   "where": "Definition of Term SOFR",
-   "part": 3,
-   "span": [
-    216933,
-    217067
-   ],
-   "n": 56
-  },
-  {
-   "qid": "dip_milestones",
-   "fact": "The excerpt contains no bankruptcy case milestones; it refers only to the U.S. Bankruptcy Code definition.",
-   "quote": "U.S. Bankruptcy Code\u201d shall mean Title 11 of the United States Code, as amended",
-   "where": "Definition of U.S. Bankruptcy Code",
-   "part": 3,
-   "span": [
-    222475,
-    222554
-   ],
-   "n": 57
-  },
-  {
    "qid": "facilities",
-   "fact": "The agreement provides Initial Term Loans made in Dollars on the Closing Date in an amount equal to each Lender's Initial Term Loan Commitment, a Revolving Facility, and Incremental Term Loans under Incremental Assumption Agreements; no aggregate amounts are stated in this excerpt.",
+   "fact": "The Agreement provides Initial Term Loans, Incremental Term Loans and Revolving Facility Loans; each Initial Term Lender lends its Initial Term Loan Commitment on the Closing Date, and Revolving Facility Commitments are available during the Availability Period.",
    "quote": "each initial Term Lender agrees, severally and not jointly, to make Initial Term Loans in Dollars to the Borrower on the Closing Date in an aggregate principal amount equal to its Initial Term Loan Commitment as of the Closing Date",
-   "where": "Section 2.01(a)-(c)",
+   "where": "Section 2.01(a)",
    "part": 4,
    "span": [
     235244,
     235475
    ],
-   "n": 58
+   "n": 56
   },
   {
    "qid": "facilities",
@@ -708,59 +684,83 @@
     239134,
     239244
    ],
-   "n": 59
+   "n": 57
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Lenders may direct the Administrative Agent to stop conversion of Borrowings to SOFR Borrowings during an Event of Default.",
+   "quote": "at the written request (including a request through electronic means) of the Required Lenders, so notifies the Borrower",
+   "where": "Section 2.05(e)",
+   "part": 4,
+   "span": [
+    249966,
+    250085
+   ],
+   "n": 58
   },
   {
    "qid": "maturity",
-   "fact": "Interest Periods may not end after the Revolving Facility Maturity Date or Term Facility Maturity Date applicable to the Class; the actual dates are not stated in this excerpt.",
-   "quote": "if the Interest Period requested with respect thereto would end after the Revolving Facility Maturity Date or Term Facility Maturity Date for such Class, as applicable.",
-   "where": "Section 2.02(d)",
+   "fact": "Revolving Facility Commitments terminate on the applicable Revolving Facility Maturity Date, and Swingline Loans are due on the earlier of the Revolving Facility Maturity Date and the fifth Business Day after the Swingline Loan is made.",
+   "quote": "the Revolving Facility Commitments of each Class shall terminate on the applicable Revolving Facility Maturity Date for such Class",
+   "where": "Section 2.06(a)",
    "part": 4,
    "span": [
-    239936,
-    240104
+    250483,
+    250613
+   ],
+   "n": 59
+  },
+  {
+   "qid": "amortization",
+   "fact": "Initial Term Loans are repayable quarterly on the last day of each March, June, September and December commencing December 31, 2026, at 1.250% of the aggregate principal amount outstanding immediately after the Closing Date for installment dates from the Closing Date to the second anniversary of the Closing Date.",
+   "quote": "the Borrower shall repay the outstanding Initial Term Loans on the last day of each March, June, September and December of each year (commencing on December 31, 2026) and on the Initial Term Facility Maturity Date",
+   "where": "Section 2.08(a)(i)",
+   "part": 4,
+   "span": [
+    256185,
+    256398
    ],
    "n": 60
   },
   {
-   "qid": "maturity",
-   "fact": "Revolving Facility Commitments of each Class terminate on the applicable Revolving Facility Maturity Date; Initial Term Loans are due on the Initial Term Facility Maturity Date, with Swingline Loans due on the earlier of the Revolving Facility Maturity Date and the fifth Business Day after being made.",
-   "quote": "the Revolving Facility Commitments of each Class shall terminate on the applicable Revolving Facility Maturity Date for such Class.",
-   "where": "Section 2.06(a); Section 2.08(a)(iii), 2.08(b)",
+   "qid": "amortization",
+   "fact": "Quarterly Initial Term Loan installments are 1.875% for installment dates from the first day after the second anniversary of the Closing Date through the fourth anniversary of the Closing Date.",
+   "quote": "Occurring during the period commencing on the first day immediately after the second anniversary of the Closing Date and ending on the fourth anniversary of the Closing Date 1.875%",
+   "where": "Section 2.08(a)(i) amortization table",
    "part": 4,
    "span": [
-    250483,
-    250614
+    257252,
+    257432
    ],
    "n": 61
   },
   {
    "qid": "amortization",
-   "fact": "Initial Term Loans amortize quarterly on the last day of March, June, September and December commencing December 31, 2026, at 1.250% of the principal amount for the period to the second anniversary of the Closing Date, 1.875% through the fourth anniversary, and 2.50% thereafter until the Initial Term Facility Maturity Date.",
-   "quote": "Occurring during period commencing on the Closing Date and ending on the second year anniversary of the Closing Date 1.250%",
-   "where": "Section 2.08(a)(i) and amortization table",
+   "fact": "Quarterly Initial Term Loan installments are 2.50% for installment dates from the first day after the fourth anniversary of the Closing Date through the day before the Initial Term Facility Maturity Date, with the balance due at maturity.",
+   "quote": "Occurring during the period commencing on the first day immediately after the fourth anniversary of the Closing Date and ending on the day immediately prior to the Initial Term Facility Maturity Date 2.50%",
+   "where": "Section 2.08(a)(i) amortization table",
    "part": 4,
    "span": [
-    257128,
-    257251
+    257433,
+    257638
    ],
    "n": 62
   },
   {
-   "qid": "required_lenders",
-   "fact": "Amendments to Section 2.08 allocation and Section 2.09 prepayment ordering are not stated to require unanimous consent in this excerpt; Section 2.08(c)(ii) requires optional Term Loan prepayments to be applied pro rata to all Loans of the same Class.",
-   "quote": "any optional prepayment pursuant to Section 2.09(a) must be applied pro rata to all Loans of the same Class",
-   "where": "Section 2.08(c)(ii)",
+   "qid": "maturity",
+   "fact": "Outstanding Term Loans are due on the applicable Term Facility Maturity Date, and Initial Term Loans are repayable on the Initial Term Facility Maturity Date; the actual date is not stated in this excerpt.",
+   "quote": "to the extent not previously paid, outstanding Term Loans shall be due and payable on the applicable Term Facility Maturity Date.",
+   "where": "Section 2.08(a)(iii)",
    "part": 4,
    "span": [
-    259639,
-    259746
+    257935,
+    258064
    ],
    "n": 63
   },
   {
    "qid": "asset_sale_sweep",
-   "fact": "Net Proceeds of Asset Sales under Section 6.05(g) and Sale and Lease-Back Transactions must be applied in full to prepay Term Loans within five Business Days of receipt; for Asset Sales under Section 6.05(h), the Net Proceeds multiplied by the Required Refranchising Sale Percentage must be applied.",
+   "fact": "Net Proceeds of Asset Sales under Section 6.05(g) and Sale and Lease-Back Transactions must be applied in full to prepay Term Loans, promptly and no later than five Business Days after receipt; Asset Sales under Section 6.05(h) require the Required Refranchising Sale Percentage of Net Proceeds.",
    "quote": "all Net Proceeds and (ii) in the case of Asset Sales under Section 6.05(h), an amount equal to the product of (x) all Net Proceeds multiplied by (y) the Required Refranchising Sale Percentage, in each case, promptly upon receipt thereof (but in no event later than five (5) Business Days after receipt thereof)",
    "where": "Section 2.09(b)",
    "part": 4,
@@ -772,7 +772,7 @@
   },
   {
    "qid": "asset_sale_sweep",
-   "fact": "The Borrower may use a portion of Net Proceeds to prepay Other First Lien Debt required to be prepaid by its governing agreements, pro rata to the outstanding principal of that debt relative to all Loans.",
+   "fact": "Net Proceeds may be used to prepay Other First Lien Debt required to be prepaid, pro rata by outstanding principal of such debt relative to all Loans.",
    "quote": "the Borrower may, at the Borrower\u2019s option, use a portion of such Net Proceeds",
    "where": "Section 2.09(b)",
    "part": 4,
@@ -784,79 +784,79 @@
   },
   {
    "qid": "ecf_sweep",
-   "fact": "Excess Cash Flow must be applied as a mandatory prepayment at the Required Percentage of Excess Cash Flow, less certain voluntary prepayments and permanent commitment reductions; the calculation is due within 5 Business Days after annual financials are delivered. The Required Percentage figure is not stated in this excerpt.",
-   "quote": "Not later than 5 Business Days after the date on which the annual financial statements are, or are required to be, delivered under Section 5.04(a)",
+   "fact": "Excess Cash Flow is applied within 5 Business Days after annual financials are delivered, equal to Excess Cash Flow multiplied by the Required Percentage, less certain voluntary prepayments; the Required Percentage value is not stated in this excerpt.",
+   "quote": "Not later than 5 Business Days after the date on which the annual financial statements are, or are required to be, delivered under Section 5.04(a) with respect to each Excess Cash Flow Period, the Borrower shall calculate Excess Cash Flow",
    "where": "Section 2.09(c)",
    "part": 4,
    "span": [
     264126,
-    264272
+    264364
    ],
    "n": 66
   },
   {
-   "qid": "pricing",
-   "fact": "ABR Loans bear interest at the ABR plus the Applicable Margin, and SOFR Loans bear interest at Term SOFR plus the Applicable Margin; the margin amounts are not stated in this excerpt.",
-   "quote": "The Loans comprising each SOFR Borrowing shall bear interest at Term SOFR for the Interest Period in effect for such Borrowing plus the Applicable Margin.",
-   "where": "Section 2.11(a)-(b)",
+   "qid": "unrestricted_subs",
+   "fact": "Net Proceeds of Asset Sales by a non-Wholly Owned Subsidiary are excluded from mandatory prepayment while distribution to the Borrower is restricted by its governing documents.",
+   "quote": "from distributing the proceeds to the Borrower or a Wholly Owned Subsidiary thereof, the portion of such Net Proceeds so affected will not be required to be applied to repay the Loans",
+   "where": "Section 2.09(e)(y)",
    "part": 4,
    "span": [
-    276669,
-    276823
+    270665,
+    270848
    ],
    "n": 67
   },
   {
    "qid": "pricing",
-   "fact": "Overdue principal bears interest at 2.00% plus the otherwise applicable rate; other overdue amounts bear 2.00% plus the rate otherwise applicable.",
-   "quote": "such overdue amount shall bear interest, after as well as before judgment, at a rate per annum equal to (i) in the case of overdue principal of any Loan, 2.00% plus the rate otherwise applicable",
-   "where": "Section 2.11(c)",
+   "fact": "A Commitment Fee accrues on the Available Unused Commitment at the Applicable Commitment Fee rate; the L/C Participation Fee is at the Applicable Margin for SOFR Revolving Facility Borrowings; fronting fee is 1/8 of 1.00% per annum absent Agent Fee Letter rate.",
+   "quote": "a rate equal to 1/8 of 1.00% per annum, in each case, of the daily stated amount of such Letter of Credit",
+   "where": "Section 2.10(d)(ii)",
    "part": 4,
    "span": [
-    277047,
-    277241
+    275647,
+    275752
    ],
    "n": 68
   },
   {
-   "qid": "required_lenders",
-   "fact": "Required Lenders may advise that Term SOFR does not adequately reflect lender costs, and may object to a Benchmark Replacement; the Required Lenders share is not defined in this excerpt.",
-   "quote": "Lenders comprising the Required Lenders.",
-   "where": "Section 2.12(a)(ii), 2.12(b)",
+   "qid": "pricing",
+   "fact": "ABR Loans bear interest at the ABR plus the Applicable Margin, and SOFR Loans bear interest at Term SOFR for the Interest Period plus the Applicable Margin; the margin amounts are not stated in this excerpt.",
+   "quote": "The Loans comprising each SOFR Borrowing shall bear interest at Term SOFR for the Interest Period in effect for such Borrowing plus the Applicable Margin.",
+   "where": "Section 2.11(a) and (b)",
    "part": 4,
    "span": [
-    283323,
-    283363
+    276669,
+    276823
    ],
    "n": 69
   },
   {
-   "qid": "governing_law",
-   "fact": "The excerpt states that FATCA is included in the terms applicable law and applicable Requirement of Law; no governing law clause appears in this excerpt.",
-   "quote": "For purposes of this Section 2.15, the terms \u201capplicable law\u201d and \u201capplicable Requirement if Law\u201d include FATCA.",
-   "where": "Section 2.15 (closing paragraph)",
+   "qid": "pricing",
+   "fact": "Overdue principal bears interest at 2.00% plus the rate otherwise applicable; other overdue amounts bear 2.00% plus the rate otherwise applicable.",
+   "quote": "such overdue amount shall bear interest, after as well as before judgment, at a rate per annum equal to (i) in the case of overdue principal of any Loan, 2.00% plus the rate otherwise applicable to such Loan",
+   "where": "Section 2.11(c)",
    "part": 4,
    "span": [
-    307061,
-    307173
+    277047,
+    277254
    ],
    "n": 70
   },
   {
-   "qid": "governing_law",
-   "fact": "Section 2.16(d) interest on repayment by a Lender is calculated at the greater of the Federal Funds Effective Rate and a banking interbank rate; no governing law clause appears in this excerpt.",
-   "quote": "at the greater of the Federal Funds Effective Rate and a rate determined by the Administrative Agent in accordance with banking industry rules on interbank compensation",
-   "where": "Section 2.16(d)",
-   "part": 5,
+   "qid": "required_lenders",
+   "fact": "Required Lenders may object to a Benchmark Replacement; absent written objection from Lenders comprising the Required Lenders by the deadline, the Benchmark Replacement takes effect.",
+   "quote": "so long as the Administrative Agent has not received, by such time, written notice of objection to such Benchmark Replacement from Lenders comprising the Required Lenders.",
+   "where": "Section 2.12(b)",
+   "part": 4,
    "span": [
-    313504,
-    313672
+    283192,
+    283363
    ],
    "n": 71
   },
   {
    "qid": "required_lenders",
-   "fact": "Amendments requiring consent of all affected Lenders under Section 9.08 may be subject to replacement of a Non-Consenting Lender where the Required Lenders have granted their consent.",
+   "fact": "A Non-Consenting Lender may be replaced where an amendment requires the consent of all affected Lenders and the Required Lenders have granted their consent.",
    "quote": "which pursuant to the terms of Section 9.08 requires the consent of all of the Lenders affected and with respect to which the Required Lenders shall have granted their consent",
    "where": "Section 2.17(c)",
    "part": 5,
@@ -868,43 +868,55 @@
   },
   {
    "qid": "incremental",
-   "fact": "The Borrower may establish Incremental Term Loan Commitments and/or Incremental Revolving Facility Commitments in an amount not to exceed the Incremental Amount available at the time, with each Incremental Facilities Notice in minimum increments of $5,000,000 and a minimum amount of $10,000,000.",
-   "quote": "in an amount not to exceed the Incremental Amount available at the time such Incremental Commitments are established from one or more Incremental Term Lenders",
+   "fact": "The Borrower may establish Incremental Term Loan Commitments and/or Incremental Revolving Facility Commitments in an amount not to exceed the Incremental Amount available at the time, from Incremental Term Lenders and/or Incremental Revolving Facility Lenders.",
+   "quote": "The Borrower may, by written notice (an \u201cIncremental Facilities Notice\u201d) to the Administrative Agent from time to time, establish Incremental Term Loan Commitments and/or Incremental Revolving Facility Commitments, as applicable, in an amount not to exceed the Incremental Amount available at the time such Incremental Commitments are established",
    "where": "Section 2.19(a)",
    "part": 5,
    "span": [
-    321964,
-    322122
+    321734,
+    322080
    ],
    "n": 73
   },
   {
    "qid": "incremental",
-   "fact": "Each Incremental Facilities Notice must be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or such lesser amount approved by the Administrative Agent.",
-   "quote": "which shall be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount",
+   "fact": "Incremental Term Loans must be offered first to all Lenders on a pro rata basis before any non-Lender may provide them; Lenders are deemed to reject an offer not responded to within five Business Days.",
+   "quote": "the Borrower shall be required to first offer to all Lenders, by delivery of a written offer (an \u201cIncremental Facilities Offer\u201d) to the Administrative Agent (for distribution to the Lenders), the opportunity to provide any Incremental Term Loans or Incremental Revolving Facility Commitments on a pro rata basis before any other person that is not a Lender may provide such Incremental Term Loans or Incremental Revolving Facility Commitments. Each Lender shall be deemed to have rejected an Incremental Facilities Offer if such Lender has not responded to such Incremental Facilities Offer within five (5) Business Days",
    "where": "Section 2.19(a)",
    "part": 5,
    "span": [
-    323625,
-    323757
+    322800,
+    323420
    ],
    "n": 74
   },
   {
    "qid": "incremental",
-   "fact": "Incremental Term Loans must be secured pari passu with the Collateral securing the Facilities, and no incremental commitment may be an obligation of a non-Loan Party or secured by non-Collateral assets.",
-   "quote": "the Other Term Loans incurred pursuant to clause (a) of this Section 2.19 shall rank pari passu in right of security with the Liens on the Collateral securing the Facilities",
-   "where": "Section 2.19(b)(ii) and (ix)",
+   "fact": "Each Incremental Facilities Notice must set incremental amounts in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or such lesser amount approved by the Administrative Agent.",
+   "quote": "which shall be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or, in each case, such lesser amount approved by the Administrative Agent",
+   "where": "Section 2.19(a)",
    "part": 5,
    "span": [
-    325441,
-    325614
+    323625,
+    323831
    ],
    "n": 75
   },
   {
    "qid": "incremental",
-   "fact": "Other Term Loans may have an All-in Yield exceeding the Initial Term Loans' All-in Yield by no more than 0.50% (the MFN Protection), with the Term Yield Differential limited to 0.50%.",
+   "fact": "Other Term Loans incurred as incremental debt must have a final maturity no earlier than the Latest Maturity Date and rank pari passu in right of security with the Liens on the Collateral securing the Facilities.",
+   "quote": "(iii) (A) the final maturity date of any such Other Term Loans shall be no earlier than the Latest Maturity Date",
+   "where": "Section 2.19(b)(iii)",
+   "part": 5,
+   "span": [
+    325616,
+    325728
+   ],
+   "n": 76
+  },
+  {
+   "qid": "incremental",
+   "fact": "Incremental Term Loans may not exceed a yield differential of 0.50% over Initial Term Loans' All-in Yield without an increase in the Applicable Margin or SOFR floor for the Initial Term Loans (MFN Protection).",
    "quote": "except that the All-in Yield in respect of any such Other Term Loans may exceed the All-in Yield in respect of such Initial Term Loans on the Closing Date by no more than 0.50%",
    "where": "Section 2.19(b)(vii)",
    "part": 5,
@@ -912,35 +924,71 @@
     326805,
     326981
    ],
-   "n": 76
-  },
-  {
-   "qid": "incremental",
-   "fact": "Incremental Term Loan Commitments may become effective only if the Borrower is in Pro Forma Compliance (assuming full draw) and specified conditions are met.",
-   "quote": "the Borrower shall be in Pro Forma Compliance (assuming that the full amount of Incremental Term Loan Commitments, Incremental Term Loans and Incremental Revolving Facility Commitments, as applicable, are fully drawn)",
-   "where": "Section 2.19(c)",
-   "part": 5,
-   "span": [
-    329318,
-    329535
-   ],
    "n": 77
   },
   {
-   "qid": "dip_milestones",
-   "fact": "Pro Rata Extension Offers and Extensions require written notice effective not earlier than five Business Days after notice to the Administrative Agent.",
-   "quote": "which shall be a date not earlier than five (5) Business Days after the date on which notice is delivered to the Administrative Agent",
-   "where": "Section 2.19(e)",
+   "qid": "incremental",
+   "fact": "Incremental obligors must be Loan Parties and incremental commitments cannot be secured by assets that are not Collateral.",
+   "quote": "(A) there shall be no obligor in respect of any Incremental Term Loan Commitments or Incremental Revolving Facility Commitments that is not a Loan Party and (B) no Incremental Term Loan Commitments or Incremental Revolving Facility Commitments shall be secured by any assets that do not constitute Collateral.",
+   "where": "Section 2.19(b)(ix)",
    "part": 5,
    "span": [
-    335653,
-    335786
+    327796,
+    328105
    ],
    "n": 78
   },
   {
+   "qid": "incremental",
+   "fact": "No incremental commitment may become effective unless the Borrower is in Pro Forma Compliance (assuming full draw) and the Administrative Agent receives a certificate of a Responsible Officer to that effect.",
+   "quote": "the Borrower shall be in Pro Forma Compliance (assuming that the full amount of Incremental Term Loan Commitments, Incremental Term Loans and Incremental Revolving Facility Commitments, as applicable, are fully drawn) and the Administrative Agent shall have received a certificate to that effect dated such date and executed by a Responsible Officer of the Borrower",
+   "where": "Section 2.19(c)",
+   "part": 5,
+   "span": [
+    329318,
+    329683
+   ],
+   "n": 79
+  },
+  {
+   "qid": "maturity",
+   "fact": "Pro Rata Extension Offers may extend the maturity date of individual Lenders' Loans and Commitments; the final maturity of Extended Term Loans must be no earlier than the latest Term Facility Maturity Date in effect on the date of incurrence.",
+   "quote": "(ii) the final maturity date of any Extended Term Loans shall be no earlier than the latest Term Facility Maturity Date in effect on the date of incurrence",
+   "where": "Section 2.19(f)",
+   "part": 5,
+   "span": [
+    336953,
+    337108
+   ],
+   "n": 80
+  },
+  {
+   "qid": "ecf_sweep",
+   "fact": "Pro Rata Extension Offers may be accompanied by Extended Term Loans participating in mandatory prepayments on a pro rata or less than pro rata basis (but not greater than pro rata) than the Initial Term Loans.",
+   "quote": "(vi) any Extended Term Loans may participate on a pro rata basis or a less than pro rata basis (but not a greater than pro rata basis) than the Initial Term Loans in any mandatory prepayment hereunder",
+   "where": "Section 2.19(f)",
+   "part": 5,
+   "span": [
+    338273,
+    338473
+   ],
+   "n": 81
+  },
+  {
+   "qid": "collateral",
+   "fact": "Obligations and Extended Term Loans are secured by Liens on the Collateral on a pari passu basis with all other Obligations of the same Class.",
+   "quote": "shall be Obligations of the relevant Loan Parties under this Agreement and the other Loan Documents that are secured by Liens on the Collateral on a pari passu basis with all other Obligations",
+   "where": "Section 2.19(h)(v)",
+   "part": 5,
+   "span": [
+    341474,
+    341666
+   ],
+   "n": 82
+  },
+  {
    "qid": "required_lenders",
-   "fact": "A Defaulting Lender's right to approve amendments, waivers or consents is restricted as set forth in the definitions of Required Lenders and Required Revolving Facility Lenders.",
+   "fact": "A Defaulting Lender's right to approve or disapprove amendments, waivers or consents is restricted as set forth in the definitions of Required Lenders and Required Revolving Facility Lenders.",
    "quote": "Such Defaulting Lender\u2019s right to approve or disapprove any amendment, waiver or consent with respect to this Agreement shall be restricted as set forth in the definition of \u201cRequired Lenders\u201d and \u201cRequired Revolving Facility Lenders\u201d.",
    "where": "Section 2.20(a)(i)",
    "part": 5,
@@ -948,23 +996,23 @@
     344168,
     344403
    ],
-   "n": 79
+   "n": 83
   },
   {
-   "qid": "maturity",
-   "fact": "Letters of Credit must expire no later than five Business Days before the applicable Revolving Facility Maturity Date, and a Letter of Credit with a one-year tenor may not extend beyond that date except with Issuing Bank consent up to one year beyond the Revolving Facility Maturity Date.",
-   "quote": "the date that is five (5) Business Days prior to the applicable Revolving Facility Maturity Date",
-   "where": "Section 2.21(c)",
+   "qid": "dip_milestones",
+   "fact": "Revolving L/C letters of credit may be issued only during the Availability Period and before five Business Days prior to the Revolving Facility Maturity Date.",
+   "quote": "at any time and from time to time during the applicable Availability Period and prior to the date that is five (5) Business Days prior to the applicable Revolving Facility Maturity Date",
+   "where": "Section 2.21(a)",
    "part": 5,
    "span": [
-    354603,
+    354514,
     354699
    ],
-   "n": 80
+   "n": 84
   },
   {
    "qid": "facilities",
-   "fact": "The Letter of Credit sublimit is referenced as the Letter of Credit Sublimit, and no Issuing Bank must issue more than twenty Letters of Credit outstanding.",
+   "fact": "Letters of Credit are subject to a Letter of Credit Sublimit and Specified L/C Sublimits per Issuing Bank; no Issuing Bank must issue more than twenty Letters of Credit outstanding.",
    "quote": "no Issuing Bank shall be required to issue a Letter of Credit unless, after giving effect thereto, no more than twenty (20) Letters of Credit would be outstanding",
    "where": "Section 2.21(a)",
    "part": 5,
@@ -972,23 +1020,23 @@
     354720,
     354882
    ],
-   "n": 81
+   "n": 85
   },
   {
-   "qid": "pricing",
-   "fact": "Payments under the Loan Documents are due by 2:00 p.m. Local Time and an L/C reimbursement accrues interest at the rate applicable to ABR Loans of the applicable Class.",
-   "quote": "together with accrued interest thereon from the date of such L/C Disbursement at the rate applicable to ABR Loans of the applicable Class",
-   "where": "Section 2.21(e)",
+   "qid": "facilities",
+   "fact": "Revolving L/C Exposure may not exceed the Letter of Credit Sublimit, and stated amounts issued by an Issuing Bank may not exceed its Specified L/C Sublimit.",
+   "quote": "(ii) the Revolving L/C Exposure shall not exceed the Letter of Credit Sublimit and (iii) with respect to the applicable Issuing Bank, the stated amount of all outstanding Letters of Credit issued by such Issuing Bank shall not exceed the applicable Specified L/C Sublimit",
+   "where": "Section 2.21(b)",
    "part": 5,
    "span": [
-    362862,
-    362999
+    358009,
+    358280
    ],
-   "n": 82
+   "n": 86
   },
   {
-   "qid": "asset_sale_sweep",
-   "fact": "Cash Collateral for Revolving L/C Exposure must be deposited in an amount equal to 103% of the Revolving L/C Exposure.",
+   "qid": "required_lenders",
+   "fact": "Cash collateral for Revolving L/C Exposure is 103% of the Revolving L/C Exposure; acceleration-related application requires consent of Lenders with more than 50% of total Revolving L/C Exposure.",
    "quote": "an amount in cash equal to 103% of the Revolving L/C Exposure as of such date",
    "where": "Section 2.21(j)",
    "part": 5,
@@ -996,23 +1044,23 @@
     372525,
     372602
    ],
-   "n": 83
+   "n": 87
   },
   {
-   "qid": "required_lenders",
-   "fact": "Consent of Lenders holding more than 50% of total Revolving L/C Exposure is required to apply Cash Collateral to other obligations after acceleration.",
-   "quote": "subject to the consent of Lenders with Revolving L/C Exposure representing greater than 50% of the total Revolving L/C Exposure",
+   "qid": "collateral",
+   "fact": "Cash Collateral is held by the Collateral Agent, which has exclusive dominion and control over the cash collateral account.",
+   "quote": "The Collateral Agent shall have exclusive dominion and control, including the exclusive right of withdrawal, over such account.",
    "where": "Section 2.21(j)",
    "part": 5,
    "span": [
-    373984,
-    374111
+    373000,
+    373127
    ],
-   "n": 84
+   "n": 88
   },
   {
    "qid": "facilities",
-   "fact": "Swingline Loans may not in aggregate principal amount outstanding exceed $7,500,000.",
+   "fact": "The Swingline Loans aggregate principal amount outstanding may not exceed $7,500,000.",
    "quote": "the aggregate principal amount of Swingline Loans exceeding the $7,500,000",
    "where": "Section 2.22(a)",
    "part": 5,
@@ -1020,71 +1068,95 @@
     378750,
     378824
    ],
-   "n": 85
-  },
-  {
-   "qid": "parties",
-   "fact": "The Administrative Agent is JPMCB or its Affiliate, as referenced in the banking services provision; Holdings and the Borrower are parties making representations.",
-   "quote": "so long as JPMCB or its Affiliate is the Administrative Agent",
-   "where": "Section 2.23",
-   "part": 6,
-   "span": [
-    386736,
-    386797
-   ],
-   "n": 86
-  },
-  {
-   "qid": "collateral",
-   "fact": "The Pledge and Security Agreement creates in favor of the Collateral Agent, for the benefit of the Secured Parties, a first ranking security interest in the Collateral, subject to Permitted Liens.",
-   "quote": "in favor of the Collateral Agent (for the benefit of the Secured Parties), in each case, a legal, valid and enforceable first ranking security interest in the Collateral described therein",
-   "where": "Section 3.17(a)",
-   "part": 6,
-   "span": [
-    406641,
-    406828
-   ],
-   "n": 87
-  },
-  {
-   "qid": "collateral",
-   "fact": "Mortgages executed after the Closing Date under Section 5.09 are to create first ranking Liens in favor of the Collateral Agent on the Mortgaged Property, subject to Permitted Liens.",
-   "quote": "shall be effective to create in favor of the Collateral Agent (for the benefit of the Secured Parties) legal, valid and enforceable first ranking Liens (subject to Permitted Liens)",
-   "where": "Section 3.17(c)",
-   "part": 6,
-   "span": [
-    409689,
-    409869
-   ],
-   "n": 88
-  },
-  {
-   "qid": "guarantors",
-   "fact": "Holdings and the Subsidiary Loan Parties are referred to as loan parties; the Collateral and Guarantee Requirement applies, with Schedule 5.13 overriding its clauses as of the Closing Date.",
-   "quote": "Except as set forth in Schedule 5.13 (which, for the avoidance of doubt, shall override the applicable clauses of the definition of \u201cCollateral and Guarantee Requirement\u201d), the Collateral and Guarantee Requirement shall be satisfied (or waived) as of the Closing Date.",
-   "where": "Section 4.02(g)",
-   "part": 6,
-   "span": [
-    433682,
-    433950
-   ],
    "n": 89
   },
   {
-   "qid": "dip_milestones",
-   "fact": "The excerpt sets no bankruptcy case milestones; it contains no sale order, plan or final financing order deadlines.",
-   "quote": "Each of Holdings and the Borrower covenants and agrees with each Lender that, until the Termination Date",
-   "where": "Article V lead-in",
+   "qid": "parties",
+   "fact": "Holdings and the Borrower are the parties making representations and covenants; the Administrative Agent is referred to as JPMCB when JPMCB or its Affiliate is the Administrative Agent.",
+   "quote": "For the avoidance of doubt, so long as JPMCB or its Affiliate is the Administrative Agent",
+   "where": "Section 2.23",
    "part": 6,
    "span": [
-    436457,
-    436561
+    386708,
+    386797
    ],
    "n": 90
   },
   {
+   "qid": "date",
+   "fact": "The Historical Financial Statements cover the fiscal year ended December 28, 2025 and quarters ended July 12, 2026 and April 19, 2026, and the no-MAE representation runs since December 28, 2025.",
+   "quote": "as of and for the fiscal year ended December 28, 2025",
+   "where": "Section 3.05",
+   "part": 6,
+   "span": [
+    392838,
+    392891
+   ],
+   "n": 91
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Pledge and Security Agreement is to create in favor of the Collateral Agent (for the benefit of the Secured Parties) a legal, valid and enforceable first ranking security interest in the Collateral, subject to Permitted Liens.",
+   "quote": "in favor of the Collateral Agent (for the benefit of the Secured Parties), in each case, a legal, valid and enforceable first ranking security interest in the Collateral described therein and proceeds thereof (in each case, subject to Permitted Liens)",
+   "where": "Section 3.17(a)",
+   "part": 6,
+   "span": [
+    406641,
+    406892
+   ],
+   "n": 92
+  },
+  {
+   "qid": "collateral",
+   "fact": "Mortgages executed after the Closing Date under Section 5.09 are to create first ranking Liens in favor of the Collateral Agent on the Mortgaged Property, subject to Permitted Liens.",
+   "quote": "The Mortgages executed and delivered after the Closing Date pursuant to Section 5.09 shall be effective to create in favor of the Collateral Agent (for the benefit of the Secured Parties) legal, valid and enforceable first ranking Liens (subject to Permitted Liens)",
+   "where": "Section 3.17(c)",
+   "part": 6,
+   "span": [
+    409604,
+    409869
+   ],
+   "n": 93
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Obligations constitute Senior Debt under the documentation governing any subordinated Material Indebtedness permitted under the agreement.",
+   "quote": "The Obligations constitute \u201cSenior Debt\u201d (or the equivalent thereof) under the documentation governing any Material Indebtedness (other than the Obligations under this Agreement) of any Loan Party permitted to be incurred hereunder constituting Indebtedness that is subordinated in right of payment to the Obligations.",
+   "where": "Section 3.24",
+   "part": 6,
+   "span": [
+    416420,
+    416738
+   ],
+   "n": 94
+  },
+  {
+   "qid": "governing_law",
+   "fact": "Section 4.02(b) refers to New York counsel opinions for the Loan Parties, but no governing law clause appears in this excerpt.",
+   "quote": "a written opinions of Kirkland & Ellis LLP, as New York counsel for the Loan Parties",
+   "where": "Section 4.02(b)",
+   "part": 6,
+   "span": [
+    428678,
+    428762
+   ],
+   "n": 95
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "The excerpt sets no bankruptcy case milestones; the Closing Date Refranchising Agreements must be in full force and effect at closing.",
+   "quote": "The Administrative Agent and the Lenders shall have received true and complete duly executed copies of each of the Closing Date Refranchising Agreements, each of which shall be in full force and effect.",
+   "where": "Section 4.02(m)",
+   "part": 6,
+   "span": [
+    435510,
+    435712
+   ],
+   "n": 96
+  },
+  {
    "qid": "required_lenders",
-   "fact": "Affirmative covenants in Article V apply until the Termination Date unless the Required Lenders consent otherwise in writing.",
+   "fact": "The affirmative covenants apply until the Termination Date unless the Required Lenders consent in writing.",
    "quote": "until the Termination Date, unless the Required Lenders shall otherwise consent in writing",
    "where": "Article V lead-in",
    "part": 6,
@@ -1092,131 +1164,191 @@
     436535,
     436625
    ],
-   "n": 91
-  },
-  {
-   "qid": "unrestricted_subs",
-   "fact": "Holdings and the Borrower covenants apply until the Termination Date unless Required Lenders consent in writing.",
-   "quote": "until the Termination Date, unless the Required Lenders shall otherwise consent in writing",
-   "where": "Article VI Negative Covenants",
-   "part": 7,
-   "span": [
-    436535,
-    436625
-   ],
-   "n": 92
+   "n": 97
   },
   {
    "qid": "financial_covenants",
-   "fact": "Compliance Certificates must demonstrate compliance with each Financial Covenant, delivered concurrently with annual and quarterly financial statements.",
-   "quote": "setting forth computations in reasonable detail demonstrating compliance each Financial Covenant",
+   "fact": "Holdings and the Borrower must cause annual audited financial statements to be delivered within one hundred twenty (120) days after fiscal year end, commencing with the fiscal year ending December 27, 2026; this is a reporting covenant, not a maintenance covenant level.",
+   "quote": "within one hundred twenty (120) days after the end of each fiscal year (or, if publicly filed on an earlier date, upon the filing thereof) (commencing with the fiscal year ending December 27, 2026)",
+   "where": "Section 5.04(a)",
+   "part": 6,
+   "span": [
+    443429,
+    443626
+   ],
+   "n": 98
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "A Compliance Certificate must set forth computations demonstrating compliance with each Financial Covenant, delivered with quarterly and annual financial statements, and include an Excess Cash Flow calculation with the annual certificate commencing with the fiscal year ending on or around December 26, 2027.",
+   "quote": "setting forth computations in reasonable detail demonstrating compliance each Financial Covenant and (iii) in connection with any Compliance Certificate delivered with the financial statements under Section 5.04(a) above (commencing with the fiscal year of Holdings ending on or around December 26, 2027), a calculation of Excess Cash Flow for the applicable Excess Cash Flow Period",
    "where": "Section 5.04(c)",
    "part": 6,
    "span": [
     446805,
-    446901
+    447187
    ],
-   "n": 93
+   "n": 99
   },
   {
    "qid": "ecf_sweep",
-   "fact": "Compliance Certificates delivered with annual financials must include a calculation of Excess Cash Flow for the applicable Excess Cash Flow Period, commencing with the fiscal year ending around December 26, 2027.",
+   "fact": "Excess Cash Flow is calculated for each Excess Cash Flow Period and reported in the annual Compliance Certificate commencing with the fiscal year ending on or around December 26, 2027; the sweep percentage is not stated in this excerpt.",
    "quote": "a calculation of Excess Cash Flow for the applicable Excess Cash Flow Period",
-   "where": "Section 5.04(c)(iii)",
+   "where": "Section 5.04(c)",
    "part": 6,
    "span": [
     447111,
     447187
    ],
-   "n": 94
+   "n": 100
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Notice is required of any default under agreements governing Material Indebtedness; the court-action notice threshold is $15,000,000 liability in excess.",
+   "quote": "result in liability in excess of $15,000,000",
+   "where": "Section 5.05(b)",
+   "part": 6,
+   "span": [
+    449646,
+    449690
+   ],
+   "n": 101
   },
   {
    "qid": "collateral",
-   "fact": "Each Loan Party must grant security interests in assets acquired after the Closing Date with individual fair market value above $1,500,000 or aggregate value above $5,000,000 (other than Real Property).",
-   "quote": "any asset (other than Real Property) that has an individual fair market value (as determined in good faith by the Borrower) in an amount greater than $1,500,000",
-   "where": "Section 5.09(b)",
+   "fact": "Collateral and Guarantee Requirement and Section 5.09 require Loan Parties to grant first priority (subject to Permitted Liens) security interests in property acquired after the Closing Date, including Mortgages on Material Real Property within 120 days after acquisition.",
+   "quote": "Grant and cause each of the Subsidiary Loan Parties to grant to the Collateral Agent and register first ranking (subject to Permitted Liens) security interests in, and Mortgages on, any Material Real Property of the Borrower, Holdings or such Subsidiary Loan Parties, as applicable, that are acquired after the Closing Date within one hundred and twenty (120) days after the acquisition thereof",
+   "where": "Section 5.09(c)",
    "part": 7,
    "span": [
-    454331,
-    454491
+    455907,
+    456301
    ],
-   "n": 95
+   "n": 102
   },
   {
    "qid": "collateral",
-   "fact": "Material Real Property acquired after the Closing Date must be mortgaged within one hundred and twenty (120) days after acquisition.",
-   "quote": "within one hundred and twenty (120) days after the acquisition thereof (or such later date as the Administrative Agent may agree in its reasonable discretion)",
-   "where": "Section 5.09(c)(i)",
-   "part": 7,
-   "span": [
-    456231,
-    456389
-   ],
-   "n": 96
-  },
-  {
-   "qid": "collateral",
-   "fact": "Excluded Property includes motor vehicles and certificate-of-title assets, letter of credit rights and commercial tort claims under $1,500,000, and any Excluded Accounts, unless perfected by UCC-1 filing; the amount secured by a Mortgaged Property in a non-de minimis mortgage tax jurisdiction is limited to 115% of its fair market value.",
-   "quote": "the amount secured by the Security Document with respect to such Mortgaged Property shall be limited to one hundred fifteen percent (115%) of the fair market value of such Mortgaged Property",
+   "fact": "Excluded Property includes motor vehicles and titled assets, letter of credit rights and commercial tort claims under $1,500,000, and other listed categories; the Borrower may elect to exclude property.",
+   "quote": "(iii) (x) letter of credit rights and (y) commercial tort claims with a value of less than $1,500,000",
    "where": "Section 5.09(g)",
+   "part": 7,
+   "span": [
+    461896,
+    461997
+   ],
+   "n": 103
+  },
+  {
+   "qid": "collateral",
+   "fact": "Secured amount under a Mortgage in jurisdictions with non-de minimis mortgage recording tax is limited to 115% of the fair market value of the Mortgaged Property.",
+   "quote": "the amount secured by the Security Document with respect to such Mortgaged Property shall be limited to one hundred fifteen percent (115%) of the fair market value of such Mortgaged Property",
+   "where": "Section 5.09(g)(G)",
    "part": 7,
    "span": [
     468663,
     468853
    ],
-   "n": 97
+   "n": 104
   },
   {
-   "qid": "collateral",
-   "fact": "Borrower must deliver Account Control Agreements for Deposit Accounts and Securities Accounts (other than Excluded Accounts) within 120 days after the Closing Date, using commercially reasonable efforts; the Administrative Agent may deliver a Notice of Exclusive Control after a Control Triggering Event.",
-   "quote": "the applicable Loan Parties shall use commercially reasonable efforts to deliver an Account Control Agreement with respect each of its Deposit Accounts and Securities Accounts (other than Excluded Accounts)",
-   "where": "Section 5.11(a)-(b)",
+   "qid": "equity_cure",
+   "fact": "Section 5.09(b) and (c) timing for account control agreements gives 120 days after the Closing Date, not an equity cure right.",
+   "quote": "Within one hundred and twenty (120) days after the Closing Date (or such longer period as the Administrative Agent may agree in its reasonable discretion), Holdings and each of its Subsidiaries will establish and maintain the Administrative Agent as its principal depository bank",
+   "where": "Section 5.11(e)",
    "part": 7,
    "span": [
-    470549,
-    470755
+    471561,
+    471840
    ],
-   "n": 98
+   "n": 105
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Negative covenants apply until the Termination Date unless the Required Lenders consent in writing.",
+   "quote": "until the Termination Date, unless the Required Lenders shall otherwise consent in writing, it will not, and will not permit any of its respective Subsidiaries to:",
+   "where": "Article VI preamble",
+   "part": 7,
+   "span": [
+    473362,
+    473525
+   ],
+   "n": 106
   },
   {
    "qid": "incremental",
-   "fact": "Permitted general indebtedness under 6.01(k) is capped at the greater of $10,000,000 and 20% of Consolidated EBITDA for the most recently ended Test Period.",
-   "quote": "does not exceed at any time the greater of (x) $10,000,000 and (y) 20% of Consolidated EBITDA for the most recently ended Test Period;",
+   "fact": "General Indebtedness basket under Section 6.01(k) permits Indebtedness up to the greater of $10,000,000 and 20% of Consolidated EBITDA for the most recent Test Period.",
+   "quote": "(k) Indebtedness of Holdings or any Subsidiary, in an aggregate outstanding principal amount that, together with the aggregate principal amount of any other Indebtedness outstanding pursuant to this Section 6.01(k), does not exceed at any time the greater of (x) $10,000,000 and (y) 20% of Consolidated EBITDA for the most recently ended Test Period;",
    "where": "Section 6.01(k)",
    "part": 7,
    "span": [
-    477881,
-    478015
+    478302,
+    478652
    ],
-   "n": 99
+   "n": 107
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Indebtedness of Subsidiaries that are not Subsidiary Loan Parties is capped at the greater of $5,000,000 and 10% of Consolidated EBITDA for the most recent Test Period.",
+   "quote": "in an aggregate principal amount outstanding that, together with the aggregate principal amount of any other Indebtedness outstanding pursuant to this Section 6.01(l), does not exceed at any time the greater of (x) $5,000,000 and (y) 10% of Consolidated EBITDA for the most recently ended Test Period;",
+   "where": "Section 6.01(l)",
+   "part": 7,
+   "span": [
+    478723,
+    479024
+   ],
+   "n": 108
+  },
+  {
+   "qid": "incremental",
+   "fact": "Unsecured general debt basket under Section 6.01(aa) permits up to $10,000,000 of unsecured Indebtedness whose final maturity is no earlier than the Initial Term Facility Maturity Date.",
+   "quote": "unsecured Indebtedness of Holdings or any Subsidiary in an aggregate principal amount outstanding that, together with the aggregate principal amount of any other Indebtedness outstanding pursuant to this Section 6.01(aa) and any outstanding Permitted Refinancing Indebtedness in respect thereof, does not at any time exceed $10,000,000, provided, that, (x) the final maturity date of any such Indebtedness shall be no earlier than the Initial Term Facility Maturity Date",
+   "where": "Section 6.01(aa)",
+   "part": 7,
+   "span": [
+    482750,
+    483220
+   ],
+   "n": 109
   },
   {
    "qid": "collateral",
-   "fact": "Liens on the Collateral securing Permitted Junior Liens under 6.02(c) must be subject to a Permitted Junior Intercreditor Agreement, and pari passu liens to a Permitted Pari Passu Intercreditor Agreement.",
-   "quote": "in the case of Liens on the Collateral that are (or are intended to be) junior in priority to the Liens on the Collateral securing the Obligations, such Liens shall be subject to a Permitted Junior Intercreditor Agreement",
+   "fact": "Permitted junior liens securing Indebtedness under the basket for acquired debt must be subject to a Permitted Junior Intercreditor Agreement, and pari passu liens to a Permitted Pari Passu Intercreditor Agreement.",
+   "quote": "(ii) in the case of Liens on the Collateral that are (or are intended to be) junior in priority to the Liens on the Collateral securing the Obligations, such Liens shall be subject to a Permitted Junior Intercreditor Agreement, (iii) in the case of Liens on the Collateral that are (or are intended to be) pari passu with the Liens on the Collateral securing the Obligations, such Liens shall be subject to a Permitted Pari Passu Intercreditor Agreement",
    "where": "Section 6.02(c)",
    "part": 7,
    "span": [
-    489932,
-    490153
+    489927,
+    490380
    ],
-   "n": 100
+   "n": 110
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens for general other indebtedness basket of greater of $10,000,000 and 20% of Consolidated EBITDA for the most recent Test Period are permitted.",
+   "quote": "other Liens with respect to property or assets of Holdings or any Subsidiary securing obligations in an aggregate outstanding principal amount that does not at any time exceed the greater of (x) $10,000,000 and (y) 20% of Consolidated EBITDA for the most recently ended Test Period",
+   "where": "Section 6.02(ll)",
+   "part": 7,
+   "span": [
+    503782,
+    504063
+   ],
+   "n": 111
   },
   {
    "qid": "asset_sale_sweep",
-   "fact": "Sale and lease-back transactions under clause (b) are capped at $10,000,000 in aggregate, with Net Proceeds used to prepay Loans as required by Section 2.09(b).",
+   "fact": "Sale and Lease-Back Transactions are permitted up to $10,000,000 in aggregate, with Net Proceeds used to prepay Loans as required by Section 2.09(b).",
    "quote": "in aggregate amount for all such transactions not to exceed $10,000,000, provided, that (i) the Net Proceeds therefrom are used to prepay the Loans to the extent required by Section 2.09(b)",
-   "where": "Section 6.03 Sale and Lease-Back Transactions",
+   "where": "Section 6.03(b)",
    "part": 7,
    "span": [
     508100,
     508289
    ],
-   "n": 101
+   "n": 112
   },
   {
    "qid": "restricted_payments",
-   "fact": "Investments in non-Loan Party Subsidiaries under 6.04(b) are capped at the greater of $5,000,000 and 8% of Consolidated EBITDA for the most recently ended Test Period.",
+   "fact": "Investments in Subsidiaries that are not Subsidiary Loan Parties are capped at the greater of $5,000,000 and 8% of Consolidated EBITDA for the most recent Test Period.",
    "quote": "shall not exceed at any time the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA for the most recently ended Test Period;",
    "where": "Section 6.04(b)",
    "part": 7,
@@ -1224,95 +1356,107 @@
     510608,
     510741
    ],
-   "n": 102
-  },
-  {
-   "qid": "restricted_payments",
-   "fact": "Investments under 6.04(j) are capped at the greater of $10,000,000 and 20% of Consolidated EBITDA for the most recently ended Test Period, with returns on capital replenishing that capacity.",
-   "quote": "not to exceed at any time the sum of (X) the greater of (x) $10,000,000 and (y) 20% of Consolidated EBITDA for the most recently ended Test Period",
-   "where": "Section 6.04(j)",
-   "part": 7,
-   "span": [
-    512933,
-    513079
-   ],
-   "n": 103
+   "n": 113
   },
   {
    "qid": "unrestricted_subs",
-   "fact": "Holdings and its Subsidiaries may not Invest Intellectual Property or other material assets (including any liquor license) in any Person that is not a Loan Party, including by licensing, subject to exceptions for liquor license dispositions to a Liquor License Subsidiary and non-exclusive licenses in the ordinary course.",
-   "quote": "shall not be permitted to Invest Intellectual Property or any other asset (including any liquor license) that is material to Holdings and its Subsidiaries, taken as a whole, in any Person that is not a Loan Party",
+   "fact": "Holdings and its Subsidiaries may not Invest Intellectual Property or any other material asset (including any liquor license) in any Person that is not a Loan Party, including by licensing; exceptions for Liquor License Subsidiary dispositions, Section 6.05(h) or (q) dispositions, and non-exclusive ordinary course licenses.",
+   "quote": "Holdings and its Subsidiaries shall not be permitted to Invest Intellectual Property or any other asset (including any liquor license) that is material to Holdings and its Subsidiaries, taken as a whole, in any Person that is not a Loan Party (including by licensing such Intellectual Property to such persons)",
    "where": "Section 6.04 (final paragraph)",
    "part": 7,
    "span": [
-    520221,
-    520433
+    520191,
+    520501
    ],
-   "n": 104
+   "n": 114
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Holdings and its Subsidiaries may not dispose of material Intellectual Property to a non-Loan Party, including by licensing; exceptions exist for a liquor license disposition to a Liquor License Subsidiary and for non-exclusive licenses in the ordinary course retaining beneficial ownership and same rights to use.",
+   "quote": "provided that the foregoing shall not prohibit (x) the Disposition of any liquor license to a Liquor License Subsidiary or any Disposition pursuant to Section 6.05(h) or (q), or (y) any non-exclusive lease or non-exclusive license of any Intellectual Property in the ordinary course of business",
+   "where": "Section 6.05 (proviso)",
+   "part": 8,
+   "span": [
+    520503,
+    520797
+   ],
+   "n": 115
   },
   {
    "qid": "asset_sale_sweep",
-   "fact": "Asset sale proceeds under Section 6.05(g) must be applied per Section 2.09(b) to the extent required; a non-cash proceeds test requires at least 75% of proceeds in cash or Permitted Investments, with a $2,000,000 per fiscal year basket excluded from that test.",
-   "quote": "at least 75% of the proceeds of such Disposition (except to Loan Parties) consist of cash or Permitted Investments; provided that the provisions of this clause (ii) shall not apply to any individual transaction or series of related transactions involving assets with a fair market value",
-   "where": "Section 6.05 (proviso following 6.05(q))",
+   "fact": "Restaurant dispositions to franchisees require at least 80% of proceeds in cash or Permitted Investments, with Net Proceeds applied per Section 2.09(b).",
+   "quote": "at least 80% of the proceeds of such Disposition consist of cash or Permitted Investments",
+   "where": "Section 6.05(h)",
+   "part": 7,
+   "span": [
+    526423,
+    526512
+   ],
+   "n": 116
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Non-ordinary course dispositions under Section 6.05(g) require at least 75% of proceeds in cash or Permitted Investments, subject to a $2,000,000 per fiscal year exclusion, and Net Proceeds are applied per Section 2.09(b).",
+   "quote": "at least 75% of the proceeds of such Disposition (except to Loan Parties) consist of cash or Permitted Investments; provided that the provisions of this clause (ii) shall not apply to any individual transaction or series of related transactions involving assets with a fair market value, together with all transactions so excluded pursuant to this proviso, not to exceed $2,000,000 in any fiscal year",
+   "where": "Section 6.05 (proviso following clause (q))",
    "part": 7,
    "span": [
     528570,
-    528856
+    528970
    ],
-   "n": 105
+   "n": 117
   },
   {
    "qid": "unrestricted_subs",
-   "fact": "Holdings and its Subsidiaries may not Dispose of material Intellectual Property or other material assets to any Person that is not a Loan Party, including by licensing, subject to the same exceptions.",
-   "quote": "shall not be permitted to Dispose (whether by way of any Restricted Payment, Investment, Lien, sale, conveyance, transfer or other Disposition",
+   "fact": "Holdings and its Subsidiaries may not Dispose of material Intellectual Property or other material asset to any Person that is not a Loan Party, including by Restricted Payment or Investment.",
+   "quote": "Holdings and its Subsidiaries shall not be permitted to Dispose (whether by way of any Restricted Payment, Investment, Lien, sale, conveyance, transfer or other Disposition, and whether in a single transaction or a series of transactions, and whether directly or indirectly) any Intellectual Property or any other asset (including any liquor license) that is material to Holdings and its Subsidiaries, taken as a whole, to any Person that is not a Loan Party",
    "where": "Section 6.05 (final paragraph)",
    "part": 7,
    "span": [
-    530724,
-    530866
+    530694,
+    531152
    ],
-   "n": 106
+   "n": 118
   },
   {
-   "qid": "unrestricted_subs",
-   "fact": "Holdings and its Subsidiaries may not Dispose of Intellectual Property or any other material asset, including by licensing, to any Person that is not a Loan Party, subject to listed exceptions.",
+   "qid": "asset_sale_sweep",
+   "fact": "Holdings and its Subsidiaries may not dispose of Intellectual Property or any other asset (including any liquor license) material to Holdings and its Subsidiaries, taken as a whole, to any Person that is not a Loan Party, including by licensing such Intellectual Property to such persons, subject to listed exceptions.",
    "quote": "shall not be permitted to Dispose (whether by way of any Restricted Payment, Investment, Lien, sale, conveyance, transfer or other Disposition, and whether in a single transaction or a series of transactions, and whether directly or indirectly) any Intellectual Property or any other asset (including any liquor license) that is material to Holdings and its Subsidiaries, taken as a whole, to any Person that is not a Loan Party",
-   "where": "Section 6.05 (preceding paragraph, part 8 of excerpt)",
+   "where": "Section 6.05 (preceding Section 6.06)",
    "part": 8,
    "span": [
     530724,
     531152
    ],
-   "n": 107
+   "n": 119
   },
   {
    "qid": "restricted_payments",
-   "fact": "Management equity repurchase basket: in any fiscal year, capped at the greater of $1,000,000 and 2% of Consolidated EBITDA for the most recent Test Period plus keyman life insurance proceeds, subject to no Default or Event of Default.",
-   "quote": "shall not exceed in any fiscal year the greater of (x) $1,000,000 and (y) 2% of Consolidated EBITDA for the most recently ended Test Period",
+   "fact": "Management equity repurchase Restricted Payments are capped in any fiscal year at the greater of $1,000,000 and 2% of Consolidated EBITDA for the most recent Test Period, plus keyman life insurance proceeds, subject to no Default or Event of Default.",
+   "quote": "shall not exceed in any fiscal year the greater of (x) $1,000,000 and (y) 2% of Consolidated EBITDA for the most recently ended Test Period plus the amount of net proceeds of any keyman life insurance policies",
    "where": "Section 6.06(c)",
    "part": 8,
    "span": [
     535504,
-    535643
+    535713
    ],
-   "n": 108
+   "n": 120
   },
   {
    "qid": "restricted_payments",
-   "fact": "General Restricted Payments basket: aggregate amount in any fiscal year not to exceed the greater of $5,000,000 and 8% of Consolidated EBITDA for the Test Period ended immediately prior, subject to no Default or Event of Default and dollar-for-dollar reduction for certain Investments.",
-   "quote": "Restricted Payments may be made in an aggregate amount during any fiscal year not to exceed the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA for the Test Period ended immediately prior to the date of such Restricted Payment",
+   "fact": "Restricted Payments may be made in an aggregate amount during any fiscal year not to exceed the greater of $5,000,000 and 8% of Consolidated EBITDA for the Test Period ended immediately prior to the date of the Restricted Payment, provided no Default or Event of Default has occurred and is continuing.",
+   "quote": "Restricted Payments may be made in an aggregate amount during any fiscal year not to exceed the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA for the Test Period ended immediately prior to the date of such Restricted Payment; provided that (x) no Default or Event of Default shall have occurred and be continuing",
    "where": "Section 6.06(j)",
    "part": 8,
    "span": [
     536856,
-    537094
+    537182
    ],
-   "n": 109
+   "n": 121
   },
   {
    "qid": "required_lenders",
-   "fact": "Amendments to Holdings or Borrower organizational documents that are materially adverse to Lenders taken as a whole, and the Required Lenders' consent is needed for real property dispositions outside permitted exceptions.",
+   "fact": "Any mortgage, pledge, lease or other encumbrance of real property owned by a Loan Party or Subsidiary to an unaffiliated third party requires the prior written consent of the Required Lenders, subject to listed exceptions.",
    "quote": "any real property owned by any Loan Party or Subsidiary to an unaffiliated third party without the prior written consent of the Required Lenders",
    "where": "Section 6.09(d)",
    "part": 8,
@@ -1320,23 +1464,23 @@
     551259,
     551403
    ],
-   "n": 110
+   "n": 122
   },
   {
    "qid": "financial_covenants",
-   "fact": "Maximum Lease-Adjusted Leverage Ratio is tested at the last day of each Test Period, starting at 5.75:1.00 for Test Period ends December 27, 2026 through July 11, 2027, stepping down to 5.00:1.00 from October 7, 2029 onward.",
-   "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00",
+   "fact": "Maximum Lease-Adjusted Leverage Ratio steps down from 5.75:1.00 for test periods ending December 27, 2026 through July 11, 2027, to 5.50:1.00 for October 3, 2027 through July 9, 2028, to 5.25:1.00 for October 1, 2028 through July 15, 2029, and 5.00:1.00 from October 7, 2029 and each fiscal quarter end thereafter.",
+   "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
    "where": "Section 6.11(a)",
    "part": 8,
    "span": [
     552009,
-    552111
+    552376
    ],
-   "n": 111
+   "n": 123
   },
   {
    "qid": "financial_covenants",
-   "fact": "Minimum Lease-Adjusted Fixed Charge Coverage Ratio must be at least 1.10 to 1.00 for the fiscal quarter ending December 27, 2026 and at least 1.20 to 1.00 for any Test Period thereafter.",
+   "fact": "Minimum Lease-Adjusted Fixed Charge Coverage Ratio is 1.10 to 1.00 as of the fiscal quarter ending December 27, 2026, and 1.20 to 1.00 as of any Test Period thereafter (beginning with the first fiscal quarter ending after December 27, 2026), with annualization adjustments for the quarters ending December 27, 2026, April 18, 2027 and July 11, 2027.",
    "quote": "shall be greater than or equal to 1.10 to 1.00 and (ii) any Test Period (beginning with the first fiscal quarter ending after December 27, 2026), shall be greater than or equal to 1.20 to 1.00",
    "where": "Section 6.11(b)",
    "part": 8,
@@ -1344,19 +1488,19 @@
     552551,
     552743
    ],
-   "n": 112
+   "n": 124
   },
   {
    "qid": "cross_default",
-   "fact": "Event of default occurs if any Material Indebtedness becomes due prior to its scheduled maturity or a holder may cause it to become due, after grace periods.",
-   "quote": "any event or condition occurs that (A) results in any Material Indebtedness becoming due prior to its scheduled maturity or (B) enables or permits (with all applicable grace periods having expired) the holder or holders of any such Indebtedness",
+   "fact": "An Event of Default occurs if any Material Indebtedness becomes due prior to scheduled maturity or may be accelerated, or if any Material Indebtedness is not paid at final maturity; the term Material Indebtedness is not quantified in this excerpt.",
+   "quote": "(i) any event or condition occurs that (A) results in any Material Indebtedness becoming due prior to its scheduled maturity or (B) enables or permits (with all applicable grace periods having expired) the holder or holders of any such Indebtedness",
    "where": "Section 7.01(f)",
    "part": 8,
    "span": [
-    556008,
+    556004,
     556252
    ],
-   "n": 113
+   "n": 125
   },
   {
    "qid": "change_of_control",
@@ -1368,59 +1512,47 @@
     556896,
     556946
    ],
-   "n": 114
+   "n": 126
   },
   {
    "qid": "cross_default",
-   "fact": "Cross-default event of default for Material Indebtedness that becomes due prior to scheduled maturity or is accelerated; Material Indebtedness is defined elsewhere, and the separate judgment default threshold is $10,000,000.",
-   "quote": "the failure by the Borrower, Holdings or any Subsidiary to pay one or more final and non-appealable judgments aggregating in excess of $10,000,000",
+   "fact": "An Event of Default arises on final non-appealable judgments against the Borrower, Holdings or any Subsidiary aggregating in excess of $10,000,000 (not covered by insurance) that are not discharged, waived or stayed for 60 consecutive days.",
+   "quote": "one or more final and non-appealable judgments aggregating in excess of $10,000,000 (to the extent not covered by insurance that has not been denied by the insurer), which judgments are not discharged or effectively waived or stayed for a period of 60 consecutive days",
    "where": "Section 7.01(j)",
    "part": 8,
    "span": [
-    558878,
-    559024
+    558941,
+    559209
    ],
-   "n": 115
-  },
-  {
-   "qid": "guarantors",
-   "fact": "Subsidiary Loan Parties provide Guarantees under the Security Documents guaranteeing the Obligations.",
-   "quote": "the Guarantees pursuant to the Security Documents by the Subsidiary Loan Parties guaranteeing the Obligations shall cease to be in full force and effect",
-   "where": "Section 7.01(l)(iii)",
-   "part": 8,
-   "span": [
-    561538,
-    561690
-   ],
-   "n": 116
-  },
-  {
-   "qid": "required_lenders",
-   "fact": "The Required Lenders may direct the Administrative Agent to accelerate and terminate Commitments upon an Event of Default; the Administrative Agent may act at the request of the Required Lenders.",
-   "quote": "the Administrative Agent may, and shall at the request of the Required Lenders, by notice to the Borrower, take any or all of the following actions",
-   "where": "Section 7.01 (final paragraph)",
-   "part": 8,
-   "span": [
-    562927,
-    563074
-   ],
-   "n": 117
+   "n": 127
   },
   {
    "qid": "equity_cure",
-   "fact": "Equity cure right for Financial Covenant breach: Cure Right may not be exercised more than three times during the term of the Facilities; in each four consecutive fiscal quarter period at least two fiscal quarters must have no Cure Right exercised; written notice must be given on or prior to the Expiration Date (15th Business Day after the compliance certificate is due).",
-   "quote": "(iii) a Cure Right shall not be exercised more than three times during the term of the Facilities",
+   "fact": "The Cure Right may be exercised by written notice to the Administrative Agent on or prior to the Expiration Date, being the 15th Business Day after the date the compliance certificate is required to be delivered.",
+   "quote": "from the last day of the applicable fiscal quarter until the expiration of the 15th Business Day subsequent to the date the certificate calculating such Financial Covenant is required to be delivered",
    "where": "Section 7.03",
    "part": 8,
    "span": [
-    569410,
+    567994,
+    568193
+   ],
+   "n": 128
+  },
+  {
+   "qid": "equity_cure",
+   "fact": "Holdings or a Parent Entity may cure a financial covenant breach by Cure Amount equity contributions treated as increasing Consolidated EBITDAR; a Cure Right may not be exercised more than three times during the term of the Facilities, and in each four consecutive fiscal quarter period at least two fiscal quarters must have no Cure Right exercised.",
+   "quote": "(ii) in each four consecutive fiscal quarter period there shall be at least two fiscal quarters in which a Cure Right is not exercised, (iii) a Cure Right shall not be exercised more than three times during the term of the Facilities",
+   "where": "Section 7.03",
+   "part": 8,
+   "span": [
+    569274,
     569507
    ],
-   "n": 118
+   "n": 129
   },
   {
    "qid": "collateral",
-   "fact": "Collateral Agent holds security interests under Security Documents for the Secured Parties; Guarantees of Subsidiary Loan Parties guarantee the Obligations.",
+   "fact": "The Administrative Agent and the Collateral Agent act under the Security Documents for the Lenders and Issuing Banks and the other Secured Parties, and the Guarantees of the Obligations are provided by Subsidiary Loan Parties under the Security Documents.",
    "quote": "the Collateral Agent as the agent for such Lender or Issuing Bank and the other Secured Parties under the Security Documents",
    "where": "Section 8.01(a)",
    "part": 8,
@@ -1428,71 +1560,59 @@
     572113,
     572237
    ],
-   "n": 119
+   "n": 130
   },
   {
-   "qid": "parties",
-   "fact": "The Administrative Agent is JPMCB (JPMorgan Chase Bank) and the Collateral Agent is a separate agent; Administrative Agent resignation requires successor bank with office in New York.",
-   "quote": "which shall be a bank with an office in New York, New York or an Affiliate of any such bank",
-   "where": "Section 8.05(a)",
+   "qid": "dip_milestones",
+   "fact": "Section 8.01(f) provides that no Agent is authorized to consent to any plan of reorganization affecting the Obligations on behalf of any Lender in a bankruptcy proceeding.",
+   "quote": "Nothing contained herein shall be deemed to authorize any Agent to authorize or consent to or accept or adopt on behalf of any Lender or Issuing Bank any plan of reorganization",
+   "where": "Section 8.01(f)",
    "part": 8,
    "span": [
-    594883,
-    594974
+    581310,
+    581486
    ],
-   "n": 120
+   "n": 131
   },
   {
    "qid": "parties",
-   "fact": "Refers to JPMCB as Administrative Agent acting in different capacities.",
-   "quote": "on the other hand. Without limiting the foregoing, the Loan Parties or their Affiliates may provide information, including updates to previously provided information to JPMCB and/or its Affiliates",
+   "fact": "The Administrative Agent is referred to as JPMCB in the Acknowledgments section, and the Collateral Agent is a separate agent under the Security Documents.",
+   "quote": "on the other hand. Without limiting the foregoing, the Loan Parties or their Affiliates may provide information, including updates to previously provided information to JPMCB",
    "where": "Section 8.06(e)",
    "part": 8,
    "span": [
     608536,
-    608732
+    608710
    ],
-   "n": 121
+   "n": 132
   },
   {
    "qid": "collateral",
-   "fact": "Collateral Agent acts on behalf of the Secured Parties, and the Collateral Agent is authorized to perfect Liens on Collateral pledged for the Obligations.",
-   "quote": "all powers, rights and remedies with respect to the Collateral and the Guarantees under the Loan Documents may be exercised solely by the Collateral Agent on behalf of the Secured Parties",
+   "fact": "The Collateral Agent alone may exercise powers, rights and remedies with respect to the Collateral and the Guarantees on behalf of the Secured Parties; no Secured Party may individually realize on Collateral except setoff under Section 9.06 or filing a proof of claim in an insolvency proceeding.",
+   "quote": "no Secured Party shall have any right individually to realize upon any of the Collateral or to enforce any Guarantee of the Obligations, it being understood and agreed that all powers, rights and remedies with respect to the Collateral and the Guarantees under the Loan Documents may be exercised solely by the Collateral Agent on behalf of the Secured Parties",
    "where": "Section 8.07(a)",
    "part": 9,
    "span": [
-    610678,
+    610505,
     610865
    ],
-   "n": 122
+   "n": 133
   },
   {
    "qid": "collateral",
-   "fact": "The Collateral Agent may credit bid the Obligations at the direction of the Required Lenders, including in Bankruptcy Code sales under Sections 363, 1123 or 1129.",
-   "quote": "the Collateral Agent, at the direction of the Required Lenders, to credit bid all or any portion of the Obligations",
+   "fact": "The Secured Parties authorize the Collateral Agent, at the direction of the Required Lenders, to credit bid all or any portion of the Obligations in sales under Sections 363, 1123 or 1129 of the Bankruptcy Code or other foreclosure sales.",
+   "quote": "The Secured Parties hereby irrevocably authorize the Collateral Agent, at the direction of the Required Lenders, to credit bid all or any portion of the Obligations",
    "where": "Section 8.08",
    "part": 9,
    "span": [
-    612503,
+    612454,
     612618
    ],
-   "n": 123
+   "n": 134
   },
   {
-   "qid": "parties",
-   "fact": "The Collateral Agent is named as a party in the Agreement and the Administrative Agent is JPMCB, with the Joint Lead Arrangers and Documentation Agent referenced.",
-   "quote": "JPMCB, as administrative agent or collateral agent on a syndicated facility",
-   "where": "Section 8.10",
-   "part": 9,
-   "span": [
-    622424,
-    622499
-   ],
-   "n": 124
-  },
-  {
-   "qid": "required_lenders",
-   "fact": "Disqualified Lenders are deemed to consent in the same proportion as non-Disqualified Lenders and may not vote on a plan of reorganization.",
+   "qid": "unrestricted_subs",
+   "fact": "Disqualified Lenders may be deemed to consent in the same proportion as non-Disqualified Lenders, and may not vote on a plan of reorganization, with such votes designated under Section 1126(e) of the Bankruptcy Code.",
    "quote": "each Disqualified Lender will be deemed to have consented in the same proportion as the Lenders that are not Disqualified Lenders consented to such matter",
    "where": "Section 9.04(j)(iii)",
    "part": 9,
@@ -1500,11 +1620,11 @@
     653035,
     653189
    ],
-   "n": 125
+   "n": 135
   },
   {
    "qid": "governing_law",
-   "fact": "The Agreement and other Loan Documents are governed by the laws of the State of New York.",
+   "fact": "This Agreement and the other Loan Documents are governed by the laws of the State of New York.",
    "quote": "SHALL BE CONSTRUED IN ACCORDANCE WITH AND GOVERNED BY THE LAWS OF THE STATE OF NEW YORK",
    "where": "Section 9.07",
    "part": 9,
@@ -1512,23 +1632,23 @@
     666288,
     666375
    ],
-   "n": 126
+   "n": 136
   },
   {
    "qid": "required_lenders",
-   "fact": "Section 9.08(b) provides that the Agreement may be amended in writing by the Borrower and the Required Lenders, and that amendments to the Required Lenders definition or other voting thresholds require each adversely affected Lender's consent.",
-   "quote": "pursuant to an agreement or agreements in writing entered into by the Borrower and the Required Lenders and (z) in the case of any other Loan Document",
-   "where": "Section 9.08(b)",
+   "fact": "Amendments to this Agreement require a written agreement entered into by the Borrower and the Required Lenders.",
+   "quote": "pursuant to an agreement or agreements in writing entered into by the Borrower and the Required Lenders",
+   "where": "Section 9.08(b)(y)",
    "part": 9,
    "span": [
     668050,
-    668200
+    668153
    ],
-   "n": 127
+   "n": 137
   },
   {
    "qid": "required_lenders",
-   "fact": "Each of the following requires the written consent of each Lender directly adversely affected: reducing principal or interest, extending maturity, and similar changes under clause (i).",
+   "fact": "Each Lender directly adversely affected must consent to any reduction or forgiveness of principal, extension of final maturity, or decrease of interest rate on any Loan.",
    "quote": "decrease or forgive the principal amount of, or extend the final maturity of, or decrease the rate of interest or forgive any interest on, any Loan or any L/C Disbursement",
    "where": "Section 9.08(b)(i)",
    "part": 9,
@@ -1536,11 +1656,11 @@
     668453,
     668624
    ],
-   "n": 128
+   "n": 138
   },
   {
    "qid": "required_lenders",
-   "fact": "Changes to the pro rata application of payments in Section 7.02 or Section 2.16(c), or a less than pro rata or different priority application, require the prior written consent of each Lender adversely affected thereby.",
+   "fact": "Waivers of pro rata application of payments under Section 7.02 or Section 2.16(c) require the consent of each Lender adversely affected thereby.",
    "quote": "amend the provisions of Section 7.02 or Section 2.16(c) with respect to the pro rata application of payments required thereby",
    "where": "Section 9.08(b)(iv)",
    "part": 9,
@@ -1548,11 +1668,23 @@
     670529,
     670654
    ],
-   "n": 129
+   "n": 139
   },
   {
    "qid": "required_lenders",
-   "fact": "Releasing all or substantially all of the Collateral or the Subsidiary Loan Parties from their Guarantees requires the consent of each Lender other than a Defaulting Lender.",
+   "fact": "Amendments to the definition of Required Lenders require the consent of each Lender adversely affected thereby.",
+   "quote": "the definition of the terms \u201cRequired Lenders,\u201d \u201cRequired Revolving Facility Lenders\u201d or any other provision hereof specifying the number or percentage of Lenders required",
+   "where": "Section 9.08(b)(v)",
+   "part": 9,
+   "span": [
+    671388,
+    671559
+   ],
+   "n": 140
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Release of all or substantially all of the Collateral or Subsidiary Loan Parties from their Guarantees requires the consent of each Lender other than a Defaulting Lender.",
    "quote": "release all or substantially all of the Collateral or all or substantially all of the Subsidiary Loan Parties",
    "where": "Section 9.08(b)(vi)",
    "part": 9,
@@ -1560,35 +1692,83 @@
     672339,
     672448
    ],
-   "n": 130
+   "n": 141
   },
   {
    "qid": "required_lenders",
-   "fact": "Subordinating the Collateral Agent's Lien on all or substantially all of the Collateral, or subordinating Obligations to other Indebtedness, requires each Lender other than a Defaulting Lender, subject to a carve-out for Senior Indebtedness and debtor in possession financing offered to adversely affected Lenders.",
-   "quote": "subordinate or have the effect of subordinating (a) the Lien of the Collateral Agent on all or substantially all of the Collateral",
+   "fact": "Subordination of the Collateral Agent's Lien on all or substantially all of the Collateral, or of payment rights of the Obligations, requires consent of each Lender other than a Defaulting Lender, subject to an exception for Senior Indebtedness offered to each adversely affected Lender and for debtor in possession financing.",
+   "quote": "subordinate or have the effect of subordinating (a) the Lien of the Collateral Agent on all or substantially all of the Collateral in respect of any of the Obligations to any other Lien",
    "where": "Section 9.08(b)(vii)",
    "part": 9,
    "span": [
     672884,
-    673014
+    673069
    ],
-   "n": 131
+   "n": 142
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Any Defaulting Lender has no right to approve or disapprove amendments, and consents of all Lenders may be given by the applicable Lenders other than Defaulting Lenders.",
+   "quote": "no Defaulting Lender shall have the right to approve or disapprove any amendment, waiver or consent hereunder",
+   "where": "Section 9.08(b) (final paragraph)",
+   "part": 9,
+   "span": [
+    676614,
+    676723
+   ],
+   "n": 143
+  },
+  {
+   "qid": "governing_law",
+   "fact": "Exclusive forum for actions relating to the agreement is the United States District Court for the Southern District of New York, or the New York State Supreme Court in Manhattan if federal court lacks jurisdiction.",
+   "quote": "in any forum other than the United States District Court for the Southern District of New York sitting in the Borough of Manhattan",
+   "where": "Section 9.15(a)",
+   "part": 9,
+   "span": [
+    687594,
+    687724
+   ],
+   "n": 144
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Liens on Collateral may be secured for Obligations under the Guarantee Agreement, and the Administrative Agent and Collateral Agent may enforce rights against Loan Parties under the Guarantee Agreement.",
+   "quote": "or as otherwise provided in the Guarantee Agreement",
+   "where": "Section 9.15(a)",
+   "part": 9,
+   "span": [
+    688750,
+    688801
+   ],
+   "n": 145
+  },
+  {
+   "qid": "governing_law",
+   "fact": "Parties waive objection to venue of suits in any New York State or federal court.",
+   "quote": "any suit, action or proceeding arising out of or relating to this Agreement or the other Loan Documents in any New York State or federal court",
+   "where": "Section 9.15(b)",
+   "part": 10,
+   "span": [
+    689016,
+    689158
+   ],
+   "n": 146
   },
   {
    "qid": "collateral",
-   "fact": "Liens granted to the Collateral Agent by the Loan Parties on Collateral secure the Obligations and are automatically released in specified circumstances, including on the Termination Date.",
-   "quote": "the Liens granted to the Collateral Agent by the Loan Parties on any Collateral shall be automatically released: (i) in full upon the occurrence of the Termination Date",
+   "fact": "Liens granted to the Collateral Agent by the Loan Parties on Collateral are automatically released in full upon the Termination Date, upon certain permitted dispositions, upon lease termination, with Required Lender approval, and on exercise of remedies.",
+   "quote": "the Liens granted to the Collateral Agent by the Loan Parties on any Collateral shall be automatically released: (i) in full upon the occurrence of the Termination Date as set forth in Section 9.18(d) below",
    "where": "Section 9.18(a)",
    "part": 10,
    "span": [
     696792,
-    696960
+    696998
    ],
-   "n": 132
+   "n": 147
   },
   {
    "qid": "required_lenders",
-   "fact": "Release of Liens may be approved by the Required Lenders, or by such other percentage of Lenders whose consent may be required under Section 9.08.",
+   "fact": "Release of a Lien may be approved by the Required Lenders, or by such other percentage of Lenders whose consent may be required under Section 9.08.",
    "quote": "if the release of such Lien is approved, authorized or ratified in writing by the Required Lenders (or such other percentage of the Lenders whose consent may be required in accordance with Section 9.08)",
    "where": "Section 9.18(a)(iv)",
    "part": 10,
@@ -1596,71 +1776,47 @@
     697844,
     698046
    ],
-   "n": 133
+   "n": 148
   },
   {
    "qid": "guarantors",
-   "fact": "Subsidiary Loan Parties guarantee obligations under the Guarantee Agreement, and a Subsidiary Loan Party is released from its Guarantee upon ceasing to be a Subsidiary or becoming an Excluded Subsidiary, subject to exceptions.",
-   "quote": "a Subsidiary Loan Party shall be automatically released from its Guarantee under the Guarantee Agreement upon consummation of any transaction not prohibited hereunder",
+   "fact": "A Subsidiary Loan Party is released from its Guarantee under the Guarantee Agreement upon a permitted transaction causing it to cease being a Subsidiary or becoming an Excluded Subsidiary, but not where it guarantees Material Indebtedness, Other First Lien Debt or Junior Financing, owns material intellectual property, or an Event of Default exists.",
+   "quote": "a Subsidiary Loan Party shall be automatically released from its Guarantee under the Guarantee Agreement upon consummation of any transaction not prohibited hereunder resulting in such Subsidiary ceasing to constitute a Subsidiary",
    "where": "Section 9.18(b)",
    "part": 10,
    "span": [
     699469,
-    699635
+    699699
    ],
-   "n": 134
-  },
-  {
-   "qid": "guarantors",
-   "fact": "A Subsidiary Loan Party is not released from its guarantee if it guarantees or provides credit support for Material Indebtedness, Other First Lien Debt or any Junior Financing, if it owns material intellectual property, or if an Event of Default then exists.",
-   "quote": "(B) such Subsidiary guarantees or otherwise provides security or other credit support for any Material Indebtedness, Other First Lien Debt or any Junior Financing of Holdings or any of its Subsidiaries",
-   "where": "Section 9.18(b)",
-   "part": 10,
-   "span": [
-    701690,
-    701891
-   ],
-   "n": 135
-  },
-  {
-   "qid": "unrestricted_subs",
-   "fact": "No release of a Subsidiary Loan Party may occur where the Subsidiary owns or exclusively licenses material intellectual property or other material assets (including liquor licenses), or where the Subsidiary was designated an Excluded Subsidiary to evade guarantee requirements or to raise capital.",
-   "quote": "(C) such Subsidiary owns or exclusively licenses (or owns or controls the Equity Interests of any Person that owns or exclusively licenses) any intellectual property or other assets (including liquor licenses) that are material to the business of Holdings and its Subsidiaries, taken as a whole",
-   "where": "Section 9.18(b)",
-   "part": 10,
-   "span": [
-    701893,
-    702187
-   ],
-   "n": 136
+   "n": 149
   },
   {
    "qid": "governing_law",
-   "fact": "The excerpt contains a New York State or federal court venue waiver for the Agreement and Loan Documents, but the governing-law clause itself is not in this excerpt; Section 9.24 refers to the Loan Documents being stated to be governed by the laws of the State of New York.",
-   "quote": "the Loan Documents and any Supported QFC may in fact be stated to be governed by the laws of the State of New York and/or of the United States",
+   "fact": "The agreement's choice of law is referenced as New York law in the QFC acknowledgment, which states the Loan Documents are stated to be governed by the laws of the State of New York.",
+   "quote": "notwithstanding that the Loan Documents and any Supported QFC may in fact be stated to be governed by the laws of the State of New York and/or of the United States",
    "where": "Section 9.24",
    "part": 10,
    "span": [
-    713946,
+    713925,
     714088
    ],
-   "n": 137
+   "n": 150
   },
   {
    "qid": "parties",
-   "fact": "Red Robin International, Inc. signs as the Borrower.",
-   "quote": "RED ROBIN INTERNATIONAL, INC., as the Borrower",
+   "fact": "Red Robin International, Inc. signs as the Borrower and Red Robin Gourmet Burgers, Inc. signs as Holdings.",
+   "quote": "RED ROBIN INTERNATIONAL, INC., as the Borrower By: /s/ Mark Graff Name: Mark Graff Title: President, Chief Financial Officer, and Treasurer RED ROBIN GOURMET BURGERS, INC., as Holdings",
    "where": "Signature pages",
    "part": 10,
    "span": [
     715868,
-    715914
+    716052
    ],
-   "n": 138
+   "n": 151
   },
   {
    "qid": "parties",
-   "fact": "JPMorgan Chase Bank, N.A. signs as Administrative Agent and Collateral Agent (also Issuing Bank, Swingline Lender, Initial Term Lender and Initial Revolving Facility Lender).",
+   "fact": "JPMorgan Chase Bank, N.A. signs as Administrative Agent and Collateral Agent, among other capacities.",
    "quote": "JPMORGAN CHASE BANK, N.A., as Administrative Agent, Collateral Agent, Issuing Bank, Swingline Lender, Initial Term Lender and Initial Revolving Facility Lender",
    "where": "Signature pages",
    "part": 10,
@@ -1668,44 +1824,14 @@
     716157,
     716316
    ],
-   "n": 139
+   "n": 152
   }
  ],
  "rejected": [
   {
-   "part": 2,
-   "qid": "date",
-   "quote": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026 (Exhibit 10.1 to the Form 8-K filed October 5, 2026)"
-  },
-  {
-   "part": 3,
-   "qid": "date",
-   "quote": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026 (Exhibit 10.1 to the Form 8-K filed October 5, 2026)"
-  },
-  {
-   "part": 4,
-   "qid": "date",
-   "quote": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026 (Exhibit 10.1 to the Form 8-K filed October 5, 2026)"
-  },
-  {
-   "part": 6,
-   "qid": "date",
-   "quote": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026"
-  },
-  {
-   "part": 8,
-   "qid": "date",
-   "quote": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026"
-  },
-  {
-   "part": 9,
-   "qid": "date",
-   "quote": "Credit Agreement dated as of October 2, 2026 (Exhibit 10.1 to the Form 8-K filed October 5, 2026)"
-  },
-  {
-   "part": 10,
-   "qid": "parties",
-   "quote": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026 (Exhibit 10.1 to the Form 8-K filed October 5, 2026)"
+   "part": 5,
+   "qid": "maturity",
+   "quote": "the date that is five (5) Business Days prior to the applicable Revolving Facility Maturity Date; provided, that if any such Letter of Credit is outstanding or is issued under the Revolving Facility Commitments of any Class after the date that is five (5) Business Days prior to the Revolving Facilit"
   }
  ]
 }
