@@ -39,6 +39,11 @@ showed in December 2026 (quant/research/desk_bakeoff/report.md):
     whole_haiku   Haiku reads the whole document. About $0.15, but a quarter of its answers
                   came back without a quote that supports them; prefer haiku_only.
 
+Under test, not yet run on real documents (see tiered_reader.py): double_read (Haiku reads
+twice), doubt (Haiku answers three times, Sonnet only on doubt), doubt_hard (the same, hard
+questions straight to Sonnet), combined (all three). The aim is Sonnet's completeness at about
+$0.15 a document.
+
 Every run has a dollar cap (--budget): work that would break it is not sent, and is listed.
 
 Environment: ANTHROPIC_API_KEY for read and ask; SEC_USER_AGENT for fetch.
@@ -64,7 +69,11 @@ MODES = ("public", "sealed")
 SUFFIXES = (".htm", ".html", ".txt", ".md", ".pdf")
 ROUTE_LABEL = {"cascade": "Haiku reads, Opus answers", "haiku_only": "Haiku reads, Haiku answers",
                "whole": "Opus reads the whole document", "whole_sonnet": "Sonnet reads the whole document",
-               "whole_haiku": "Haiku reads the whole document"}
+               "whole_haiku": "Haiku reads the whole document",
+               "double_read": "Haiku reads twice, Haiku answers (under test)",
+               "doubt": "Haiku answers three times, Sonnet on doubt (under test)",
+               "doubt_hard": "Three tries, Sonnet on doubt and on hard questions (under test)",
+               "combined": "Two reads, three tries, Sonnet on doubt and on hard questions (under test)"}
 STATUS_LABEL = {"verified": "Verified", "not_found": "Not found", "unverified": "UNVERIFIED"}
 
 
@@ -131,9 +140,7 @@ def log_spend(case: Path, what: str, backend: tr.Backend) -> None:
 
 
 def run_route(backend: tr.Backend, doc: tr.Doc, questions: list[dict], route: str) -> dict:
-    if "whole" in tr.ROUTES[route]:
-        return tr.read_whole(backend, doc, questions, tr.ROUTES[route]["whole"], route)
-    return tr.read_cascade(backend, doc, questions, tr.ROUTES[route], route)
+    return tr.read(backend, doc, questions, route)
 
 
 def memo(doc: tr.Doc, res: dict, questions: list[dict], route: str) -> str:

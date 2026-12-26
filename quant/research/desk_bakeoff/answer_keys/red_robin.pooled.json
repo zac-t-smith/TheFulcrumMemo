@@ -1,0 +1,1205 @@
+{
+ "doc": "red_robin",
+ "title": "Red Robin International, Inc. Credit Agreement dated as of October 2, 2026 (Exhibit 10.1 to the Form 8-K filed October 5, 2026)",
+ "sha256": "abb2923634c732c38848b3376e967090565f73d14ff998598fad7ee605aee37e",
+ "template": "credit_agreement_v1",
+ "kind": "pooled_draft",
+ "author": "code, from the verified answers of: cascade, haiku_only, whole, whole_sonnet, whole_haiku",
+ "checked_by": null,
+ "blind": false,
+ "note": "A draft. Each element is a figure (or, for answers in words, a quoted place) that at least one route stated in a verified answer. Nobody has checked it against the document. It can hold figures that are real but beside the point, and it cannot hold what every route missed. A reviewer sets an element's status to confirmed, wrong or not_needed, and adds what is missing.",
+ "questions": {
+  "parties": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "RED ROBIN INTERNATIONAL, INC., a Nevada corporation (the \u201cBorrower\u201d)",
+     "span": [
+      7735,
+      7803
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "RED ROBIN GOURMET BURGERS, INC., a Delaware corporation (\u201cHoldings\u201d)",
+     "span": [
+      7805,
+      7873
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "TEXAS CAPITAL BANK, as Documentation Agent, JPMORGAN CHASE BANK, N.A., as Administrative Agent and Collateral Agent",
+     "span": [
+      262,
+      377
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "JPMORGAN CHASE BANK, N.A., as administrative agent for the Lenders (in such capacity, together with its successors and permitted assigns, the \u201cAdministrative Agent\u201d) and Collateral Agent (as defined below) for the Secured Parties",
+     "span": [
+      7972,
+      8201
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "\u201cCollateral Agent\u201d shall mean the Administrative Agent acting as collateral agent for the Secured Parties, together with its successors and permitted assigns in such capacity.",
+     "span": [
+      43199,
+      43373
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "date": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "October 2, 2026"
+     ],
+     "quote": "CREDIT AGREEMENT, dated as of October 2, 2026 (this \u201cAgreement\u201d)",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "facilities": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$90,000,000"
+     ],
+     "quote": "The aggregate amount of the Initial Term Loan Commitments as of the Closing Date is $90,000,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$25,000,000"
+     ],
+     "quote": "The aggregate amount of the Lenders\u2019 Revolving Facility Commitments as of (and immediately after giving effect to) the Closing Date is $25,000,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$7,500,000"
+     ],
+     "quote": "the aggregate principal amount of Swingline Loans exceeding the $7,500,000",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "maturity": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "October 2, 2031"
+     ],
+     "quote": "Initial Term Facility Maturity Date\u201d shall mean October 2, 2031.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "pricing": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "3.25%"
+     ],
+     "quote": "3.25% per annum in the case of any SOFR Loan and 2.25% per annum in the case of any ABR Loan",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "2.25%"
+     ],
+     "quote": "3.25% per annum in the case of any SOFR Loan and 2.25% per annum in the case of any ABR Loan",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "3.50 %"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 %",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "2.50 %"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 %",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.50 to 1.00"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 %",
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [
+      "2.75 %"
+     ],
+     "quote": "Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "1.75 %"
+     ],
+     "quote": "Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "4.50 to 1.00"
+     ],
+     "quote": "Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [
+      "1.00%"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 %",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "0.00%"
+     ],
+     "quote": "\u201cFloor\u201d shall mean a rate of interest equal to 0.00%.",
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "amortization": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "December 31, 2026"
+     ],
+     "quote": "the Borrower shall repay the outstanding Initial Term Loans on the last day of each March, June, September and December of each year (commencing on December 31, 2026) and on the Initial Term Facility Maturity Date or, if any such date is not a Business Day, on the next preceding Business Day (each such date being referred to as an \u201cInitial Term Loan Installment Date\u201d), in an aggregate principal amount of such Initial Term Loans equal to (A) in the case of quarterly payments due prior to the applicable Initial Term Facility Maturity Date, an amount equal to the percentage of the aggregate principal amount of such Initial Term Loans outstanding immediately after the Closing Date",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "1.250%"
+     ],
+     "quote": "Occurring during period commencing on the Closing Date and ending on the second year anniversary of the Closing Date 1.250%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "1.875%"
+     ],
+     "quote": "Occurring during the period commencing on the first day immediately after the second anniversary of the Closing Date and ending on the fourth anniversary of the Closing Date 1.875%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "2.50%"
+     ],
+     "quote": "Occurring during the period commencing on the first day immediately after the fourth anniversary of the Closing Date and ending on the day immediately prior to the Initial Term Facility Maturity Date 2.50%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "financial_covenants": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "5.75:1.00"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "December 27, 2026"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.50:1.00"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "October 3, 2027"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.25:1.00"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "October 1, 2028"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.00:1.00"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "October 7, 2029"
+     ],
+     "quote": "December 27, 2026 5.75:1.00 April 18, 2027 5.75:1.00 July 11, 2027 5.75:1.00 October 3, 2027 5.50:1.00 December 26, 2027 5.50:1.00 April 16, 2028 5.50:1.00 July 9, 2028 5.50:1.00 October 1, 2028 5.25:1.00 December 31, 2028 5.25:1.00 April 22, 2029 5.25:1.00 July 15, 2029 5.25:1.00 October 7, 2029 (and the last day of each fiscal quarter ending thereafter) 5.00:1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "1.10 to 1.00"
+     ],
+     "quote": "shall be greater than or equal to 1.10 to 1.00 and (ii) any Test Period (beginning with the first fiscal quarter ending after December 27, 2026), shall be greater than or equal to 1.20 to 1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "1.20 to 1.00"
+     ],
+     "quote": "shall be greater than or equal to 1.10 to 1.00 and (ii) any Test Period (beginning with the first fiscal quarter ending after December 27, 2026), shall be greater than or equal to 1.20 to 1.00",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "incremental": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$20,000,000"
+     ],
+     "quote": "Incremental Amount\u201d shall mean (a) $20,000,000 less (b) the aggregate outstanding principal amount of all Incremental Term Loans and Incremental Revolving Facility Commitments, in each case incurred or established after the Closing Date and outstanding at such time pursuant to Section 2.19.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$10,000,000"
+     ],
+     "quote": "which shall be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or, in each case, such lesser amount approved by the Administrative Agent",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "$5,000,000"
+     ],
+     "quote": "which shall be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or, in each case, such lesser amount approved by the Administrative Agent",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "0.50%"
+     ],
+     "quote": "except that the All-in Yield in respect of any such Other Term Loans may exceed the All-in Yield in respect of such Initial Term Loans on the Closing Date by no more than 0.50%",
+     "status": "unchecked",
+     "from": [
+      "haiku_only",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "asset_sale_sweep": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "100%"
+     ],
+     "quote": "100% of the cash proceeds actually received by Holdings or any Subsidiary (including any cash payments received by way of deferred payment of principal pursuant to a note or installment receivable or purchase price adjustment receivable or otherwise and including casualty insurance settlements and condemnation awards, but only as and when received) from any Asset Sale under any of Section 6.05(g) or Section 6.05(h) or from any Sale and Lease-Back Transactions under Section 6.03",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "five (5) Business Days"
+     ],
+     "quote": "all Net Proceeds and (ii) in the case of Asset Sales under Section 6.05(h), an amount equal to the product of (x) all Net Proceeds multiplied by (y) the Required Refranchising Sale Percentage, in each case, promptly upon receipt thereof (but in no event later than five (5) Business Days after receipt thereof)",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "95%"
+     ],
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [
+      "75%"
+     ],
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "50%"
+     ],
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "25%"
+     ],
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "360 days"
+     ],
+     "quote": "within 360 days of such receipt, to acquire, maintain, develop, construct, improve, upgrade or repair assets useful in the business of Holdings and its Subsidiaries, then such portion of such proceeds shall not constitute Net Proceeds except to the extent not, within 360 days of such receipt, so used; provided, further, that, no net cash proceeds calculated in accordance with the foregoing shall constitute Net Proceeds unless such net cash proceeds shall exceed $2,500,000 in any fiscal year",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [
+      "$2,500,000"
+     ],
+     "quote": "within 360 days of such receipt, to acquire, maintain, develop, construct, improve, upgrade or repair assets useful in the business of Holdings and its Subsidiaries, then such portion of such proceeds shall not constitute Net Proceeds except to the extent not, within 360 days of such receipt, so used; provided, further, that, no net cash proceeds calculated in accordance with the foregoing shall constitute Net Proceeds unless such net cash proceeds shall exceed $2,500,000 in any fiscal year",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [
+      "5.00 to 1.00"
+     ],
+     "quote": "if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%",
+     "status": "unchecked",
+     "from": [
+      "whole"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "ecf_sweep": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "50%"
+     ],
+     "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "25%"
+     ],
+     "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.00 to 1.00"
+     ],
+     "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "4.50 to 1.00"
+     ],
+     "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "0%"
+     ],
+     "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "December 26, 2027"
+     ],
+     "quote": "Excess Cash Flow Period\u201d shall mean each fiscal year of Holdings, commencing with the fiscal year of Holdings ending on December 26, 2027.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "restricted_payments": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$5,000,000"
+     ],
+     "quote": "Restricted Payments may be made in an aggregate amount during any fiscal year not to exceed the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA for the Test Period ended immediately prior to the date of such Restricted Payment; provided that (x) no Default or Event of Default shall have occurred and be continuing",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "8%"
+     ],
+     "quote": "Restricted Payments may be made in an aggregate amount during any fiscal year not to exceed the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA for the Test Period ended immediately prior to the date of such Restricted Payment; provided that (x) no Default or Event of Default shall have occurred and be continuing",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$1,000,000"
+     ],
+     "quote": "shall not exceed in any fiscal year the greater of (x) $1,000,000 and (y) 2% of Consolidated EBITDA for the most recently ended Test Period plus the amount of net proceeds of any keyman life insurance policies",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "2%"
+     ],
+     "quote": "shall not exceed in any fiscal year the greater of (x) $1,000,000 and (y) 2% of Consolidated EBITDA for the most recently ended Test Period plus the amount of net proceeds of any keyman life insurance policies",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "unrestricted_subs": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "Holdings and its Subsidiaries shall not be permitted to Dispose (whether by way of any Restricted Payment, Investment, Lien, sale, conveyance, transfer or other Disposition, and whether in a single transaction or a series of transactions, and whether directly or indirectly) any Intellectual Property or any other asset (including any liquor license) that is material to Holdings and its Subsidiaries, taken as a whole, to any Person that is not a Loan Party",
+     "span": [
+      530694,
+      531152
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Holdings and its Subsidiaries shall not be permitted to Invest Intellectual Property or any other asset (including any liquor license) that is material to Holdings and its Subsidiaries, taken as a whole, in any Person that is not a Loan Party (including by licensing such Intellectual Property to such persons)",
+     "span": [
+      520191,
+      520501
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "provided that the foregoing shall not prohibit (x) the Disposition of any liquor license to a Liquor License Subsidiary or any Disposition pursuant to Section 6.05(h) or (q), or (y) any non-exclusive lease or non-exclusive license of any Intellectual Property in the ordinary course of business",
+     "span": [
+      520503,
+      520797
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "\u201cSubsidiary\u201d shall mean, unless the context otherwise requires, a subsidiary of Holdings.",
+     "span": [
+      210431,
+      210519
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "whole_haiku"
+   ]
+  },
+  "cross_default": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$10,000,000"
+     ],
+     "quote": "Material Indebtedness\u201d shall mean Indebtedness (other than Loans) of any one or more of Holdings or any Subsidiary in an aggregate principal amount exceeding $10,000,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "change_of_control": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "35%"
+     ],
+     "quote": "(x) 35% or more of the total voting power of all of the outstanding Voting Shares of Holdings or (y) 35% or more of the economics interests of all of the outstanding Equity Interests of Holdings;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "100%"
+     ],
+     "quote": "(c) Holdings shall fail to own directly 100% of the issued and outstanding Equity Interests of the Borrower.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "required_lenders": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "50%"
+     ],
+     "quote": "that, taken together, represent more than 50% of the sum of (w) all Loans (other than Swingline Loans) outstanding",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "two (2)"
+     ],
+     "quote": "at any time there are two (2) or more unaffiliated Lenders, Required Lenders shall include at least two (2) unaffiliated Lenders.",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "collateral": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "\u201cCollateral\u201d shall mean all the \u201cCollateral\u201d (or equivalent term) as defined in any Security Document and shall also include any Mortgaged Properties and all other property that is subject to (or required or intended to be subject to) any Lien in favor of the Administrative Agent, the Collateral Agent or any Subagent for the benefit of the Secured Parties pursuant to any Security Document.",
+     "span": [
+      42806,
+      43197
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "all outstanding Equity Interests directly owned by the Loan Parties, other than Excluded Securities",
+     "span": [
+      44073,
+      44172
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "in favor of the Collateral Agent (for the benefit of the Secured Parties), in each case, a legal, valid and enforceable first ranking security interest in the Collateral described therein and proceeds thereof (in each case, subject to Permitted Liens)",
+     "span": [
+      406641,
+      406892
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(ii) in the case of Liens on the Collateral that are (or are intended to be) junior in priority to the Liens on the Collateral securing the Obligations, such Liens shall be subject to a Permitted Junior Intercreditor Agreement, (iii) in the case of Liens on the Collateral that are (or are intended to be) pari passu with the Liens on the Collateral securing the Obligations, such Liens shall be subject to a Permitted Pari Passu Intercreditor Agreement",
+     "span": [
+      489927,
+      490380
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Other First Liens\u201d shall mean Liens on the Collateral that are pari passu with the Liens thereon securing the Facilities",
+     "span": [
+      163892,
+      164012
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Junior Liens\u201d shall mean Liens on the Collateral that are junior to the Liens thereon securing the Initial Term Facility pursuant to a Permitted Junior Intercreditor Agreement",
+     "span": [
+      145489,
+      145664
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "The Obligations constitute \u201cSenior Debt\u201d (or the equivalent thereof) under the documentation governing any Material Indebtedness (other than the Obligations under this Agreement) of any Loan Party permitted to be incurred hereunder constituting Indebtedness that is subordinated in right of payment to the Obligations.",
+     "span": [
+      416420,
+      416738
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "$2,500,000"
+     ],
+     "quote": "\u201cMaterial Real Property\u201d shall mean any parcel or parcels of Real Property located in the United States now or hereafter owned in fee by Holdings, the Borrower or any Subsidiary Loan Party and having an estimated fair market value of at least $2,500,000 (on a per-property basis)",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "guarantors": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "Guarantors\u201d shall mean Holdings and each Subsidiary Loan Party.",
+     "span": [
+      125335,
+      125398
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "each Wholly Owned Subsidiary of Holdings that is organized in the United States and is not an Excluded Subsidiary (other than the Borrower)",
+     "span": [
+      210559,
+      210698
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "each Subsidiary that is not a Wholly Owned Subsidiary (for so long as such Subsidiary remains a non-Wholly Owned Subsidiary)",
+     "span": [
+      108499,
+      108623
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "any Subsidiary that is not organized or incorporated under the laws of the United States",
+     "span": [
+      109887,
+      109975
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(ii) from each Guarantor, a counterpart of the Guarantee Agreement",
+     "span": [
+      43906,
+      43972
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(h) each Liquor License Subsidiary.",
+     "span": [
+      109981,
+      110016
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "equity_cure": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "15th Business Day"
+     ],
+     "quote": "from the last day of the applicable fiscal quarter until the expiration of the 15th Business Day subsequent to the date the certificate calculating such Financial Covenant is required to be delivered",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "dip_milestones": {
+   "found": false,
+   "elements": [],
+   "said_not_found": [
+    "cascade",
+    "haiku_only",
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "governing_law": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "SHALL BE CONSTRUED IN ACCORDANCE WITH AND GOVERNED BY THE LAWS OF THE STATE OF NEW YORK",
+     "span": [
+      666288,
+      666375
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "in any forum other than the United States District Court for the Southern District of New York sitting in the Borough of Manhattan",
+     "span": [
+      687594,
+      687724
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    }
+   ],
+   "said_not_found": []
+  }
+ }
+}

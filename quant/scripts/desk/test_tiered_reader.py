@@ -8,11 +8,14 @@ planted sentences in a made-up agreement, and an "analyst" that answers from
 whatever the ledger or the passages contain. Faults are planted on purpose:
 the reader invents one quote, the analyst's first answer on the margin can
 carry a number that is not in its quote, and its first answer on the
-cross-default can be marked incomplete.
+cross-default can be marked incomplete. For the routes under test, a second
+reader catches a sentence the first one misses, and one of three first answers
+can be made to disagree with the other two.
 """
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 import tempfile
@@ -39,6 +42,10 @@ QUESTIONS = [
     {"id": "cross_default", "question": "What is the cross-default threshold?", "hints": ["other Indebtedness"]},
     {"id": "ecf_sweep", "question": "Is there an excess cash flow sweep?", "hints": ["Excess Cash Flow"]},
 ]
+
+
+# A sentence only the second reader (the inventory pass) catches.
+SECOND_ONLY = {"facilities": "No Incremental Facility may exceed $75,000,000 in aggregate principal amount at any time outstanding."}
 
 
 def make_agreement() -> str:
@@ -82,16 +89,29 @@ def responder(state: dict):
         return ans
 
     def respond(call: tr.Call):
-        if call.stage == "extract":
+        if call.stage in ("extract", "extract_whole"):
             facts = find(call.user)
             if 'part="1 of' in call.user:
                 facts.append({"qid": "ecf_sweep", "fact": "There is a 50% sweep.", "where": "invented",
                               "quote": "The Borrower shall prepay the Loans with 50% of Excess Cash Flow each year."})
             return {"facts": facts}
+        if call.stage == "inventory":           # the second reader: shorter quotes, one extra catch, one miss, some noise
+            facts = [dict(f, quote=f["quote"][12:]) for f in find(call.user) if f["qid"] != "date"]
+            for qid, sentence in SECOND_ONLY.items():
+                if tr.norm(sentence) in tr.norm(call.user):
+                    facts.append({"qid": qid, "fact": sentence, "quote": sentence, "where": "planted"})
+            if tr.norm(FILLER) in tr.norm(call.user):
+                facts.append({"qid": "other", "fact": "Delivery of documents.", "quote": FILLER[:90], "where": "filler"})
+            return {"facts": facts}
         qids = call.schema["properties"]["answers"]["items"]["properties"]["qid"]["enum"]
         if state.get("skip") and call.stage == state["skip"]:
             return "schema_enforcement_failed"
-        return {"answers": [answer(q, call.user, call.stage == "synth") for q in qids]}
+        out = {q: answer(q, call.user, call.stage == "synth") for q in qids}
+        if call.key.endswith(":try2") and state.get("split_found") in out:      # one of three says "not found"
+            out[state["split_found"]] = answer(state["split_found"], "", True)
+        if call.key.endswith(":try3") and state.get("split_figure") in out:     # one of three gives another number
+            out[state["split_figure"]].update(answer="It is 5.25%.", figures=["5.25%"])
+        return {"answers": list(out.values())}
 
     return respond
 
@@ -104,6 +124,19 @@ def run_cascade(cap: float = 5.0, cache: Path | None = None, **state):
     tr.CHUNK_CHARS = 12_000
     try:
         res = tr.read_cascade(backend, doc, QUESTIONS, tr.ROUTES["cascade"])
+    finally:
+        tr.CHUNK_CHARS = old
+    return res, gov, backend, doc
+
+
+def run_route(name: str, questions: list[dict] | None = None, text: str | None = None, cap: float = 5.0, **state):
+    gov = tr.Governor(cap)
+    backend = tr.MockBackend(gov, responder(state))
+    doc = tr.Doc("acme", "Acme test agreement", text or make_agreement())
+    old = tr.CHUNK_CHARS
+    tr.CHUNK_CHARS = 12_000
+    try:
+        res = tr.read(backend, doc, questions or QUESTIONS, name)
     finally:
         tr.CHUNK_CHARS = old
     return res, gov, backend, doc
@@ -233,6 +266,14 @@ def test_cache_means_nothing_is_paid_twice():
         second, gov2, backend2, _ = run_cascade(cache=Path(d))
         assert gov1.spent > 0 and gov2.spent == 0.0 and not backend2.calls
         assert [a["status"] for a in first["answers"]] == [a["status"] for a in second["answers"]]
+        # The cache remembers what each reply cost, so a read served from it still knows its own price.
+        assert second["usd_total"] == 0.0 and second["usd_alone"] == first["usd"] == first["usd_alone"]
+        assert second["usd_alone_total"] == first["usd_total"] > 0
+        for path in Path(d).glob("*.json"):                              # cache files from before the cost was kept
+            path.write_text(json.dumps(json.loads(path.read_text())["reply"]))
+        third, gov3, backend3, _ = run_cascade(cache=Path(d))
+        assert gov3.spent == 0.0 and not backend3.calls and third["usd_alone_total"] == 0.0
+        assert [a["status"] for a in first["answers"]] == [a["status"] for a in third["answers"]]
 
 
 def test_whole_document_arm():
@@ -324,6 +365,250 @@ def test_sealed_case_is_never_sent():
             assert not called and not (case / "desk" / "answers").exists()
     finally:
         desk.make_backend = real
+
+
+def test_number_check_rounding_and_basis_points():
+    ok = lambda answer, quote: tr.number_check(answer, [], [quote])      # noqa: E731
+    assert tr.number_check("", ["$1.2 billion"], ["Commitments of 1,200 million"]) == ([], [])          # same number
+    assert ok("about $1.2 billion", "a total of $1,235,000,000") == ([], ["1200000000 stands for 1235000000"])
+    assert ok("$1.4 billion", "a total of $1,340,000,000") == (["1400000000"], [])                      # 1.34 rounds to 1.3
+    assert ok("$1 billion", "a total of $1,400,000,000") == (["1000000000"], [])                        # rounds, but 40% away
+    assert ok("approximately 4.5x", "shall not exceed 4.47 to 1.00")[0] == []
+    assert ok("about 100 days", "within 60 days") == (["100"], [])
+    assert ok("$350,000,000", "$350.4 million")[0] == ["350000000"]                                     # exact figures stay exact
+    assert ok("a margin of 350 bps", "plus 3.50% per annum") == ([], [])
+    assert ok("a margin of 3.50%", "plus 350 basis points") == ([], [])
+    assert ok("a margin of 350 bps", "plus 3.75% per annum") == (["350"], [])
+
+
+def test_quote_kinds():
+    doc = tr.Doc("acme", "Acme", make_agreement())
+    a, b = PLANTED["maturity"], PLANTED["pricing"]
+    assert tr.quote_kind(doc.ntext, "March 3") == "too_short"
+    assert tr.quote_kind(doc.ntext, a[:40] + " ... " + b[20:70]) == "stitched"
+    assert tr.quote_kind(doc.ntext, "... " + b[20:70]) == "stitched"
+    assert tr.quote_kind(doc.ntext, a.replace("fifth", "5th")) == "reworded"
+    assert tr.quote_kind(doc.ntext, "The Borrower shall prepay the Loans with 50% of Excess Cash Flow each year.") == "invented"
+
+
+def test_unsupported_numbers_are_split_from_invented_ones():
+    doc = tr.Doc("acme", "Acme", make_agreement())
+    raw = {"qid": "pricing", "found": True, "answer": "The margin is 4.50%, the facility is $350,000,000 and the floor is 0.75%.",
+           "figures": ["4.50%", "$350,000,000", "0.75%"], "quotes": [PLANTED["pricing"], "A floor of 0.75% applies to all Loans."]}
+    ans = tr.check_answer(raw, doc, "test")
+    assert ans["status"] == "unverified" and ans["bad_quotes"] == ["invented"], ans
+    assert ans["unsupported"] == {"elsewhere": ["350000000"], "nowhere": ["0.75"]}, ans["unsupported"]
+
+
+def test_chapman_and_merge_reads():
+    c = tr.chapman(20, 18, 12)
+    assert c["seen"] == 26 and 29 < c["estimated_total"] < 30 and c["reliable"], c
+    assert tr.chapman(3, 2, 0)["estimated_total"] == 11 and not tr.chapman(3, 2, 0)["reliable"]       # defined at zero overlap
+    fact = lambda qid, a, b: {"qid": qid, "fact": "f", "quote": "q", "where": "w", "part": 1, "span": [a, b]}   # noqa: E731
+    first = [fact("pricing", 100, 200), fact("maturity", 500, 600), fact("date", 900, 950)]
+    second = [fact("facilities", 120, 220),       # overlaps the pricing quote: the same catch, whatever its tag
+              fact("maturity", 590, 700),         # shares 10 characters with the maturity quote: not the same catch
+              fact("other", 2000, 2100),          # bears on no question: outside the counts
+              fact("pricing", 3000, 3100)]        # only the second read caught it
+    joined = merge = tr.merge_reads(first, second, ["pricing", "maturity", "date", "facilities"])
+    assert joined["stats"]["all"] | {"sd": 0, "estimated_total": 0, "estimated_missed": 0} == {
+        "read_1": 3, "read_2": 3, "both": 1, "seen": 5, "estimated_total": 0, "estimated_missed": 0, "sd": 0,
+        "reliable": False}, joined["stats"]["all"]
+    assert joined["stats"]["by_question"]["pricing"]["both"] == 1 and joined["stats"]["by_question"]["pricing"]["read_2"] == 2
+    assert joined["stats"]["added_by_second_read"] == {"facilities": 1, "maturity": 1, "pricing": 1}
+    assert [f["span"][0] for f in merge["facts"]] == [100, 120, 500, 590, 900, 3000]                   # "other" is left out
+    assert [f["n"] for f in merge["facts"]] == [1, 2, 3, 4, 5, 6] and [f["read"] for f in merge["facts"]] == [1, 2, 1, 2, 1, 2]
+
+
+def test_double_read_route():
+    text = make_agreement() + "\n" + SECOND_ONLY["facilities"] + "\n" + FILLER
+    res, gov, backend, doc = run_route("double_read", text=text)
+    stages = [c.stage for c in backend.calls]
+    first = [c for c in backend.calls if c.stage == "extract"]
+    second = [c for c in backend.calls if c.stage == "inventory"]
+    assert second and "extract" in stages and stages.count("synth") == 1
+    assert len(second[0].user) < len(first[0].user) * 0.7                # the second read starts on a shorter first chunk
+    tags = lambda c: c.schema["properties"]["facts"]["items"]["properties"]["qid"]["enum"]      # noqa: E731
+    assert "other" in tags(second[0]) and "other" not in tags(first[0])
+    stats = res["ledger"]["double_read"]
+    assert stats["all"]["read_1"] == 5 and stats["all"]["read_2"] == 5 and stats["all"]["both"] == 4, stats["all"]
+    assert not stats["all"]["reliable"]                                  # four facts caught by both: too few to act on
+    assert stats["added_by_second_read"] == {"facilities": 1}, stats
+    added = [f for f in res["facts"] if f["read"] == 2]
+    assert len(added) == 1 and "$75,000,000" in added[0]["quote"]
+    assert "$75,000,000" in next(c for c in backend.calls if c.stage == "synth").user
+    ev = {e["qid"]: e for e in res["events"] if e["step"] == "second_read"}
+    assert ev["facilities"]["changed"] and not ev["pricing"]["changed"] and len(ev) == len(QUESTIONS)
+    assert res["usd"]["inventory"] > 0 and abs(res["usd_total"] - gov.spent) < 1e-3
+
+
+def test_three_tries_that_agree_are_not_escalated():
+    res, gov, backend, doc = run_route("doubt")
+    tries = [c for c in backend.calls if c.stage == "synth"]
+    assert len(tries) == 3 and len({c.user for c in tries}) == 3         # three requests, the ledger in three orders
+    assert {c.model for c in tries} == {tr.HAIKU} and "verdict" in str(tries[0].schema)
+    assert not [c for c in backend.calls if c.stage == "escalate"]
+    by = {a["qid"]: a for a in res["answers"]}
+    assert all(a["tries"]["agree"] and not a["escalated"] for a in by.values())
+    assert by["pricing"]["status"] == "verified" and by["ecf_sweep"]["status"] == "not_found"
+    extra = [e for e in res["events"] if e["step"] == "extra_tries"]
+    assert len(extra) == len(QUESTIONS) and not any(e["changed"] for e in extra)   # the two extra tries bought nothing
+
+
+def test_tries_that_disagree_go_to_the_stronger_model():
+    res, gov, backend, doc = run_route("doubt", split_found="maturity", split_figure="pricing")
+    esc = [c for c in backend.calls if c.stage == "escalate"]
+    assert len(esc) == 1 and esc[0].model == tr.SONNET
+    assert esc[0].schema["properties"]["answers"]["items"]["properties"]["qid"]["enum"] == ["maturity", "pricing"]
+    assert "the first answers disagreed: some gave 4.50%, 5.25% and others did not" in esc[0].user
+    assert "settle exactly that from the text" in esc[0].user
+    by = {a["qid"]: a for a in res["answers"]}
+    assert by["maturity"]["tries"]["doubts"] == ["the first answers disagree on whether the text settles it"]
+    assert by["pricing"]["tries"]["doubts"] == ["the first answers disagree on the figures"]
+    assert by["pricing"]["tries"]["statuses"] == ["verified", "verified", "unverified"]
+    assert by["pricing"]["status"] == "verified" and by["pricing"]["path"] == "ledger+raw" and "4.50%" in by["pricing"]["figures"]
+    assert by["date"]["path"] == "ledger" and not by["date"]["escalated"]
+    ev = {(e["step"], e["qid"]): e for e in res["events"]}
+    assert ev[("extra_tries", "pricing")]["changed"] and not ev[("extra_tries", "date")]["changed"]
+    assert not ev[("escalate", "pricing")]["changed"]                    # the stronger model confirmed the first answer
+    assert ("escalate", "date") not in ev and abs(res["usd_total"] - gov.spent) < 1e-3
+
+
+def test_hard_questions_go_straight_to_the_stronger_model():
+    hard = [dict(q, hard=True) if q["id"] == "cross_default" else q for q in QUESTIONS]
+    res, gov, backend, doc = run_route("doubt", questions=hard)
+    assert not [c for c in backend.calls if c.stage == "escalate"]       # the plain doubt route ignores the mark
+    res, gov, backend, doc = run_route("doubt_hard", questions=hard)
+    esc = [c for c in backend.calls if c.stage == "escalate"]
+    assert len(esc) == 1 and esc[0].schema["properties"]["answers"]["items"]["properties"]["qid"]["enum"] == ["cross_default"]
+    a = next(a for a in res["answers"] if a["qid"] == "cross_default")
+    assert a["escalated"] == ["the question is marked hard"] and a["status"] == "verified" and a["path"] == "ledger+raw"
+    res, gov, backend, doc = run_route("combined", questions=hard, split_figure="pricing")
+    assert {c.stage for c in backend.calls} == {"extract", "inventory", "synth", "escalate"}
+
+
+def test_raw_text_budget_goes_to_the_highest_priority_questions():
+    hard = [dict(q, hard=True) if q["id"] == "cross_default" else q for q in QUESTIONS]
+    old = tr.ESCALATE_CHARS
+    tr.ESCALATE_CHARS = 8_000            # room for one question's passages
+    try:
+        res, gov, backend, doc = run_route("doubt_hard", questions=hard, split_found="date")
+    finally:
+        tr.ESCALATE_CHARS = old
+    esc = [c for c in backend.calls if c.stage == "escalate"]
+    assert esc[0].schema["properties"]["answers"]["items"]["properties"]["qid"]["enum"] == ["cross_default"]
+    date = next(a for a in res["answers"] if a["qid"] == "date")
+    assert date["notes"] == ["not escalated: the raw-text budget was used up"] and date["status"] == "verified"
+
+
+def test_doubts_are_found_in_code():
+    def ans(figures, spans, found=True, verdict="n/a"):
+        return {"found": found, "figures": figures, "quote_spans": spans, "verdict": verdict, "status": "verified"}
+    assert tr.doubts([ans(["$1.2 billion"], [[10, 90]]), ans(["1,200 million"], [[40, 120]]), ans(["$1,200,000,000"], [[0, 50]])]) == []
+    assert tr.doubts([ans(["$1.2 billion"], [[10, 90]]), ans(["$1,235,000,000"], [[40, 120]])]) == []            # rounding room
+    assert tr.doubts([ans(["350 bps"], [[10, 90]]), ans(["3.50%"], [[40, 120]])]) == []
+    assert tr.doubts([ans(["50%"], [[10, 90]]), ans(["50%", "25%"], [[40, 120]])]) == ["the first answers disagree on the figures"]
+    assert tr.doubts([ans([], [[10, 90]], verdict="yes"), ans([], [[40, 120]], verdict="no")]) == ["the first answers disagree on yes or no"]
+    assert tr.doubts([ans(["50%"], [[10, 90]]), ans(["50%"], [[400, 520]])]) == ["the first answers quote different places"]
+    assert tr.doubts([ans([], [], found=False), ans([], [], found=False)]) == []
+    assert tr.same_answer(ans(["$1.2 billion"], [[10, 90]]), ans(["1,200 million"], [[400, 500]]))
+    assert not tr.same_answer(ans([], [[10, 90]]), ans([], [[400, 500]]))           # no figures: the place decides
+
+
+def test_second_look_finds_the_definition_a_first_answer_lacked():
+    floor = "\u201cFloor\u201d means a rate of interest equal to 0.00% per annum."
+    text = "\n".join([FILLER] * 300 + [floor] + [FILLER] * 300 + [PLANTED["pricing"]] + [FILLER] * 50)
+    doc = tr.Doc("acme", "Acme", text)
+    q = {"id": "pricing", "question": "What is the margin?", "hints": ["Applicable Margin"]}
+    assert tr.terms_in("the first answer lacked: the definition of Floor and of \u201cBenchmark Replacement\u201d") == [
+        "Floor", "Benchmark Replacement"]
+    plain = tr.passages_for(doc, q, [], 7_000)
+    assert not any("0.00%" in doc.text[a:b] for a, b in plain)
+    wins = tr.passages_for(doc, q, [], 7_000, tr.terms_in("the first answer lacked: the level of the Floor"))
+    assert "0.00% per annum" in doc.text[wins[0][0]:wins[0][1]]                     # the definition comes first
+    assert any("4.50% per annum" in doc.text[a:b] for a, b in wins)                 # and the question's own term is still there
+
+
+def test_control_routes():
+    res, gov, backend, doc = run_route("parts_unchecked")
+    synth = next(c for c in backend.calls if c.stage == "synth")
+    assert "50% of Excess Cash Flow each year" in synth.user                        # the invented quote was not filtered out
+    assert "have not been checked" in synth.system and "was checked by code" not in synth.system
+    assert not [c for c in backend.calls if c.stage == "escalate"]
+    assert res["ledger"]["rejected_kinds"] == {"invented": 1}
+    assert [f["qid"] for f in res["facts"] if f["span"] is None] == ["ecf_sweep"]    # kept, and marked as not located
+    res, gov, backend, doc = run_route("whole_ledger", bad_margin=True)
+    whole = [c for c in backend.calls if c.stage == "extract_whole"]
+    assert len(whole) == 1 and len(whole[0].user) > len(doc.text) and res["ledger"]["parts"] == 1
+    assert [c.stage for c in backend.calls] == ["extract_whole", "synth"]            # no second look, even for a failed check
+    assert next(a for a in res["answers"] if a["qid"] == "pricing")["status"] == "unverified"
+    assert "was checked by code" in tr.SYNTH_SYSTEM                                  # the sentence the control swaps out
+
+
+def test_answer_key_pool_score_and_gap():
+    import answer_key as ak
+    doc = tr.Doc("acme", "Acme test agreement", make_agreement())
+    full = tr.read_whole(tr.MockBackend(tr.Governor(5.0), responder({})), doc, QUESTIONS)
+    thin = tr.read_whole(tr.MockBackend(tr.Governor(5.0), responder({})), doc, QUESTIONS)
+    by = {a["qid"]: a for a in thin["answers"]}
+    by["maturity"].update(found=False, figures=[], answer="The text does not say.")                          # one arm misses it
+    by["pricing"].update(answer="The margin is 450 bps.", figures=["450 bps"])                                # the same rate, written another way
+    by["facilities"].update(answer="About $0.35 billion and $9,000,000.", figures=["about $0.35 billion", "$9,000,000"])
+    thin["answers"] = [tr.check_answer(a, doc, "whole document") for a in thin["answers"]]
+    assert [a["status"] for a in thin["answers"]] == ["verified", "unverified", "not_found", "verified", "verified", "not_found"]
+    run = {"docs": [{"id": "acme", "title": doc.title, "sha256": "x"}], "template": "mini",
+           "results": {"full": [full], "thin": [thin]}}
+    keys = ak.pool(run)
+    key = keys["acme"]
+    assert key["kind"] == "pooled_draft" and key["checked_by"] is None and not key["blind"]
+    assert [e["figures"] for e in key["questions"]["pricing"]["elements"]] == [["4.50%"]]                    # 450 bps is not a second element
+    assert key["questions"]["maturity"]["elements"][0]["from"] == ["full"] and key["questions"]["maturity"]["said_not_found"] == ["thin"]
+    assert not key["questions"]["ecf_sweep"]["found"] and not key["questions"]["ecf_sweep"]["elements"]
+    scores = ak.score_run(run, keys)
+    assert scores["full"]["total"]["covered_verified"] == scores["full"]["total"]["elements"] == 5
+    t = scores["thin"]["total"]
+    # The flagged facilities answer states the $350,000,000 (as "$0.35 billion"), so it counts under "any answer" only;
+    # its $9,000,000 is in no element.
+    assert (t["covered_verified"], t["covered"], t["not_in_key"], t["absent_agrees"]) == (3, 4, 1, 1), t
+    assert scores["thin"]["by_question"]["acme"]["maturity"]["missed"] == ["March 3, 2036"]
+    assert "| thin | 5 | 3 | 60% | 4 | 1 |" in "\n".join(ak.table(scores))
+    # A hand key gets the same code checks as a model answer, and wins over a pooled draft.
+    hand = ak.blank("acme", doc.title, QUESTIONS, "mini")
+    assert ak.score_run(run, {"acme": hand})["full"]["total"]["elements"] == 0                             # empty elements score nothing
+    hand["questions"]["pricing"]["elements"] = [
+        {"say": "Term SOFR margin", "figures": ["4.50%"], "quote": PLANTED["pricing"], "status": "unchecked"},
+        {"say": "Base rate margin", "figures": ["3.50%"], "quote": "3.50% per annum in the case of Base Rate Loans", "status": "unchecked"}]
+    hand["questions"]["maturity"]["elements"] = [{"say": "Maturity", "figures": ["March 3, 2037"], "quote": PLANTED["maturity"]}]
+    problems = ak.check_key(hand, doc)
+    assert problems == ["maturity element 1: figures not in its quote: 2037",
+                        "pricing element 2: quote not in the document (invented)"], problems
+    assert hand["questions"]["pricing"]["elements"][0]["span"] == list(doc.ntext.find(PLANTED["pricing"]))
+    g = ak.gap(hand, key)
+    assert g["only_in_blind"] == {"maturity": ["Maturity"], "pricing": ["Base rate margin"]}, g      # what the drafts would have hidden
+    assert g["only_in_draft"]["maturity"] == ["March 3, 2036"] and "pricing" not in g["only_in_draft"], g
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "acme.pooled.json").write_text(json.dumps(key))
+        (Path(d) / "acme.hand.json").write_text(json.dumps(hand))
+        assert ak.load_keys(Path(d))["acme"]["kind"] == "hand" and ak.load_keys(Path(d), "pooled_draft")["acme"]["kind"] == "pooled_draft"
+
+
+def test_reused_answers_are_checked_again():
+    import bakeoff
+    doc = tr.Doc("acme", "Acme test agreement", make_agreement())
+    res = tr.read_whole(tr.MockBackend(tr.Governor(5.0), responder({})), doc, QUESTIONS)
+    by = {a["qid"]: a for a in res["answers"]}
+    for a in res["answers"]:                                 # as an earlier run saved them: without the newer fields
+        a.pop("bad_quotes"), a.pop("unsupported")
+    by["pricing"].update(answer="The margin is 450 bps.", figures=["450 bps"], status="unverified",
+                         problems=["numbers not in the quotes: 450"])            # what the earlier number check said
+    by["facilities"].update(figures=["$350,000,000", "$75,000,000"])             # and one it would have caught either way
+    by["date"].update(found=False, status="unverified", problems=["request failed: overloaded"])
+    assert bakeoff.recheck(res, doc) == 2
+    by = {a["qid"]: a for a in res["answers"]}
+    assert by["pricing"]["status"] == "verified" and by["pricing"]["notes"] == ["was unverified under the checks of the run it came from"]
+    assert by["facilities"]["status"] == "unverified" and by["facilities"]["unsupported"] == {"elsewhere": [], "nowhere": ["75000000"]}
+    assert by["date"]["status"] == "unverified" and by["date"]["problems"] == ["request failed: overloaded"]
+    assert all("bad_quotes" in a and "first_status" in a for a in res["answers"])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,959 @@
+{
+ "doc": "sabre",
+ "title": "Sabre GLBL Inc. First Lien Pari Passu Credit Agreement dated as of September 28, 2026 (Exhibit 10.2 to the Form 8-K filed September 28, 2026)",
+ "sha256": "d0b4a94fa9e3d8cbfa7c746bc6fea67505c80b2015e60a90746e3c7d903b6470",
+ "template": "credit_agreement_v1",
+ "kind": "pooled_draft",
+ "author": "code, from the verified answers of: cascade, haiku_only, whole, whole_sonnet, whole_haiku",
+ "checked_by": null,
+ "blind": false,
+ "note": "A draft. Each element is a figure (or, for answers in words, a quoted place) that at least one route stated in a verified answer. Nobody has checked it against the document. It can hold figures that are real but beside the point, and it cannot hold what every route missed. A reviewer sets an element's status to confirmed, wrong or not_needed, and adds what is missing.",
+ "questions": {
+  "parties": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "SABRE GLBL INC., a Delaware corporation (the \u201cBorrower\u201d)",
+     "span": [
+      5907,
+      5963
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole_haiku"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Administrative Agent\u201d means Wilmington Trust, National Association, in its capacity as administrative agent and collateral agent under the Loan Documents",
+     "span": [
+      9157,
+      9310
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "SABRE HOLDINGS CORPORATION, a Delaware corporation (\u201cHoldings\u201d), the other guarantors from time to time party hereto, SABRE FINANCIAL BORROWER, LLC, a Delaware limited liability company, as the lender (the \u201cLender\u201d)",
+     "span": [
+      5965,
+      6180
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "The Administrative Agent shall also act as the \u201cCollateral Agent\u201d under the Loan Documents",
+     "span": [
+      300521,
+      300611
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "\u201cBorrower\u201d means Sabre GLBL Inc., a Delaware corporation, and its successors.",
+     "span": [
+      17828,
+      17904
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "date": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "September 28, 2026"
+     ],
+     "quote": "This FIRST LIEN PARI PASSU CREDIT AGREEMENT (this \u201cAgreement\u201d) is effective as of September 28, 2026",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "facilities": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$1,350,000,000"
+     ],
+     "quote": "Closing Date Commitment\u201d means the Lender\u2019s obligation to make a Term Loan, in an aggregate principal amount of $1,350,000,000, on the Closing Date to the Borrower pursuant to Section 2.01(a).",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$0"
+     ],
+     "quote": "The Commitment of the Lender shall be automatically and permanently reduced to $0 upon the making by the Lender of the Term Loan in an amount equal to the Closing Date Commitment.",
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "maturity": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "October 15, 2032"
+     ],
+     "quote": "Maturity Date\u201d means October 15, 2032.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "pricing": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "9.875%"
+     ],
+     "quote": "The Borrower will pay interest on the outstanding principal amount of the Term Loan at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "September 28, 2026"
+     ],
+     "quote": "The Borrower will pay interest on the outstanding principal amount of the Term Loan at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "April 15"
+     ],
+     "quote": "The Borrower will pay interest, if any, semi-annually in arrears on April 15 and October 15 of each year",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "amortization": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan.",
+     "span": [
+      168636,
+      168753
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date.",
+     "span": [
+      155839,
+      155974
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "financial_covenants": {
+   "found": false,
+   "elements": [],
+   "said_not_found": [
+    "cascade",
+    "haiku_only",
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "incremental": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "2.0 to 1.0"
+     ],
+     "quote": "the Fixed Charge Coverage Ratio on a consolidated basis for Holdings, the Borrower and its Restricted Subsidiaries for Holdings\u2019 most recently ended four fiscal quarters for which internal financial statements are available immediately preceding the date on which such additional Indebtedness is incurred or such Disqualified Stock or Preferred Stock is issued would have been at least 2.0 to 1.0",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$4,265,000,000"
+     ],
+     "quote": "up to an aggregate principal amount of $4,265,000,000;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$350,000,000"
+     ],
+     "quote": "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets; provided that no more than the greater of (x) $300,000,000 and (y) 4.5% of Total Assets may be incurred by any Restricted Subsidiary that is not a Guarantor",
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [
+      "5.0%"
+     ],
+     "quote": "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets; provided that no more than the greater of (x) $300,000,000 and (y) 4.5% of Total Assets may be incurred by any Restricted Subsidiary that is not a Guarantor",
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [
+      "$200,000,000"
+     ],
+     "quote": "other Liens securing obligations in an aggregate amount at any one time outstanding not to exceed the greater of (a) $200,000,000 and (b) 3.0% of Total Assets determined as of the date of incurrence;",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "3.0% of Total Assets"
+     ],
+     "quote": "other Liens securing obligations in an aggregate amount at any one time outstanding not to exceed the greater of (a) $200,000,000 and (b) 3.0% of Total Assets determined as of the date of incurrence;",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "5.0 to 1.0"
+     ],
+     "quote": "with respect to Liens securing Indebtedness permitted under this subclause (d), at the time of incurrence and after giving pro forma effect thereto, the Senior Secured Leverage Ratio would be no greater than 5.0 to 1.0",
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "whole_haiku"
+   ]
+  },
+  "asset_sale_sweep": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "450 days"
+     ],
+     "quote": "Within 450 days after the receipt of any Net Proceeds of any Asset Sale, the Borrower or such Restricted Subsidiary, at its option, may apply the Net Proceeds",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$100,000,000"
+     ],
+     "quote": "When the aggregate amount of Excess Proceeds exceeds $100,000,000, the Borrower shall make an offer to the Lender",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$75,000,000"
+     ],
+     "quote": "(d) any disposition of assets or issuance or sale of Equity Interests of any Restricted Subsidiary in any transaction or series of related transactions with an aggregate fair market value of less than $75,000,000;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "180 days"
+     ],
+     "quote": "a binding commitment entered into not later than such 450th day shall extend the period for such Investment or other payment for an additional 180 days after the end of such 450-day period",
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "100%"
+     ],
+     "quote": "that may be purchased out of the Excess Proceeds at an offer price in cash in an amount equal to 100% of the principal amount thereof (or accreted value thereof, if less), plus accrued and unpaid interest",
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "ecf_sweep": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan.",
+     "span": [
+      168636,
+      168753
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "haiku_only",
+    "whole_haiku"
+   ]
+  },
+  "restricted_payments": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$2,820 million"
+     ],
+     "quote": "(A) (i) $2,820 million, less (ii) the amount of any net cash proceeds received by the Borrower prior to the Closing Date",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.0 to 1.0"
+     ],
+     "quote": "(ii) other than in the case of any Restricted Investment, the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0; and",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$175,000,000"
+     ],
+     "quote": "not to exceed the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "6.0 to 1.0"
+     ],
+     "quote": "not to exceed the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "3.0%"
+     ],
+     "quote": "not to exceed the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$1.00"
+     ],
+     "quote": "(ii) other than in the case of any Restricted Investment, the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0; and",
+     "status": "unchecked",
+     "from": [
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [
+      "50%"
+     ],
+     "quote": "50% of the Consolidated Net Income of Holdings, the Borrower and its Restricted Subsidiaries for the period (taken as one accounting period) beginning on January 1, 2020",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "unrestricted_subs": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "The Borrower may designate any Subsidiary of the Borrower (including any existing Subsidiary and any newly acquired or newly formed Subsidiary) to be an Unrestricted Subsidiary unless such Subsidiary or any of its Subsidiaries owns any Equity Interests or Indebtedness of, or owns or holds any Lien on, any property of, the Borrower or any Subsidiary of the Borrower (other than solely any Subsidiary of the Subsidiary to be so designated); provided that:",
+     "span": [
+      147308,
+      147763
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(1) such designation is not prohibited by Section 4.07 hereof; and",
+     "span": [
+      147764,
+      147830
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "has not at the time of designation, and does not thereafter, create, incur, issue, assume, guarantee or otherwise become directly or indirectly liable with respect to any Indebtedness pursuant to which the lender has recourse to any of the assets of the Borrower or any Restricted Subsidiary except for guarantees by the Borrower or any of its Restricted Subsidiaries incurred in accordance with the applicable provisions of this Agreement.",
+     "span": [
+      147910,
+      148350
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole"
+     ]
+    },
+    {
+     "figures": [
+      "$1.00"
+     ],
+     "quote": "the Borrower could incur at least $1.00 of additional Indebtedness pursuant to the Fixed Charge Coverage Test; or",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "only if a Restricted Payment and/or Permitted Investment in such amount would be permitted at such time, whether pursuant to Section 4.07(a) hereof or under clause (7), (10) or (11) of Section 4.07(b) hereof",
+     "span": [
+      211416,
+      211623
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "cross_default": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$65,000,000"
+     ],
+     "quote": "(B) the principal amount of such Indebtedness, together with the principal amount of any other such Indebtedness in default for failure to pay principal at stated final maturity (after giving effect to any applicable grace periods), or the maturity of which has been so accelerated, aggregate $65,000,000 or more at any one time outstanding;",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "60 days"
+     ],
+     "quote": "to pay final judgments aggregating in excess of $65,000,000 (net of amounts covered by insurance policies issued by reputable insurance companies), which final judgments remain unpaid, undischarged and unstayed for a period of more than 60 days",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "change_of_control": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "101%"
+     ],
+     "quote": "at a price in cash (the \u201cChange of Control Payment\u201d) equal to 101% of the aggregate principal amount thereof plus accrued and unpaid interest, if any, to the date of repayment",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "50%"
+     ],
+     "quote": "of more than 50% of the total voting power of the Voting Stock of the Borrower; or",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "required_lenders": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "The holders of a majority in aggregate principal amount of the then outstanding Lender Notes, through the Lender Notes Trustee, by written notice to the Administrative Agent may on behalf of the holders of all of the Lender Notes waive any existing Default",
+     "span": [
+      293276,
+      293532
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Holders of a majority in aggregate principal amount of the then outstanding Lender Notes, through the Lender Notes Trustee, may direct the Lender",
+     "span": [
+      296542,
+      296687
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "no such amendment, modification, supplement, waiver or consent shall: (a) extend or increase the Commitment of the Lender without the written consent of the Lender;",
+     "span": [
+      344758,
+      344922
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "without the consent of each Holder of the Lender Notes adversely affected thereby (which consent shall be given and deemed satisfied via a Lender Notes Trustee Direction in respect thereof), an amendment, supplement or waiver may not modify any Security Document",
+     "span": [
+      348307,
+      348569
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "no consent to any departure by the Borrower or any other Loan Party therefrom, shall be effective unless in writing signed by the Lender (or, with the written consent of the Lender, the Administrative Agent)",
+     "span": [
+      344259,
+      344466
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "that would subordinate the Lien of the Administrative Agent with respect to all or substantially all of the value of the Collateral to the Liens securing any other Obligations constituting third-party Indebtedness for borrowed money",
+     "span": [
+      348699,
+      348931
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "whole_haiku"
+   ]
+  },
+  "collateral": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "a valid and enforceable perfected first priority Lien in and on all the Collateral, in favor of the Administrative Agent for the benefit of the Secured Parties, equally and ratably with all Indebtedness owing under the Senior Credit Facilities and the Secured Notes, superior to and prior to the rights of all third Persons and subject to no other Liens than Permitted Liens.",
+     "span": [
+      352429,
+      352804
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole",
+      "whole_haiku"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "each Grantor hereby grants to the Administrative Agent, its successors and assigns, for the benefit of the Secured Parties, a security interest (the \u201cSecurity Interest\u201d) in all right, title or interest in or to any and all of the following assets and properties",
+     "span": [
+      479998,
+      480259
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Excluded Assets\u201d means: (a) any Principal Domestic Property; (b) any letter-of-credit rights; (c) any Securitization Assets; (d) any L/C Assets;",
+     "span": [
+      445003,
+      445147
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "the lien and security interest granted to the Administrative Agent pursuant to this Agreement and the exercise of any right or remedy by the Administrative Agent hereunder are subject to the provisions of the Intercreditor Agreement. In the event of any conflict between the terms of the Intercreditor Agreement and this Agreement, the terms of the Intercreditor Agreement shall govern and control.",
+     "span": [
+      550617,
+      551015
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole"
+     ]
+    },
+    {
+     "figures": [
+      "$20,000,000"
+     ],
+     "quote": "with a Fair Market Value in excess of $20,000,000",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "65%"
+     ],
+     "quote": "more than 65% of the issued and outstanding voting Equity Interests of any Material Foreign Subsidiary that is a direct Subsidiary of a Loan Party",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "May 9, 2012"
+     ],
+     "quote": "the trustee under the Former 2019 Notes Indenture, the collateral agent under the Former 2019 Notes Indenture and the other grantors party thereto, dated as of May 9, 2012",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "guarantors": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "Guarantor\u201d means Holdings and each Subsidiary Guarantor.",
+     "span": [
+      70317,
+      70373
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Subsidiary Guarantor\u201d means each Subsidiary of the Borrower, if any, that Guarantees the Term Loan in accordance with the terms of this Agreement.",
+     "span": [
+      144970,
+      145116
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "each of the Guarantors hereby, jointly and severally, unconditionally guarantees to the Lender and the Administrative Agent and its successors and assigns",
+     "span": [
+      359657,
+      359811
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Excluded Subsidiary\u201d means (a) any Subsidiary that is not a Wholly Owned Subsidiary, (b) any Securitization Subsidiary,",
+     "span": [
+      450235,
+      450354
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "1. lastminute.com LLC\n2. Sabre International Newco, Inc.\n3. SabreMark G.P., LLC\n4. SabreMark Limited Partnership\n5. TVL Common, Inc.\n6. Sabre GDC, LLC\n7. PRISM TECHNOLOGIES, LLC\n8. PRISM Group, Inc.\n9. RSI Midco, Inc.\n10. Radixx Solutions International, Inc.\n11. TVL Holdings, Inc.\n12. TVL LLC\n13. TVL Holdings I, LLC\n14. TVL LP",
+     "span": [
+      553232,
+      553560
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "equity_cure": {
+   "found": false,
+   "elements": [],
+   "said_not_found": [
+    "cascade",
+    "haiku_only",
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "dip_milestones": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "sixty (60) days"
+     ],
+     "quote": "but shall be required to be delivered sixty (60) days after the Closing Date.",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "two (2) calendar days"
+     ],
+     "quote": "notice received two (2) calendar days prior to the entry of an order approving such usage of cash collateral or approving such financing shall be adequate notice",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "cascade",
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "governing_law": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "THIS AGREEMENT, THE TERM LOAN, THE GUARANTEES AND, EXCEPT AS OTHERWISE EXPRESSLY PROVIDED THEREIN, THE SECURITY DOCUMENTS AND OTHER LOAN DOCUMENTS WILL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK.",
+     "span": [
+      382388,
+      382622
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAWS OF THE STATE OF NEW YORK.",
+     "span": [
+      779480,
+      779585
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    }
+   ],
+   "said_not_found": []
+  }
+ }
+}
