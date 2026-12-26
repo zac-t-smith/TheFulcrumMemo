@@ -243,6 +243,63 @@ def test_whole_document_arm():
     assert next(a for a in res["answers"] if a["qid"] == "ecf_sweep")["status"] == "not_found"
 
 
+def _case(tmp: Path, mode: str = "public") -> Path:
+    import desk
+    case = tmp / "acme"
+    assert desk.main(["init", str(case), "--name", "Acme Widgets", "--mode", mode]) == 0
+    html = "<html><body>" + "".join(f"<p>{line}</p>" for line in make_agreement().split("\n")) + "</body></html>"
+    (case / "documents" / "Acme Credit Agreement.htm").write_text(html)
+    return case
+
+
+def test_case_folder_read_and_ask():
+    import desk
+    made = []
+
+    def fake_backend(case: Path, budget: float):
+        made.append(tr.MockBackend(tr.Governor(budget), responder({}), case / "desk" / "cache"))
+        return made[-1]
+
+    real, old = desk.make_backend, tr.CHUNK_CHARS
+    desk.make_backend, tr.CHUNK_CHARS = fake_backend, 12_000
+    template = Path(tempfile.mkdtemp()) / "t.json"
+    template.write_text('{"name": "mini", "questions": ' + __import__("json").dumps(QUESTIONS) + "}")
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            case = _case(Path(d))
+            assert desk.main(["read", str(case), "--template", str(template)]) == 0
+            page = (case / "desk" / "answers" / "acme_credit_agreement.mini.cascade.md").read_text()
+            assert "**Verified.** It is $350,000,000." in page and "(characters " in page
+            assert "**Not found.**" in page and "5 verified, 1 not found, 0 unverified" in page
+            ledger = (case / "desk" / "ledger" / "acme_credit_agreement.mini.json").read_text()
+            assert "$25,000,000" in ledger
+            assert desk.main(["read", str(case), "--template", str(template)]) == 0      # unchanged: skipped
+            assert not made[-1].calls
+            assert desk.main(["read", str(case), "--template", str(template), "--force"]) == 0
+            assert not made[-1].calls and made[-1].gov.spent == 0.0                      # forced: answered from the cache
+            assert desk.main(["ask", str(case), "What is the margin?"]) == 0
+            assert len(list((case / "desk" / "asks").glob("*.md"))) == 1
+            assert len((case / "desk" / "spend.jsonl").read_text().splitlines()) == 4
+            assert desk.main(["status", str(case)]) == 0
+    finally:
+        desk.make_backend, tr.CHUNK_CHARS = real, old
+
+
+def test_sealed_case_is_never_sent():
+    import desk
+    called = []
+    real = desk.make_backend
+    desk.make_backend = lambda case, budget: called.append(1)
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            case = _case(Path(d), "sealed")
+            assert desk.main(["read", str(case)]) == 2
+            assert desk.main(["ask", str(case), "What is the margin?"]) == 2
+            assert not called and not (case / "desk" / "answers").exists()
+    finally:
+        desk.make_backend = real
+
+
 if __name__ == "__main__":
     tests = [(n, f) for n, f in sorted(globals().items()) if n.startswith("test_") and callable(f)]
     failed = 0
