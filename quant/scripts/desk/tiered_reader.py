@@ -12,9 +12,9 @@ How one document is read (the "cascade"):
   4. Analyst   (Claude Opus 5.6) answers the questions from the ledger alone.
   5. Code      checks each answer: its quotes must be in the document and its
                numbers must be in its quotes.
-  6. Repair    an answer that fails, or comes back "not found", is escalated:
-               the analyst gets the raw passages around the ledger facts and
-               keyword hits for that question.
+  6. Repair    an answer that fails, comes back "not found", or that the analyst
+               says is incomplete, is escalated: the analyst gets the raw passages
+               around the ledger facts and keyword hits for that question.
   7. What still fails is kept and marked unverified, with the reason. Nothing
      is dropped.
 
@@ -72,7 +72,7 @@ OVERLAP_CHARS = 2_000
 PREFLIGHT_CHARS_PER_TOKEN = 3.0     # pessimistic on purpose (legal English runs about 3.3 to 4)
 BUDGET_MARGIN = 1.15
 MIN_QUOTE_CHARS = 20
-ESCALATE_CHARS = 150_000            # raw text sent in one repair request, all failed questions together
+ESCALATE_CHARS = 100_000            # raw text sent in one repair request, all its questions together
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
 FALLBACK_OK = {OPUS, SONNET, FABLE}  # Haiku 5.5 has no server-side fallback
 
@@ -482,16 +482,20 @@ Other readers cover the rest of the document, and the analyst will answer the qu
 Rules
 - Report only what this excerpt states. Never answer from how such documents usually work.
 - One entry per fact: the id of the question it bears on, the fact in one plain sentence with its numbers, dates and names exactly as written, a quote, and where it sits (section number or defined term).
-- The quote is copied word for word from the excerpt: one continuous passage of about 10 to 60 words that contains the numbers, dates or names in your fact. No ellipses, no stitching passages together, no corrections of typos.
+- The quote is copied word for word from the excerpt: one continuous passage, as long as it needs to be to hold the numbers, dates or names in your fact, up to about 120 words. No ellipses, no stitching passages together, no corrections of typos.
 - Definitions count as much as operative clauses. When the answer to a question turns on a defined term (for example "Applicable Margin", "Maturity Date", "Required Lenders"), pull out the definition.
-- When a table carries the answer (a pricing grid, a commitment schedule), quote the row.
+- When a table, grid or schedule carries the answer (pricing levels, covenant step-downs, an amortization schedule, a list of triggers), give one entry for each row, step or limb, so that every level and every date sits inside some quote. Do not stop at the first row.
+- A statement that something is not required or does not exist (for example "no mandatory repayments") is a fact worth an entry.
 - Several entries for one question are expected. If the excerpt has nothing on a question, give no entry for it; an empty list is a valid answer.
 - A table-of-contents line, a bare cross-reference or a heading with no content is not a fact.
+- The document label in the request is the analyst's own description, not text from the document. Never quote it.
 
 Questions
 {questions}"""
 
-EXTRACT_USER = """<excerpt document="{title}" part="{part} of {parts}">
+EXTRACT_USER = """Document label (the analyst's description, not part of the text): {title}
+
+<excerpt part="{part} of {parts}">
 {text}
 </excerpt>
 
@@ -501,6 +505,8 @@ ANSWER_RULES = """- answer: at most 60 words, plain English, with numbers and da
 - figures: every number, date and percentage your answer relies on, copied as written.
 - where: the section numbers or defined terms the answer comes from.
 - confidence: high when the quotes state the answer directly, medium when you had to combine passages, low when the text is thin or ambiguous.
+- gaps: what a complete answer still needs that your source does not contain, in a few words (for example "the later step-down levels" or "the definition of Prepayment Event"). Leave it empty when the answer is complete.
+- When the text shows that a feature is absent (for example a clause saying no mandatory repayments are required), set found to true and quote it. When there is simply nothing on the point, set found to false.
 - Give exactly one answer for each question id asked."""
 
 SYNTH_SYSTEM = """You are a restructuring analyst answering a fixed set of questions about one document.
@@ -511,7 +517,8 @@ Rules
 - Answer each question from ledger entries only. If the ledger does not settle a question, set found to false and say in `answer` what is missing. Never fill a gap from how such agreements usually work.
 - Each entry is tagged with the question a reader thought it bears on. Use any entry for any question.
 - Entries can overlap or conflict, because each reader saw only part of the document and a term can be defined in one place and qualified in another. Prefer the operative definition or clause, and say so when two entries disagree.
-- quotes: one to three ledger quotes, each copied exactly (the whole quote or one continuous part of it), which together contain every figure in your answer. Empty when found is false.
+- The readers covered every part of the document. When no entry touches a topic, say that no reader found it: that is evidence the document has nothing on it, though not proof.
+- quotes: one to four ledger quotes, each copied exactly (the whole quote or one continuous part of it), which together contain every figure in your answer. Empty when found is false.
 """ + ANSWER_RULES
 
 SYNTH_USER = """Document: {title}
@@ -530,7 +537,7 @@ READ_SYSTEM = """You are a restructuring analyst answering a fixed set of questi
 
 Rules
 - Answer only from the text you are given. If it does not settle a question, set found to false and say in `answer` what is missing. Never fill a gap from how such agreements usually work.
-- quotes: one to three passages copied word for word from the text, each one continuous passage of about 10 to 60 words, which together contain every figure in your answer. No ellipses, no stitching passages together, no corrections of typos. Empty when found is false.
+- quotes: one to four passages copied word for word from the text, each one continuous passage of up to about 120 words, which together contain every figure in your answer. No ellipses, no stitching passages together, no corrections of typos. Empty when found is false.
 """ + ANSWER_RULES
 
 WHOLE_USER = """<document title="{title}">
@@ -543,7 +550,11 @@ WHOLE_USER = """<document title="{title}">
 
 Answer every question from the document."""
 
-ESCALATE_USER = """These are passages from "{title}", cut from the places most likely to hold the answers. They are not the whole document.
+ESCALATE_USER = """These are passages from "{title}", cut from the places most likely to hold the answers, and the ledger entries that readers already pulled out for these questions. The passages are not the whole document. Every ledger quote was checked by code and appears word for word in the document, so you may quote from the ledger as well as from the passages.
+
+<ledger>
+{ledger}
+</ledger>
 
 <passages>
 {passages}
@@ -553,7 +564,7 @@ ESCALATE_USER = """These are passages from "{title}", cut from the places most l
 {questions}
 </questions>
 
-Answer every question from the passages."""
+Answer every question from the passages and the ledger. Where a question says what a first answer lacked, look for exactly that."""
 
 
 def extract_schema(qids: list[str]) -> dict:
@@ -566,11 +577,12 @@ def extract_schema(qids: list[str]) -> dict:
 
 def answer_schema(qids: list[str]) -> dict:
     ans = {"type": "object", "additionalProperties": False,
-           "required": ["qid", "found", "answer", "figures", "quotes", "where", "confidence"],
+           "required": ["qid", "found", "answer", "figures", "quotes", "where", "confidence", "gaps"],
            "properties": {"qid": {"type": "string", "enum": qids}, "found": {"type": "boolean"},
                           "answer": {"type": "string"}, "figures": {"type": "array", "items": {"type": "string"}},
                           "quotes": {"type": "array", "items": {"type": "string"}}, "where": {"type": "string"},
-                          "confidence": {"type": "string", "enum": ["high", "medium", "low"]}}}
+                          "confidence": {"type": "string", "enum": ["high", "medium", "low"]},
+                          "gaps": {"type": "string"}}}
     return {"type": "object", "additionalProperties": False, "required": ["answers"],
             "properties": {"answers": {"type": "array", "items": ans}}}
 
@@ -599,8 +611,8 @@ def check_answer(raw: dict, doc: Doc, path: str) -> dict:
     spans = [doc.ntext.find(q) for q in quotes]
     ans = {"qid": raw["qid"], "found": bool(raw.get("found")), "answer": raw.get("answer", ""),
            "figures": raw.get("figures", []), "quotes": quotes, "where": raw.get("where", ""),
-           "confidence": raw.get("confidence", "low"), "path": path, "problems": [],
-           "quote_spans": [list(s) if s else None for s in spans]}
+           "confidence": raw.get("confidence", "low"), "gaps": (raw.get("gaps") or "").strip(), "path": path,
+           "problems": [], "notes": [], "quote_spans": [list(s) if s else None for s in spans]}
     if not ans["found"]:
         ans["status"] = "not_found"
         return ans
@@ -619,7 +631,7 @@ def check_answer(raw: dict, doc: Doc, path: str) -> dict:
 
 def _unanswered(qid: str, why: str, path: str) -> dict:
     return {"qid": qid, "found": False, "answer": "", "figures": [], "quotes": [], "where": "", "confidence": "low",
-            "path": path, "problems": [why], "quote_spans": [], "status": "unverified"}
+            "gaps": "", "path": path, "problems": [why], "notes": [], "quote_spans": [], "status": "unverified"}
 
 
 def _collect(reply: Reply, questions: list[dict], doc: Doc, path: str) -> dict[str, dict]:
@@ -711,8 +723,8 @@ def read_cascade(backend: Backend, doc: Doc, questions: list[dict], route: dict,
     answers = _collect(reply, questions, doc, "ledger")
     first = {qid: a["status"] for qid, a in answers.items()}
 
-    # Repair: every answer that is not verified gets one look at the raw text.
-    todo = [q for q in questions if answers[q["id"]]["status"] != "verified"]
+    # Repair: an answer that is not verified, or that the analyst says is incomplete, gets one look at the raw text.
+    todo = [q for q in questions if answers[q["id"]]["status"] != "verified" or answers[q["id"]]["gaps"]]
     per_q = max(7_000, min(40_000, ESCALATE_CHARS // max(1, len(todo))))
     wins, asked = [], []
     for q in todo:
@@ -721,7 +733,7 @@ def read_cascade(backend: Backend, doc: Doc, questions: list[dict], route: dict,
             wins += w
             asked.append(q)
         elif answers[q["id"]]["status"] == "not_found":
-            answers[q["id"]]["problems"].append("no ledger fact and no keyword hit: left as not found")
+            answers[q["id"]]["notes"].append("no ledger fact and no keyword hit: left as not found")
     if asked:
         merged, used, kept = _merge(wins), 0, []
         for a, b in merged:
@@ -731,7 +743,11 @@ def read_cascade(backend: Backend, doc: Doc, questions: list[dict], route: dict,
             used += b - a
         passages = "\n\n".join(f"[passage {i}, characters {a:,} to {b:,}]\n{doc.text[a:b]}"
                                for i, (a, b) in enumerate(kept, 1))
-        user = ESCALATE_USER.format(title=doc.title, passages=passages, questions=_questions_block(asked))
+        asked_ids = {q["id"] for q in asked}
+        block = "\n".join(f"{q['id']}: {q['question']}" + (f" [the first answer lacked: {answers[q['id']]['gaps']}]"
+                                                           if answers[q["id"]]["gaps"] else "") for q in asked)
+        user = ESCALATE_USER.format(title=doc.title, passages=passages, questions=block,
+                                    ledger=render_ledger([f for f in ex["facts"] if f["qid"] in asked_ids]))
         key = f"{doc.id}:{arm}:escalate"
         reply = backend.run([Call(key, "escalate", route["escalate"], READ_SYSTEM, user,
                                   answer_schema([q["id"] for q in asked]))])[key]
@@ -739,12 +755,15 @@ def read_cascade(backend: Backend, doc: Doc, questions: list[dict], route: dict,
         second = _collect(reply, asked, doc, "ledger+raw")
         for q in asked:
             old, new = answers[q["id"]], second[q["id"]]
+            why = "; ".join(new["problems"] or [new["status"]])
             if new["status"] == "verified" or (new["status"] == "not_found" and old["status"] == "not_found"):
                 answers[q["id"]] = new
+            elif old["status"] == "verified":   # the ledger answer stands; the fuller one did not pass the checks
+                old["notes"].append("a fuller answer from the raw text did not verify, so the ledger answer is kept: " + why)
             elif new["status"] == "unverified" and old["status"] == "not_found" and new["found"]:
                 answers[q["id"]] = new          # found something on the raw text, but it failed a check: keep it, flagged
             else:
-                old["problems"].append("repair did not verify: " + "; ".join(new["problems"] or [new["status"]]))
+                old["problems"].append("repair did not verify: " + why)
     for qid, a in answers.items():
         a["first_status"] = first[qid]
     return {"doc": doc.id, "arm": arm, "route": route, "answers": [answers[q] for q in qids],

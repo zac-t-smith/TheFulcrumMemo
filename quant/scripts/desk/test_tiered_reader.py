@@ -5,9 +5,10 @@
 
 The model is replaced by MockBackend: a small rule-based "reader" that finds
 planted sentences in a made-up agreement, and an "analyst" that answers from
-whatever the ledger or the passages contain. Two faults are planted on purpose:
-the reader invents one quote, and the analyst's first answer on the margin
-carries a number that is not in its quote.
+whatever the ledger or the passages contain. Faults are planted on purpose:
+the reader invents one quote, the analyst's first answer on the margin can
+carry a number that is not in its quote, and its first answer on the
+cross-default can be marked incomplete.
 """
 
 from __future__ import annotations
@@ -71,6 +72,13 @@ def responder(state: dict):
                "quotes": [hit["quote"]], "where": "planted", "confidence": "high"}
         if qid == "pricing" and from_ledger and state.get("bad_margin"):
             ans["answer"], ans["figures"] = "It is 5.25%.", ["5.25%"]
+        if qid == "cross_default" and state.get("thin"):
+            if from_ledger:
+                ans["gaps"] = "when the default is triggered"
+            elif state["thin"] == "repair_fails":
+                ans["answer"], ans["figures"] = "It is $30,000,000.", ["$30,000,000"]
+            else:
+                ans["answer"] += " It applies while the default is continuing."
         return ans
 
     def respond(call: tr.Call):
@@ -165,7 +173,7 @@ def test_cascade_clean_run():
     # The invented quote never reaches the ledger, and the question it was for ends as "not found".
     assert res["ledger"]["rejected_quotes"] == 1 and res["ledger"]["facts"] == len(PLANTED)
     assert by["ecf_sweep"]["status"] == "not_found"
-    assert any("no ledger fact and no keyword hit" in p for p in by["ecf_sweep"]["problems"])
+    assert any("no ledger fact and no keyword hit" in p for p in by["ecf_sweep"]["notes"])
     assert not any(c.stage == "escalate" for c in backend.calls)
     assert res["ledger"]["parts"] >= 4 and not res["ledger"]["unread_parts"]
     assert abs(res["usd_total"] - gov.spent) < 1e-3 and gov.spent > 0
@@ -179,6 +187,23 @@ def test_wrong_number_is_caught_and_repaired():
     esc = [c for c in backend.calls if c.stage == "escalate"]
     assert len(esc) == 1 and "Applicable Margin" in esc[0].user and len(esc[0].user) < 60_000
     assert esc[0].schema["properties"]["answers"]["items"]["properties"]["qid"]["enum"] == ["pricing"]
+
+
+def test_incomplete_answer_is_deepened_from_raw_text():
+    res, _, backend, _ = run_cascade(thin=True)
+    a = next(x for x in res["answers"] if x["qid"] == "cross_default")
+    assert a["first_status"] == "verified" and a["status"] == "verified" and a["path"] == "ledger+raw", a
+    assert "continuing" in a["answer"]
+    esc = next(c for c in backend.calls if c.stage == "escalate")
+    assert "[the first answer lacked: when the default is triggered]" in esc.user
+    assert "<ledger>\n[F" in esc.user and "exceeding $25,000,000" in esc.user.split("<passages>")[0]
+
+
+def test_deepening_that_fails_keeps_the_verified_answer():
+    res, _, _, _ = run_cascade(thin="repair_fails")
+    a = next(x for x in res["answers"] if x["qid"] == "cross_default")
+    assert a["status"] == "verified" and a["path"] == "ledger" and a["answer"] == "It is $25,000,000."
+    assert not a["problems"] and any("did not verify" in n and "30000000" in n for n in a["notes"])
 
 
 def test_failed_repair_keeps_the_answer_flagged():
