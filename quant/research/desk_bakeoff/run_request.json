@@ -1,8 +1,9 @@
 {
-  "note": "Run 3: the simpler alternatives. Sonnet 5.6 and Haiku 5.5 each read the whole document in one request, to see whether a cheaper model reading everything matches Opus reading everything. The Opus arm is reused from run 1 and the two cascade arms from run 2. Changing this file on a claude/ branch starts a paid run.",
-  "budget_usd": 3.25,
-  "arm_caps": {"whole_sonnet": 2.5, "whole_haiku": 0.75},
-  "arms": ["whole_sonnet", "whole_haiku"],
-  "reuse": ["whole", "cascade", "haiku_only"],
+  "note": "Run 4, the tuning round: the routes under test on the same three agreements, compared with Sonnet reading the whole document. double_read is the second Haiku read with the missed-fact estimate; doubt is three Haiku answers compared in code, with Sonnet only where they fail a check, disagree or say they are incomplete; doubt_hard also sends the five questions marked hard straight to Sonnet; combined is all three; parts_unchecked is a control with the ledger's quote check off. The five earlier arms are reused and put through today's checks again, at no cost. Forecast from the token counts of runs 2 and 3: about $2.20, capped at $3.50. Changing this file on a claude/ branch starts a paid run.",
+  "budget_usd": 3.50,
+  "arm_caps": {"double_read": 1.00, "doubt": 0.80, "doubt_hard": 0.75, "combined": 0.85, "parts_unchecked": 0.10},
+  "arms": ["double_read", "doubt", "doubt_hard", "combined", "parts_unchecked"],
+  "reuse": ["whole", "whole_sonnet", "whole_haiku", "cascade", "haiku_only"],
+  "reference": "whole_sonnet",
   "docs": ["red_robin", "sabre", "childrens_place"]
 }
