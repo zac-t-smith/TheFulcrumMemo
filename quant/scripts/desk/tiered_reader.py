@@ -41,6 +41,10 @@ Routes under test (none is a default; `bakeoff.py` measures them):
   doubt_hard       the same, and questions marked "hard" in the template always go
                    to the stronger model.
   combined         double_read and doubt_hard together.
+  best_of_three    two reader passes and three first answers, the best one kept,
+                   and no stronger model at all.
+  checks_only      the same, and the stronger model sees only a question where no
+                   first answer passed the code checks.
   parts_unchecked  control: reading in parts, with the ledger's quote check off.
   whole_ledger     control: the ledger's quote check, without reading in parts.
 
@@ -52,6 +56,7 @@ Standard library only, except the `anthropic` package inside AnthropicBackend.
 
 from __future__ import annotations
 
+import copy
 import hashlib
 import html
 import json
@@ -94,6 +99,11 @@ ROUTES = {
     "doubt_hard": {"extract": HAIKU, "synth": HAIKU, "escalate": SONNET, "tries": 3, "hard": True, "raw_chars": 60_000},
     "combined": {"extract": HAIKU, "synth": HAIKU, "escalate": SONNET, "tries": 3, "hard": True, "reads": 2,
                  "raw_chars": 60_000},
+    # send: which doubts go to the stronger model (hard, checks, disagree, gaps, terms). Left out, all do.
+    # Run 4 raised a doubt on 52 of 60 answers, so these two cut the stronger model back or out.
+    "best_of_three": {"extract": HAIKU, "synth": HAIKU, "tries": 3, "reads": 2, "send": ()},
+    "checks_only": {"extract": HAIKU, "synth": HAIKU, "escalate": SONNET, "tries": 3, "reads": 2, "send": ("checks",),
+                    "raw_chars": 60_000},
     # Controls, to tell reading in parts from the ledger's quote check. Neither gets a second look.
     "parts_unchecked": {"extract": HAIKU, "synth": HAIKU, "verify": False, "repair": False},
     "whole_ledger": {"extract": HAIKU, "synth": HAIKU, "split": False, "repair": False},
@@ -1271,7 +1281,10 @@ def read_doubt(backend: Backend, doc: Doc, questions: list[dict], route: dict, a
       5. every first answer says "not found", yet the document uses the question's terms
 
     The order matters when the raw-text budget runs out: the last ones are left out, and
-    the answer says so.
+    the answer says so. A route can name the doubts it sends on with "send" (hard, checks,
+    disagree, gaps, terms, in the order above); an answer with only other doubts stays as
+    the cheap model gave it, and says so. Every first answer is returned under "tries_all",
+    so a different rule for sending can be weighed later without paying for the tries again.
     """
     t0 = time.monotonic()
     qids = [q["id"] for q in questions]
@@ -1293,31 +1306,37 @@ def read_doubt(backend: Backend, doc: Doc, questions: list[dict], route: dict, a
     extra = sum(replies[c.key].worth for c in calls[1:]) / len(qids)
 
     answers, plan, notes = {}, [], {}
+    send = route.get("send")                    # None: every doubt goes to the stronger model
+    tries_all = {q["id"]: [copy.deepcopy(t[q["id"]]) for t in tries] for q in questions}
     for q in questions:
         ts = [t[q["id"]] for t in tries]
         best = _pick(ts)
         split = doubts(ts) if len(ts) > 1 else []
-        why: list[tuple[int, str]] = []
+        why: list[tuple[int, str, str]] = []
         if route.get("hard") and q.get("hard"):
-            why.append((1, "the question is marked hard"))
+            why.append((1, "hard", "the question is marked hard"))
         if best["status"] == "unverified":
-            why.append((2, "no first answer passed the checks"))
-        why += [(3, s) for s in split]
+            why.append((2, "checks", "no first answer passed the checks"))
+        why += [(3, "disagree", s) for s in split]
         if best["gaps"]:
-            why.append((4, "the answer said it was incomplete"))
+            why.append((4, "gaps", "the answer said it was incomplete"))
         if best["status"] == "not_found" and not split and any(doc.ntext.hits(h, 1) for h in q.get("hints", [])):
-            why.append((5, "every first answer said not found, but the document uses the question's terms"))
+            why.append((5, "terms", "every first answer said not found, but the document uses the question's terms"))
+        sent = [p for p, kind, _ in why if send is None or kind in send]
         best["first_status"] = best["status"]
-        best["tries"] = {"statuses": [t["status"] for t in ts], "agree": not split, "doubts": split}
-        best["escalated"] = [w for _, w in why]
+        best["tries"] = {"statuses": [t["status"] for t in ts], "agree": not split, "doubts": split,
+                         "picked": next(i for i, t in enumerate(ts, 1) if t is best)}
+        best["escalated"] = [w for _, _, w in why]
+        if why and not sent:
+            best["notes"].append("not escalated: this route does not send that kind of doubt to a stronger model")
         answers[q["id"]] = best
         # What the extra tries bought: a doubt that the first try alone did not show.
         alone = ts[0]["status"] != "verified" or bool(ts[0]["gaps"])
         if len(ts) > 1:
             events.append(_event(doc, q["id"], "extra_tries", "; ".join(split) or "the first answers agree",
                                  bool(split) and not alone, extra))
-        if why:
-            plan.append((min(p for p, _ in why), q))
+        if sent:
+            plan.append((min(sent), q))
             said = []
             if split:
                 said.append("the first answers disagreed" + (": some gave " + ", ".join(_unshared(ts)) + " and others did not"
@@ -1347,7 +1366,7 @@ def read_doubt(backend: Backend, doc: Doc, questions: list[dict], route: dict, a
                                  reply.worth / len(second)))
     return {"doc": doc.id, "arm": arm, "route": route, "answers": [answers[q] for q in qids],
             "ledger": _ledger_summary(led), "facts": facts, "rejected": led["rejected"], "events": events,
-            **cost.fields(), "seconds": round(time.monotonic() - t0, 1)}
+            "tries_all": tries_all, **cost.fields(), "seconds": round(time.monotonic() - t0, 1)}
 
 
 def read_whole(backend: Backend, doc: Doc, questions: list[dict], model: str = OPUS, arm: str = "whole") -> dict:

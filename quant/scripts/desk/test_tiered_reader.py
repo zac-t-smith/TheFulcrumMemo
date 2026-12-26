@@ -487,6 +487,34 @@ def test_hard_questions_go_straight_to_the_stronger_model():
     assert {c.stage for c in backend.calls} == {"extract", "inventory", "synth", "escalate"}
 
 
+def test_routes_that_cut_the_stronger_model_back():
+    # pricing: no try passes the checks. maturity: one try of three says "not found".
+    res, gov, backend, doc = run_route("checks_only", bad_margin=True, split_found="maturity")
+    esc = [c for c in backend.calls if c.stage == "escalate"]
+    assert len(esc) == 1 and esc[0].model == tr.SONNET
+    assert esc[0].schema["properties"]["answers"]["items"]["properties"]["qid"]["enum"] == ["pricing"]
+    assert {c.stage for c in backend.calls} == {"extract", "inventory", "synth", "escalate"}
+    by = {a["qid"]: a for a in res["answers"]}
+    assert by["pricing"]["first_status"] == "unverified" and by["pricing"]["status"] == "verified"
+    assert by["pricing"]["path"] == "ledger+raw" and "4.50%" in by["pricing"]["figures"]
+    assert by["maturity"]["escalated"] == ["the first answers disagree on whether the text settles it"]
+    assert by["maturity"]["path"] == "ledger" and by["maturity"]["status"] == "verified" and by["maturity"]["tries"]["picked"] == 1
+    assert by["maturity"]["notes"] == ["not escalated: this route does not send that kind of doubt to a stronger model"]
+    assert not by["date"]["escalated"] and not by["date"]["notes"]
+    # Every first answer is handed back, as it stood before anything was settled.
+    assert [t["status"] for t in res["tries_all"]["pricing"]] == ["unverified"] * 3
+    assert [t["status"] for t in res["tries_all"]["maturity"]] == ["verified", "not_found", "verified"]
+    assert all("tries" not in t and "escalated" not in t for ts in res["tries_all"].values() for t in ts)
+
+    res, gov, backend, doc = run_route("best_of_three", bad_margin=True, split_found="maturity")
+    assert {c.stage for c in backend.calls} == {"extract", "inventory", "synth"} and {c.model for c in backend.calls} == {tr.HAIKU}
+    by = {a["qid"]: a for a in res["answers"]}
+    assert by["pricing"]["status"] == "unverified" and by["pricing"]["escalated"] == ["no first answer passed the checks"]
+    assert by["pricing"]["notes"][-1].startswith("not escalated: this route does not send")
+    assert by["maturity"]["status"] == "verified" and not [e for e in res["events"] if e["step"] == "escalate"]
+    assert abs(res["usd_total"] - gov.spent) < 1e-3
+
+
 def test_raw_text_budget_goes_to_the_highest_priority_questions():
     hard = [dict(q, hard=True) if q["id"] == "cross_default" else q for q in QUESTIONS]
     old = tr.ESCALATE_CHARS

@@ -73,7 +73,9 @@ ROUTE_LABEL = {"cascade": "Haiku reads, Opus answers", "haiku_only": "Haiku read
                "double_read": "Haiku reads twice, Haiku answers (under test)",
                "doubt": "Haiku answers three times, Sonnet on doubt (under test)",
                "doubt_hard": "Three tries, Sonnet on doubt and on hard questions (under test)",
-               "combined": "Two reads, three tries, Sonnet on doubt and on hard questions (under test)"}
+               "combined": "Two reads, three tries, Sonnet on doubt and on hard questions (under test)",
+               "best_of_three": "Two reads, best of three Haiku tries, no Sonnet (under test)",
+               "checks_only": "Two reads, three tries, Sonnet only on failed checks (under test)"}
 STATUS_LABEL = {"verified": "Verified", "not_found": "Not found", "unverified": "UNVERIFIED"}
 
 
@@ -140,7 +142,9 @@ def log_spend(case: Path, what: str, backend: tr.Backend) -> None:
 
 
 def run_route(backend: tr.Backend, doc: tr.Doc, questions: list[dict], route: str) -> dict:
-    return tr.read(backend, doc, questions, route)
+    res = tr.read(backend, doc, questions, route)
+    res.pop("tries_all", None)                  # the bake-off keeps every first answer; a case folder does not need them
+    return res
 
 
 def memo(doc: tr.Doc, res: dict, questions: list[dict], route: str) -> str:

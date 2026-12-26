@@ -68,11 +68,11 @@ from distress_text import FetchError, Http  # noqa: E402
 REPO = HERE.parents[2]
 OUT = REPO / "quant" / "research" / "desk_bakeoff"
 # The arms that read in parts come first and share one reading pass through the cache.
-ARM_ORDER = ("cascade", "haiku_only", "double_read", "doubt", "doubt_hard", "combined", "parts_unchecked", "whole_ledger",
-             "whole", "whole_sonnet", "whole_haiku")
+ARM_ORDER = ("cascade", "haiku_only", "double_read", "doubt", "doubt_hard", "combined", "best_of_three", "checks_only",
+             "parts_unchecked", "whole_ledger", "whole", "whole_sonnet", "whole_haiku")
 ARM_SHARE = {"whole": 0.62, "cascade": 0.31, "haiku_only": 0.07, "whole_sonnet": 0.31, "whole_haiku": 0.09,
              "double_read": 0.07, "doubt": 0.10, "doubt_hard": 0.10, "combined": 0.12, "parts_unchecked": 0.03,
-             "whole_ledger": 0.10}                                                 # of the budget, when no arm_caps are given
+             "whole_ledger": 0.10, "best_of_three": 0.08, "checks_only": 0.09}     # of the budget, when no arm_caps are given
 ARM_LABEL = {"whole": "Opus reads the whole document", "cascade": "Haiku reads, Opus answers",
              "haiku_only": "Haiku reads, Haiku answers", "whole_sonnet": "Sonnet reads the whole document",
              "whole_haiku": "Haiku reads the whole document",
@@ -80,6 +80,8 @@ ARM_LABEL = {"whole": "Opus reads the whole document", "cascade": "Haiku reads, 
              "doubt": "Haiku answers three times, Sonnet on doubt",
              "doubt_hard": "Three tries, Sonnet on doubt and on hard questions",
              "combined": "Two reads, three tries, Sonnet on doubt and on hard questions",
+             "best_of_three": "Two reads, best of three Haiku tries, no Sonnet",
+             "checks_only": "Two reads, three tries, Sonnet only on failed checks",
              "parts_unchecked": "Control: in parts, ledger quotes not checked",
              "whole_ledger": "Control: whole document, ledger quotes checked"}
 
@@ -375,6 +377,7 @@ def main() -> int:
 
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "ledgers").mkdir(exist_ok=True)
+    (args.out / "tries").mkdir(exist_ok=True)
     cache = Path(tempfile.mkdtemp(prefix="desk_cache_"))
     say(f"Bake-off: arms {arms}, {len(wanted)} documents, {len(questions)} questions, cap ${budget:.2f}")
 
@@ -499,6 +502,9 @@ def main() -> int:
         for doc in docs.values():
             try:
                 res = tr.read(backend, doc, questions, arm)
+                if "tries_all" in res:          # every first answer, kept out of results.json for its size
+                    (args.out / "tries" / f"{doc.id}.{arm}.json").write_text(
+                        json.dumps({"doc": doc.id, "arm": arm, "tries": res.pop("tries_all")}, indent=1))
                 if "facts" in res:
                     route = tr.ROUTES[arm]
                     plain = route.get("reads", 1) == 1 and route.get("verify", True) and route.get("split", True)
