@@ -26,7 +26,8 @@ never sent anywhere: read and ask refuse to run on it. Use sealed for anything u
 until a local-model backend exists.
 
 Routes (--route): cascade (Haiku reads, Opus answers; default), haiku_only (cheapest),
-whole (Opus reads the whole document; dearest). Every run has a dollar cap (--budget).
+whole (Opus reads the whole document; dearest), whole_sonnet and whole_haiku (the same single
+request on a cheaper model). Every run has a dollar cap (--budget).
 
 Environment: ANTHROPIC_API_KEY for read and ask; SEC_USER_AGENT for fetch.
 """
@@ -50,7 +51,8 @@ import tiered_reader as tr  # noqa: E402
 MODES = ("public", "sealed")
 SUFFIXES = (".htm", ".html", ".txt", ".md", ".pdf")
 ROUTE_LABEL = {"cascade": "Haiku reads, Opus answers", "haiku_only": "Haiku reads, Haiku answers",
-               "whole": "Opus reads the whole document"}
+               "whole": "Opus reads the whole document", "whole_sonnet": "Sonnet reads the whole document",
+               "whole_haiku": "Haiku reads the whole document"}
 STATUS_LABEL = {"verified": "Verified", "not_found": "Not found", "unverified": "UNVERIFIED"}
 
 
@@ -117,8 +119,8 @@ def log_spend(case: Path, what: str, backend: tr.Backend) -> None:
 
 
 def run_route(backend: tr.Backend, doc: tr.Doc, questions: list[dict], route: str) -> dict:
-    if route == "whole":
-        return tr.read_whole(backend, doc, questions)
+    if "whole" in tr.ROUTES[route]:
+        return tr.read_whole(backend, doc, questions, tr.ROUTES[route]["whole"], route)
     return tr.read_cascade(backend, doc, questions, tr.ROUTES[route], route)
 
 

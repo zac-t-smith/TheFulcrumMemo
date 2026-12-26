@@ -243,6 +243,28 @@ def test_whole_document_arm():
     assert next(a for a in res["answers"] if a["qid"] == "ecf_sweep")["status"] == "not_found"
 
 
+def test_section_references_are_not_figures():
+    quotes = ["The Applicable Margin is 3.50% per annum."]
+    assert tr.missing_numbers("The margin is 3.50%. Section 2.01(a) conflicts with Section 2.02(a); 2.01(a) applies.", [], quotes) == []
+    assert tr.missing_numbers("Margin 3.50% under Section 2.13 or 8.03 and Sections 7.02, 2.16(c).", [], quotes) == []
+    assert tr.missing_numbers("Margin 3.50%; see Section 7.02, 2.75% applies later.", [], quotes) == ["2.75"]
+    assert tr.missing_numbers("Margin 3.50% under Section 6.10 or 5.50 to 1.00.", [], quotes) == ["1", "5.5"]
+    assert tr.missing_numbers("Margin 3.50%, Section 6.05(h) sweeps 95% within 360 days.", [], quotes) == ["95", "360"]
+
+
+def test_whole_document_routes():
+    for route, model in (("whole", tr.OPUS), ("whole_sonnet", tr.SONNET), ("whole_haiku", tr.HAIKU)):
+        assert tr.ROUTES[route] == {"whole": model}
+    gov = tr.Governor(5.0)                       # 300,000 tokens in one prompt: Haiku pays its long-prompt prices
+    assert abs(gov.price(tr.HAIKU, 300_000, 10_000) - (300_000 * 0.50 + 10_000 * 2.50) / 1e6) < 1e-9
+    assert abs(gov.price(tr.SONNET, 300_000, 10_000) - (300_000 * 2.00 + 10_000 * 10.00) / 1e6) < 1e-9
+    doc = tr.Doc("acme", "Acme Credit Agreement", make_agreement())
+    backend = tr.MockBackend(tr.Governor(5.0), responder({}))
+    res = tr.read_whole(backend, doc, QUESTIONS, tr.ROUTES["whole_sonnet"]["whole"], "whole_sonnet")
+    assert res["arm"] == "whole_sonnet" and res["route"] == {"whole": tr.SONNET}
+    assert backend.calls[0].model == tr.SONNET and len(res["answers"]) == len(QUESTIONS)
+
+
 def _case(tmp: Path, mode: str = "public") -> Path:
     import desk
     case = tmp / "acme"

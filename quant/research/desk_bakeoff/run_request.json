@@ -1,8 +1,8 @@
 {
-  "note": "Run 2: the reader now takes every row of a table and may quote up to about 120 words; the analyst says what an answer still lacks, and those answers get a look at the raw text. Cheap arms only; the whole-document arm is reused from run 1. Changing this file on a claude/ branch starts a paid run.",
-  "budget_usd": 2.1,
-  "arm_caps": {"cascade": 1.9, "haiku_only": 0.2},
-  "arms": ["cascade", "haiku_only"],
-  "reuse": ["whole"],
+  "note": "Run 3: the simpler alternatives. Sonnet 5.6 and Haiku 5.5 each read the whole document in one request, to see whether a cheaper model reading everything matches Opus reading everything. The Opus arm is reused from run 1 and the two cascade arms from run 2. Changing this file on a claude/ branch starts a paid run.",
+  "budget_usd": 3.25,
+  "arm_caps": {"whole_sonnet": 2.5, "whole_haiku": 0.75},
+  "arms": ["whole_sonnet", "whole_haiku"],
+  "reuse": ["whole", "cascade", "haiku_only"],
   "docs": ["red_robin", "sabre", "childrens_place"]
 }

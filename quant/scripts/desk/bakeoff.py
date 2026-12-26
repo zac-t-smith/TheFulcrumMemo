@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Bake-off: the tiered reader against the strong model reading the whole document.
 
-Three ways of answering the same question template about the same documents:
+Ways of answering the same question template about the same documents:
 
-  whole       Claude Opus 5.6 reads the whole document in one request (the simple way).
-  cascade     Claude Haiku 5.5 reads every chunk, code verifies the quotes, Opus 5.6 answers
-              from the verified ledger, failed answers get one repair pass on raw passages.
-  haiku_only  the cascade with Haiku 5.5 in every seat.
+  whole         Claude Opus 5.6 reads the whole document in one request (the simple way).
+  cascade       Claude Haiku 5.5 reads every chunk, code verifies the quotes, Opus 5.6 answers
+                from the verified ledger, failed answers get one repair pass on raw passages.
+  haiku_only    the cascade with Haiku 5.5 in every seat.
+  whole_sonnet  Claude Sonnet 5.6 reads the whole document in one request (half Opus's price).
+  whole_haiku   Claude Haiku 5.5 reads the whole document in one request, at its dearer
+                price for prompts over 100,000 tokens (an eighth of Opus's price).
 
 Every answer from every arm goes through the same code checks (quotes in the document,
 numbers in the quotes). The report shows what each arm cost, how many answers verified, and
@@ -43,16 +46,18 @@ from distress_text import FetchError, Http  # noqa: E402
 
 REPO = HERE.parents[2]
 OUT = REPO / "quant" / "research" / "desk_bakeoff"
-ARM_SHARE = {"whole": 0.62, "cascade": 0.31, "haiku_only": 0.07}     # of the request's budget
+ARM_ORDER = ("cascade", "haiku_only", "whole", "whole_sonnet", "whole_haiku")     # cascade first: it fills the cache
+ARM_SHARE = {"whole": 0.62, "cascade": 0.31, "haiku_only": 0.07, "whole_sonnet": 0.31, "whole_haiku": 0.09}   # of the budget
 ARM_LABEL = {"whole": "Opus reads the whole document", "cascade": "Haiku reads, Opus answers",
-             "haiku_only": "Haiku reads, Haiku answers"}
+             "haiku_only": "Haiku reads, Haiku answers", "whole_sonnet": "Sonnet reads the whole document",
+             "whole_haiku": "Haiku reads the whole document"}
 
 
 def say(msg: str) -> None:
     print(msg, flush=True)
 
 
-def smoke(cache: Path) -> tuple[list[str], bool]:
+def smoke(cache: Path, models: list[str]) -> tuple[list[str], bool]:
     """One tiny request per model, to prove the call shapes before real money is spent.
     Returns the problems and whether the API accepted the fallback setting."""
     doc = tr.Doc("smoke", "Smoke test letter",
@@ -61,7 +66,7 @@ def smoke(cache: Path) -> tuple[list[str], bool]:
     gov = tr.Governor(0.10)
     backend = tr.AnthropicBackend(gov, cache)
     problems = []
-    for model in (tr.HAIKU, tr.OPUS):
+    for model in models:
         user = tr.WHOLE_USER.format(title=doc.title, text=doc.text, questions="date: " + q[0]["question"])
         reply = backend.run([tr.Call("smoke", "smoke", model, tr.READ_SYSTEM, user, tr.answer_schema(["date"]), 4000)])["smoke"]
         if reply.data is None:
@@ -201,7 +206,7 @@ def main() -> int:
     args = ap.parse_args()
     req = json.loads(args.request.read_text())
     budget = float(req["budget_usd"])
-    arms = [a for a in ("cascade", "haiku_only", "whole") if a in req["arms"]]       # cascade first: it fills the cache
+    arms = [a for a in ARM_ORDER if a in req["arms"]]
     reuse = [a for a in req.get("reuse", []) if a not in arms]
     prior = json.loads((args.out / "results.json").read_text()) if reuse and (args.out / "results.json").exists() else {}
     template = json.loads((HERE / req.get("template", "credit_agreement_questions.json")).read_text())
@@ -222,7 +227,8 @@ def main() -> int:
     say(f"Bake-off: arms {arms}, {len(wanted)} documents, {len(questions)} questions, cap ${budget:.2f}")
 
     say("Smoke test")
-    problems, fallbacks = smoke(cache)
+    used = {m for a in arms for m in tr.ROUTES[a].values()}
+    problems, fallbacks = smoke(cache, [m for m in (tr.HAIKU, tr.SONNET, tr.OPUS) if m in used])
     if problems:
         say("Smoke test failed, nothing else was sent:\n  " + "\n  ".join(problems))
         return 2
@@ -250,6 +256,8 @@ def main() -> int:
         if arm in prior.get("results", {}) and same_docs:
             results[arm], spend[arm] = prior["results"][arm], prior["spend"][arm]
             reused[arm] = prior.get("reused", {}).get(arm) or prior["finished"]
+            if arm == "cascade":                # its fact ledgers are still on disk from that run
+                ledger.update(prior.get("ledger", {}))
             say(f"Arm {arm}: reusing the answers from the run of {reused[arm]}")
         else:
             notes.append(f"{arm}: asked to reuse, but there is no earlier result for the same documents")
@@ -264,7 +272,7 @@ def main() -> int:
     def write_out() -> dict:
         """Compare the arms run so far and write results.json and report.md. Called after every
         arm, so a run that dies half way still leaves what it paid for."""
-        done = [arm for arm in ("cascade", "haiku_only", "whole") if arm in spend]
+        done = [arm for arm in ARM_ORDER if arm in spend]
         review: dict[str, dict] = {}
         agreement = {arm: {} for arm in done if arm != "whole"}
         if "whole" in done:
@@ -305,8 +313,8 @@ def main() -> int:
         say(f"Arm {arm} (cap ${gov.cap:.2f})")
         for doc in docs.values():
             try:
-                if arm == "whole":
-                    res = tr.read_whole(backend, doc, questions)
+                if "whole" in tr.ROUTES[arm]:
+                    res = tr.read_whole(backend, doc, questions, tr.ROUTES[arm]["whole"], arm)
                 else:
                     res = tr.read_cascade(backend, doc, questions, tr.ROUTES[arm], arm)
                     if arm == "cascade" or doc.id not in ledger:

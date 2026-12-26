@@ -61,6 +61,8 @@ ROUTES = {
     "cascade": {"extract": HAIKU, "synth": OPUS, "escalate": OPUS},
     "haiku_only": {"extract": HAIKU, "synth": HAIKU, "escalate": HAIKU},
     "whole": {"whole": OPUS},
+    "whole_sonnet": {"whole": SONNET},
+    "whole_haiku": {"whole": HAIKU},       # one prompt over 100,000 tokens: Haiku's dearer rate card applies
 }
 EFFORT = {"extract": "low", "synth": "medium", "escalate": "medium", "whole": "medium", "smoke": "low"}
 EXPECTED_OUT = {"extract": 3000, "synth": 7000, "escalate": 4000, "whole": 8000, "smoke": 300}   # tokens, for pre-flight pricing
@@ -208,7 +210,10 @@ _WORDS = {**_UNITS, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "four
           "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90, "hundred": 100}
 _TENS_RE = re.compile(r"\b(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)[- ](one|two|three|four|five|six|seven|eight|nine)\b")
 _WORD_RE = re.compile(r"\b(" + "|".join(_WORDS) + r")\b")
-_SECTION_RE = re.compile(r"(?i)\b(?:sections?|articles?|clauses?|§+)\s*[\dIVXLC]+(?:\.\d+)*(?:\([a-z0-9]+\))*")
+_REF = r"[\dIVXLC]+(?:\.\d+)*(?:\([a-z0-9]+\))*"
+_REF_MORE = r"(?:\s*(?:,|,?\s*and|,?\s*or)\s+\d+\.\d{2}(?:\([a-z0-9]+\))*(?![\d.,]*\d|\s*(?:%|:|to\s+1|x\b|per\s*cent)))*"
+# "Section 2.13 or 8.03", "Sections 7.02, 2.16(c)", and a bare "2.01(a)": citations, not figures.
+_SECTION_RE = re.compile(r"(?i)\b(?:sections?|articles?|clauses?|§+)\s*" + _REF + _REF_MORE + r"|(?<![\w.$])\d+\.\d{2}(?:\([a-z0-9]+\))+")
 
 
 def _canon(v: Decimal) -> str:
