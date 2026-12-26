@@ -1,18 +1,19 @@
-Bake-off: arms ['cascade', 'haiku_only'], 3 documents, 20 questions, cap $2.10
+Bake-off: arms ['whole_sonnet', 'whole_haiku'], 3 documents, 20 questions, cap $3.25
 Smoke test
   smoke claude-haiku-5-5: verified "The agreement is dated as of January 5, 2030, between Alpha Holdings LLC and Bet" (served by claude-haiku-5-5, $0.0002)
-  smoke claude-opus-5-6: verified "The Letter Agreement is dated as of January 5, 2030." (served by claude-opus-5-6, $0.0073)
+  smoke claude-sonnet-5-6: verified "The Letter Agreement is dated as of January 5, 2030." (served by claude-sonnet-5-6, $0.0037)
   red_robin: 716,828 characters, 10 parts
   sabre: 805,361 characters, 11 parts
   childrens_place: 763,644 characters, 12 parts
 Arm whole: reusing the answers from the run of 2026-12-26T05:34:25+00:00
-Arm cascade (cap $1.90)
-  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.660, 141s
-  sabre: 17/20 verified (17 first pass), 3 not found, 0 unverified, $0.605, 123s
-  childrens_place: 16/20 verified (16 first pass), 3 not found, 1 unverified, $0.336, 84s
-  shed: escalate childrens_place:cascade:escalate: needs about $0.330, $0.299 left
-Arm haiku_only (cap $0.20)
-  red_robin: 19/20 verified (18 first pass), 1 not found, 0 unverified, $0.023, 112s
-  sabre: 17/20 verified (12 first pass), 3 not found, 0 unverified, $0.018, 77s
-  childrens_place: 13/20 verified (12 first pass), 3 not found, 4 unverified, $0.022, 90s
-Done: $1.66 of $2.10. Report: /home/runner/work/TheFulcrumMemo/TheFulcrumMemo/quant/research/desk_bakeoff/report.md
+Arm cascade: reusing the answers from the run of 2026-12-26T05:51:28+00:00
+Arm haiku_only: reusing the answers from the run of 2026-12-26T05:51:28+00:00
+Arm whole_sonnet (cap $2.50)
+  red_robin: 18/20 verified (18 first pass), 1 not found, 1 unverified, $0.618, 70s
+  sabre: 16/20 verified (16 first pass), 3 not found, 1 unverified, $0.683, 66s
+  childrens_place: 17/20 verified (17 first pass), 3 not found, 0 unverified, $0.686, 83s
+Arm whole_haiku (cap $0.75)
+  red_robin: 14/20 verified (14 first pass), 2 not found, 4 unverified, $0.139, 24s
+  sabre: 9/20 verified (9 first pass), 6 not found, 5 unverified, $0.153, 19s
+  childrens_place: 9/20 verified (9 first pass), 5 not found, 6 unverified, $0.147, 21s
+Done: $2.42 of $3.25. Report: /home/runner/work/TheFulcrumMemo/TheFulcrumMemo/quant/research/desk_bakeoff/report.md
