@@ -48,6 +48,7 @@ Environment: ANTHROPIC_API_KEY, SEC_USER_AGENT (documents come from www.sec.gov)
 from __future__ import annotations
 
 import argparse
+import copy
 import hashlib
 import json
 import os
@@ -119,14 +120,20 @@ def recheck(res: dict, doc: tr.Doc) -> int:
     the same fields. Costs nothing. Returns how many answers changed status."""
     changed = 0
     for i, old in enumerate(res["answers"]):
+        old.setdefault("notes", [])             # the first run saved neither notes nor gaps
+        old.setdefault("gaps", "")
+        old.setdefault("first_status", old["status"])
         if old["status"] == "unverified" and not old["found"]:       # a failed request, not an answer
             old.setdefault("bad_quotes", [])
             old.setdefault("unsupported", {"elsewhere": [], "nowhere": []})
             continue
         new = tr.check_answer(old, doc, old["path"])
         carried = [p for p in old["problems"] if p.startswith(("repair did not verify", "request failed"))]
-        new["problems"] += [p for p in carried if p not in new["problems"]]
         new["notes"] = old["notes"] + new["notes"]
+        if new["status"] == "unverified":       # what the second look ran into still explains the flag
+            new["problems"] += [p for p in carried if p not in new["problems"]]
+        else:                                   # it passes today's checks: the old trouble is history
+            new["notes"] += [f"in the run it came from: {p}" for p in carried]
         if new["status"] != old["status"]:
             changed += 1
             new["notes"].append(f"was {old['status'].replace('_', ' ')} under the checks of the run it came from")
@@ -417,8 +424,16 @@ def main() -> int:
             reused[arm] = prior.get("reused", {}).get(arm) or prior["finished"]
             if arm == "cascade":                # its fact ledgers are still on disk from that run
                 ledger.update(prior.get("ledger", {}))
-            moved = sum(recheck(res, docs[res["doc"]]) for res in results[arm])
             say(f"Arm {arm}: reusing the answers from the run of {reused[arm]}")
+            try:                                # on a copy: a bug here must not stop a paid run or half-change the answers
+                fresh = copy.deepcopy(results[arm])
+                moved = sum(recheck(res, docs[res["doc"]]) for res in fresh)
+                results[arm] = fresh
+            except Exception:
+                notes.append(f"{arm}: the reused answers could not be checked again, so they stand as that run checked them:\n"
+                             f"{traceback.format_exc()}")
+                say(notes[-1])
+                continue
             if moved:
                 notes.append(f"{arm}: {moved} reused answers changed status under the current checks (each says so in its notes)")
         else:
@@ -475,7 +490,7 @@ def main() -> int:
         (args.out / "report.md").write_text(write_report(run, docs, questions))
         return run
 
-    run = {"spent_usd": 0.0}
+    broke = False
     for arm in arms:
         gov = tr.Governor(caps[arm])
         backend = tr.AnthropicBackend(gov, cache, fallbacks=fallbacks)
@@ -505,9 +520,16 @@ def main() -> int:
         for line in spend[arm]["shed"]:
             say(f"  shed: {line}")
         notes += [f"{arm}: {n}" for n in backend.notes]
-        run = write_out()
-    say(f"Done: ${run['spent_usd']:.2f} of ${budget:.2f}. Report: {args.out / 'report.md'}")
-    return 0
+        try:
+            write_out()
+        except Exception:                       # a bug in the report must not lose answers that were paid for
+            broke = True
+            notes.append(f"the report could not be written after {arm}:\n{traceback.format_exc()}")
+            say(notes[-1])
+            (args.out / "results_raw.json").write_text(json.dumps({"results": results, "spend": spend, "notes": notes}, indent=1))
+    paid = sum(s["spent_usd"] for arm, s in spend.items() if arm not in reused)
+    say(f"Done: ${paid:.2f} of ${budget:.2f}. Report: {args.out / 'report.md'}")
+    return 1 if broke else 0
 
 if __name__ == "__main__":
     sys.exit(main())

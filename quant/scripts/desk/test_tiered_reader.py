@@ -597,18 +597,24 @@ def test_reused_answers_are_checked_again():
     doc = tr.Doc("acme", "Acme test agreement", make_agreement())
     res = tr.read_whole(tr.MockBackend(tr.Governor(5.0), responder({})), doc, QUESTIONS)
     by = {a["qid"]: a for a in res["answers"]}
-    for a in res["answers"]:                                 # as an earlier run saved them: without the newer fields
-        a.pop("bad_quotes"), a.pop("unsupported")
+    for a in res["answers"]:                                 # as the first run saved them: without the newer fields
+        a.pop("bad_quotes"), a.pop("unsupported"), a.pop("notes"), a.pop("gaps")
+    shed = "repair did not verify: request failed: shed: budget cap reached"
     by["pricing"].update(answer="The margin is 450 bps.", figures=["450 bps"], status="unverified",
-                         problems=["numbers not in the quotes: 450"])            # what the earlier number check said
+                         problems=["numbers not in the quotes: 450", shed])      # what the earlier number check said
     by["facilities"].update(figures=["$350,000,000", "$75,000,000"])             # and one it would have caught either way
+    by["maturity"].update(answer=by["maturity"]["answer"] + " The fee is 9.99%.", status="unverified",
+                          problems=["numbers not in the quotes: 9.99", shed])    # still fails: the old trouble stays a problem
     by["date"].update(found=False, status="unverified", problems=["request failed: overloaded"])
     assert bakeoff.recheck(res, doc) == 2
     by = {a["qid"]: a for a in res["answers"]}
-    assert by["pricing"]["status"] == "verified" and by["pricing"]["notes"] == ["was unverified under the checks of the run it came from"]
+    assert by["pricing"]["status"] == "verified" and by["pricing"]["problems"] == []
+    assert by["pricing"]["notes"] == ["in the run it came from: " + shed, "was unverified under the checks of the run it came from"]
     assert by["facilities"]["status"] == "unverified" and by["facilities"]["unsupported"] == {"elsewhere": [], "nowhere": ["75000000"]}
+    assert by["maturity"]["status"] == "unverified" and by["maturity"]["problems"] == ["numbers not in the quotes: 9.99", shed]
     assert by["date"]["status"] == "unverified" and by["date"]["problems"] == ["request failed: overloaded"]
-    assert all("bad_quotes" in a and "first_status" in a for a in res["answers"])
+    assert all(k in a for a in res["answers"] for k in ("bad_quotes", "unsupported", "first_status", "notes", "gaps"))
+    assert bakeoff.tally([res])["made_up"] is not None       # every reused answer now carries what the report reads
 
 
 if __name__ == "__main__":
