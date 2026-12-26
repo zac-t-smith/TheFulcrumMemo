@@ -4,7 +4,7 @@
  "sha256": "d0b4a94fa9e3d8cbfa7c746bc6fea67505c80b2015e60a90746e3c7d903b6470",
  "template": "credit_agreement_v1",
  "kind": "pooled_draft",
- "author": "code, from the verified answers of: cascade, haiku_only, whole, whole_sonnet, whole_haiku",
+ "author": "code, from the verified answers of: cascade, haiku_only, double_read, doubt, doubt_hard, combined, parts_unchecked, whole, whole_sonnet, whole_haiku",
  "checked_by": null,
  "blind": false,
  "note": "A draft. Each element is a figure (or, for answers in words, a quoted place) that at least one route stated in a verified answer. Nobody has checked it against the document. It can hold figures that are real but beside the point, and it cannot hold what every route missed. A reviewer sets an element's status to confirmed, wrong or not_needed, and adds what is missing.",
@@ -22,7 +22,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole_haiku"
      ]
     },
@@ -36,7 +40,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -62,7 +71,44 @@
      ],
      "status": "unchecked",
      "from": [
+      "doubt_hard",
       "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "SABRE GLBL INC., as Borrower, SABRE HOLDINGS CORPORATION, as Holdings, WILMINGTON TRUST, NATIONAL ASSOCIATION, as Administrative Agent",
+     "span": [
+      140,
+      274
+     ],
+     "status": "unchecked",
+     "from": [
+      "double_read"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Lender Notes Collateral Agent\u201d means Wilmington Trust, National Association, in its capacity as collateral agent under the Lender Indenture",
+     "span": [
+      85078,
+      85217
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "The Lender is party to that certain indenture, dated as of September 28, 2026, by and among the Lender, as issuer, each of the guarantors party thereto and Wilmington Trust, National Association, as trustee and collateral agent",
+     "span": [
+      6274,
+      6501
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined"
      ]
     },
     {
@@ -92,7 +138,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -112,7 +163,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -141,7 +197,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -161,6 +222,10 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
       "whole",
       "whole_haiku",
@@ -175,6 +240,10 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only"
      ]
     },
@@ -182,10 +251,24 @@
      "figures": [
       "April 15"
      ],
-     "quote": "The Borrower will pay interest, if any, semi-annually in arrears on April 15 and October 15 of each year",
+     "quote": "the first Interest Payment Date shall be April 15, 2027.",
      "status": "unchecked",
      "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "April 15, 2027"
+     ],
+     "quote": "the first Interest Payment Date shall be April 15, 2027.",
+     "status": "unchecked",
+     "from": [
+      "double_read"
      ]
     }
    ],
@@ -204,7 +287,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -220,20 +307,97 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
       "haiku_only",
       "whole",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "4.10"
+     ],
+     "quote": "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan. However, under certain circumstances, the Borrower may be required to offer to repay the Term Loan or a portion thereof as described under Sections 4.10 and 4.15 hereof.",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "4.15"
+     ],
+     "quote": "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan. However, under certain circumstances, the Borrower may be required to offer to repay the Term Loan or a portion thereof as described under Sections 4.10 and 4.15 hereof.",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
      ]
     }
    ],
    "said_not_found": []
   },
   "financial_covenants": {
-   "found": false,
-   "elements": [],
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "2.0 to 1.0"
+     ],
+     "quote": "if the Fixed Charge Coverage Ratio on a consolidated basis for Holdings, the Borrower and its Restricted Subsidiaries for Holdings\u2019 most recently ended four fiscal quarters for which internal financial statements are available immediately preceding the date on which such additional Indebtedness is incurred or such Disqualified Stock or Preferred Stock is issued would have been at least 2.0 to 1.0",
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "5.0 to 1.0"
+     ],
+     "quote": "(d) Liens securing Additional First Lien Obligations or Junior Lien Obligations permitted to be incurred under Section 4.09 hereof; provided that, with respect to Liens securing Indebtedness permitted under this subclause (d), at the time of incurrence and after giving pro forma effect thereto, the Senior Secured Leverage Ratio would be no greater than 5.0 to 1.0",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "120 days"
+     ],
+     "quote": "within 120 days after the end of each Fiscal Year (commencing with, the Fiscal Year ending December 31, 2027)",
+     "status": "unchecked",
+     "from": [
+      "doubt"
+     ]
+    },
+    {
+     "figures": [
+      "December 31, 2027"
+     ],
+     "quote": "within 120 days after the end of each Fiscal Year (commencing with, the Fiscal Year ending December 31, 2027)",
+     "status": "unchecked",
+     "from": [
+      "doubt"
+     ]
+    },
+    {
+     "figures": [
+      "$1.00"
+     ],
+     "quote": "(i) the Borrower could incur $1.00 of additional Indebtedness pursuant to the Fixed Charge Coverage Ratio test set forth in Section 4.09(a) hereof (the \u201cFixed Charge Coverage Test\u201d) and (ii) other than in the case of any Restricted Investment, the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0",
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    }
+   ],
    "said_not_found": [
     "cascade",
     "haiku_only",
+    "parts_unchecked",
     "whole",
     "whole_sonnet",
     "whole_haiku"
@@ -250,7 +414,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -263,7 +432,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -275,7 +449,12 @@
      "quote": "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets; provided that no more than the greater of (x) $300,000,000 and (y) 4.5% of Total Assets may be incurred by any Restricted Subsidiary that is not a Guarantor",
      "status": "unchecked",
      "from": [
-      "cascade"
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
      ]
     },
     {
@@ -285,7 +464,12 @@
      "quote": "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets; provided that no more than the greater of (x) $300,000,000 and (y) 4.5% of Total Assets may be incurred by any Restricted Subsidiary that is not a Guarantor",
      "status": "unchecked",
      "from": [
-      "cascade"
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
      ]
     },
     {
@@ -335,6 +519,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
       "whole",
       "whole_sonnet"
@@ -348,6 +535,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
       "whole",
       "whole_sonnet"
@@ -361,16 +551,29 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt",
+      "doubt_hard",
       "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "75%"
+     ],
+     "quote": "at least 75% of the consideration therefor received by the Borrower or such Restricted Subsidiary, as the case may be, is in the form of Cash Equivalents",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
      ]
     },
     {
      "figures": [
       "180 days"
      ],
-     "quote": "a binding commitment entered into not later than such 450th day shall extend the period for such Investment or other payment for an additional 180 days after the end of such 450-day period",
+     "quote": "a binding commitment entered into not later than such 450th day shall extend the period for such Investment or other payment for an additional 180 days",
      "status": "unchecked",
      "from": [
+      "combined",
       "whole",
       "whole_sonnet"
      ]
@@ -379,9 +582,10 @@
      "figures": [
       "100%"
      ],
-     "quote": "that may be purchased out of the Excess Proceeds at an offer price in cash in an amount equal to 100% of the principal amount thereof (or accreted value thereof, if less), plus accrued and unpaid interest",
+     "quote": "at an offer price in cash in an amount equal to 100% of the principal amount thereof",
      "status": "unchecked",
      "from": [
+      "combined",
       "whole",
       "whole_sonnet"
      ]
@@ -402,6 +606,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
       "whole",
       "whole_sonnet"
      ]
@@ -409,6 +614,10 @@
    ],
    "said_not_found": [
     "haiku_only",
+    "double_read",
+    "doubt",
+    "doubt_hard",
+    "parts_unchecked",
     "whole_haiku"
    ]
   },
@@ -423,7 +632,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -436,7 +649,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -449,7 +666,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -462,7 +683,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -475,7 +700,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -487,6 +716,9 @@
      "quote": "(ii) other than in the case of any Restricted Investment, the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0; and",
      "status": "unchecked",
      "from": [
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
       "whole"
      ]
@@ -517,6 +749,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt_hard",
       "whole"
      ]
     },
@@ -552,7 +785,34 @@
      "quote": "the Borrower could incur at least $1.00 of additional Indebtedness pursuant to the Fixed Charge Coverage Test; or",
      "status": "unchecked",
      "from": [
+      "combined",
+      "double_read",
+      "doubt",
       "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "$75,000,000"
+     ],
+     "quote": "not to exceed the greater of (a) $75,000,000 and (b) 1.0% of Total Assets;",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(3) Headquarters SPV, Sabre Financial Borrower, LLC, Sabre Financing Holdings, LLC, Marlins Acquisition Corp, Sabre Securitization, LLC",
+     "span": [
+      146862,
+      146997
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
      ]
     },
     {
@@ -581,6 +841,10 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
       "whole",
       "whole_haiku",
@@ -594,6 +858,7 @@
      "quote": "to pay final judgments aggregating in excess of $65,000,000 (net of amounts covered by insurance policies issued by reputable insurance companies), which final judgments remain unpaid, undischarged and unstayed for a period of more than 60 days",
      "status": "unchecked",
      "from": [
+      "double_read",
       "haiku_only"
      ]
     }
@@ -611,7 +876,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -624,9 +894,25 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "30 days"
+     ],
+     "quote": "Within 30 days following any Change of Control",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read"
      ]
     }
    ],
@@ -645,6 +931,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "double_read",
       "haiku_only"
      ]
     },
@@ -669,7 +956,11 @@
      ],
      "status": "unchecked",
      "from": [
-      "cascade"
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
      ]
     },
     {
@@ -682,9 +973,38 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "may be waived or modified with the written consent of a majority in principal amount of the Lender Notes then outstanding",
+     "span": [
+      256205,
+      256326
+     ],
+     "status": "unchecked",
+     "from": [
+      "double_read"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "at the direction and with the consent of Holders of the Lender Notes that hold of a majority in principal amount of the Lender Notes then outstanding",
+     "span": [
+      86507,
+      86656
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
      ]
     },
     {
@@ -784,22 +1104,39 @@
     },
     {
      "figures": [
-      "65%"
+      "May 9, 2012"
      ],
-     "quote": "more than 65% of the issued and outstanding voting Equity Interests of any Material Foreign Subsidiary that is a direct Subsidiary of a Loan Party",
+     "quote": "dated as of May 9, 2012, as supplemented as of the Closing Date",
      "status": "unchecked",
      "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "whole_sonnet"
      ]
     },
     {
      "figures": [
-      "May 9, 2012"
+      "65%"
      ],
-     "quote": "the trustee under the Former 2019 Notes Indenture, the collateral agent under the Former 2019 Notes Indenture and the other grantors party thereto, dated as of May 9, 2012",
+     "quote": "(b) more than 65% of the issued and outstanding voting Equity Interests of any Material Foreign Subsidiary that is a direct Subsidiary of a Loan Party;",
      "status": "unchecked",
      "from": [
+      "doubt",
+      "parts_unchecked",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.0 to 1.0"
+     ],
+     "quote": "the Senior Secured Leverage Ratio would be no greater than 5.0 to 1.0",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "doubt_hard"
      ]
     }
    ],
@@ -818,7 +1155,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "double_read",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -847,7 +1186,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "double_read",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku"
      ]
@@ -862,6 +1203,27 @@
      "status": "unchecked",
      "from": [
       "cascade"
+     ]
+    },
+    {
+     "figures": [
+      "30 days"
+     ],
+     "quote": "unless such Restricted Subsidiary within 30 days executes and delivers a joinder or supplement to this Agreement",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "doubt"
+     ]
+    },
+    {
+     "figures": [
+      "14"
+     ],
+     "quote": "1. lastminute.com LLC 2. Sabre International Newco, Inc. 3. SabreMark G.P., LLC 4. SabreMark Limited Partnership 5. TVL Common, Inc. 6. Sabre GDC, LLC 7. PRISM TECHNOLOGIES, LLC 8. PRISM Group, Inc. 9. RSI Midco, Inc. 10. Radixx Solutions International, Inc. 11. TVL Holdings, Inc. 12. TVL LLC 13. TVL Holdings I, LLC 14. TVL LP",
+     "status": "unchecked",
+     "from": [
+      "combined"
      ]
     },
     {
@@ -885,6 +1247,11 @@
    "said_not_found": [
     "cascade",
     "haiku_only",
+    "double_read",
+    "doubt",
+    "doubt_hard",
+    "combined",
+    "parts_unchecked",
     "whole",
     "whole_sonnet",
     "whole_haiku"
@@ -910,12 +1277,17 @@
      "quote": "notice received two (2) calendar days prior to the entry of an order approving such usage of cash collateral or approving such financing shall be adequate notice",
      "status": "unchecked",
      "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only"
      ]
     }
    ],
    "said_not_found": [
     "cascade",
+    "parts_unchecked",
     "whole",
     "whole_sonnet",
     "whole_haiku"
@@ -934,7 +1306,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -950,6 +1327,30 @@
      "status": "unchecked",
      "from": [
       "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "MAY BE BROUGHT IN THE COURTS OF THE STATE OF NEW YORK SITTING IN NEW YORK CITY",
+     "span": [
+      536440,
+      536518
+     ],
+     "status": "unchecked",
+     "from": [
+      "double_read"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAW OF THE STATE OF NEW YORK",
+     "span": [
+      423161,
+      423249
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined"
      ]
     }
    ],

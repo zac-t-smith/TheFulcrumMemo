@@ -4,7 +4,7 @@
  "sha256": "abb2923634c732c38848b3376e967090565f73d14ff998598fad7ee605aee37e",
  "template": "credit_agreement_v1",
  "kind": "pooled_draft",
- "author": "code, from the verified answers of: cascade, haiku_only, whole, whole_sonnet, whole_haiku",
+ "author": "code, from the verified answers of: cascade, haiku_only, double_read, doubt, doubt_hard, combined, parts_unchecked, whole, whole_sonnet, whole_haiku",
  "checked_by": null,
  "blind": false,
  "note": "A draft. Each element is a figure (or, for answers in words, a quoted place) that at least one route stated in a verified answer. Nobody has checked it against the document. It can hold figures that are real but beside the point, and it cannot hold what every route missed. A reviewer sets an element's status to confirmed, wrong or not_needed, and adds what is missing.",
@@ -22,7 +22,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -61,19 +65,33 @@
      ],
      "status": "unchecked",
      "from": [
+      "combined",
+      "doubt",
       "haiku_only",
+      "parts_unchecked",
       "whole_sonnet"
      ]
     },
     {
+     "figures": [
+      "October 2, 2026"
+     ],
+     "quote": "CREDIT AGREEMENT, dated as of October 2, 2026 (this \u201cAgreement\u201d), among RED ROBIN INTERNATIONAL, INC., a Nevada corporation (the \u201cBorrower\u201d), RED ROBIN GOURMET BURGERS, INC., a Delaware corporation (\u201cHoldings\u201d), the LENDERS party hereto from time to time, the ISSUING BANKS party hereto from time to time and JPMORGAN CHASE BANK, N.A., as administrative agent for the Lenders (in such capacity, together with its successors and permitted assigns, the \u201cAdministrative Agent\u201d) and Collateral Agent (as defined below) for the Secured Parties (as defined below).",
+     "status": "unchecked",
+     "from": [
+      "double_read"
+     ]
+    },
+    {
      "figures": [],
-     "quote": "\u201cCollateral Agent\u201d shall mean the Administrative Agent acting as collateral agent for the Secured Parties, together with its successors and permitted assigns in such capacity.",
+     "quote": "Collateral Agent\u201d shall mean the Administrative Agent acting as collateral agent for the Secured Parties",
      "span": [
       43199,
-      43373
+      43303
      ],
      "status": "unchecked",
      "from": [
+      "combined",
       "whole"
      ]
     }
@@ -91,7 +109,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -111,7 +134,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -124,7 +151,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -137,7 +168,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole_sonnet"
      ]
     }
@@ -155,10 +190,25 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "five (5) Business Days"
+     ],
+     "quote": "prior to the date that is five (5) Business Days prior to the applicable Revolving Facility Maturity Date",
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked"
      ]
     }
    ],
@@ -175,7 +225,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -188,7 +242,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -201,6 +259,10 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -214,6 +276,10 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -237,7 +303,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -251,7 +321,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -275,7 +349,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole_haiku",
       "whole_sonnet"
      ]
@@ -287,9 +365,61 @@
      "quote": "\u201cFloor\u201d shall mean a rate of interest equal to 0.00%.",
      "status": "unchecked",
      "from": [
+      "combined",
+      "doubt_hard",
       "whole",
       "whole_haiku",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5.50"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 % Less than 5.50 to 1.00 and greater than or equal to 5.00 to 1.00 2.25 % 3.25 % Less than 5.00 to 1.00 and greater than or equal to 4.50 to 1.00 2.00 % 3.00 % Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    },
+    {
+     "figures": [
+      "5.00"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 % Less than 5.50 to 1.00 and greater than or equal to 5.00 to 1.00 2.25 % 3.25 % Less than 5.00 to 1.00 and greater than or equal to 4.50 to 1.00 2.00 % 3.00 % Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    },
+    {
+     "figures": [
+      "4.50"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 % Less than 5.50 to 1.00 and greater than or equal to 5.00 to 1.00 2.25 % 3.25 % Less than 5.00 to 1.00 and greater than or equal to 4.50 to 1.00 2.00 % 3.00 % Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    },
+    {
+     "figures": [
+      "3.00%"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 % Less than 5.50 to 1.00 and greater than or equal to 5.00 to 1.00 2.25 % 3.25 % Less than 5.00 to 1.00 and greater than or equal to 4.50 to 1.00 2.00 % 3.00 % Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    },
+    {
+     "figures": [
+      "2.00%"
+     ],
+     "quote": "Greater than or equal to 5.50 to 1.00 2.50 % 3.50 % Less than 5.50 to 1.00 and greater than or equal to 5.00 to 1.00 2.25 % 3.25 % Less than 5.00 to 1.00 and greater than or equal to 4.50 to 1.00 2.00 % 3.00 % Less than 4.50 to 1.00 1.75 % 2.75 %",
+     "status": "unchecked",
+     "from": [
+      "combined"
      ]
     }
    ],
@@ -306,7 +436,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -320,6 +455,10 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -333,7 +472,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -347,7 +491,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -367,7 +516,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -381,6 +535,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -393,7 +552,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -406,6 +570,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "whole",
       "whole_sonnet"
      ]
@@ -418,7 +585,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -431,6 +603,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "whole",
       "whole_sonnet"
      ]
@@ -443,7 +618,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -457,7 +637,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -470,7 +654,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -484,7 +673,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -504,7 +698,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -517,7 +715,10 @@
      "quote": "which shall be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or, in each case, such lesser amount approved by the Administrative Agent",
      "status": "unchecked",
      "from": [
-      "haiku_only"
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked"
      ]
     },
     {
@@ -527,7 +728,10 @@
      "quote": "which shall be in minimum increments of $5,000,000 and a minimum amount of $10,000,000, or equal to the remaining Incremental Amount or, in each case, such lesser amount approved by the Administrative Agent",
      "status": "unchecked",
      "from": [
-      "haiku_only"
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked"
      ]
     },
     {
@@ -537,7 +741,11 @@
      "quote": "except that the All-in Yield in respect of any such Other Term Loans may exceed the All-in Yield in respect of such Initial Term Loans on the Closing Date by no more than 0.50%",
      "status": "unchecked",
      "from": [
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole_sonnet"
      ]
     }
@@ -555,7 +763,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
-      "haiku_only"
+      "doubt",
+      "haiku_only",
+      "parts_unchecked"
      ]
     },
     {
@@ -566,7 +776,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
-      "haiku_only"
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked"
      ]
     },
     {
@@ -577,6 +791,8 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt_hard",
       "haiku_only",
       "whole"
      ]
@@ -589,6 +805,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt_hard",
       "haiku_only"
      ]
     },
@@ -600,6 +817,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt_hard",
       "haiku_only"
      ]
     },
@@ -611,6 +829,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt_hard",
       "haiku_only"
      ]
     },
@@ -622,7 +841,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole"
      ]
     },
@@ -634,7 +857,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole"
      ]
     },
@@ -642,10 +869,32 @@
      "figures": [
       "5.00 to 1.00"
      ],
-     "quote": "if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%",
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%.",
      "status": "unchecked",
      "from": [
+      "combined",
+      "doubt_hard",
       "whole"
+     ]
+    },
+    {
+     "figures": [
+      "4.50 to 1.00"
+     ],
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%.",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "4.00 to 1.00"
+     ],
+     "quote": "(i) if the Lease-Adjusted Leverage Ratio is greater than 5.00 to 1.00, such percentage shall be 95%, (ii) if the Lease-Adjusted Leverage Ratio is greater than 4.50 to 1.00 but less than or equal to 5.00 to 1.00, such percentage shall be 75%, (iii) if the Lease-Adjusted Leverage Ratio is greater than 4.00 to 1.00 but less than or equal to 4.50 to 1.00, such percentage shall be 50% and (iv) if the Lease-Adjusted Leverage Ratio is less than or equal to 4.00 to 1.00, such percentage shall be 25%.",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
      ]
     }
    ],
@@ -662,7 +911,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -676,7 +929,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -690,7 +947,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -704,7 +965,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -718,7 +983,11 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -732,10 +1001,24 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "5 Business Days"
+     ],
+     "quote": "Required Percentage\u201d shall mean, with respect to an Excess Cash Flow Period, 50%; provided, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 5.00 to 1.00 and greater than 4.50 to 1.00, such percentage shall be 25%; provided, further, that if the Lease-Adjusted Leverage Ratio as at the end of the Excess Cash Flow Period is less than or equal to 4.50 to 1.00, such percentage shall be 0%.",
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked"
      ]
     }
    ],
@@ -752,7 +1035,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -765,7 +1053,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -778,7 +1071,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -791,7 +1089,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_sonnet"
      ]
@@ -812,6 +1115,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
       "whole_sonnet"
      ]
     },
@@ -825,6 +1129,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
       "haiku_only",
       "whole"
      ]
@@ -841,6 +1146,44 @@
       "cascade",
       "haiku_only",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$5,000,000"
+     ],
+     "quote": "the aggregate fair market value of all assets Disposed by a Loan Party to a Subsidiary that is not a Subsidiary Loan Party in reliance on this clause (c) during any fiscal year shall not exceed the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA",
+     "status": "unchecked",
+     "from": [
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [
+      "8%"
+     ],
+     "quote": "the aggregate fair market value of all assets Disposed by a Loan Party to a Subsidiary that is not a Subsidiary Loan Party in reliance on this clause (c) during any fiscal year shall not exceed the greater of (x) $5,000,000 and (y) 8% of Consolidated EBITDA",
+     "status": "unchecked",
+     "from": [
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(C) such Subsidiary owns or exclusively licenses (or owns or controls the Equity Interests of any Person that owns or exclusively licenses) any intellectual property or other assets (including liquor licenses) that are material to the business of Holdings and its Subsidiaries, taken as a whole",
+     "span": [
+      701893,
+      702187
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined"
      ]
     },
     {
@@ -872,7 +1215,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -892,7 +1240,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -906,7 +1259,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -926,7 +1284,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -957,7 +1320,8 @@
      ],
      "status": "unchecked",
      "from": [
-      "cascade"
+      "cascade",
+      "parts_unchecked"
      ]
     },
     {
@@ -982,7 +1346,9 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "double_read",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku"
      ]
@@ -1008,7 +1374,9 @@
      ],
      "status": "unchecked",
      "from": [
+      "double_read",
       "haiku_only",
+      "parts_unchecked",
       "whole"
      ]
     },
@@ -1021,6 +1389,7 @@
      ],
      "status": "unchecked",
      "from": [
+      "double_read",
       "haiku_only",
       "whole"
      ]
@@ -1041,10 +1410,54 @@
      "figures": [
       "$2,500,000"
      ],
-     "quote": "\u201cMaterial Real Property\u201d shall mean any parcel or parcels of Real Property located in the United States now or hereafter owned in fee by Holdings, the Borrower or any Subsidiary Loan Party and having an estimated fair market value of at least $2,500,000 (on a per-property basis)",
+     "quote": "having an estimated fair market value of at least $2,500,000 (on a per-property basis)",
      "status": "unchecked",
      "from": [
+      "doubt",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$10,000,000"
+     ],
+     "quote": "other Liens with respect to property or assets of Holdings or any Subsidiary securing obligations in an aggregate outstanding principal amount that does not at any time exceed the greater of (x) $10,000,000 and (y) 20% of Consolidated EBITDA for the most recently ended Test Period",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "20%"
+     ],
+     "quote": "other Liens with respect to property or assets of Holdings or any Subsidiary securing obligations in an aggregate outstanding principal amount that does not at any time exceed the greater of (x) $10,000,000 and (y) 20% of Consolidated EBITDA for the most recently ended Test Period",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "115%"
+     ],
+     "quote": "the amount secured by the Security Document with respect to such Mortgaged Property shall be limited to one hundred fifteen percent (115%) of the fair market value of such Mortgaged Property",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "the Other Term Loans incurred pursuant to clause (a) of this Section 2.19 shall rank pari passu in right of security with the Liens on the Collateral securing the Facilities",
+     "span": [
+      325441,
+      325614
+     ],
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked"
      ]
     }
    ],
@@ -1063,6 +1476,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt",
       "haiku_only",
       "whole",
       "whole_haiku",
@@ -1079,6 +1493,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt",
       "haiku_only",
       "whole",
       "whole_sonnet"
@@ -1094,6 +1509,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt",
       "whole_sonnet"
      ]
     },
@@ -1107,6 +1523,7 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "doubt",
       "whole_sonnet"
      ]
     },
@@ -1133,6 +1550,29 @@
      "from": [
       "haiku_only"
      ]
+    },
+    {
+     "figures": [
+      "20 Business Days"
+     ],
+     "quote": "within 20 Business Days after the date such Subsidiary is formed or acquired",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [
+      "5.00%"
+     ],
+     "quote": "which collectively (a) have greater than 5.00% of Consolidated Total Assets",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
     }
    ],
    "said_not_found": []
@@ -1148,9 +1588,39 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
       "haiku_only",
       "whole",
       "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(ii) in each four consecutive fiscal quarter period there shall be at least two fiscal quarters in which a Cure Right is not exercised, (iii) a Cure Right shall not be exercised more than three times during the term of the Facilities",
+     "span": [
+      569274,
+      569507
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "written notice of the Borrower\u2019s intent to exercise the Cure Right must be delivered to the Administrative Agent on or prior to the Expiration Date",
+     "span": [
+      569125,
+      569272
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
      ]
     }
    ],
@@ -1162,6 +1632,11 @@
    "said_not_found": [
     "cascade",
     "haiku_only",
+    "double_read",
+    "doubt",
+    "doubt_hard",
+    "combined",
+    "parts_unchecked",
     "whole",
     "whole_sonnet",
     "whole_haiku"
@@ -1180,7 +1655,12 @@
      "status": "unchecked",
      "from": [
       "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
       "haiku_only",
+      "parts_unchecked",
       "whole",
       "whole_haiku",
       "whole_sonnet"
@@ -1195,7 +1675,24 @@
      ],
      "status": "unchecked",
      "from": [
-      "haiku_only"
+      "haiku_only",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "governed by New York law",
+     "span": [
+      180406,
+      180430
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
      ]
     }
    ],
