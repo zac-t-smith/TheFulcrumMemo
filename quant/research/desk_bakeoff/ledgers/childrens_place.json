@@ -1,0 +1,1984 @@
+{
+ "doc": "childrens_place",
+ "title": "The Children's Place, Inc. Senior Secured Superpriority Debtor-in-Possession ABL Credit Agreement dated as of November 10, 2026 (Exhibit 10.1 to the Form 8-K filed November 16, 2026)",
+ "facts": [
+  {
+   "qid": "date",
+   "fact": "The agreement is dated as of November 10, 2026.",
+   "quote": "SENIOR SECURED SUPERPRIORITY DEBTOR-IN-POSSESSION ABL CREDIT AGREEMENT Dated as of November 10, 2026",
+   "where": "Document header",
+   "part": 2,
+   "span": [
+    77,
+    177
+   ],
+   "n": 1
+  },
+  {
+   "qid": "parties",
+   "fact": "The agreement is a Senior Secured Superpriority Debtor-in-Possession ABL Credit Agreement dated as of November 10, 2026.",
+   "quote": "SENIOR SECURED SUPERPRIORITY DEBTOR-IN-POSSESSION ABL CREDIT AGREEMENT Dated as of November 10, 2026",
+   "where": "Document caption",
+   "part": 11,
+   "span": [
+    77,
+    177
+   ],
+   "n": 2
+  },
+  {
+   "qid": "date",
+   "fact": "The agreement is dated as of November 10, 2026.",
+   "quote": "This SENIOR SECURED SUPERPRIORITY DEBTOR-IN-POSSESSION ABL CREDIT AGREEMENT (\u201cAgreement\u201d) is entered into as of November 10, 2026",
+   "where": "Preamble",
+   "part": 1,
+   "span": [
+    7979,
+    8108
+   ],
+   "n": 3
+  },
+  {
+   "qid": "parties",
+   "fact": "The Children's Place, Inc., a Delaware corporation, is the Lead Borrower acting as debtor-in-possession and as agent for the other Borrowers.",
+   "quote": "THE CHILDREN\u2019S PLACE, INC., a Delaware corporation, as a debtor and debtor-in-possession under Chapter 11 of the Bankruptcy Code, for itself and as agent (in such capacity, the \u201cLead Borrower\u201d) for the other Borrowers now or hereafter party hereto",
+   "where": "Preamble",
+   "part": 1,
+   "span": [
+    8116,
+    8363
+   ],
+   "n": 4
+  },
+  {
+   "qid": "parties",
+   "fact": "Wells Fargo Bank, National Association is the Administrative Agent, Collateral Agent, L/C Issuer and Swing Line Lender.",
+   "quote": "WELLS FARGO BANK, NATIONAL ASSOCIATION, as Administrative Agent, Collateral Agent, L/C Issuer and Swing Line Lender;",
+   "where": "Preamble",
+   "part": 1,
+   "span": [
+    8736,
+    8852
+   ],
+   "n": 5
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "The Petition Date is November 8, 2026, and the Cases are jointly administered in the United States Bankruptcy Court for the District of New Jersey.",
+   "quote": "WHEREAS, on November 8, 2026 (the \u201cPetition Date\u201d)",
+   "where": "Recitals",
+   "part": 1,
+   "span": [
+    9013,
+    9063
+   ],
+   "n": 6
+  },
+  {
+   "qid": "facilities",
+   "fact": "The DIP Facility is a senior secured superpriority debtor-in-possession asset-based revolving credit facility in an aggregate principal amount of up to $166,000,000.",
+   "quote": "the Borrowers have requested that the Revolving Lenders provide a senior secured superpriority debtor-in-possession asset-based revolving credit facility in an aggregate principal amount of up to $166,000,000 (the \u201cDIP Facility\u201d)",
+   "where": "Recitals",
+   "part": 1,
+   "span": [
+    11159,
+    11388
+   ],
+   "n": 7
+  },
+  {
+   "qid": "collateral",
+   "fact": "Priority of the Liens securing the Obligations, Prepetition Obligations and Term Obligations is set out in the Interim Order, Final Order and Canadian Recognition Orders and the Intercreditor Agreement.",
+   "quote": "the relative priority of the Liens securing the Obligations, the Prepetition Obligations and the Term Obligations shall be as set forth in the Interim Order, the Final Order and the Canadian Recognition Orders",
+   "where": "Recitals",
+   "part": 1,
+   "span": [
+    11584,
+    11793
+   ],
+   "n": 8
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Asset sale proceeds outside the ordinary course are excluded from Actual Total Operating Receipts and Budgeted Total Operating Receipts; no percentage prepayment is stated in this excerpt.",
+   "quote": "other than receipts from asset sales made outside of the ordinary course of business and not reflected in the Approved Budget",
+   "where": "Section 1.01, definition of Actual Total Operating Receipts",
+   "part": 1,
+   "span": [
+    16840,
+    16965
+   ],
+   "n": 9
+  },
+  {
+   "qid": "pricing",
+   "fact": "Adjusted Term SOFR and Adjusted Term CORRA are subject to a floor, and the Base Rate includes a Term SOFR plus 1% prong and the Floor.",
+   "quote": "provided that if Adjusted Term SOFR as so determined shall ever be less than the Floor, then Adjusted Term SOFR shall be deemed to be the Floor.",
+   "where": "Section 1.01, definition of Adjusted Term SOFR",
+   "part": 1,
+   "span": [
+    17547,
+    17691
+   ],
+   "n": 10
+  },
+  {
+   "qid": "facilities",
+   "fact": "As of the Closing Date, the Aggregate Revolving Commitments are $166,000,000.",
+   "quote": "As of the Closing Date, the Aggregate Revolving Commitments are $166,000,000.",
+   "where": "Section 1.01, definition of Aggregate Revolving Commitments",
+   "part": 1,
+   "span": [
+    19499,
+    19576
+   ],
+   "n": 11
+  },
+  {
+   "qid": "pricing",
+   "fact": "The Applicable Commitment Fee Percentage is 0.375% when usage is less than or equal to 50% of the Aggregate Revolving Commitments and 0.250% when greater than 50%.",
+   "quote": "Less than or equal to 50% of the Aggregate Revolving Commitments 0.375%",
+   "where": "Section 1.01, definition of Applicable Commitment Fee Percentage",
+   "part": 1,
+   "span": [
+    21135,
+    21206
+   ],
+   "n": 12
+  },
+  {
+   "qid": "pricing",
+   "fact": "The Applicable Margin is 3.50% per annum.",
+   "quote": "Applicable Margin\u201d means a rate per annum equal to 3.50%.",
+   "where": "Section 1.01",
+   "part": 1,
+   "span": [
+    21271,
+    21328
+   ],
+   "n": 13
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "A Minimum Excess Availability covenant appears at Section 7.19 and a Budget Variance covenant at Section 7.20, which requires a calculation of compliance with Section 7.20 in the Approved Budget Variance Report.",
+   "quote": "(e) a calculation demonstrating compliance (or non-compliance) with Section 7.20.",
+   "where": "Section 1.01, definition of Approved Budget Variance Report",
+   "part": 1,
+   "span": [
+    24169,
+    24250
+   ],
+   "n": 14
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Availability Period ends on the earliest of January 29, 2027, the Maturity Date, termination of the Aggregate Revolving Commitments, or termination under Section 8.02.",
+   "quote": "Availability Period\u201d means the period from and including the Closing Date to the earliest of (a) January 29, 2027, (b) the Maturity Date",
+   "where": "Section 1.01, definition of Availability Period",
+   "part": 1,
+   "span": [
+    26218,
+    26354
+   ],
+   "n": 15
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Bankruptcy Court is the United States Bankruptcy Court for the District of New Jersey; the governing law provision is at Section 10.14, which is not reproduced in this excerpt.",
+   "quote": "Bankruptcy Court\u201d means the United States Bankruptcy Court for the District of New Jersey",
+   "where": "Section 1.01",
+   "part": 1,
+   "span": [
+    32852,
+    32941
+   ],
+   "n": 16
+  },
+  {
+   "qid": "parties",
+   "fact": "The Borrowers include the U.S. Borrowers and the Canadian Borrowers, and Children's Place Canada (The Children's Place (Canada), LP, an Ontario limited partnership) is a Canadian Borrower.",
+   "quote": "Borrowers\u201d means, collectively, the U.S. Borrowers and the Canadian Borrowers, and \u201cBorrower\u201d means any one such Person individually as the context requires.",
+   "where": "Section 1.01 Defined Terms",
+   "part": 1,
+   "span": [
+    43703,
+    43860
+   ],
+   "n": 17
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Milestones are set out in Section 6.23 and Schedule 6.23 governs the Canadian Interim Order Date and Canadian Final Order Date; the Petition Date is November 8, 2026.",
+   "quote": "Canadian Final Order Date\u201d has the meaning specified in Schedule 6.23.",
+   "where": "Section 1.01 and Recitals",
+   "part": 1,
+   "span": [
+    50791,
+    50861
+   ],
+   "n": 18
+  },
+  {
+   "qid": "guarantors",
+   "fact": "The Guarantors are the Canadian Guarantors, including TCP Investment Canada I Corp. and TCP Investment Canada II Corp., and each Canadian Borrower as guarantor of other Loan Parties' Obligations; the Guarantors also appear in Schedule 1.01.",
+   "quote": "Canadian Guarantors\u201d means, collectively, (i) TCP Investment Canada I Corp., TCP Investment Canada II Corp., and each other Canadian Subsidiary",
+   "where": "Section 1.01",
+   "part": 1,
+   "span": [
+    50863,
+    51006
+   ],
+   "n": 19
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Canadian Letter of Credit Sublimit is $1,000,000.",
+   "quote": "Canadian Letter of Credit Sublimit\u201d means $1,000,000.",
+   "where": "Section 1.01",
+   "part": 1,
+   "span": [
+    53703,
+    53756
+   ],
+   "n": 20
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Canadian Revolving Credit Ceiling is $16,000,000 on and after the Closing Date.",
+   "quote": "Canadian Revolving Credit Ceiling\u201d means $16,000,000 on and after the Closing Date",
+   "where": "Section 1.01",
+   "part": 1,
+   "span": [
+    60709,
+    60791
+   ],
+   "n": 21
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Canadian Interim DIP Recognition Order grants a super priority charge subordinate to the CCAA Priority Charges; CCAA Priority Charges include an Administration Charge capped at US$650,000 and a Directors' Charge capped at CDN$1,975,000 absent Administrative Agent consent.",
+   "quote": "the \u201cAdministration Charge\u201d granted in the Canadian Recognition Orders in an amount not to exceed, without the consent of the Administrative Agent, US$650,000 in aggregate",
+   "where": "Section 1.01, definition of CCAA Priority Charges",
+   "part": 1,
+   "span": [
+    67903,
+    68074
+   ],
+   "n": 22
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "A Change of Control includes any person or group other than the Permitted Holders becoming beneficial owner of 25% or more of the voting Equity Interests of the Lead Borrower on a fully-diluted basis; it also includes the Lead Borrower ceasing to own 100% of other Loan Party equity and a board ceasing to include an Independent Director.",
+   "quote": "directly or indirectly, of 25% or more of the Equity Interests of the Lead Borrower entitled to vote for members of the board of directors or equivalent governing body of the Lead Borrower on a fully-diluted basis",
+   "where": "Section 1.01, definition of Change of Control, clause (a)",
+   "part": 1,
+   "span": [
+    71362,
+    71575
+   ],
+   "n": 23
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "A Change of Control also occurs if the Lead Borrower fails to own 100% of the Equity Interests of each other Loan Party free and clear of Liens, except as permitted, or if any change of control under the DIP Term Credit Agreement occurs.",
+   "quote": "(d) any \u201cchange of control\u201d or similar event as defined in the DIP Term Credit Agreement.",
+   "where": "Section 1.01, definition of Change of Control, clause (d)",
+   "part": 1,
+   "span": [
+    72337,
+    72426
+   ],
+   "n": 24
+  },
+  {
+   "qid": "collateral",
+   "fact": "Collateral includes all DIP Collateral as defined in the Interim Order and Final Order, all Collateral under the Security Documents, and the Mortgaged Property and its proceeds.",
+   "quote": "Collateral\u201d means all the \u201cDIP Collateral\u201d (or equivalent term) as defined in the Interim Order (and, when entered, the Final Order)",
+   "where": "Section 1.01",
+   "part": 1,
+   "span": [
+    72840,
+    72972
+   ],
+   "n": 25
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Excerpt does not state the governing law; it refers to New York-type references only indirectly through the Bankruptcy Court and the UCC.",
+   "quote": "Debtor Relief Laws\u201d means the Bankruptcy Code, the Bankruptcy and Insolvency Act (Canada), the Companies\u2019 Creditors Arrangement Act (Canada)",
+   "where": "Definition of Debtor Relief Laws",
+   "part": 2,
+   "span": [
+    87065,
+    87205
+   ],
+   "n": 26
+  },
+  {
+   "qid": "pricing",
+   "fact": "The Default Rate for Obligations other than Letter of Credit Fees is the Base Rate or Canadian Base Rate plus the Applicable Margin for Base Rate Loans plus 2% per annum; for SOFR or CORRA Loans it is the otherwise applicable rate plus 2% per annum. For Letter of Credit Fees it is the Applicable Margin for Standby Letters of Credit or 1.75% for Commercial Letters of Credit, plus 2% per annum.",
+   "quote": "with respect to a SOFR Loan or CORRA Loan, the Default Rate shall be an interest rate equal to the interest rate (including any Applicable Margin) otherwise applicable to such SOFR Loan or CORRA Loan plus 2% per annum",
+   "where": "Definition of Default Rate",
+   "part": 2,
+   "span": [
+    88451,
+    88668
+   ],
+   "n": 27
+  },
+  {
+   "qid": "facilities",
+   "fact": "Credit Extensions consist of Borrowings and L/C Credit Extensions; the DIP Facility is defined by reference to the recitals.",
+   "quote": "DIP Facility\u201d has the meaning specified in the recitals hereto.",
+   "where": "Definition of DIP Facility",
+   "part": 2,
+   "span": [
+    91916,
+    91979
+   ],
+   "n": 28
+  },
+  {
+   "qid": "collateral",
+   "fact": "Intercreditor Agreement dated as of December 16, 2025 is between the Agents for the Prepetition Credit Agreement and this Agreement and the Term Agent for the Prepetition Term Credit Agreement and DIP Term Credit Agreement; DIP Term Loan Liens are subject to the Lien priorities in the Intercreditor Agreement.",
+   "quote": "which Liens shall at all times be subject to the terms and conditions (including the Lien priorities) set forth in the Intercreditor Agreement.",
+   "where": "Definition of DIP Term Loan Liens; Intercreditor Agreement",
+   "part": 2,
+   "span": [
+    92770,
+    92913
+   ],
+   "n": 29
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "Disqualified Stock excludes equity that is redeemable only upon a change of control or asset sale, and covers equity maturing on or before the date 91 days after the Loans mature.",
+   "quote": "on or prior to the date that is ninety-one (91) days after the date on which the Loans mature",
+   "where": "Definition of Disqualified Stock",
+   "part": 2,
+   "span": [
+    94328,
+    94421
+   ],
+   "n": 30
+  },
+  {
+   "qid": "facilities",
+   "fact": "Excess Availability equals the Revolving Loan Cap minus the Total Revolving Outstandings, if positive.",
+   "quote": "the result, if a positive number, of: (a) the Revolving Loan Cap, minus (b) the Total Revolving Outstandings.",
+   "where": "Definition of Excess Availability",
+   "part": 2,
+   "span": [
+    122928,
+    123037
+   ],
+   "n": 31
+  },
+  {
+   "qid": "facilities",
+   "fact": "Existing Letters of Credit are letters of credit issued under the Prepetition Credit Agreement listed on Schedule 2.03(t).",
+   "quote": "Existing Letters of Credit\u201d means each of the letters of credit issued under the Prepetition Credit Agreement, as listed on Schedule 2.03(t) hereto.",
+   "where": "Definition of Existing Letters of Credit",
+   "part": 2,
+   "span": [
+    127850,
+    127998
+   ],
+   "n": 32
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Facility Guaranty includes the Guaranty dated as of the Closing Date by the Guarantors in favor of the Administrative Agent and the Canadian Guaranty.",
+   "quote": "(i) the Guaranty dated as of the Closing Date made by the Guarantors party thereto in favor of the Administrative Agent and the other Credit Parties, (ii) the Canadian Guaranty",
+   "where": "Definition of Facility Guaranty",
+   "part": 2,
+   "span": [
+    128661,
+    128837
+   ],
+   "n": 33
+  },
+  {
+   "qid": "collateral",
+   "fact": "Final Order provides for the super-priority of the claims of the Agents and Credit Parties, subject only to the Carve Out and, for Canadian Collateral, the CCAA Priority Charges.",
+   "quote": "provides for the super-priority of the claims of the Agents and Credit Parties, subject only to the Carve Out and, in the case of Collateral of the Canadian Loan Parties or otherwise located in Canada, the CCAA Priority Charges.",
+   "where": "Definition of Final Order",
+   "part": 2,
+   "span": [
+    131801,
+    132029
+   ],
+   "n": 34
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Final Order is defined as the order of the Bankruptcy Court entered after a final hearing under Bankruptcy Rule 4001(c)(2), and Final Order Entry Date is the date it is entered.",
+   "quote": "Final Order Entry Date\u201d means the date on which the Final Order is entered by the Bankruptcy Court.",
+   "where": "Definitions of Final Order and Final Order Entry Date",
+   "part": 2,
+   "span": [
+    132031,
+    132130
+   ],
+   "n": 35
+  },
+  {
+   "qid": "pricing",
+   "fact": "The Floor is a per annum rate of interest equal to 0%.",
+   "quote": "Floor\u201d means a per annum rate of interest equal to 0%.",
+   "where": "Definition of Floor",
+   "part": 2,
+   "span": [
+    134048,
+    134102
+   ],
+   "n": 36
+  },
+  {
+   "qid": "facilities",
+   "fact": "Global Line Cap is the lesser of the Aggregate Revolving Commitments plus Term Total Outstandings and the Aggregate Revolving Borrowing Base plus Term Total Outstandings.",
+   "quote": "Global Line Cap\u201d means, at any time of determination, the lesser of (i) the sum of (A) the Aggregate Revolving Commitments plus (B) the Term Total Outstandings",
+   "where": "Definition of Global Line Cap",
+   "part": 2,
+   "span": [
+    136272,
+    136431
+   ],
+   "n": 37
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Guarantor means each Subsidiary of the Lead Borrower listed on Schedule 1.01 and each other Subsidiary required to deliver a Facility Guaranty under Section 6.12.",
+   "quote": "Guarantor\u201d means each Subsidiary of the Lead Borrower listed on Schedule 1.01 annexed hereto and each other Subsidiary of the Lead Borrower that shall be required to execute and deliver a Facility Guaranty",
+   "where": "Definition of Guarantor",
+   "part": 2,
+   "span": [
+    139022,
+    139227
+   ],
+   "n": 38
+  },
+  {
+   "qid": "maturity",
+   "fact": "Interest Period may not extend beyond the Maturity Date, and Interest Payment Dates include the Maturity Date.",
+   "quote": "(iii) no Interest Period shall extend beyond the Maturity Date;",
+   "where": "Definition of Interest Period; Interest Payment Date",
+   "part": 2,
+   "span": [
+    148825,
+    148888
+   ],
+   "n": 39
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Interim Order means the Bankruptcy Court order entered after an interim hearing, substantially in the form of Exhibit I.",
+   "quote": "Interim Order\u201d means, the order of the Bankruptcy Court entered in the Cases after an interim hearing, substantially in the form attached hereto as Exhibit I",
+   "where": "Definition of Interim Order",
+   "part": 2,
+   "span": [
+    149813,
+    149970
+   ],
+   "n": 40
+  },
+  {
+   "qid": "amortization",
+   "fact": "Inventory Advance Rate is ninety percent (90%) multiplied by the inverse of the projected prevailing discount for the following week.",
+   "quote": "Inventory Advance Rate\u201d means the product of (a) ninety percent (90%) and (b)",
+   "where": "Definition of Inventory Advance Rate",
+   "part": 2,
+   "span": [
+    150993,
+    151070
+   ],
+   "n": 41
+  },
+  {
+   "qid": "parties",
+   "fact": "Wells Fargo Bank is the Lead Arranger and sole lead arranger; Wells Fargo Bank acts as L/C Issuer for U.S. Letters of Credit and Wells Fargo Canada as L/C Issuer for Canadian Letters of Credit.",
+   "quote": "Lead Arranger\u201d means Wells Fargo Bank, in its capacity as sole lead arranger hereunder.",
+   "where": "Definition of Lead Arranger; L/C Issuer",
+   "part": 2,
+   "span": [
+    156399,
+    156486
+   ],
+   "n": 42
+  },
+  {
+   "qid": "parties",
+   "fact": "Lead Borrower has the meaning assigned in the preamble of the Agreement; the Loan Parties include the Borrowers and Guarantors, and the Lead Borrower is identified as a Borrower in the Lead Borrower-related definitions.",
+   "quote": "Lead Borrower\u201d has the meaning assigned to such term in the preamble of this Agreement.",
+   "where": "Definition of Lead Borrower",
+   "part": 2,
+   "span": [
+    156488,
+    156575
+   ],
+   "n": 43
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Letter of Credit Sublimit is an amount equal to $20,000,000 and is part of, not in addition to, the Aggregate Revolving Commitments.",
+   "quote": "Letter of Credit Sublimit\u201d means an amount equal to $20,000,000. The Letter of Credit Sublimit is part of, and not in addition to, the Aggregate Revolving Commitments.",
+   "where": "Definitions \u2013 \u201cLetter of Credit Sublimit\u201d",
+   "part": 3,
+   "span": [
+    159282,
+    159449
+   ],
+   "n": 44
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Loan Parties means, collectively, the Borrowers and each Guarantor.",
+   "quote": "Loan Parties\u201d means, collectively, the Borrowers and each Guarantor.",
+   "where": "Definitions \u2013 \u201cLoan Parties\u201d",
+   "part": 3,
+   "span": [
+    162313,
+    162381
+   ],
+   "n": 45
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Material Indebtedness includes Indebtedness of the Loan Parties (other than Obligations) in an aggregate principal amount exceeding $1,500,000.",
+   "quote": "(c) any other Indebtedness (other than the Obligations and any Indebtedness permitted under clause (m) of the definition of \u201cPermitted Indebtedness\u201d) of the Loan Parties in an aggregate principal amount exceeding $1,500,000.",
+   "where": "Definitions \u2013 \u201cMaterial Indebtedness\u201d",
+   "part": 3,
+   "span": [
+    165313,
+    165537
+   ],
+   "n": 46
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Maturity Date is the earliest of January 29, 2027, the effective date of a Chapter 11 plan, the closing of a Section 363 sale of substantially all assets, the date 30 days after the Petition Date if the Final Order Entry Date has not occurred, and the dismissal or conversion of any Case to Chapter 7.",
+   "quote": "Maturity Date\u201d means the earliest of (a) January 29, 2027, (b) the effective date of a Chapter 11 plan of reorganization in any of the Cases",
+   "where": "Definitions \u2013 \u201cMaturity Date\u201d",
+   "part": 3,
+   "span": [
+    166248,
+    166388
+   ],
+   "n": 47
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Milestones are defined by reference to Section 6.23 of the Agreement.",
+   "quote": "Milestone\u201d and \u201cMilestones\u201d have the meanings specified in Section 6.23.",
+   "where": "Definitions \u2013 \u201cMilestone\u201d",
+   "part": 3,
+   "span": [
+    166876,
+    166948
+   ],
+   "n": 48
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Related Intellectual Property (other than Immaterial Intellectual Property) may not be transferred to any non-Loan Party unless the Administrative Agent consents in writing and the transfer is permitted under the DIP Term Credit Agreement.",
+   "quote": "no Related Intellectual Property (other than Immaterial Intellectual Property) shall be the subject of any transfer, sale or disposition (in each case, pursuant to a Disposition, a Permitted Investment, a Permitted Encumbrance or otherwise) to any non-Loan Party unless (i) the Administrative Agent shall have consented in writing",
+   "where": "Definition \u2013 \u201cPermitted Disposition\u201d, clause (A)",
+   "part": 3,
+   "span": [
+    184576,
+    184906
+   ],
+   "n": 49
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Net Proceeds of a Permitted Sale are to be paid to the Administrative Agent for application in accordance with the Agreement and the Orders, in an amount equal to the outstanding Obligations and Prepetition Obligations.",
+   "quote": "all of the Net Proceeds of such Permitted Sale (in an amount equal to the outstanding balance of the Obligations and the Prepetition Obligations) shall be paid to the Administrative Agent",
+   "where": "Definition \u2013 \u201cPermitted Sale\u201d",
+   "part": 3,
+   "span": [
+    202077,
+    202264
+   ],
+   "n": 50
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Agreement is a Debtor-in-Possession credit agreement with a Canadian component; the PPSA is the Personal Property Security Act (Ontario) subject to other Canadian provincial legislation for perfection.",
+   "quote": "PPSA\u201d means the Personal Property Security Act (Ontario), including the regulations and minister\u2019s orders made pursuant thereto",
+   "where": "Definitions \u2013 \u201cPPSA\u201d",
+   "part": 3,
+   "span": [
+    203278,
+    203405
+   ],
+   "n": 51
+  },
+  {
+   "qid": "parties",
+   "fact": "The Prepetition Credit Agreement is dated May 9, 2019 among the Lead Borrower, other borrowers and guarantors, and Wells Fargo Bank as administrative agent, collateral agent, L/C issuer and swing line lender.",
+   "quote": "Prepetition Credit Agreement\u201d means that certain Amended and Restated Credit Agreement, dated as of May 9, 2019",
+   "where": "Definitions \u2013 \u201cPrepetition Credit Agreement\u201d",
+   "part": 3,
+   "span": [
+    205786,
+    205897
+   ],
+   "n": 52
+  },
+  {
+   "qid": "collateral",
+   "fact": "Prepetition Permitted Senior Liens are Liens granted pursuant to the Orders in favor of the Administrative Agent, Collateral Agent and Term Agent, subject to the priorities in the Orders and the Intercreditor Agreement.",
+   "quote": "subject to the priorities set forth in the Orders, the Canadian Interim DIP Recognition Order, the Canadian Final DIP Recognition Order and the Intercreditor Agreement.",
+   "where": "Definitions \u2013 \u201cPrepetition Permitted Senior Liens\u201d",
+   "part": 3,
+   "span": [
+    206943,
+    207111
+   ],
+   "n": 53
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Lenders means Revolving Lenders holding 50.1% or more of the Aggregate Revolving Commitments (or of Total Revolving Outstandings after termination), and must include at least two Revolving Lenders if there are two or more who are not Affiliates or Defaulting Lenders.",
+   "quote": "Required Lenders\u201d means, as of any date of determination, Revolving Lenders holding 50.1% or more of the Aggregate Revolving Commitments",
+   "where": "Definitions \u2013 \u201cRequired Lenders\u201d",
+   "part": 3,
+   "span": [
+    213481,
+    213617
+   ],
+   "n": 54
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Supermajority Lenders means Lenders holding 66.6% or more of the Aggregate Revolving Commitments (or of Total Revolving Outstandings after termination).",
+   "quote": "Required Supermajority Lenders\u201d means, as of any date of determination, Lenders holding 66.6% or more of the sum of the Aggregate Revolving Commitments",
+   "where": "Definitions \u2013 \u201cRequired Supermajority Lenders\u201d",
+   "part": 3,
+   "span": [
+    214546,
+    214697
+   ],
+   "n": 55
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "Restricted Payment is defined to include any dividend or distribution on capital stock, any payment on account of purchase, redemption or retirement of Equity Interests, and payments from dissolution or liquidation proceeds.",
+   "quote": "Restricted Payment\u201d means any dividend or other distribution (whether in cash, securities or other property) with respect to any capital stock or other Equity Interest",
+   "where": "Definitions \u2013 \u201cRestricted Payment\u201d",
+   "part": 3,
+   "span": [
+    216851,
+    217018
+   ],
+   "n": 56
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Revolving Credit Ceiling is $166,000,000, as may be modified under the Agreement.",
+   "quote": "Revolving Credit Ceiling\u201d means $166,000,000, as such amount may be modified in accordance with the terms of this Agreement.",
+   "where": "Definitions \u2013 \u201cRevolving Credit Ceiling\u201d",
+   "part": 3,
+   "span": [
+    217878,
+    218002
+   ],
+   "n": 57
+  },
+  {
+   "qid": "collateral",
+   "fact": "Permitted Encumbrances are excepted only for Liens in favor of the Collateral Agent securing the Obligations, DIP Term Loan Liens, Prepetition Permitted Prior Liens and CCAA Priority Charges; the Security Documents include the Security Agreement, the Mortgage on the Alabama Property and the Quebec Deeds of Hypothec.",
+   "quote": "Security Documents\u201d means the Security Agreement, the Mortgage, the Intellectual Property Security Agreements, the Blocked Account Agreements",
+   "where": "Definitions \u2013 \u201cSecurity Documents\u201d",
+   "part": 3,
+   "span": [
+    221344,
+    221485
+   ],
+   "n": 58
+  },
+  {
+   "qid": "date",
+   "fact": "The Post-Closing Letter is dated as of the Closing Date, and the Specified Liquidation Agreement is dated as of November 3, 2026.",
+   "quote": "Specified Liquidation Agreement\u201d means that certain Consulting Agreement, dated as of November 3, 2026",
+   "where": "Definitions \u2013 \u201cSpecified Liquidation Agreement\u201d",
+   "part": 3,
+   "span": [
+    222806,
+    222908
+   ],
+   "n": 59
+  },
+  {
+   "qid": "parties",
+   "fact": "Wells Fargo Bank is the sole lead arranger, the Syndication Agent, and administrative agent and collateral agent under the Prepetition Credit Agreement; the Lead Borrower is defined in the preamble and Services Company is The Children's Place Services Company, LLC.",
+   "quote": "Syndication Agent\u201d means Wells Fargo Bank, in its capacity as syndication agent hereunder.",
+   "where": "Definitions \u2013 \u201cSyndication Agent\u201d, \u201cLead Arranger\u201d",
+   "part": 3,
+   "span": [
+    231518,
+    231608
+   ],
+   "n": 60
+  },
+  {
+   "qid": "parties",
+   "fact": "Term Agent is Crystal Financial LLC d/b/a SLR Credit Solutions, as agent for lenders under the Term Documents.",
+   "quote": "Term Agent\u201d means (a) Crystal Financial LLC d/b/a SLR Credit Solutions, in its capacity as agent for the lenders under the Term Documents",
+   "where": "Section 1.01 definition of Term Agent",
+   "part": 4,
+   "span": [
+    235496,
+    235633
+   ],
+   "n": 61
+  },
+  {
+   "qid": "collateral",
+   "fact": "Term Loan Pushdown Reserve equals the positive excess of Term Total Outstandings over the Term Aggregate Borrowing Base, and Term Priority Collateral and Term Loan Priority Accounts are defined by reference to the Intercreditor Agreement.",
+   "quote": "Term Loan Pushdown Reserve\u201d means the amount, as of any date of determination, equal to the difference, if a positive number, between (a) the Term Total Outstandings and (b) the Term Aggregate Borrowing Base.",
+   "where": "Section 1.01 definition of Term Loan Pushdown Reserve",
+   "part": 4,
+   "span": [
+    238851,
+    239059
+   ],
+   "n": 62
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Intercreditor Agreement governs the lien relationship with the Term Documents, and Term Priority Collateral is defined by reference to that agreement.",
+   "quote": "Term Priority Collateral\u201d means \u201cTerm Priority Collateral\u201d as such term is defined in the Intercreditor Agreement.",
+   "where": "Section 1.01 definition of Term Priority Collateral",
+   "part": 4,
+   "span": [
+    239164,
+    239278
+   ],
+   "n": 63
+  },
+  {
+   "qid": "pricing",
+   "fact": "Term SOFR Adjustment is 0% per annum, and the Term CORRA Adjustment is 0.29547% per annum for one-month and 0.32138% per annum for three-months Interest Periods.",
+   "quote": "Term SOFR Adjustment\u201d means 0% per annum.",
+   "where": "Section 1.01 definitions of Term SOFR Adjustment and Term CORRA Adjustment",
+   "part": 4,
+   "span": [
+    241556,
+    241597
+   ],
+   "n": 64
+  },
+  {
+   "qid": "maturity",
+   "fact": "Termination Date is the earliest of the Maturity Date, the acceleration date with termination of the Aggregate Revolving Commitments under Article VIII, or termination under Section 2.06(a); the Maturity Date itself is not stated in this excerpt.",
+   "quote": "Termination Date\u201d means the earliest to occur of (i) the Maturity Date, (ii) the date on which the maturity of the Obligations is accelerated",
+   "where": "Section 1.01 definition of Termination Date",
+   "part": 4,
+   "span": [
+    241703,
+    241844
+   ],
+   "n": 65
+  },
+  {
+   "qid": "governing_law",
+   "fact": "UCC means the Uniform Commercial Code as in effect from time to time in the State of New York, subject to Article 9 and perfection exceptions.",
+   "quote": "UCC\u201d or \u201cUniform Commercial Code\u201d means the Uniform Commercial Code as in effect from time to time in the State of New York",
+   "where": "Section 1.01 definition of UCC",
+   "part": 4,
+   "span": [
+    243195,
+    243318
+   ],
+   "n": 66
+  },
+  {
+   "qid": "parties",
+   "fact": "The U.S. Borrowers are the Lead Borrower, Services Company, TCP Brands, TCP International and each other Domestic Subsidiary who joins as a U.S. Borrower.",
+   "quote": "U.S. Borrowers\u201d means, collectively, the Lead Borrower, Services Company, TCP Brands, TCP International and each other Domestic Subsidiary who shall from time to time enter into a Joinder Agreement as a U.S. Borrower.",
+   "where": "Section 1.01 definition of U.S. Borrowers",
+   "part": 4,
+   "span": [
+    246112,
+    246329
+   ],
+   "n": 67
+  },
+  {
+   "qid": "parties",
+   "fact": "The U.S. Swing Line Lender is Wells Fargo Bank, in its capacity as provider of U.S. Swing Line Loans.",
+   "quote": "U.S. Swing Line Lender\u201d means Wells Fargo Bank, in its capacity as provider of U.S. Swing Line Loans, or any successor swing line lender hereunder.",
+   "where": "Section 1.01 definition of U.S. Swing Line Lender",
+   "part": 4,
+   "span": [
+    251539,
+    251686
+   ],
+   "n": 68
+  },
+  {
+   "qid": "facilities",
+   "fact": "The U.S. Swing Line Sublimit is equal to the lesser of zero or the U.S. Revolving Commitments and is part of, not in addition to, the U.S. Revolving Commitments.",
+   "quote": "U.S. Swing Line Sublimit\u201d means an amount equal to the lesser of (a) zero or (b) the U.S. Revolving Commitments. The U.S. Swing Line Sublimit is part of, and not in addition to, the U.S. Revolving Commitments.",
+   "where": "Section 1.01 definition of U.S. Swing Line Sublimit",
+   "part": 4,
+   "span": [
+    251757,
+    251966
+   ],
+   "n": 69
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Wind Down Carve Out Amount has the meaning given in the Interim Order (or, when applicable, the Final Order), and Carve Out Reserve is determined in accordance with the Orders.",
+   "quote": "Wind Down Carve Out Amount\u201d has the meaning specified in the Interim Order (or, when applicable, the Final Order).",
+   "where": "Section 1.01 definition of Wind Down Carve Out Amount",
+   "part": 4,
+   "span": [
+    252349,
+    252463
+   ],
+   "n": 70
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Changes to GAAP-based ratios require approval of the Required Lenders, and a request for amendment may be made by the Lead Borrower or the Required Lenders.",
+   "quote": "either the Lead Borrower or the Required Lenders shall so request, the Administrative Agent and the Borrowers shall negotiate in good faith to amend such ratio or requirement to preserve the original intent thereof in light of such change in GAAP (subject to the approval of the Required Lenders)",
+   "where": "Section 1.03(b)",
+   "part": 4,
+   "span": [
+    263963,
+    264259
+   ],
+   "n": 71
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "Financial data including financial ratios must be prepared in conformity with GAAP, and Tariff Refund Proceeds count toward Excess Availability, Borrowing Base, basket and financial covenant calculations only to the extent actually received in cash and economically retained, including the covenant in Section 7.19.",
+   "quote": "any basket or any financial covenant (including the covenant set forth in Section 7.19), Tariff Refund Proceeds shall be included only to the extent actually received in cash by a Loan Party",
+   "where": "Section 1.03(c)",
+   "part": 4,
+   "span": [
+    264866,
+    265056
+   ],
+   "n": 72
+  },
+  {
+   "qid": "facilities",
+   "fact": "Letter of Credit sublimit for U.S. Letters of Credit is the Letter of Credit Sublimit, and Canadian Letters of Credit are subject to the Canadian Letter of Credit Sublimit; the amounts are defined elsewhere and not stated in this excerpt.",
+   "quote": "the Outstanding Amount of all U.S. L/C Obligations shall not at any time exceed the Letter of Credit Sublimit;",
+   "where": "Section 2.01(a)(iii)",
+   "part": 4,
+   "span": [
+    274098,
+    274208
+   ],
+   "n": 73
+  },
+  {
+   "qid": "pricing",
+   "fact": "All U.S. Committed Loans are Base Rate Loans only, and Swing Line Loans are only Base Rate Loans; Fixed Rate Loan Notices for SOFR Loans require a minimum of $1,000,000.",
+   "quote": "Notwithstanding anything to the contrary in this Agreement or any other Loan Document, all U.S. Committed Loans shall be only Base Rate Loans.",
+   "where": "Section 2.01(a)",
+   "part": 4,
+   "span": [
+    274665,
+    274807
+   ],
+   "n": 74
+  },
+  {
+   "qid": "facilities",
+   "fact": "Revolving loans are made by U.S. Revolving Lenders to U.S. Borrowers subject to a U.S. Revolving Borrowing Base and the Revolving Loan Cap; Canadian Revolving Lenders lend to Canadian Borrowers in Dollars or Canadian Dollars.",
+   "quote": "each Canadian Revolving Lender severally agrees to make loans in Dollars or Canadian Dollars (each such loan, a \u201cCanadian Committed Loan\u201d) to the Canadian Borrowers",
+   "where": "Section 2.01(a)-(b)",
+   "part": 4,
+   "span": [
+    274866,
+    275030
+   ],
+   "n": 75
+  },
+  {
+   "qid": "facilities",
+   "fact": "Cash Collateralization of Letters of Credit is 105% of the Outstanding Amount of L/C Obligations (110% for non-Dollar Letters of Credit).",
+   "quote": "in an amount equal to 105% (in the case of Letters of Credit denominated in a currency other than Dollars, in an amount at least equal to 110%) of the Outstanding Amount of all L/C Obligations",
+   "where": "Section 2.03(k)",
+   "part": 5,
+   "span": [
+    319427,
+    319619
+   ],
+   "n": 76
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Borrowers grant the Collateral Agent a security interest in cash collateral, deposit accounts and proceeds.",
+   "quote": "The Borrowers hereby grant to the Collateral Agent a security interest in all such cash, deposit accounts and all balances therein and all proceeds of the foregoing.",
+   "where": "Section 2.03(k)",
+   "part": 5,
+   "span": [
+    319797,
+    319962
+   ],
+   "n": 77
+  },
+  {
+   "qid": "parties",
+   "fact": "The Borrowers include the Lead Borrower, U.S. Borrowers and Canadian Borrowers; the Collateral Agent and Administrative Agent are referred to, but their names are not stated in this excerpt.",
+   "quote": "The Borrowers hereby grant to the Collateral Agent a security interest",
+   "where": "Section 2.03(k)",
+   "part": 5,
+   "span": [
+    319797,
+    319867
+   ],
+   "n": 78
+  },
+  {
+   "qid": "pricing",
+   "fact": "Letter of Credit Fee for each Commercial Letter of Credit is 1.75% multiplied by the daily Stated Amount; for each Standby Letter of Credit it equals the Applicable Margin multiplied by the daily Stated Amount.",
+   "quote": "(i) for each Commercial Letter of Credit, equal to 1.75% multiplied by the daily Stated Amount under such Letter of Credit, and (ii) for each Standby Letter of Credit, equal to the Applicable Margin multiplied by the daily Stated Amount",
+   "where": "Section 2.03(l)",
+   "part": 5,
+   "span": [
+    321195,
+    321431
+   ],
+   "n": 79
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Lenders may direct the Administrative Agent to notify the Lead Borrower that Letter of Credit Fees accrue at the Default Rate while an Event of Default continues.",
+   "quote": "the Administrative Agent may, and upon the request of the Required Lenders shall, notify the Lead Borrower that all Letter of Credit Fees shall accrue at the Default Rate",
+   "where": "Section 2.03(l)",
+   "part": 5,
+   "span": [
+    322572,
+    322742
+   ],
+   "n": 80
+  },
+  {
+   "qid": "governing_law",
+   "fact": "Letters of Credit are governed by the law of the jurisdiction specified in the Letter of Credit, or otherwise the jurisdiction of the L/C Issuer's office; Standby Letters of Credit follow the ISP and Commercial Letters of Credit follow the UCP or eUCP.",
+   "quote": "the substantive laws of the jurisdiction specified in the applicable Letter of Credit shall govern such Letter of Credit",
+   "where": "Section 2.03(n)",
+   "part": 5,
+   "span": [
+    324456,
+    324576
+   ],
+   "n": 81
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Aggregate Revolving Commitments are subject to a Revolving Loan Cap, and the Letter of Credit Sublimit and Swing Line Sublimits are capped, with U.S. and Canadian Revolving Commitments tracked separately.",
+   "quote": "the Outstanding Amount of all Revolving Credit Extensions (plus the Prepetition Total Revolving Outstandings) shall not at any time exceed the Revolving Loan Cap",
+   "where": "Section 2.04(a)(i)(iii)",
+   "part": 5,
+   "span": [
+    331195,
+    331356
+   ],
+   "n": 82
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "The Borrowers shall prepay Prepetition Revolving Loans and Loans and Cash Collateralize L/C Obligations in an amount equal to the Net Proceeds received by a Loan Party on account of each Prepayment Event; excess Net Proceeds, once Prepetition and due Obligations are paid, go to the operating account for use under the Approved Budget. No reinvestment right is stated.",
+   "quote": "the Borrowers shall prepay the Prepetition Revolving Loans, the Loans and Cash Collateralize the L/C Obligations in an amount equal to the Net Proceeds received by a Loan Party on account of each Prepayment Event",
+   "where": "Section 2.05(f)",
+   "part": 5,
+   "span": [
+    348361,
+    348573
+   ],
+   "n": 83
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Prepetition Obligations roll up into Obligations on the Final Order Entry Date without further action.",
+   "quote": "On the Final Order Entry Date, without any further action by the Loan Parties or any other Person, the repayment and refinancing of any outstanding and remaining Prepetition Obligations shall occur pursuant to a conversion (i.e., roll-up)",
+   "where": "Section 2.05(g)",
+   "part": 5,
+   "span": [
+    349195,
+    349433
+   ],
+   "n": 84
+  },
+  {
+   "qid": "amortization",
+   "fact": "The Borrowers shall repay all Obligations on the Termination Date; no scheduled term loan amortization is stated in this excerpt.",
+   "quote": "The Borrowers shall repay to the Lenders on the Termination Date all Obligations (including, without limitation, the Committed Loans and the Swing Line Loans) outstanding on such date",
+   "where": "Section 2.07",
+   "part": 5,
+   "span": [
+    355641,
+    355824
+   ],
+   "n": 85
+  },
+  {
+   "qid": "maturity",
+   "fact": "Obligations are repayable on the Termination Date, and the Maturity Date is referenced in the commitment reduction clause.",
+   "quote": "The Borrowers shall repay to the Lenders on the Termination Date all Obligations",
+   "where": "Section 2.07",
+   "part": 5,
+   "span": [
+    355641,
+    355721
+   ],
+   "n": 86
+  },
+  {
+   "qid": "pricing",
+   "fact": "Interest on SOFR Loans is Adjusted Term SOFR plus the Applicable Margin; Base Rate Loans in Dollars bear the Base Rate plus the Applicable Margin; Swing Line Loans bear Base Rate or Canadian Base Rate plus the Applicable Margin.",
+   "quote": "each Committed Loan that is a SOFR Loan shall bear interest on the outstanding principal amount thereof for each Interest Period at a rate per annum equal to Adjusted Term SOFR for such Interest Period plus the Applicable Margin",
+   "where": "Section 2.08(a)",
+   "part": 5,
+   "span": [
+    356205,
+    356433
+   ],
+   "n": 87
+  },
+  {
+   "qid": "pricing",
+   "fact": "Default Rate applies to overdue amounts and, on request of Required Lenders after an Event of Default, to all outstanding Obligations.",
+   "quote": "such amount shall thereafter bear interest at a fluctuating interest rate per annum at all times equal to the Default Rate to the fullest extent permitted by applicable Laws.",
+   "where": "Section 2.08(b)-(c)",
+   "part": 5,
+   "span": [
+    357587,
+    357761
+   ],
+   "n": 88
+  },
+  {
+   "qid": "collateral",
+   "fact": "Obligations are deemed Superpriority Claims and secured by a perfected first priority senior security interest in all property of the Debtors, subject to the Carve Out, CCAA Priority Charges, Prepetition Permitted Senior Liens and the Intercreditor Agreement.",
+   "quote": "the Obligations shall be deemed (i) to constitute Superpriority Claims over all administrative expense claims",
+   "where": "Section 2.15(a)",
+   "part": 5,
+   "span": [
+    378013,
+    378122
+   ],
+   "n": 89
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Obligations, including Committed Loans funded for the Carve Out, are secured by the Collateral, and the Collateral Agent's Liens attach to cash in the Professional Fee Escrow Account and the Carve Out Account, subject only to payment of Case Professionals from the Carve Out.",
+   "quote": "shall constitute Obligations secured by the Collateral and shall be entitled to the Superpriority Claims",
+   "where": "Section 2.16(d)",
+   "part": 6,
+   "span": [
+    383889,
+    383993
+   ],
+   "n": 90
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens of the Collateral Agent attach to cash in the Professional Fee Escrow Account and Carve Out Account, subject only to payment of Case Professionals from the Carve Out.",
+   "quote": "The Liens of the Collateral Agent shall attach to all cash held in the Professional Fee Escrow Account and the Carve Out Account, subject only to the payment of the Case Professionals from the Carve Out",
+   "where": "Section 2.16(d)",
+   "part": 5,
+   "span": [
+    384091,
+    384293
+   ],
+   "n": 91
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Lenders must direct the Administrative Agent to suspend SOFR or CORRA Loan funding and may object to benchmark amendments; a benchmark amendment becomes effective absent written objection from the Required Lenders.",
+   "quote": "so long as the Administrative Agent has not received, by such time, written notice of objection to such amendment from the Lenders comprising the Required Lenders",
+   "where": "Section 3.03(b)(i)",
+   "part": 6,
+   "span": [
+    399878,
+    400040
+   ],
+   "n": 92
+  },
+  {
+   "qid": "parties",
+   "fact": "The Lead Borrower acts as agent for each Borrower and each Borrower is jointly and severally liable for the Obligations; the Lead Borrower is the borrower representative for all Borrowers.",
+   "quote": "each Borrower shall have joint and several liability in respect of all Obligations",
+   "where": "Section 3.08(b)",
+   "part": 6,
+   "span": [
+    415659,
+    415741
+   ],
+   "n": 93
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Each Loan Party other than the Borrowers designates the Lead Borrower as its agent, and each Borrower is jointly and severally liable for the Obligations of the Canadian Loan Parties while each Canadian Loan Party is jointly and severally liable for the Obligations of the U.S. Loan Parties.",
+   "quote": "each Borrower expressly acknowledges and agrees that it is jointly and severally liable for the Obligations of the Canadian Loan Parties",
+   "where": "Section 3.08(b)",
+   "part": 6,
+   "span": [
+    417632,
+    417768
+   ],
+   "n": 94
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Loan Documents include an Acknowledgment and Consent to Intercreditor Agreement.",
+   "quote": "the Acknowledgment and Consent to Intercreditor Agreement and all other Loan Documents",
+   "where": "Section 4.01(a)(x)",
+   "part": 6,
+   "span": [
+    421630,
+    421716
+   ],
+   "n": 95
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Collateral Agent must be satisfied with lien searches and the first priority Liens intended to be created under the Loan Documents must be perfected.",
+   "quote": "to create or perfect the first priority Liens intended to be created under the Loan Documents",
+   "where": "Section 4.01(a)(xiii)",
+   "part": 6,
+   "span": [
+    422667,
+    422760
+   ],
+   "n": 96
+  },
+  {
+   "qid": "maturity",
+   "fact": "Conditions require the Cases to have been commenced and the Interim Order to remain in effect, but no maturity date is stated in this excerpt.",
+   "quote": "The Debtors shall have commenced the Cases in the Bankruptcy Court",
+   "where": "Section 4.01(k)",
+   "part": 6,
+   "span": [
+    425607,
+    425673
+   ],
+   "n": 97
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "The Specified Liquidation Agreement must be in full force and effect; the Bid Procedures Motion and Store Closures Motion are first day filings.",
+   "quote": "The Specified Liquidation Agreement received and approved by the Administrative Agent prior to the Closing Date shall be in full force and effect.",
+   "where": "Section 4.01(n)",
+   "part": 6,
+   "span": [
+    427848,
+    427994
+   ],
+   "n": 98
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "The Loan Parties must complete all Milestones set forth in Schedule 6.23 required to be completed on or before the Closing Date.",
+   "quote": "The Loan Parties shall have completed all Milestones set forth in Schedule 6.23 that are required to have been completed on or before the Closing Date.",
+   "where": "Section 4.01(p)",
+   "part": 6,
+   "span": [
+    428147,
+    428298
+   ],
+   "n": 99
+  },
+  {
+   "qid": "facilities",
+   "fact": "The DIP Term Loan under the DIP Term Credit Agreement requires a principal payment under this Agreement of not less than $15,000,000 from its proceeds at closing.",
+   "quote": "have received a principal payment under this Agreement in an amount not less than $15,000,000 from the proceeds of the DIP Term Loan thereunder",
+   "where": "Section 4.01(q)",
+   "part": 6,
+   "span": [
+    428630,
+    428773
+   ],
+   "n": 100
+  },
+  {
+   "qid": "facilities",
+   "fact": "Revolving Credit Ceiling and U.S. and Canadian Revolving Borrowing Base limit Revolving Outstandings; Total Revolving Outstandings plus Prepetition Total Revolving Outstandings cannot exceed the Revolving Loan Cap.",
+   "quote": "shall not exceed the Revolving Loan Cap at such time",
+   "where": "Section 4.02(g)",
+   "part": 6,
+   "span": [
+    432099,
+    432151
+   ],
+   "n": 101
+  },
+  {
+   "qid": "equity_cure",
+   "fact": "Credit Extensions require that the Approved Budget be complied with subject to the Permitted Variance.",
+   "quote": "Each Credit Extension shall be for the purposes and in amounts consistent with the Approved Budget (subject to the Permitted Variance).",
+   "where": "Section 4.02(k)",
+   "part": 6,
+   "span": [
+    433507,
+    433642
+   ],
+   "n": 102
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Credit Extensions must be consistent with the Approved Budget subject to the Permitted Variance, and before the Final Order Entry Date the Revolving Credit Extensions are capped at the maximum amount authorized under the Interim Order.",
+   "quote": "Each Credit Extension shall be for the purposes and in amounts consistent with the Approved Budget (subject to the Permitted Variance).",
+   "where": "Section 4.02(k)-(l)",
+   "part": 7,
+   "span": [
+    433507,
+    433642
+   ],
+   "n": 103
+  },
+  {
+   "qid": "collateral",
+   "fact": "Term Priority Collateral is subject to the Intercreditor Agreement as to the first priority nature of the Liens created under the Security Documents.",
+   "quote": "the first priority nature thereof, subject, in the case of Term Priority Collateral, to the Intercreditor Agreement",
+   "where": "Section 5.03",
+   "part": 7,
+   "span": [
+    439406,
+    439521
+   ],
+   "n": 104
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "As of the Closing Date, TCP Canada Inc. does not own any assets other than books, records and rights associated with its existence and other immaterial assets not used in the Loan Parties' business.",
+   "quote": "As of the Closing Date, TCP Canada Inc. does not own any assets, other than (x) books, records, rights and other assets associated with its existence",
+   "where": "Section 5.13(b)",
+   "part": 7,
+   "span": [
+    458814,
+    458963
+   ],
+   "n": 105
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The agreement refers to Bankruptcy Code and Debtor Relief Laws in compliance representations but states no governing law in this excerpt.",
+   "quote": "including, without limitation, the provisions of the Bankruptcy Code and any other Debtor Relief Laws",
+   "where": "Section 5.16",
+   "part": 7,
+   "span": [
+    461361,
+    461462
+   ],
+   "n": 106
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens securing the DIP Term Credit Agreement (DIP Term Loan Liens) and Prepetition Permitted Senior Liens are carved out from the first priority representation on the Collateral.",
+   "quote": "except for Permitted Encumbrances having priority under applicable Law, DIP Term Loan Liens and Prepetition Permitted Senior Liens.",
+   "where": "Section 5.19(a)",
+   "part": 7,
+   "span": [
+    469226,
+    469357
+   ],
+   "n": 107
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Material Contract liabilities exceeding $10,000,000 (or $1,000,000 for a Canadian Loan Party) are used as the threshold in the Material Contracts representation.",
+   "quote": "expose the Loan Parties to liabilities greater than $10,000,000 (or, with respect to a Canadian Loan Party, $1,000,000)",
+   "where": "Section 5.24",
+   "part": 7,
+   "span": [
+    475158,
+    475277
+   ],
+   "n": 108
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Obligations constitute allowed Superpriority Claims in the Cases having priority over administrative expense claims and unsecured claims, other than the Carve Out, the CCAA Priority Charges and priorities set forth in the Interim or Final Order.",
+   "quote": "the Obligations will constitute allowed Superpriority Claims in the Cases having priority over all administrative expense claims (other than (i) the Carve Out, (ii) the CCAA Priority Charges",
+   "where": "Section 5.29(b)",
+   "part": 7,
+   "span": [
+    479552,
+    479742
+   ],
+   "n": 109
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Obligations are secured by a valid and perfected Lien on all of the Collateral, subject as to priority to the Carve Out and the CCAA Priority Charges, as set forth in the Interim Order, Final Order and Intercreditor Agreement.",
+   "quote": "the Obligations will be secured by a valid and perfected Lien on all of the Collateral subject, as to priority, to the Carve Out and the CCAA Priority Charges",
+   "where": "Section 5.29(c)",
+   "part": 7,
+   "span": [
+    480806,
+    480964
+   ],
+   "n": 110
+  },
+  {
+   "qid": "maturity",
+   "fact": "Upon maturity (whether by acceleration or otherwise) of any Obligations, the Credit Parties are entitled to immediate payment and to enforce remedies, notwithstanding Section 362 of the Bankruptcy Code.",
+   "quote": "upon the maturity (whether by acceleration or otherwise) of any of the Obligations, the Credit Parties shall be entitled to immediate payment of such Obligations",
+   "where": "Section 5 (Orders and Recognition), clause (f)",
+   "part": 8,
+   "span": [
+    482733,
+    482894
+   ],
+   "n": 111
+  },
+  {
+   "qid": "cross_default",
+   "fact": "The Loan Parties must notify the Administrative Agent of any undischarged or unpaid judgments exceeding $1,500,000 individually or in the aggregate.",
+   "quote": "of any undischarged or unpaid judgments or decrees in excess of $1,500,000, individually or in the aggregate",
+   "where": "Section 6.03(c)",
+   "part": 8,
+   "span": [
+    497696,
+    497804
+   ],
+   "n": 112
+  },
+  {
+   "qid": "cross_default",
+   "fact": "The Loan Parties must notify the Administrative Agent of any default under the Term Documents, the Mithaq Subordinated Notes or the Mithaq Subordination Agreement.",
+   "quote": "of the occurrence of any \u201cDefault\u201d or \u201cEvent of Default\u201d (or comparable terms) under (and as defined in) the Term Documents, the Mithaq Subordinated Notes or the Mithaq Subordination Agreement",
+   "where": "Section 6.03(n)",
+   "part": 8,
+   "span": [
+    499677,
+    499869
+   ],
+   "n": 113
+  },
+  {
+   "qid": "cross_default",
+   "fact": "The Loan Parties must notify the Administrative Agent of any payment default by a franchisee or counterparty exceeding $100,000 outside the ordinary course of business, which is a notice trigger rather than a cross-default.",
+   "quote": "any payment default by any franchisee or other counterparty with respect to any amounts in excess of $100,000 and that is outside the ordinary course of business",
+   "where": "Section 6.03(o)",
+   "part": 8,
+   "span": [
+    499900,
+    500061
+   ],
+   "n": 114
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Loan Parties must comply with the Bankruptcy Code and Part IV of the CCAA, the Canadian Court orders and the Orders, indicating both US and Canadian insolvency proceedings.",
+   "quote": "(c) in all material respects with (i) the Bankruptcy Code, the rules of the Bankruptcy Court and any order of the Bankruptcy Court",
+   "where": "Section 6.08(c)",
+   "part": 8,
+   "span": [
+    515143,
+    515273
+   ],
+   "n": 115
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens on Debtor assets created by the Orders secure the Obligations, and the Loan Parties must grant Liens under the Security Documents; the Collateral Agent may hold Mortgages on Real Estate.",
+   "quote": "it being understood that, to the extent such Person is a Debtor, such Person\u2019s assets shall automatically be subject to the Liens created by the Orders and Section 6.28",
+   "where": "Section 6.12(a)",
+   "part": 8,
+   "span": [
+    524155,
+    524323
+   ],
+   "n": 116
+  },
+  {
+   "qid": "collateral",
+   "fact": "Concentration Account proceeds and Tariff Refund Proceeds must be held in trust for the Collateral Agent, and the Collateral Agent has sole dominion and control over each Concentration Account; subject to the Interim Order and Final Order, funds in a Concentration Account are collateral for the Obligations and Prepetition Obligations.",
+   "quote": "Each Concentration Account shall at all times be under the sole dominion and control of the Collateral Agent.",
+   "where": "Section 6.13(e)",
+   "part": 8,
+   "span": [
+    530599,
+    530708
+   ],
+   "n": 117
+  },
+  {
+   "qid": "parties",
+   "fact": "The Lead Borrower is the representative for the Loan Parties and the Canadian Borrower maintains the Canadian Operating Account; the Collateral Agent maintains the Concentration Accounts.",
+   "quote": "the Canadian Borrower maintained at The Toronto-Dominion Bank with an account number ending in 2498",
+   "where": "Section 6.13(l)",
+   "part": 8,
+   "span": [
+    534416,
+    534515
+   ],
+   "n": 118
+  },
+  {
+   "qid": "equity_cure",
+   "fact": "The Loan Parties must maintain Blocked Account and cash-management arrangements, and any failure to comply with Section 6.13(l) constitutes an immediate Event of Default.",
+   "quote": "Any failure to comply with this Section 6.13(l) shall constitute an immediate Event of Default.",
+   "where": "Section 6.13(l)",
+   "part": 8,
+   "span": [
+    537103,
+    537198
+   ],
+   "n": 119
+  },
+  {
+   "qid": "collateral",
+   "fact": "Permitted liens on Collateral for perfection purposes include DIP Term Loan Liens and Prepetition Permitted Senior Liens, alongside Permitted Encumbrances having priority by operation of law.",
+   "quote": "(subject only to (i) Permitted Encumbrances having priority by operation of applicable Law, (ii) DIP Term Loan Liens and (iii) Prepetition Permitted Senior Liens)",
+   "where": "Section 6.14(a)",
+   "part": 8,
+   "span": [
+    538812,
+    538974
+   ],
+   "n": 120
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "The Loan Parties must maintain a Term Loan Pushdown Reserve at any time the Term Total Outstandings exceeds the Term Aggregate Borrowing Base.",
+   "quote": "The Loan Parties shall cause the Term Loan Pushdown Reserve to be maintained at any time that the Term Total Outstandings exceeds the Term Aggregate Borrowing Base.",
+   "where": "Section 6.22",
+   "part": 8,
+   "span": [
+    557147,
+    557311
+   ],
+   "n": 121
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Term Loan Pushdown Reserve must be maintained whenever Term Total Outstandings exceed the Term Aggregate Borrowing Base.",
+   "quote": "The Loan Parties shall cause the Term Loan Pushdown Reserve to be maintained at any time that the Term Total Outstandings exceeds the Term Aggregate Borrowing Base.",
+   "where": "Section 6.22",
+   "part": 9,
+   "span": [
+    557147,
+    557311
+   ],
+   "n": 122
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "The Loan Parties must satisfy the milestones set forth on Schedule 6.23 on or before the applicable dates, and the Administrative Agent may extend any Milestone in writing.",
+   "quote": "The Loan Parties shall satisfy each of the milestones set forth on Schedule 6.23 (each, a \u201cMilestone\u201d and, collectively, the \u201cMilestones\u201d) on or before the applicable date set forth therein.",
+   "where": "Section 6.23",
+   "part": 8,
+   "span": [
+    557329,
+    557519
+   ],
+   "n": 123
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Loan Parties must retain advisors including Berkeley Research Group, LLC as Financial Advisor and Rudolph Morando and Christopher McAvinn as co-chief restructuring officers; 13-week budgets are due each Wednesday of the fifth week and budget reporting commences December 9, 2026.",
+   "quote": "commencing with December 9, 2026",
+   "where": "Section 6.24(a) Approved Budget",
+   "part": 9,
+   "span": [
+    558576,
+    558608
+   ],
+   "n": 124
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Approved Budget Variance Reports are due weekly on Wednesday commencing December 2, 2026.",
+   "quote": "on a weekly basis, on Wednesday of each week (commencing with December 2, 2026)",
+   "where": "Section 6.25 Variance Reporting",
+   "part": 9,
+   "span": [
+    562441,
+    562520
+   ],
+   "n": 125
+  },
+  {
+   "qid": "collateral",
+   "fact": "Lien priorities are as set forth in the Interim Order, Final Order, Canadian DIP Recognition Orders and the Intercreditor Agreement, and Liens are effective and perfected upon entry of the Interim Order.",
+   "quote": "the relative priorities of the Liens securing the Prepetition Obligations and the Obligations with respect to the Collateral shall be as set forth in the Interim Order",
+   "where": "Section 6.28 Priority of Liens and Claims",
+   "part": 9,
+   "span": [
+    567446,
+    567613
+   ],
+   "n": 126
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "Restricted Payments are permitted only so long as no Default exists and in accordance with the Orders, the Canadian Recognition Orders and the Approved Budget (subject to the Permitted Variance); Subsidiaries may pay Restricted Payments to Loan Parties; no Related Intellectual Property may be the subject of a Restricted Payment to a non-Loan Party without Administrative Agent consent and DIP Term Credit Agreement permission.",
+   "quote": "(A) no Related Intellectual Property shall be the subject of any Restricted Payment to any non-Loan Party unless (i) the Administrative Agent shall have consented in writing",
+   "where": "Section 7.06 Restricted Payments",
+   "part": 9,
+   "span": [
+    576701,
+    576874
+   ],
+   "n": 127
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "No Borrower Intellectual Property, Material Intellectual Property, or Borrowing Base asset may be transferred or otherwise Disposed to a non-Loan Party without the Administrative Agent's prior written consent.",
+   "quote": "No Borrower Intellectual Property or Material Intellectual Property or any asset included in the determination of the Borrowing Base or the Term Borrowing Base shall be the subject of any intercompany transfer or other Disposition to a non-Loan Party without the prior written consent of the Administrative Agent.",
+   "where": "Section 7.18 Foreign Transfers",
+   "part": 9,
+   "span": [
+    587806,
+    588119
+   ],
+   "n": 128
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "Minimum Excess Availability must not be less than the greater of 10.00% of the Global Line Cap and $35,000,000.",
+   "quote": "Permit Excess Availability at any time to be less than the greater of (a) 10.00% of the Global Line Cap and (b) $35,000,000.",
+   "where": "Section 7.19 Minimum Excess Availability",
+   "part": 9,
+   "span": [
+    588154,
+    588278
+   ],
+   "n": 129
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "Budget variance covenants: Actual Total Operating Receipts must not be less than 85% of Budgeted Total Operating Receipts for the Cumulative Three-Week Period; Actual Operating Disbursements must not exceed 110% of budgeted; professional fees must not exceed 115% of budget; tested weekly on Saturdays commencing November 28, 2026.",
+   "quote": "permit (i) Actual Total Operating Receipts to be less than 85% of the Budgeted Total Operating Receipts set forth in the Approved Budget for the Cumulative Three-Week Period",
+   "where": "Section 7.20(a) and (b) Budget Variance",
+   "part": 9,
+   "span": [
+    588360,
+    588533
+   ],
+   "n": 130
+  },
+  {
+   "qid": "equity_cure",
+   "fact": "Section 7.20 budget variance covenants are tested only in the variance reports, with no equity cure provision stated in the excerpt on that point.",
+   "quote": "in each case pursuant to the Approved Budget Variance Report delivered by the Lead Borrower to the Administrative Agent in accordance with Section 6.25.",
+   "where": "Section 7.20(b)",
+   "part": 9,
+   "span": [
+    589942,
+    590094
+   ],
+   "n": 131
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Cross-default: failure to pay post-petition or unstayed Material Indebtedness or Guarantee exceeding $2,500,000 in aggregate principal, or a Swap Termination Value greater than $2,500,000, is an Event of Default.",
+   "quote": "any post-petition or unstayed Guarantee having an aggregate principal amount (including undrawn committed or available amounts and including amounts owing to all creditors under any combined or syndicated credit arrangement) of more than $2,500,000",
+   "where": "Section 8.01(f) Material Indebtedness; Swap Contracts",
+   "part": 9,
+   "span": [
+    596576,
+    596824
+   ],
+   "n": 132
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Administrative Agent may act at the direction of the Required Lenders for waiver of certain cross-default events and for remedies; Required Lenders consent needed for certain orders modifications.",
+   "quote": "provided, that any Event of Default pursuant to this clause (f) shall continue until such time as the Administrative Agent (at the direction of the Required Lenders) shall have waived such Event of Default in writing",
+   "where": "Section 8.01(f)",
+   "part": 9,
+   "span": [
+    598644,
+    598860
+   ],
+   "n": 133
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Judgments exceeding $2,500,000 in aggregate are an Event of Default if not vacated, discharged, stayed or bonded within 30 days.",
+   "quote": "in an aggregate amount (as to all such judgments and orders) exceeding $2,500,000",
+   "where": "Section 8.01(i) Judgments",
+   "part": 9,
+   "span": [
+    599169,
+    599250
+   ],
+   "n": 134
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "A Change of Control is an Event of Default.",
+   "quote": "(m) Change of Control. There occurs any Change of Control; or",
+   "where": "Section 8.01(m)",
+   "part": 9,
+   "span": [
+    603325,
+    603386
+   ],
+   "n": 135
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Event of Default if a plan is filed that does not propose to indefeasibly repay the Obligations and Prepetition Obligations in full in cash on the effective date without Administrative Agent consent.",
+   "quote": "that does not propose to indefeasibly repay in full in cash the Obligations and the Prepetition Obligations on the effective date of such plan without the prior written consent of the Administrative Agent",
+   "where": "Section 8.01(t)(iv)",
+   "part": 9,
+   "span": [
+    608184,
+    608388
+   ],
+   "n": 136
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Event of Default if a motion is filed to sell all or substantially all assets without Administrative Agent consent unless the sale pays the Prepetition Obligations and Obligations in full in cash.",
+   "quote": "any Loan Party files a motion with the Bankruptcy Court or the Canadian Court seeking authority to sell all or substantially all of its assets without the prior written consent of the Administrative Agent",
+   "where": "Section 8.01(t)(viii)",
+   "part": 9,
+   "span": [
+    609557,
+    609761
+   ],
+   "n": 137
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Event of Default if the Canadian Interim Order Date or Canadian Final Order Date does not occur by the times prescribed in Schedule 6.23; Final Order Entry Date must occur before expiration of the Interim Order.",
+   "quote": "the Final Order Entry Date shall not have occurred prior to the expiration of the Interim Order;",
+   "where": "Section 8.01(w)(vi) and (vii)",
+   "part": 9,
+   "span": [
+    614139,
+    614235
+   ],
+   "n": 138
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Event of Default for failure to satisfy any Milestone in accordance with Section 6.23.",
+   "quote": "(x) Milestones. The Loan Parties shall fail to satisfy any of the Milestones in accordance with Section 6.23; or",
+   "where": "Section 8.01(x)",
+   "part": 9,
+   "span": [
+    614377,
+    614489
+   ],
+   "n": 139
+  },
+  {
+   "qid": "parties",
+   "fact": "Wells Fargo Bank is appointed as the Administrative Agent under the agreement and other Loan Documents.",
+   "quote": "hereby irrevocably appoints Wells Fargo Bank to act on its behalf as the Administrative Agent hereunder and under the other Loan Documents",
+   "where": "Section 9.01(a)",
+   "part": 10,
+   "span": [
+    627225,
+    627363
+   ],
+   "n": 140
+  },
+  {
+   "qid": "parties",
+   "fact": "Wells Fargo Bank is appointed as Collateral Agent to acquire, hold and enforce Liens on Collateral securing the Obligations.",
+   "quote": "hereby irrevocably appoints Wells Fargo Bank as Collateral Agent and authorizes the Collateral Agent to act as the agent of such Lender and the L/C Issuer",
+   "where": "Section 9.01(b)",
+   "part": 10,
+   "span": [
+    627951,
+    628105
+   ],
+   "n": 141
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Upon resignation of an Agent, the Required Lenders appoint a successor, and the Required Lenders must direct Agents on Defaults; Required Supermajority Lenders are also referenced for certain directions.",
+   "quote": "the Required Lenders shall have the right, in consultation with the Lead Borrower, to appoint a successor, which shall be a bank with an office in the United States",
+   "where": "Section 9.06",
+   "part": 10,
+   "span": [
+    638774,
+    638938
+   ],
+   "n": 142
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Sale or disposition releases of Collateral are to be approved by the Bankruptcy Court where required.",
+   "quote": "(and, to the extent required, approved by the Bankruptcy Court)",
+   "where": "Section 9.09(a)(ii)",
+   "part": 10,
+   "span": [
+    648791,
+    648854
+   ],
+   "n": 143
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens on Collateral are granted under the Security Documents and the Collateral Agent holds them; Collateral Agent may subordinate Liens to holders of Permitted Encumbrances under clause (h).",
+   "quote": "to subordinate any Lien on any property granted to or held by the Collateral Agent under any Loan Document to the holder of any Lien on such property that is permitted by clause (h) of the definition of Permitted Encumbrances",
+   "where": "Section 9.09(b)",
+   "part": 10,
+   "span": [
+    649117,
+    649342
+   ],
+   "n": 144
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Collateral Agent may subordinate Liens on Term Priority Collateral to the Term Agent in accordance with the Intercreditor Agreement, and may release Liens on property sold as permitted or upon termination of commitments and payment in full.",
+   "quote": "(c) to subordinate any Lien on Term Priority Collateral to the Term Agent, in accordance with the Intercreditor Agreement",
+   "where": "Section 9.09(c)",
+   "part": 10,
+   "span": [
+    649344,
+    649465
+   ],
+   "n": 145
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Guarantors may be released from the Facility Guaranty if they cease to be a Subsidiary as a result of a permitted transaction, but not while an obligor on Term Obligations.",
+   "quote": "to release any Guarantor from its obligations under the Facility Guaranty if such Person ceases to be a Subsidiary as a result of a transaction permitted hereunder",
+   "where": "Section 9.09(d)",
+   "part": 10,
+   "span": [
+    649475,
+    649638
+   ],
+   "n": 146
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Defaulting Lenders are disregarded for voting, except for matters governed by Section 10.01(a) through (c).",
+   "quote": "such Defaulting Lender shall be deemed not to be a \u201cLender\u201d and such Lender\u2019s Commitment shall be deemed to be zero; provided, that the foregoing shall not apply to any of the matters governed by Section 10.01(a) through (c).",
+   "where": "Section 9.15(a)",
+   "part": 10,
+   "span": [
+    658511,
+    658736
+   ],
+   "n": 147
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Each Lender's consent is required to postpone scheduled payment dates including the Maturity Date, to increase the Aggregate Revolving Commitments, and to release all or substantially all Collateral except for Permitted Dispositions.",
+   "quote": "(i) any scheduled payment (including the Maturity Date) or mandatory prepayment of principal, interest, fees or other amounts due hereunder",
+   "where": "Section 10.01(b), (g), (h)",
+   "part": 11,
+   "span": [
+    677866,
+    678005
+   ],
+   "n": 148
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "A change to pro rata sharing under Section 2.13 or Section 8.03 requires the written Consent of each affected Lender; subordinating Obligations or Liens to other Indebtedness or Lien requires the written Consent of each Lender.",
+   "quote": "change Section 2.13 or Section 8.03 in a manner that would alter the pro rata sharing of payments required thereby without the written Consent of such Lender",
+   "where": "Section 10.01(d), (k)",
+   "part": 11,
+   "span": [
+    679071,
+    679228
+   ],
+   "n": 149
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Changes to the definition of Required Lenders, or to any provision specifying the number or percentage of Lenders required to amend or waive, need the written Consent of each Lender.",
+   "quote": "change any provision of this Section or the definitions of \u201cRequired Lenders\u201d, \u201cRequired Supermajority Lenders\u201d, or any other provision hereof specifying the number or percentage of Lenders required to amend, waive or otherwise modify any rights hereunder",
+   "where": "Section 10.01(e)",
+   "part": 11,
+   "span": [
+    679234,
+    679489
+   ],
+   "n": 150
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Changes to borrowing base definitions that would increase amounts available require the consent of the Required Supermajority Lenders.",
+   "quote": "without the written Consent of the Required Supermajority Lenders, provided that the foregoing shall not",
+   "where": "Section 10.01(i)",
+   "part": 11,
+   "span": [
+    680404,
+    680508
+   ],
+   "n": 151
+  },
+  {
+   "qid": "collateral",
+   "fact": "Obligations are subordinated to other Indebtedness or Liens only with the consent of each Lender, and the Intercreditor Agreement may be amended without Consent.",
+   "quote": "no Consent is required to effect any amendment or supplement to the Intercreditor Agreement",
+   "where": "Section 10.01 proviso (vi)",
+   "part": 11,
+   "span": [
+    682756,
+    682847
+   ],
+   "n": 152
+  },
+  {
+   "qid": "parties",
+   "fact": "The Collateral Agent is a party whose consent is needed for amendments affecting its rights, and the Administrative Agent is a party to the agreement; the agreement references Wells Fargo Bank as a Lender.",
+   "quote": "If any Lender (other than Wells Fargo Bank) does not Consent",
+   "where": "Section 10.01",
+   "part": 11,
+   "span": [
+    684146,
+    684206
+   ],
+   "n": 153
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Disclosure to the Bankruptcy Court in connection with approval of the transactions contemplated hereby is permitted, and remedies are subject to the Orders including the Remedies Notice Period.",
+   "quote": "Subject to the Orders (including the Remedies Notice Period) and the provisions thereof",
+   "where": "Section 10.08",
+   "part": 11,
+   "span": [
+    719942,
+    720029
+   ],
+   "n": 154
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Replacement of Non-Consenting Lenders and Defaulting Lenders is available to the Borrowers under Section 10.13 subject to assignment conditions.",
+   "quote": "the Borrowers may, at their sole expense and effort, upon notice to such Lender and the Administrative Agent, require such Lender to assign",
+   "where": "Section 10.13",
+   "part": 11,
+   "span": [
+    730541,
+    730680
+   ],
+   "n": 155
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The agreement is governed by the law of the State of New York and, to the extent applicable, the Bankruptcy Code.",
+   "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAW OF THE STATE OF NEW YORK AND, TO THE EXTENT APPLICABLE, THE BANKRUPTCY CODE.",
+   "where": "Section 10.14(a)",
+   "part": 11,
+   "span": [
+    732199,
+    732354
+   ],
+   "n": 156
+  },
+  {
+   "qid": "guarantors",
+   "fact": "The Obligations are the joint and several obligation of each Loan Party, and the Borrowers are joint and several obligors.",
+   "quote": "The Obligations are the joint and several obligation of each Loan Party.",
+   "where": "Section 10.20(a)",
+   "part": 11,
+   "span": [
+    743956,
+    744028
+   ],
+   "n": 157
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The agreement refers to Loan Documents and Supported QFCs that may be stated to be governed by the laws of the State of New York, though Section 10.28 applies notwithstanding that statement.",
+   "quote": "notwithstanding that the Loan Documents and any Supported QFC may in fact be stated to be governed by the laws of the State of New York and/or of the United States",
+   "where": "Section 10.28",
+   "part": 12,
+   "span": [
+    757454,
+    757617
+   ],
+   "n": 158
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens on the Collateral are created under the Loan Documents and are subject to the terms of the Intercreditor Agreement, which governs and controls in any conflict with the Loan Documents.",
+   "quote": "LIENS SHALL BE CREATED ON THE COLLATERAL PURSUANT TO THE LOAN DOCUMENTS, WHICH LIENS SHALL BE SUBJECT TO TERMS AND CONDITIONS OF THE INTERCREDITOR AGREEMENT",
+   "where": "Section 10.29(a)",
+   "part": 12,
+   "span": [
+    759313,
+    759469
+   ],
+   "n": 159
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "The Agents must act on the intercreditor arrangements in form and substance reasonably satisfactory to the Agents and the Required Lenders.",
+   "quote": "WHICH OTHER DOCUMENT IS IN FORM AND SUBSTANCE REASONABLY SATISFACTORY TO THE AGENTS AND THE REQUIRED LENDERS",
+   "where": "Section 10.29(b)",
+   "part": 12,
+   "span": [
+    759920,
+    760028
+   ],
+   "n": 160
+  },
+  {
+   "qid": "parties",
+   "fact": "The Children's Place, Inc. signs as Lead Borrower and as a U.S. Borrower; other U.S. Borrowers are The Children's Place Services Company, LLC, TCP Brands, LLC, and The Children's Place International, LLC, and a Canadian Borrower is The Children's Place (Canada), LP.",
+   "quote": "THE CHILDREN\u2019S PLACE, INC., as Lead Borrower and as a U.S. Borrower",
+   "where": "Signature pages following Section 10.29",
+   "part": 12,
+   "span": [
+    761452,
+    761519
+   ],
+   "n": 161
+  },
+  {
+   "qid": "guarantors",
+   "fact": "The signatories as Guarantors are TheChildrensPlace.com, Inc., The Children's Place Canada Holdings, Inc., TCP IH II, LLC, TCP Real Estate Holdings, LLC, TCP International Product Holdings, LLC, TCP Investment Canada II Corp., TCP Investment Canada I Corp., and Amaskit, LLC.",
+   "quote": "AMASKIT, LLC, as a Guarantor",
+   "where": "Signature pages",
+   "part": 12,
+   "span": [
+    763070,
+    763098
+   ],
+   "n": 162
+  },
+  {
+   "qid": "parties",
+   "fact": "Wells Fargo Bank, National Association signs as Administrative Agent, Collateral Agent, L/C Issuer, Swing Line Lender and as a U.S. Revolving Lender.",
+   "quote": "WELLS FARGO BANK, NATIONAL ASSOCIATION, as Administrative Agent, Collateral Agent, L/C Issuer, Swing Line Lender and as a U.S. Revolving Lender",
+   "where": "Signature pages",
+   "part": 12,
+   "span": [
+    763178,
+    763321
+   ],
+   "n": 163
+  }
+ ],
+ "rejected": [
+  {
+   "part": 4,
+   "qid": "asset_sale_sweep",
+   "quote": "provided that in no event shall the amount available to be borrowed pursuant to this clause (e) exceed the lesser of (i) ten percent (10%) of the Revolving Loan Cap"
+  },
+  {
+   "part": 5,
+   "qid": "facilities",
+   "quote": "the U.S. Swing Line Lender agrees ... to make loans (each such loan, a \u201cU.S. Swing Line Loan\u201d) to the U.S. Borrowers from time to time on any Business Day during the Availability Period in an aggregate amount not to exceed at any time outstanding the amount of the U.S. Swing Line Sublimit"
+  },
+  {
+   "part": 7,
+   "qid": "date",
+   "quote": "Senior Secured Superpriority Debtor-in-Possession ABL Credit Agreement dated as of November 10, 2026 (Exhibit 10.1 to the Form 8-K filed November 16, 2026)"
+  },
+  {
+   "part": 11,
+   "qid": "required_lenders",
+   "quote": "no amendment or waiver of any provision of this Agreement or any other Loan Document ... shall be effective unless in writing signed by the Administrative Agent, with the Consent of the Required Lenders, and the Lead Borrower"
+  }
+ ]
+}
