@@ -1,0 +1,1353 @@
+{
+ "doc": "childrens_place",
+ "title": "The Children's Place, Inc. Senior Secured Superpriority Debtor-in-Possession ABL Credit Agreement dated as of November 10, 2026 (Exhibit 10.1 to the Form 8-K filed November 16, 2026)",
+ "sha256": "c4a0f50af71583b7236e33865d8524ce57eef52793987771ffbf80801734dc1f",
+ "template": "credit_agreement_v1",
+ "kind": "pooled_draft",
+ "author": "code, from the verified answers of: cascade, haiku_only, double_read, doubt, doubt_hard, combined, parts_unchecked, whole, whole_sonnet, whole_haiku",
+ "checked_by": null,
+ "blind": false,
+ "note": "A draft. Each element is a figure (or, for answers in words, a quoted place) that at least one route stated in a verified answer. Nobody has checked it against the document. It can hold figures that are real but beside the point, and it cannot hold what every route missed. A reviewer sets an element's status to confirmed, wrong or not_needed, and adds what is missing.",
+ "questions": {
+  "parties": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "THE CHILDREN\u2019S PLACE, INC., a Delaware corporation, as a debtor and debtor-in-possession under Chapter 11 of the Bankruptcy Code, for itself and as agent (in such capacity, the \u201cLead Borrower\u201d) for the other Borrowers now or hereafter party hereto;",
+     "span": [
+      8116,
+      8364
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "haiku_only",
+      "parts_unchecked",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "WELLS FARGO BANK, NATIONAL ASSOCIATION, as Administrative Agent, Collateral Agent, L/C Issuer and Swing Line Lender;",
+     "span": [
+      8736,
+      8852
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "U.S. Borrowers\u201d means, collectively, the Lead Borrower, Services Company, TCP Brands, TCP International and each other Domestic Subsidiary who shall from time to time enter into a Joinder Agreement as a U.S. Borrower.",
+     "span": [
+      246112,
+      246329
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "THE CHILDREN\u2019S PLACE (CANADA), LP, by its general partner, TCP INVESTMENT CANADA II CORP., as a Canadian Borrower",
+     "span": [
+      761995,
+      762108
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "\u201cBorrowers\u201d means, collectively, the U.S. Borrowers and the Canadian Borrowers, and \u201cBorrower\u201d means any one such Person individually as the context requires.",
+     "span": [
+      43703,
+      43860
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "THE CHILDREN\u2019S PLACE, INC., as Lead Borrower and as a U.S. Borrower",
+     "span": [
+      761452,
+      761519
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Canadian Borrowers\u201d means, collectively, Children\u2019s Place Canada and each other Canadian Subsidiary who shall from time to time enter into a Joinder Agreement as a Canadian Borrower.",
+     "span": [
+      48626,
+      48808
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "WELLS FARGO BANK, NATIONAL ASSOCIATION, as Administrative Agent, Collateral Agent",
+     "span": [
+      401,
+      482
+     ],
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "THE CHILDREN\u2019S PLACE (CANADA), LP",
+     "span": [
+      72459,
+      72492
+     ],
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "date": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "November 10, 2026"
+     ],
+     "quote": "This SENIOR SECURED SUPERPRIORITY DEBTOR-IN-POSSESSION ABL CREDIT AGREEMENT (\u201cAgreement\u201d) is entered into as of November 10, 2026",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "facilities": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$166,000,000"
+     ],
+     "quote": "the Revolving Lenders provide a senior secured superpriority debtor-in-possession asset-based revolving credit facility in an aggregate principal amount of up to $166,000,000 (the \u201cDIP Facility\u201d)",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$20,000,000"
+     ],
+     "quote": "Letter of Credit Sublimit\u201d means an amount equal to $20,000,000. The Letter of Credit Sublimit is part of, and not in addition to, the Aggregate Revolving Commitments.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$16,000,000"
+     ],
+     "quote": "Canadian Revolving Credit Ceiling\u201d means $16,000,000 on and after the Closing Date",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$1,000,000"
+     ],
+     "quote": "Canadian Letter of Credit Sublimit\u201d means $1,000,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "maturity": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "January 29, 2027"
+     ],
+     "quote": "Maturity Date\u201d means the earliest of (a) January 29, 2027, (b) the effective date of a Chapter 11 plan of reorganization in any of the Cases, and (c) the closing of a sale of all or substantially all of the assets of the Loan Parties pursuant to Section 363 of the Bankruptcy Code, or otherwise, (d) the date that is thirty (30) days after the Petition Date if the Final Order Entry Date has not occurred on or prior to such date, and (e) the date of dismissing any of the Cases or converting any of the Cases to a case under Chapter 7 of the Bankruptcy Code.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "thirty (30) days"
+     ],
+     "quote": "Maturity Date\u201d means the earliest of (a) January 29, 2027, (b) the effective date of a Chapter 11 plan of reorganization in any of the Cases, and (c) the closing of a sale of all or substantially all of the assets of the Loan Parties pursuant to Section 363 of the Bankruptcy Code, or otherwise, (d) the date that is thirty (30) days after the Petition Date if the Final Order Entry Date has not occurred on or prior to such date, and (e) the date of dismissing any of the Cases or converting any of the Cases to a case under Chapter 7 of the Bankruptcy Code.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "November 8, 2026"
+     ],
+     "quote": "WHEREAS, on November 8, 2026 (the \u201cPetition Date\u201d), the Lead Borrower and certain of its Subsidiaries",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "pricing": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "3.50%"
+     ],
+     "quote": "Applicable Margin\u201d means a rate per annum equal to 3.50%.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "0%"
+     ],
+     "quote": "Floor\u201d means a per annum rate of interest equal to 0%.",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "1%"
+     ],
+     "quote": "the highest of (i) the Federal Funds Rate in effect on such day plus \u00bd%, (ii) Term SOFR for a one month tenor in effect on such day, plus 1%",
+     "status": "unchecked",
+     "from": [
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [
+      "2%"
+     ],
+     "quote": "the Default Rate shall be an interest rate equal to the interest rate (including any Applicable Margin) otherwise applicable to such SOFR Loan or CORRA Loan plus 2% per annum",
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "amortization": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "The Borrowers shall repay to the Lenders on the Termination Date all Obligations (including, without limitation, the Committed Loans and the Swing Line Loans) outstanding on such date",
+     "span": [
+      355641,
+      355824
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "regularly scheduled payments of principal and mandatory repayments (in respect of Term Priority Collateral) of principal",
+     "span": [
+      577945,
+      578065
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "financial_covenants": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "10.00%"
+     ],
+     "quote": "Permit Excess Availability at any time to be less than the greater of (a) 10.00% of the Global Line Cap and (b) $35,000,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$35,000,000"
+     ],
+     "quote": "Permit Excess Availability at any time to be less than the greater of (a) 10.00% of the Global Line Cap and (b) $35,000,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "85%"
+     ],
+     "quote": "permit (i) Actual Total Operating Receipts to be less than 85% of the Budgeted Total Operating Receipts set forth in the Approved Budget for the Cumulative Three-Week Period",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "November 28, 2026"
+     ],
+     "quote": "shall be tested as of Saturday of each week, commencing with Saturday, November 28, 2026",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "110%"
+     ],
+     "quote": "(ii) Actual Operating Disbursements to be greater than 110% of the Budgeted Operating Disbursements set forth in the Approved Budget for the Cumulative Three-Week Period",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "115%"
+     ],
+     "quote": "(iii) actual fees and expenses of the Case Professionals to be greater than 115% of the budgeted fees and expenses",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "incremental": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "Indebtedness of the Loan Parties incurred under the DIP Term Loan Documents in an aggregate principal amount (when taken together with Indebtedness of the Loan Parties incurred under the Prepetition Term Credit Agreement outstanding as of the Closing Date) not to exceed the Maximum Term Loan Facility Amount (as defined in the Intercreditor Agreement)",
+     "span": [
+      192725,
+      193077
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "2.05 Prepayments 93\n2.06 Termination or Reduction of Aggregate Revolving Commitments 95\n2.07 Repayment of Loans 96",
+     "span": [
+      1189,
+      1303
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(g) increase the Aggregate Revolving Commitments without the written Consent of each Lender;",
+     "span": [
+      679765,
+      679857
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Create, incur, assume, guarantee, suffer to exist or otherwise become or remain liable with respect to, any Indebtedness, except Permitted Indebtedness;",
+     "span": [
+      572818,
+      572970
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "cascade",
+    "haiku_only",
+    "parts_unchecked",
+    "whole_haiku"
+   ]
+  },
+  "asset_sale_sweep": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "the Borrowers shall prepay the Prepetition Revolving Loans, the Loans and Cash Collateralize the L/C Obligations in an amount equal to the Net Proceeds received by a Loan Party on account of each Prepayment Event",
+     "span": [
+      348361,
+      348573
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Prepayment Event\u201d means: (a) any sale, transfer or other Disposition of any property or asset of a Loan Party constituting ABL Priority Collateral",
+     "span": [
+      204123,
+      204269
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(iii) all Net Proceeds, and all other cash payments received by a Loan Party from any Person or from any source or on account of any Disposition or other transaction or event, including, without limitation, any Prepayment Event;",
+     "span": [
+      529365,
+      529593
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "The application of such Net Proceeds to the Prepetition Revolving Loans and the Loans shall not reduce any Revolving Commitments.",
+     "span": [
+      348741,
+      348870
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(b) any casualty or other insured damage to, or any taking under power of eminent domain or by condemnation, expropriation or similar proceeding of, any property or asset of a Loan Party constituting ABL Priority Collateral",
+     "span": [
+      204333,
+      204556
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "prior to the delivery of an ABL Termination Declaration, all Net Proceeds of Term Priority Collateral (other than Net Proceeds of Franchise Receivables which may be used to pay disbursements in accordance with the Approved Budget) shall be remitted to the Term Loan Priority Account",
+     "span": [
+      532402,
+      532684
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "ecf_sweep": {
+   "found": false,
+   "elements": [],
+   "said_not_found": [
+    "cascade",
+    "haiku_only",
+    "double_read",
+    "doubt",
+    "doubt_hard",
+    "combined",
+    "parts_unchecked",
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "restricted_payments": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "(A) no Related Intellectual Property shall be the subject of any Restricted Payment to any non-Loan Party unless (i) the Administrative Agent shall have consented in writing and (ii) such transfer, sale or disposition is permitted under the DIP Term Credit Agreement",
+     "span": [
+      576701,
+      576967
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt_hard",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Restricted Payments are",
+     "span": [
+      576057,
+      576080
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "so long as no Default shall have occurred and be continuing prior to or immediately after giving effect to any action described below or would result therefrom and, in all cases, in accordance with the Orders, the Canadian Recognition Orders and the Approved Budget (subject to the Permitted Variance)",
+     "span": [
+      575485,
+      575786
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(a) (i) each Subsidiary of a Loan Party may make Restricted Payments to any Loan Party",
+     "span": [
+      575788,
+      575874
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(b) the Loan Parties and each Subsidiary may declare and make dividend payments or other distributions payable solely in the common stock or other common Equity Interests of such Person.",
+     "span": [
+      576436,
+      576622
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "unrestricted_subs": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "No Borrower Intellectual Property or Material Intellectual Property or any asset included in the determination of the Borrowing Base or the Term Borrowing Base shall be the subject of any intercompany transfer or other Disposition to a non-Loan Party without the prior written consent of the Administrative Agent.",
+     "span": [
+      587806,
+      588119
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "no Related Intellectual Property (other than Immaterial Intellectual Property) shall be the subject of any transfer, sale or disposition (in each case, pursuant to a Disposition, a Permitted Investment, a Permitted Encumbrance or otherwise) to any non-Loan Party unless (i) the Administrative Agent shall have consented in writing",
+     "span": [
+      184576,
+      184906
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "doubt",
+      "doubt_hard",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "three (3)"
+     ],
+     "quote": "at least three (3) Business Days prior to the consummation of such Disposition, the Lead Borrower shall have delivered to the Administrative Agent an updated Borrowing Base Certificate",
+     "status": "unchecked",
+     "from": [
+      "combined"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "no Related Intellectual Property (other than Immaterial Intellectual Property) shall be the subject of any Investment in any non-Loan Party unless (i) the Administrative Agent shall have consented in writing and (ii) such transfer, sale or disposition is permitted under the DIP Term Credit Agreement",
+     "span": [
+      198174,
+      198474
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "no Loan Party shall, nor shall it permit any Subsidiary to, directly or indirectly:",
+     "span": [
+      571631,
+      571714
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "whole_haiku"
+   ]
+  },
+  "cross_default": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "$2,500,000"
+     ],
+     "quote": "having an aggregate principal amount (including undrawn committed or available amounts and including amounts owing to all creditors under any combined or syndicated credit arrangement) of more than $2,500,000",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "$1,500,000"
+     ],
+     "quote": "(c) any other Indebtedness (other than the Obligations and any Indebtedness permitted under clause (m) of the definition of \u201cPermitted Indebtedness\u201d) of the Loan Parties in an aggregate principal amount exceeding $1,500,000.",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "change_of_control": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "25%"
+     ],
+     "quote": "directly or indirectly, of 25% or more of the Equity Interests of the Lead Borrower entitled to vote for members of the board of directors",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "one (1)"
+     ],
+     "quote": "(c) the board of directors or other equivalent governing body of the Lead Borrower ceases to be composed of at least one (1) \u201cIndependent Director",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "100%"
+     ],
+     "quote": "the Lead Borrower fails at any time to own, directly or indirectly, 100% of the Equity Interests of each other Loan Party free and clear of all Liens",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "required_lenders": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "50.1%"
+     ],
+     "quote": "Required Lenders\u201d means, as of any date of determination, Revolving Lenders holding 50.1% or more of the Aggregate Revolving Commitments",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "66.6%"
+     ],
+     "quote": "Required Supermajority Lenders\u201d means, as of any date of determination, Lenders holding 66.6% or more of the sum of the Aggregate Revolving Commitments",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [
+      "2.13"
+     ],
+     "quote": "as to any Lender, change Section 2.13 or Section 8.03 in a manner that would alter the pro rata sharing of payments required thereby without the written Consent of such Lender;",
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "8.03"
+     ],
+     "quote": "as to any Lender, change Section 2.13 or Section 8.03 in a manner that would alter the pro rata sharing of payments required thereby without the written Consent of such Lender;",
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "two (2)"
+     ],
+     "quote": "at any time there are two (2) or more Revolving Lenders (who are not Affiliates of one another or Defaulting Lenders), \u201cRequired Lenders\u201d must include at least two (2) Revolving Lenders (who are not Affiliates of one another).",
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "collateral": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "be secured by a perfected first priority senior security interest in and Lien upon all property of the Debtors, whether currently existing or hereafter acquired",
+     "span": [
+      379085,
+      379245
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "parts_unchecked",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "having priority over any and all administrative expenses, diminution claims and all other priority claims against the Debtors, subject only to the Carve Out",
+     "span": [
+      227799,
+      227955
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "except for Permitted Encumbrances having priority under applicable Law, DIP Term Loan Liens and Prepetition Permitted Senior Liens.",
+     "span": [
+      469226,
+      469357
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "LIENS SHALL BE CREATED ON THE COLLATERAL PURSUANT TO THE LOAN DOCUMENTS, WHICH LIENS SHALL BE SUBJECT TO TERMS AND CONDITIONS OF THE INTERCREDITOR AGREEMENT.",
+     "span": [
+      759313,
+      759470
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade"
+     ]
+    },
+    {
+     "figures": [
+      "December 16, 2025"
+     ],
+     "quote": "Intercreditor Agreement\u201d means that certain Intercreditor Agreement, dated as of December 16, 2025",
+     "status": "unchecked",
+     "from": [
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "subject only to the Carve Out, the CCAA Priority Charges, the Prepetition Permitted Senior Liens and the terms of the Intercreditor Agreement",
+     "span": [
+      377705,
+      377846
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "PURSUANT TO THE EXPRESS TERMS OF THE INTERCREDITOR AGREEMENT, IN THE EVENT OF ANY CONFLICT BETWEEN THE TERMS OF THE INTERCREDITOR AGREEMENT AND ANY OF THE LOAN DOCUMENTS, THE PROVISIONS OF THE INTERCREDITOR AGREEMENT SHALL GOVERN AND CONTROL.",
+     "span": [
+      759471,
+      759713
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "parts_unchecked"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "the Obligations shall be deemed (i) to constitute Superpriority Claims over all administrative expense claims",
+     "span": [
+      378013,
+      378122
+     ],
+     "status": "unchecked",
+     "from": [
+      "parts_unchecked",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "\u201cCollateral\u201d means all the \u201cDIP Collateral\u201d (or equivalent term) as defined in the Interim Order (and, when entered, the Final Order) and any and all \u201cCollateral\u201d as defined in any applicable Security Document",
+     "span": [
+      72840,
+      73048
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "guarantors": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "Guarantor\u201d means each Subsidiary of the Lead Borrower listed on Schedule 1.01 annexed hereto and each other Subsidiary of the Lead Borrower that shall be required to execute and deliver a Facility Guaranty or Facility Guaranty supplement pursuant to Section 6.12.",
+     "span": [
+      139022,
+      139285
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "haiku_only",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Canadian Guarantors\u201d means, collectively, (i) TCP Investment Canada I Corp., TCP Investment Canada II Corp., and each other Canadian Subsidiary",
+     "span": [
+      50863,
+      51006
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "whole"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "THECHILDRENSPLACE.COM, INC., as a Guarantor",
+     "span": [
+      762188,
+      762231
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "The Obligations are the joint and several obligation of each Loan Party.",
+     "span": [
+      743956,
+      744028
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "AMASKIT, LLC, as a Guarantor",
+     "span": [
+      763070,
+      763098
+     ],
+     "status": "unchecked",
+     "from": [
+      "double_read",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "Loan Parties\u201d means, collectively, the Borrowers and each Guarantor.",
+     "span": [
+      162313,
+      162381
+     ],
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "(ii) each Canadian Borrower, in its capacity as guarantor in respect of the Obligations of the other Loan Parties.",
+     "span": [
+      51095,
+      51209
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "equity_cure": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "Any Loan Party fails to perform or observe any term, covenant or agreement contained in any of Sections 6.02, 6.03, 6.05, 6.07, 6.08(b), 6.10, 6.11, 6.12, 6.13, 6.14, 6.21, 6.22, 6.23, 6.24, 6.25, 6.26, 6.27, 6.28 and 6.29 or Article VII of this Agreement",
+     "span": [
+      594946,
+      595201
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "parts_unchecked"
+     ]
+    }
+   ],
+   "said_not_found": [
+    "cascade",
+    "haiku_only",
+    "whole",
+    "whole_sonnet",
+    "whole_haiku"
+   ]
+  },
+  "dip_milestones": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [
+      "thirty (30) days"
+     ],
+     "quote": "(d) the date that is thirty (30) days after the Petition Date if the Final Order Entry Date has not occurred on or prior to such date",
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "doubt",
+      "haiku_only",
+      "whole",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [
+      "December 9, 2026"
+     ],
+     "quote": "no later than 5:00 p.m. each Wednesday of the fifth (5th) week of the Initial Budget and each subsequent Approved Budget (commencing with December 9, 2026)",
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [
+      "6.23"
+     ],
+     "quote": "The Loan Parties shall satisfy each of the milestones set forth on Schedule 6.23 (each, a \u201cMilestone\u201d and, collectively, the \u201cMilestones\u201d) on or before the applicable date set forth therein. The Administrative Agent shall have the ability to extend any Milestone in writing",
+     "status": "unchecked",
+     "from": [
+      "doubt",
+      "doubt_hard"
+     ]
+    },
+    {
+     "figures": [
+      "November 8, 2026"
+     ],
+     "quote": "WHEREAS, on November 8, 2026 (the \u201cPetition Date\u201d), the Lead Borrower and certain of its Subsidiaries",
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "doubt",
+      "doubt_hard"
+     ]
+    }
+   ],
+   "said_not_found": []
+  },
+  "governing_law": {
+   "found": true,
+   "elements": [
+    {
+     "figures": [],
+     "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAW OF THE STATE OF NEW YORK AND, TO THE EXTENT APPLICABLE, THE BANKRUPTCY CODE.",
+     "span": [
+      732199,
+      732354
+     ],
+     "status": "unchecked",
+     "from": [
+      "cascade",
+      "combined",
+      "double_read",
+      "doubt",
+      "doubt_hard",
+      "haiku_only",
+      "parts_unchecked",
+      "whole",
+      "whole_haiku",
+      "whole_sonnet"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "EACH LOAN PARTY IRREVOCABLY AND UNCONDITIONALLY SUBMITS, FOR ITSELF AND ITS PROPERTY, TO THE EXCLUSIVE JURISDICTION OF THE BANKRUPTCY COURT",
+     "span": [
+      732810,
+      732949
+     ],
+     "status": "unchecked",
+     "from": [
+      "combined",
+      "double_read",
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "\u201cBankruptcy Court\u201d means the United States Bankruptcy Court for the District of New Jersey",
+     "span": [
+      32852,
+      32941
+     ],
+     "status": "unchecked",
+     "from": [
+      "haiku_only"
+     ]
+    },
+    {
+     "figures": [],
+     "quote": "NOTWITHSTANDING THE FOREGOING, SOLELY FOR PURPOSES OF SECTION 6.07(j) AND ANY RELATED STATE NOTICE REQUIREMENTS, THE PARTIES HERETO AGREE:",
+     "span": [
+      732355,
+      732493
+     ],
+     "status": "unchecked",
+     "from": [
+      "whole",
+      "whole_sonnet"
+     ]
+    }
+   ],
+   "said_not_found": []
+  }
+ }
+}

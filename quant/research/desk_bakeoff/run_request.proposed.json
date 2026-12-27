@@ -1,0 +1,10 @@
+{
+  "note": "PROPOSED, NOT STARTED. Run 5, a second tuning round on the same three agreements. Run 4 showed that the Sonnet look is what keeps the routes above the $0.15 target (a doubt was raised on 52 of 60 answers; 21 of 36 Sonnet looks changed nothing). best_of_three is two Haiku reads and the best of three Haiku answers with no Sonnet at all; checks_only adds Sonnet only where no Haiku answer passed the code checks. Every first answer is saved in tries/, so other rules for sending can be weighed afterwards at no cost. The ten earlier arms are reused. Forecast about $0.60 (the reading passes are paid again, because the cache of a run is not kept), capped at $1.00. This file starts nothing; a run starts only when its content replaces run_request.json.",
+  "budget_usd": 1.00,
+  "arm_caps": {"best_of_three": 0.60, "checks_only": 0.40},
+  "arms": ["best_of_three", "checks_only"],
+  "reuse": ["whole", "whole_sonnet", "whole_haiku", "cascade", "haiku_only", "double_read", "doubt", "doubt_hard", "combined", "parts_unchecked"],
+  "reference": "whole_sonnet",
+  "routes": {"checks_only": {"raw_chars": 40000}},
+  "docs": ["red_robin", "sabre", "childrens_place"]
+}

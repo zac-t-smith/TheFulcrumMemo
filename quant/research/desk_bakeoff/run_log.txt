@@ -1,0 +1,34 @@
+Bake-off: arms ['double_read', 'doubt', 'doubt_hard', 'combined', 'parts_unchecked'], 3 documents, 20 questions, cap $3.49
+Smoke test
+  smoke claude-haiku-5-5: verified "The agreement is dated as of January 5, 2030." (served by claude-haiku-5-5, $0.0002)
+  smoke claude-sonnet-5-6: verified "The Letter Agreement is dated as of January 5, 2030." (served by claude-sonnet-5-6, $0.0040)
+  red_robin: 716,828 characters, 10 parts
+  sabre: 805,361 characters, 11 parts
+  childrens_place: 763,644 characters, 12 parts
+Answer keys for 3 of 3 documents (pooled draft keys: the union of what the routes found, checked by nobody)
+Arm whole: reusing the answers from the run of 2026-12-26T05:34:25+00:00
+Arm whole_sonnet: reusing the answers from the run of 2026-12-26T06:04:23+00:00
+Arm whole_haiku: reusing the answers from the run of 2026-12-26T06:04:23+00:00
+Arm cascade: reusing the answers from the run of 2026-12-26T05:51:28+00:00
+Arm haiku_only: reusing the answers from the run of 2026-12-26T05:51:28+00:00
+Arm double_read (cap $0.99)
+  red_robin: 14/20 verified (13 first pass), 1 not found, 5 unverified, $0.117, 143s
+  sabre: 15/20 verified (13 first pass), 2 not found, 3 unverified, $0.132, 175s
+  childrens_place: 13/20 verified (9 first pass), 1 not found, 6 unverified, $0.138, 182s
+Arm doubt (cap $0.80)
+  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.215, 122s
+  sabre: 18/20 verified (15 first pass), 2 not found, 0 unverified, $0.225, 116s
+  childrens_place: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.211, 128s
+Arm doubt_hard (cap $0.75)
+  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.189, 59s
+  sabre: 17/20 verified (15 first pass), 2 not found, 1 unverified, $0.176, 56s
+  childrens_place: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.165, 47s
+Arm combined (cap $0.85)
+  red_robin: 19/20 verified (13 first pass), 1 not found, 0 unverified, $0.235, 89s
+  sabre: 19/20 verified (18 first pass), 1 not found, 0 unverified, $0.261, 133s
+  childrens_place: 19/20 verified (15 first pass), 1 not found, 0 unverified, $0.280, 113s
+Arm parts_unchecked (cap $0.10)
+  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.012, 64s
+  sabre: 12/20 verified (12 first pass), 4 not found, 4 unverified, $0.009, 41s
+  childrens_place: 14/20 verified (14 first pass), 2 not found, 4 unverified, $0.009, 44s
+Done: $2.37 of $3.49. Report: /home/runner/work/TheFulcrumMemo/TheFulcrumMemo/quant/research/desk_bakeoff/report.md

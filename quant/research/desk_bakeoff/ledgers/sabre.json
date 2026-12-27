@@ -1,0 +1,1883 @@
+{
+ "doc": "sabre",
+ "title": "Sabre GLBL Inc. First Lien Pari Passu Credit Agreement dated as of September 28, 2026 (Exhibit 10.2 to the Form 8-K filed September 28, 2026)",
+ "facts": [
+  {
+   "qid": "date",
+   "fact": "The First Lien Pari Passu Credit Agreement is dated as of September 28, 2026.",
+   "quote": "FIRST LIEN PARI PASSU CREDIT AGREEMENT Dated as of September 28, 2026",
+   "where": "Preliminary statement",
+   "part": 7,
+   "span": [
+    64,
+    133
+   ],
+   "n": 1
+  },
+  {
+   "qid": "parties",
+   "fact": "Wilmington Trust, National Association signs as Administrative Agent.",
+   "quote": "WILMINGTON TRUST, NATIONAL ASSOCIATION, as Administrative Agent",
+   "where": "Signature page",
+   "part": 8,
+   "span": [
+    211,
+    274
+   ],
+   "n": 2
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Agreement is governed by the section 13.07 Governing Law provision, which is listed in the table of contents only; the governing law jurisdiction is not stated in this excerpt.",
+   "quote": "Section 13.07 Governing Law; Waiver of Jury Trial; Consent to Jurisdiction",
+   "where": "Table of Contents",
+   "part": 1,
+   "span": [
+    4432,
+    4506
+   ],
+   "n": 3
+  },
+  {
+   "qid": "date",
+   "fact": "The agreement is dated as of September 28, 2026 and is effective as of that date.",
+   "quote": "This FIRST LIEN PARI PASSU CREDIT AGREEMENT (this \u201cAgreement\u201d) is effective as of September 28, 2026",
+   "where": "Preamble",
+   "part": 1,
+   "span": [
+    5799,
+    5899
+   ],
+   "n": 4
+  },
+  {
+   "qid": "parties",
+   "fact": "The borrower is Sabre GLBL Inc., a Delaware corporation.",
+   "quote": "SABRE GLBL INC., a Delaware corporation (the \u201cBorrower\u201d)",
+   "where": "Preamble",
+   "part": 1,
+   "span": [
+    5907,
+    5963
+   ],
+   "n": 5
+  },
+  {
+   "qid": "parties",
+   "fact": "Sabre GLBL Inc. is a Delaware corporation and the Borrower under the Credit Agreement; Sabre Holdings Corporation is Holdings.",
+   "quote": "SABRE GLBL INC., a Delaware corporation (the \u201cBorrower\u201d), SABRE HOLDINGS CORPORATION, a Delaware corporation (\u201cHoldings\u201d)",
+   "where": "Exhibit A (Committed Loan Notice) recital",
+   "part": 6,
+   "span": [
+    5907,
+    6028
+   ],
+   "n": 6
+  },
+  {
+   "qid": "parties",
+   "fact": "Holdings is Sabre Holdings Corporation, a Delaware corporation and the direct parent of the Borrower; the Lender is Sabre Financial Borrower, LLC.",
+   "quote": "SABRE HOLDINGS CORPORATION, a Delaware corporation (\u201cHoldings\u201d), the other guarantors from time to time party hereto, SABRE FINANCIAL BORROWER, LLC, a Delaware limited liability company, as the lender (the \u201cLender\u201d)",
+   "where": "Preamble; Section 1.01 definition of Holdings",
+   "part": 1,
+   "span": [
+    5965,
+    6180
+   ],
+   "n": 7
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Lender Notes are 9.875% Senior Secured Notes due 2032; the Term Loan maturity date is not stated in this excerpt beyond the Disqualified Stock reference to the maturity date of the Term Loan.",
+   "quote": "in connection with the issuance thereunder of $1,350,000,000 in aggregate principal amount of the Lender\u2019s 9.875% Senior Secured Notes due 2032 (the \u201cLender Notes\u201d)",
+   "where": "Preliminary Statements",
+   "part": 1,
+   "span": [
+    6605,
+    6769
+   ],
+   "n": 8
+  },
+  {
+   "qid": "collateral",
+   "fact": "Additional First Lien Obligations are secured by Collateral on a first-priority basis pursuant to the Security Documents.",
+   "quote": "that are incurred prior to or after the Closing Date and secured by Collateral on a first- priority basis pursuant to the Security Documents",
+   "where": "Section 1.01 Definitions, Additional First Lien Obligations",
+   "part": 1,
+   "span": [
+    8644,
+    8784
+   ],
+   "n": 9
+  },
+  {
+   "qid": "parties",
+   "fact": "The administrative agent is Wilmington Trust, National Association, in its capacity as administrative agent and collateral agent under the Loan Documents.",
+   "quote": "Administrative Agent\u201d means Wilmington Trust, National Association, in its capacity as administrative agent and collateral agent under the Loan Documents",
+   "where": "Section 1.01 Definitions",
+   "part": 1,
+   "span": [
+    9157,
+    9310
+   ],
+   "n": 10
+  },
+  {
+   "qid": "pricing",
+   "fact": "Applicable Premium on Term Loan prepayments before October 15, 2029 is the greater of 1.0% of the principal repaid and a make-whole amount discounted at the Treasury Rate plus 50 basis points.",
+   "quote": "the greater of: (1) 1.0% of the principal amount of the Term Loan being repaid; and (2) the excess, if any, of (a) the present value",
+   "where": "Section 1.01 Definitions, Applicable Premium",
+   "part": 1,
+   "span": [
+    11301,
+    11433
+   ],
+   "n": 11
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Asset Sale excludes dispositions with an aggregate fair market value of less than $75,000,000 in a transaction or series of related transactions.",
+   "quote": "with an aggregate fair market value of less than $75,000,000;",
+   "where": "Section 1.01 Definitions, Asset Sale clause (d)",
+   "part": 1,
+   "span": [
+    13378,
+    13439
+   ],
+   "n": 12
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "Change of Control includes acquisition by a person or group other than Permitted Holders of more than 50% of the total voting power of the Voting Stock of the Borrower.",
+   "quote": "of more than 50% of the total voting power of the Voting Stock of the Borrower; or",
+   "where": "Section 1.01 Definitions, Change of Control clause (2)",
+   "part": 1,
+   "span": [
+    27045,
+    27127
+   ],
+   "n": 13
+  },
+  {
+   "qid": "facilities",
+   "fact": "The agreement provides a single Term Loan with an aggregate principal amount of $1,350,000,000 (Closing Date Commitment).",
+   "quote": "Closing Date Commitment\u201d means the Lender\u2019s obligation to make a Term Loan, in an aggregate principal amount of $1,350,000,000, on the Closing Date to the Borrower pursuant to Section 2.01(a).",
+   "where": "Section 1.01 Definitions; Preliminary Statements",
+   "part": 1,
+   "span": [
+    27297,
+    27489
+   ],
+   "n": 14
+  },
+  {
+   "qid": "collateral",
+   "fact": "Collateral means assets subject to Liens created under any Security Document to secure Loan Obligations; the First Lien Obligations include Senior Credit Facilities Obligations, Notes Obligations, Loan Obligations and other Series of Additional First Lien Obligations secured on a first-priority basis.",
+   "quote": "Collateral\u201d means all assets and properties subject to Liens created pursuant to any Security Document to secure any Loan Obligations.",
+   "where": "Section 1.01 Definitions",
+   "part": 1,
+   "span": [
+    27606,
+    27740
+   ],
+   "n": 15
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Guarantor means Holdings and each Subsidiary Guarantor.",
+   "quote": "Guarantor\u201d means Holdings and each Subsidiary Guarantor.",
+   "where": "Section 1.01 Definitions",
+   "part": 1,
+   "span": [
+    70317,
+    70373
+   ],
+   "n": 16
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Intercreditor Agreement is among the Borrower, the administrative agent under the Senior Credit Facilities, the trustee and collateral agent under the Former 2019 Notes Indenture, and other grantors, dated as of May 9, 2012, and may add Additional First Lien Secured Parties.",
+   "quote": "Intercreditor Agreement\u201d means the Intercreditor Agreement by and among, inter alia, the Borrower, the administrative agent under the Senior Credit Facilities, the trustee under the Former 2019 Notes Indenture, the collateral agent under the Former 2019 Notes Indenture and the other grantors party thereto, dated as of May 9, 2012",
+   "where": "Section 1.01 Definitions, \u201cIntercreditor Agreement\u201d",
+   "part": 2,
+   "span": [
+    77436,
+    77767
+   ],
+   "n": 17
+  },
+  {
+   "qid": "governing_law",
+   "fact": "Legal Holiday is defined by reference to banks in the State of New York, and all times are New York time; the governing law clause is not in this excerpt.",
+   "quote": "Legal Holiday\u201d means a Saturday, a Sunday or a day on which commercial banking institutions are not required to be open in the State of New York.",
+   "where": "Section 1.01 Definitions, \u201cLegal Holiday\u201d",
+   "part": 2,
+   "span": [
+    84104,
+    84249
+   ],
+   "n": 18
+  },
+  {
+   "qid": "date",
+   "fact": "The Lender Indenture is dated as of September 28, 2026, and the Lender Notes were issued under it on September 28, 2026.",
+   "quote": "Lender Indenture\u201d means that certain indenture, dated as of September 28, 2026, by and among the Lender, as issuer",
+   "where": "Section 1.01 Definitions, \u201cLender Indenture\u201d",
+   "part": 2,
+   "span": [
+    84587,
+    84701
+   ],
+   "n": 19
+  },
+  {
+   "qid": "parties",
+   "fact": "The Lender is the lender under the Term Loan; the Lender Notes Collateral Agent and Lender Notes Trustee are Wilmington Trust, National Association.",
+   "quote": "Lender Notes Collateral Agent\u201d means Wilmington Trust, National Association, in its capacity as collateral agent under the Lender Indenture",
+   "where": "Section 1.01 Definitions, \u201cLender Notes Collateral Agent\u201d",
+   "part": 2,
+   "span": [
+    85078,
+    85217
+   ],
+   "n": 20
+  },
+  {
+   "qid": "parties",
+   "fact": "The Administrative Agent is referred to in the agreement but its identity is not stated in this excerpt.",
+   "quote": "the Administrative Agent (acting at the direction of the Lender)",
+   "where": "Section 1.01 Definitions, \u201cOpinion of Counsel\u201d",
+   "part": 2,
+   "span": [
+    88504,
+    88568
+   ],
+   "n": 21
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Loan Parties are the Borrower, Holdings, and each other Person that is or is required to become a Guarantor.",
+   "quote": "Loan Parties\u201d means, collectively, (i) the Borrower, (ii) Holdings and (iii) each other Person that is or is required to become a Guarantor under this Agreement",
+   "where": "Section 1.01 Definitions, \u201cLoan Parties\u201d",
+   "part": 2,
+   "span": [
+    88771,
+    88931
+   ],
+   "n": 22
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Maturity Date is October 15, 2032.",
+   "quote": "Maturity Date\u201d means October 15, 2032.",
+   "where": "Section 1.01 Definitions, \u201cMaturity Date\u201d",
+   "part": 2,
+   "span": [
+    90294,
+    90332
+   ],
+   "n": 23
+  },
+  {
+   "qid": "parties",
+   "fact": "The Borrower is referred to in the agreement; its name is not stated in this excerpt.",
+   "quote": "the Borrower\u2019s 10.750% Senior Secured Notes due 2029 issued on November 25, 2024.",
+   "where": "Section 1.01 Definitions, \u201cNovember 2029 Notes\u201d",
+   "part": 2,
+   "span": [
+    92958,
+    93039
+   ],
+   "n": 24
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "Investments in an unrestricted subsidiary and Investments generally are capped under Permitted Investments clause (13) at the greater of $400,000,000 and 5.0% of Total Assets.",
+   "quote": "not to exceed the greater of (a) $400,000,000 and (b) 5.0% of Total Assets;",
+   "where": "Section 1.01, \u201cPermitted Investments\u201d clause (13)",
+   "part": 2,
+   "span": [
+    100481,
+    100556
+   ],
+   "n": 25
+  },
+  {
+   "qid": "incremental",
+   "fact": "Permitted Liens clause (20) allows other secured obligations up to the greater of $200,000,000 and 3.0% of Total Assets.",
+   "quote": "other Liens securing obligations in an aggregate amount at any one time outstanding not to exceed the greater of (a) $200,000,000 and (b) 3.0% of Total Assets determined as of the date of incurrence;",
+   "where": "Section 1.01, \u201cPermitted Liens\u201d clause (20)",
+   "part": 2,
+   "span": [
+    111767,
+    111966
+   ],
+   "n": 26
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Loan Obligations are secured by Security Documents, and the Term Loan's lien ranks as a First Lien Obligation under the Intercreditor Agreement, with the Liens securing the Term Loan on the Closing Date permitted under clause (40)(c) of Permitted Liens.",
+   "quote": "(c) Liens securing the Term Loan on the Closing Date and replacement notes therefor (including any guarantees related to the foregoing);",
+   "where": "Section 1.01, \u201cPermitted Liens\u201d clause (40)(c)",
+   "part": 2,
+   "span": [
+    117417,
+    117553
+   ],
+   "n": 27
+  },
+  {
+   "qid": "collateral",
+   "fact": "Permitted Liens clause (40)(d) allows additional First Lien or Junior Lien Obligations only if the Senior Secured Leverage Ratio would be no greater than 5.0 to 1.0 on a pro forma basis.",
+   "quote": "provided that, with respect to Liens securing Indebtedness permitted under this subclause (d), at the time of incurrence and after giving pro forma effect thereto, the Senior Secured Leverage Ratio would be no greater than 5.0 to 1.0",
+   "where": "Section 1.01, \u201cPermitted Liens\u201d clause (40)(d)",
+   "part": 2,
+   "span": [
+    117686,
+    117919
+   ],
+   "n": 28
+  },
+  {
+   "qid": "collateral",
+   "fact": "Security Documents are entered into to secure the Loan Obligations and include the Intercreditor Agreement and, upon effectiveness, the Junior Lien Intercreditor Agreement.",
+   "quote": "Security Documents\u201d means collectively, the security agreement, the intellectual property security agreement, any mortgages, the security agreement supplements and each other agreement, instrument or other document entered into in favor of the Administrative Agent for purposes of securing the Loan Obligations, the Intercreditor Agreement and, upon its entry into effect, the Junior Lien Intercreditor Agreement.",
+   "where": "Section 1.01 Definitions, \u201cSecurity Documents\u201d",
+   "part": 2,
+   "span": [
+    132328,
+    132741
+   ],
+   "n": 29
+  },
+  {
+   "qid": "guarantors",
+   "fact": "A Subsidiary Guarantor is any Subsidiary of the Borrower that guarantees the Term Loan under the agreement; the excerpt does not name any.",
+   "quote": "Subsidiary Guarantor\u201d means each Subsidiary of the Borrower, if any, that Guarantees the Term Loan in accordance with the terms of this Agreement.",
+   "where": "Section 1.01 Definitions, \u201cSubsidiary Guarantor\u201d",
+   "part": 2,
+   "span": [
+    144970,
+    145116
+   ],
+   "n": 30
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "The Borrower may designate a Subsidiary as Unrestricted Subsidiary unless it owns Equity Interests or Indebtedness of, or Liens on property of, the Borrower or a Subsidiary, and designation must not be prohibited by Section 4.07 and the designated subsidiary cannot have recourse debt to Borrower assets.",
+   "quote": "The Borrower may designate any Subsidiary of the Borrower (including any existing Subsidiary and any newly acquired or newly formed Subsidiary) to be an Unrestricted Subsidiary unless such Subsidiary or any of its Subsidiaries owns any Equity Interests or Indebtedness of, or owns or holds any Lien on, any property of, the Borrower",
+   "where": "Section 1.01, \u201cUnrestricted Subsidiary\u201d",
+   "part": 2,
+   "span": [
+    147308,
+    147640
+   ],
+   "n": 31
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "The Borrower may redesignate an Unrestricted Subsidiary as Restricted only if no Default is continuing and either it could incur at least $1.00 of Indebtedness under the Fixed Charge Coverage Test or the Fixed Charge Coverage Ratio would not decline.",
+   "quote": "the Borrower could incur at least $1.00 of additional Indebtedness pursuant to the Fixed Charge Coverage Test; or",
+   "where": "Section 1.01, \u201cUnrestricted Subsidiary\u201d",
+   "part": 2,
+   "span": [
+    148569,
+    148682
+   ],
+   "n": 32
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "Permitted Holders are defined by reference to Change of Control, which is defined in Section 4.15 as indicated in the Other Definitions table; the Change of Control threshold is not stated in this excerpt.",
+   "quote": "Change of Control Offer\u201d 4.15",
+   "where": "Section 1.02 Other Definitions",
+   "part": 2,
+   "span": [
+    150633,
+    150662
+   ],
+   "n": 33
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "For Lender Notes consents, notes owned by the Borrower or any Guarantor are treated as not outstanding, and the Administrative Agent has no duty to determine that.",
+   "quote": "Lender Notes owned by the Borrower or any Guarantor, or by any Person directly or indirectly controlling or controlled by or under direct or indirect common control with the Borrower or any Guarantor, will be considered as though not outstanding.",
+   "where": "Section 1.05 Lender Notes Deemed Outstanding",
+   "part": 2,
+   "span": [
+    152349,
+    152595
+   ],
+   "n": 34
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Lender provides a single term loan on the Closing Date in a principal amount equal to the Closing Date Commitment, defined as the Term Loan; the Closing Date Commitment amount is not stated in this excerpt.",
+   "quote": "the Lender agrees to make to the Borrower a single term loan on the Closing Date denominated in U.S. dollars in a principal amount equal to the Closing Date Commitment (the \u201cTerm Loan\u201d).",
+   "where": "Section 2.01(a)",
+   "part": 2,
+   "span": [
+    152969,
+    153155
+   ],
+   "n": 35
+  },
+  {
+   "qid": "parties",
+   "fact": "The Lender Notes Trustee and the Administrative Agent receive notices of repayment; the Term Loan Lender is identified only as 'the Lender'. The Administrative Agent is referenced but not named in this excerpt.",
+   "quote": "a notice of repayment to the Lender, the Administrative Agent and the Lender Notes Trustee.",
+   "where": "Section 3.03",
+   "part": 3,
+   "span": [
+    155195,
+    155286
+   ],
+   "n": 36
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Commitment of the Lender is automatically and permanently reduced to $0 upon the Lender making the Term Loan in an amount equal to the Closing Date Commitment (amount not stated in this excerpt).",
+   "quote": "The Commitment of the Lender shall be automatically and permanently reduced to $0 upon the making by the Lender of the Term Loan in an amount equal to the Closing Date Commitment.",
+   "where": "Section 3.04(a)",
+   "part": 3,
+   "span": [
+    155655,
+    155834
+   ],
+   "n": 37
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Borrower must repay the Term Loan outstanding on the Maturity Date to the Lender.",
+   "quote": "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date.",
+   "where": "Section 3.04(b)",
+   "part": 2,
+   "span": [
+    155839,
+    155974
+   ],
+   "n": 38
+  },
+  {
+   "qid": "amortization",
+   "fact": "The excerpt provides for a single bullet repayment of the Term Loan on the Maturity Date and no scheduled amortization payments before that date.",
+   "quote": "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date.",
+   "where": "Section 3.04(b)",
+   "part": 2,
+   "span": [
+    155839,
+    155974
+   ],
+   "n": 39
+  },
+  {
+   "qid": "pricing",
+   "fact": "Term Loan interest is a fixed rate of 9.875% per annum, payable semi-annually in arrears on April 15 and October 15; no term benchmark (SOFR) margin or base rate margin is stated in this excerpt.",
+   "quote": "The Borrower will pay interest on the outstanding principal amount of the Term Loan at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date.",
+   "where": "Section 3.05(a)-(b)",
+   "part": 3,
+   "span": [
+    156143,
+    156308
+   ],
+   "n": 40
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Term Loan bears interest at 9.875% per annum from September 28, 2026 until the Maturity Date; the Borrower must repay the outstanding Term Loan on the Maturity Date (the Maturity Date itself is defined elsewhere and not stated in this excerpt).",
+   "quote": "at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date.",
+   "where": "Section 3.05(a)",
+   "part": 3,
+   "span": [
+    156227,
+    156308
+   ],
+   "n": 41
+  },
+  {
+   "qid": "ecf_sweep",
+   "fact": "Repayment of Term Loan at a premium is permitted before October 15, 2029 at 100% of principal plus Applicable Premium; the 40% equity clawback is at 109.875% if at least 50% of the principal remains outstanding.",
+   "quote": "at a price equal to 100% of the principal amount of the amount repaid plus the Applicable Premium",
+   "where": "Section 3.07(a)",
+   "part": 3,
+   "span": [
+    165600,
+    165697
+   ],
+   "n": 42
+  },
+  {
+   "qid": "maturity",
+   "fact": "Before October 15, 2029 the Term Loan is not repayable at the Borrower's option except under the stated paragraphs (a) through (c); the first Interest Payment Date is April 15, 2027.",
+   "quote": "Except pursuant to the preceding paragraphs (a) through (c), the Term Loan will not be repayable at the Borrower\u2019s option prior to October 15, 2029.",
+   "where": "Section 3.07(d)",
+   "part": 3,
+   "span": [
+    167144,
+    167292
+   ],
+   "n": 43
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "A Change of Control Offer is referenced; a Change of Control is a permitted condition to optional repayment notices, but the ownership percentage defining it is not stated in this excerpt.",
+   "quote": "the consummation of an incurrence or issuance of debt or equity or a Change of Control.",
+   "where": "Section 3.07(g)",
+   "part": 3,
+   "span": [
+    168140,
+    168227
+   ],
+   "n": 44
+  },
+  {
+   "qid": "amortization",
+   "fact": "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan.",
+   "quote": "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan.",
+   "where": "Section 3.08",
+   "part": 3,
+   "span": [
+    168636,
+    168753
+   ],
+   "n": 45
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Excess Proceeds from an Asset Sale Offer are applied to repay the Term Loan and Pari Passu Indebtedness pro rata; the Asset Sale Offer is open at least 20 and not more than 30 Business Days, and the Borrower applies Excess Proceeds no later than three Business Days after the Offer Period ends. The percentage and reinvestment rights are in Section 4.10, which is not in this excerpt.",
+   "quote": "The Asset Sale Offer will remain open for a period of at least 20 Business Days following its commencement and not more than 30 Business Days, except to the extent that a longer period is required by applicable law (the \u201cOffer Period\u201d).",
+   "where": "Section 3.09",
+   "part": 3,
+   "span": [
+    169498,
+    169734
+   ],
+   "n": 46
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Holdings and any Guarantors must furnish reports; Sabre Corporation may be the parent of Holdings.",
+   "quote": "(ii) Sabre Corporation (or a successor thereto) is the direct or indirect parent company of Holdings",
+   "where": "Section 4.03(e)",
+   "part": 3,
+   "span": [
+    178586,
+    178686
+   ],
+   "n": 47
+  },
+  {
+   "qid": "financial_covenants",
+   "fact": "The Borrower must deliver an Officer's Certificate within five Business Days of any Officer becoming aware of any Default or Event of Default.",
+   "quote": "within five Business Days of any Officer becoming aware of any Default or Event of Default, an Officer\u2019s Certificate specifying such Default or Event of Default",
+   "where": "Section 4.04(b)",
+   "part": 3,
+   "span": [
+    182023,
+    182183
+   ],
+   "n": 48
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "Restricted Payments are permitted only if no Default exists, the Borrower could incur $1.00 of debt under the Fixed Charge Coverage Ratio test, and the Senior Secured Leverage Ratio is 5.0 to 1.0 or less (other than for Restricted Investments); the cumulative basket starts at $2,820 million plus 50% of Consolidated Net Income from January 1, 2020, plus other amounts.",
+   "quote": "(ii) other than in the case of any Restricted Investment, the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0; and",
+   "where": "Section 4.07(a)(2)",
+   "part": 3,
+   "span": [
+    185938,
+    186076
+   ],
+   "n": 49
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "The starting builder amount for Restricted Payments is $2,820 million, less certain net cash proceeds, plus 50% of Consolidated Net Income from January 1, 2020, plus 100% of qualifying equity proceeds after April 17, 2020.",
+   "quote": "(A) (i) $2,820 million, less (ii) the amount of any net cash proceeds received by the Borrower prior to the Closing Date",
+   "where": "Section 4.07(a)(3)(A)",
+   "part": 3,
+   "span": [
+    186606,
+    186726
+   ],
+   "n": 50
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "Investments in Unrestricted Subsidiaries or joint ventures are capped at the greater of $75,000,000 and 1.0% of Total Assets.",
+   "quote": "not to exceed the greater of (a) $75,000,000 and (b) 1.0% of Total Assets;",
+   "where": "Section 4.07(b)(7)",
+   "part": 3,
+   "span": [
+    202078,
+    202152
+   ],
+   "n": 51
+  },
+  {
+   "qid": "restricted_payments",
+   "fact": "A general basket for other Restricted Payments is the greater of $175,000,000 and 3.0% of Total Assets, the latter subject to a Consolidated Leverage Ratio of no greater than 6.0 to 1.0.",
+   "quote": "not to exceed the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets;",
+   "where": "Section 4.07(b)(11)",
+   "part": 3,
+   "span": [
+    204064,
+    204288
+   ],
+   "n": 52
+  },
+  {
+   "qid": "incremental",
+   "fact": "The Borrower may incur Indebtedness under the Fixed Charge Coverage Ratio test if the Fixed Charge Coverage Ratio would have been at least 2.0 to 1.0 on a pro forma basis.",
+   "quote": "the Fixed Charge Coverage Ratio on a consolidated basis for Holdings, the Borrower and its Restricted Subsidiaries for Holdings\u2019 most recently ended four fiscal quarters for which internal financial statements are available immediately preceding the date on which such additional Indebtedness is incurred or such Disqualified Stock or Preferred Stock is issued would have been at least 2.0 to 1.0",
+   "where": "Section 4.09(a)",
+   "part": 4,
+   "span": [
+    219901,
+    220297
+   ],
+   "n": 53
+  },
+  {
+   "qid": "incremental",
+   "fact": "Credit Facilities debt basket up to an aggregate principal amount of $4,265,000,000.",
+   "quote": "up to an aggregate principal amount of $4,265,000,000;",
+   "where": "Section 4.09(b)(1)",
+   "part": 4,
+   "span": [
+    221277,
+    221331
+   ],
+   "n": 54
+  },
+  {
+   "qid": "incremental",
+   "fact": "Capital lease and asset purchase debt basket: greater of $150,000,000 and 3.0% of Total Assets.",
+   "quote": "not to exceed the greater of (a) $150,000,000 and (b) 3.0% of Total Assets",
+   "where": "Section 4.09(b)(4)",
+   "part": 4,
+   "span": [
+    222863,
+    222937
+   ],
+   "n": 55
+  },
+  {
+   "qid": "incremental",
+   "fact": "General debt basket for Borrower and Guarantor Indebtedness: greater of $350,000,000 and 5.0% of Total Assets, with no more than the greater of $300,000,000 and 4.5% of Total Assets for non-Guarantor Restricted Subsidiaries.",
+   "quote": "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets; provided that no more than the greater of (x) $300,000,000 and (y) 4.5% of Total Assets may be incurred by any Restricted Subsidiary that is not a Guarantor",
+   "where": "Section 4.09(b)(12)(b)",
+   "part": 4,
+   "span": [
+    228577,
+    228840
+   ],
+   "n": 56
+  },
+  {
+   "qid": "incremental",
+   "fact": "Acquisition debt basket: greater of $125,000,000 and 2.5% of Total Assets.",
+   "quote": "not to exceed the greater of (a) $125,000,000 and (b) 2.5% of Total Assets in the aggregate at any one time outstanding",
+   "where": "Section 4.09(b)(24)",
+   "part": 4,
+   "span": [
+    236615,
+    236734
+   ],
+   "n": 57
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Asset sale proceeds must include at least 75% cash equivalents, except Permitted Asset Swaps.",
+   "quote": "except in the case of a Permitted Asset Swap, at least 75% of the consideration therefor received by the Borrower or such Restricted Subsidiary, as the case may be, is in the form of Cash Equivalents",
+   "where": "Section 4.10(h)(2)",
+   "part": 4,
+   "span": [
+    244745,
+    244944
+   ],
+   "n": 58
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Designated Non-Cash Consideration in asset sales is capped at 5.0% of Total Assets.",
+   "quote": "not to exceed 5.0% of Total Assets at the time of the receipt of such Designated Non-Cash Consideration",
+   "where": "Section 4.10(h)(2)(D)",
+   "part": 4,
+   "span": [
+    246745,
+    246848
+   ],
+   "n": 59
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "The Borrower may apply Net Proceeds of Asset Sales within 450 days after receipt, extendable by binding commitments for an additional 180 days.",
+   "quote": "Within 450 days after the receipt of any Net Proceeds of any Asset Sale, the Borrower or such Restricted Subsidiary, at its option, may apply the Net Proceeds",
+   "where": "Section 4.10(i)",
+   "part": 4,
+   "span": [
+    247498,
+    247656
+   ],
+   "n": 60
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Excess Proceeds above $100,000,000 trigger an Asset Sale Offer at 100% of principal plus accrued interest, to be commenced within ten Business Days.",
+   "quote": "When the aggregate amount of Excess Proceeds exceeds $100,000,000, the Borrower shall make an offer to the Lender",
+   "where": "Section 4.10(j)",
+   "part": 4,
+   "span": [
+    252803,
+    252916
+   ],
+   "n": 61
+  },
+  {
+   "qid": "collateral",
+   "fact": "Liens on assets of the Borrower or any Subsidiary Guarantor securing Indebtedness are prohibited except Permitted Liens.",
+   "quote": "The Borrower will not, and will not permit any Subsidiary Guarantor to, directly or indirectly, create, incur, assume or permit to exist any Lien (except Permitted Liens) that secures Obligations under any Indebtedness",
+   "where": "Section 4.12",
+   "part": 4,
+   "span": [
+    264868,
+    265086
+   ],
+   "n": 62
+  },
+  {
+   "qid": "change_of_control",
+   "fact": "Upon a Change of Control the Borrower must offer to repay the Term Loan at 101% of principal plus accrued and unpaid interest.",
+   "quote": "at a price in cash (the \u201cChange of Control Payment\u201d) equal to 101% of the aggregate principal amount thereof plus accrued and unpaid interest, if any, to the date of repayment",
+   "where": "Section 4.15(a)",
+   "part": 4,
+   "span": [
+    271296,
+    271471
+   ],
+   "n": 63
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Restricted Subsidiaries that are not Subsidiary Guarantors must join as guarantors within 30 days if they guarantee Senior Credit Facilities indebtedness.",
+   "quote": "unless such Restricted Subsidiary within 30 days executes and delivers a joinder or supplement to this Agreement",
+   "where": "Section 4.17",
+   "part": 4,
+   "span": [
+    275258,
+    275370
+   ],
+   "n": 64
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Cross-default on other Indebtedness for money borrowed occurs when the aggregate principal amount is $65,000,000 or more.",
+   "quote": "aggregate $65,000,000 or more at any one time outstanding;",
+   "where": "Section 6.01(4)(B)",
+   "part": 4,
+   "span": [
+    284555,
+    284613
+   ],
+   "n": 65
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Final judgments in excess of $65,000,000 (net of insurance) unpaid for more than 60 days form an Event of Default.",
+   "quote": "to pay final judgments aggregating in excess of $65,000,000 (net of amounts covered by insurance policies issued by reputable insurance companies), which final judgments remain unpaid, undischarged and unstayed for a period of more than 60 days",
+   "where": "Section 6.01(5)",
+   "part": 4,
+   "span": [
+    284936,
+    285180
+   ],
+   "n": 66
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Waiver of an Event of Default under clause (10) requires written consent of holders of a majority in principal amount of the Lender Notes.",
+   "quote": "shall not be waived without the written consent of the holders of a majority in principal amount of the Lender Notes then outstanding",
+   "where": "Section 6.01(10)",
+   "part": 4,
+   "span": [
+    291330,
+    291463
+   ],
+   "n": 67
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Event of Default is triggered if the Lender Notes are accelerated or required to be repurchased prior to stated maturity, with cure or annulment possible within 20 days.",
+   "quote": "if within 20 days after such Event of Default arose:",
+   "where": "Section 6.01(10)",
+   "part": 4,
+   "span": [
+    291860,
+    291912
+   ],
+   "n": 68
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Holders of a majority in aggregate principal amount of the Lender Notes may waive existing Defaults except payment defaults on the Term Loan.",
+   "quote": "The holders of a majority in aggregate principal amount of the then outstanding Lender Notes, through the Lender Notes Trustee, by written notice to the Administrative Agent may on behalf of the holders of all of the Lender Notes waive any existing Default",
+   "where": "Section 6.02",
+   "part": 4,
+   "span": [
+    293276,
+    293532
+   ],
+   "n": 69
+  },
+  {
+   "qid": "maturity",
+   "fact": "The Term Loan's maturity is accelerable upon an Event of Default; Administrative Agent may pursue remedies on the Term Loan under Article 6.",
+   "quote": "If an Event of Default occurs and is continuing, the Administrative Agent (acting at the written direction of the Lender) may pursue any available remedy to collect the payment of principal of",
+   "where": "Section 6.03",
+   "part": 5,
+   "span": [
+    294620,
+    294812
+   ],
+   "n": 70
+  },
+  {
+   "qid": "parties",
+   "fact": "Obligations are owed under a Term Loan to the Lender, with Administrative Agent referenced in the agreement.",
+   "quote": "the Administrative Agent (acting at the written direction of the Lender) may pursue any available remedy",
+   "where": "Section 6.03",
+   "part": 4,
+   "span": [
+    294669,
+    294773
+   ],
+   "n": 71
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Holders of a majority in aggregate principal amount of the outstanding Lender Notes, through the Lender Notes Trustee, may direct the Lender with respect to remedies; Holders of a majority of Lender Notes may waive past defaults other than payment defaults.",
+   "quote": "Holders of a majority in aggregate principal amount of the then outstanding Lender Notes, through the Lender Notes Trustee, may direct the Lender",
+   "where": "Section 6.05",
+   "part": 5,
+   "span": [
+    296542,
+    296687
+   ],
+   "n": 72
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Payment priorities upon collection or acceleration: first the Administrative Agent's fees and expenses, second amounts due to the Lender on the Term Loan, third to the Borrower.",
+   "quote": "First: to payment of that portion of the Loan Obligations constituting fees, indemnities, expenses and other amounts payable to the Administrative Agent in its capacity as such;",
+   "where": "Section 6.10",
+   "part": 5,
+   "span": [
+    297540,
+    297717
+   ],
+   "n": 73
+  },
+  {
+   "qid": "parties",
+   "fact": "Wilmington Trust, National Association is appointed as the Administrative Agent under the Agreement and also acts as the Collateral Agent under the Loan Documents.",
+   "quote": "The Lender hereby irrevocably appoints and designates Wilmington Trust, National Association to act on its behalf as the Administrative Agent under this Agreement and the other Loan Documents",
+   "where": "Section 7.01(a)",
+   "part": 5,
+   "span": [
+    298846,
+    299037
+   ],
+   "n": 74
+  },
+  {
+   "qid": "parties",
+   "fact": "The Administrative Agent also acts as the Collateral Agent under the Loan Documents.",
+   "quote": "The Administrative Agent shall also act as the \u201cCollateral Agent\u201d under the Loan Documents",
+   "where": "Section 7.01(b)",
+   "part": 5,
+   "span": [
+    300521,
+    300611
+   ],
+   "n": 75
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Amendments reducing or postponing payments of principal or interest, extending the Commitment, reducing the rate, changing the currency, or releasing all or substantially all Collateral or Guarantees require the written consent of the Lender; amendments affecting Administrative Agent rights require the Administrative Agent's signed consent.",
+   "quote": "no such amendment, modification, supplement, waiver or consent shall: (a) extend or increase the Commitment of the Lender without the written consent of the Lender;",
+   "where": "Section 9.02(a)-(g)",
+   "part": 5,
+   "span": [
+    344758,
+    344922
+   ],
+   "n": 76
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Subordinating the Lien of the Administrative Agent on all or substantially all Collateral to other third-party borrowed money Obligations requires consent of each adversely affected Holder of the Lender Notes, unless the Holder is offered pro rata participation or the change is permitted under Section 9.01(12).",
+   "quote": "without the consent of each Holder of the Lender Notes adversely affected thereby (which consent shall be given and deemed satisfied via a Lender Notes Trustee Direction in respect thereof), an amendment, supplement or waiver may not modify any Security Document",
+   "where": "Section 9.02 (final paragraph)",
+   "part": 5,
+   "span": [
+    348307,
+    348569
+   ],
+   "n": 77
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Term Loan is secured on a pari passu basis subject to an Intercreditor Agreement, and holders of the Additional First Lien Secured Parties become bound by it.",
+   "quote": "the Additional Senior Class Debt Representatives and the Lender, by its acceptance thereof, will be subject to and bound by the provisions of the Intercreditor Agreement as Additional First-Lien Secured Parties",
+   "where": "Section 10.01",
+   "part": 5,
+   "span": [
+    351206,
+    351416
+   ],
+   "n": 78
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Administrative Agent, as Additional Senior Class Debt Representative, and each Lender will be bound by the Intercreditor Agreement as Additional First-Lien Secured Parties upon the Intercreditor Joinder Agreement.",
+   "quote": "will be subject to and bound by the provisions of the Intercreditor Agreement as Additional First-Lien Secured Parties (as defined therein).",
+   "where": "Section 7.01",
+   "part": 8,
+   "span": [
+    351298,
+    351438
+   ],
+   "n": 79
+  },
+  {
+   "qid": "collateral",
+   "fact": "Obligations are secured as provided in the Security Documents, and the Borrower must ensure a valid, perfected first priority Lien on all Collateral, equally and ratably with Indebtedness under the Senior Credit Facilities and the Secured Notes.",
+   "quote": "a valid and enforceable perfected first priority Lien in and on all the Collateral, in favor of the Administrative Agent for the benefit of the Secured Parties, equally and ratably with all Indebtedness owing under the Senior Credit Facilities and the Secured Notes, superior to and prior to the rights of all third Persons and subject to no other Liens than Permitted Liens.",
+   "where": "Section 10.01",
+   "part": 5,
+   "span": [
+    352429,
+    352804
+   ],
+   "n": 80
+  },
+  {
+   "qid": "collateral",
+   "fact": "After-acquired property must be pledged to secure the Term Loan equally and ratably with liens on additional assets securing the Senior Credit Facilities while those remain outstanding.",
+   "quote": "As long as the Senior Credit Facilities have not been repaid and all commitments terminated, subject to certain exceptions provided in the Security Documents, the Borrower and the Guarantors shall grant to the Administrative Agent, for the benefit of the Secured Parties a lien equally and ratably with any lien granted on additional assets",
+   "where": "Section 10.03(a)",
+   "part": 5,
+   "span": [
+    352873,
+    353213
+   ],
+   "n": 81
+  },
+  {
+   "qid": "collateral",
+   "fact": "Release of Collateral is permitted when Senior Credit Facilities liens are released, and after Senior Credit Facilities are repaid, Term Loan liens are not released except as to collateral disposed to repay Senior Credit Facilities; releases are ineffective against the Lender while accelerated.",
+   "quote": "At any time when a Default or Event of Default has occurred and is continuing and the maturity of the Term Loan has been accelerated (whether by declaration or otherwise), no release of Collateral pursuant to the provisions of the Security Documents will be effective as against the Lender.",
+   "where": "Section 10.04(c)",
+   "part": 5,
+   "span": [
+    357229,
+    357519
+   ],
+   "n": 82
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Each Guarantor jointly and severally, unconditionally guarantees payment of the Term Loan and other obligations of the Borrower to the Lender and the Administrative Agent.",
+   "quote": "each of the Guarantors hereby, jointly and severally, unconditionally guarantees to the Lender and the Administrative Agent and its successors and assigns",
+   "where": "Section 11.01(a)",
+   "part": 5,
+   "span": [
+    359657,
+    359811
+   ],
+   "n": 83
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The agreement refers to Bankruptcy Law and the Uniform Fraudulent Transfer Act but no governing law clause appears in this excerpt.",
+   "quote": "the Uniform Fraudulent Conveyance Act, the Uniform Fraudulent Transfer Act or any similar federal or state law",
+   "where": "Section 11.02",
+   "part": 5,
+   "span": [
+    364351,
+    364461
+   ],
+   "n": 84
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Release of a Subsidiary Guarantor's guarantee occurs automatically upon its designation as an Unrestricted Subsidiary in accordance with the Agreement.",
+   "quote": "(c) the designation of any Restricted Subsidiary that is a Subsidiary Guarantor as an Unrestricted Subsidiary in accordance with the terms of this Agreement; or",
+   "where": "Section 11.05(1)(c)",
+   "part": 5,
+   "span": [
+    371687,
+    371847
+   ],
+   "n": 85
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Credit Agreement provides a Term Loan made by the Lender; the Closing Date Commitment is the amount of the Committed Loan Notice for the Credit Extensions, but no dollar amount of the Term Loan is stated in this excerpt.",
+   "quote": "a Committed Loan Notice relating to the Credit Extensions in an amount equal to the Closing Date Commitment;",
+   "where": "Section 12.01(a)(viii)",
+   "part": 6,
+   "span": [
+    375129,
+    375237
+   ],
+   "n": 86
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Obligations under the Credit Agreement are to be pari passu with the Existing First Lien Obligations.",
+   "quote": "(iii) the Obligations hereunder shall be pari passu with the Existing First Lien Obligations.",
+   "where": "Section 4.01(g)",
+   "part": 6,
+   "span": [
+    376819,
+    376912
+   ],
+   "n": 87
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Post-closing collateral deliverables not perfected on the Closing Date must be delivered within sixty days after the Closing Date.",
+   "quote": "but shall be required to be delivered sixty (60) days after the Closing Date.",
+   "where": "Section 4.01 (final paragraph)",
+   "part": 6,
+   "span": [
+    377812,
+    377889
+   ],
+   "n": 88
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Credit Agreement, the Term Loan, the Guarantees and the Security Documents are governed by the laws of the State of New York.",
+   "quote": "THIS AGREEMENT, THE TERM LOAN, THE GUARANTEES AND, EXCEPT AS OTHERWISE EXPRESSLY PROVIDED THEREIN, THE SECURITY DOCUMENTS AND OTHER LOAN DOCUMENTS WILL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK.",
+   "where": "Section 13.07(a)",
+   "part": 6,
+   "span": [
+    382388,
+    382622
+   ],
+   "n": 89
+  },
+  {
+   "qid": "collateral",
+   "fact": "Lender rights and the Administrative Agent's security interests under the Security Documents are subject to each Intercreditor Agreement, and the Intercreditor Agreement controls over this Agreement in case of conflict.",
+   "quote": "THE RIGHTS, OBLIGATIONS AND REMEDIES OF THE ADMINISTRATIVE AGENT AND THE SECURED PARTIES UNDER SUCH SECURITY DOCUMENTS WILL BE, UPON EXECUTION BY THE ADMINISTRATIVE AGENT, SUBJECT TO THE PROVISIONS OF EACH INTERCREDITOR AGREEMENT",
+   "where": "Section 13.22(b)",
+   "part": 6,
+   "span": [
+    403099,
+    403328
+   ],
+   "n": 90
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Guarantors of the obligations include the Subsidiary Guarantors who executed the agreement, including Sabre Holdings Corporation, lastminute.com LLC, PRISM Group, Inc., PRISM Technologies, LLC, Sabre International Newco, Inc., SabreMark G.P., LLC, SabreMark Limited Partnership, TVL Holdings I, LLC, TVL Holdings, Inc., TVL LLC, TVL LP, TVL Common, Inc., RSI Midco, Inc., Radixx Solutions International, Inc., and Sabre GDC, LLC.",
+   "quote": "Sabre Holdings Corporation By: /s/ Roushan Zenooz",
+   "where": "Signatures",
+   "part": 6,
+   "span": [
+    417180,
+    417229
+   ],
+   "n": 91
+  },
+  {
+   "qid": "parties",
+   "fact": "Wilmington Trust, National Association signed as Administrative Agent under the Credit Agreement.",
+   "quote": "Wilmington Trust, National Association as Administrative Agent By: /s/ Annmarie Warren",
+   "where": "Signatures",
+   "part": 6,
+   "span": [
+    418553,
+    418639
+   ],
+   "n": 92
+  },
+  {
+   "qid": "date",
+   "fact": "The First Lien Pari Passu Credit Agreement is dated as of September 28, 2026.",
+   "quote": "Reference is made to the First Lien Pari Passu Credit Agreement, dated as of September 28, 2026",
+   "where": "Exhibit A recital; Exhibit B; Exhibit C; Exhibit D",
+   "part": 6,
+   "span": [
+    419200,
+    419295
+   ],
+   "n": 93
+  },
+  {
+   "qid": "maturity",
+   "fact": "Term Note maturity dates are set by reference to the Credit Agreement; the excerpt states no maturity date for the Term Loan.",
+   "quote": "on the dates set forth in the Credit Agreement, the principal amounts set forth in the Credit Agreement with respect to the Term Loan",
+   "where": "Exhibit B (Form of Term Note)",
+   "part": 6,
+   "span": [
+    421235,
+    421368
+   ],
+   "n": 94
+  },
+  {
+   "qid": "parties",
+   "fact": "The Copyright Security Agreement is acknowledged by Wilmington Trust, National Association as Administrative Agent, and Holdings and the Borrower sign as grantors; Sabre GLBL Inc. is the Borrower.",
+   "quote": "SABRE GLBL INC., as the Borrower",
+   "where": "Copyright Security Agreement signature page",
+   "part": 9,
+   "span": [
+    437358,
+    437390
+   ],
+   "n": 95
+  },
+  {
+   "qid": "collateral",
+   "fact": "Obligations are secured by a pledge and security interest granted to the Administrative Agent for the Secured Parties, subject to the Intercreditor Agreement, which controls in case of conflict.",
+   "quote": "THE LIEN AND SECURITY INTEREST GRANTED TO THE ADMINISTRATIVE AGENT, FOR THE BENEFIT OF THE SECURED PARTIES, PURSUANT TO THIS AGREEMENT AND THE EXERCISE OF ANY RIGHT OR REMEDY BY THE ADMINISTRATIVE AGENT AND THE OTHER SECURED PARTIES HEREUNDER ARE SUBJECT TO THE PROVISIONS OF THE INTERCREDITOR AGREEMENT.",
+   "where": "Pledge and Security Agreement, cover legend",
+   "part": 6,
+   "span": [
+    437601,
+    437905
+   ],
+   "n": 96
+  },
+  {
+   "qid": "parties",
+   "fact": "The Pledge and Security Agreement names Wilmington Trust, National Association as administrative agent and collateral agent for the Secured Parties.",
+   "quote": "WILMINGTON TRUST, NATIONAL ASSOCIATION, as administrative agent and collateral agent for the Secured Parties (as defined below).",
+   "where": "Pledge and Security Agreement, preamble",
+   "part": 6,
+   "span": [
+    440842,
+    440970
+   ],
+   "n": 97
+  },
+  {
+   "qid": "parties",
+   "fact": "The Credit Agreement is among the Borrower, Holdings, the other Guarantors, and Wilmington Trust, National Association, as Administrative Agent, and the lender from time to time party thereto.",
+   "quote": "among the Borrower, Holdings, the other Guarantors from time to time party thereto, WILMINGTON TRUST, NATIONAL ASSOCIATION, as Administrative Agent and the lender from time to time party thereto (the \u201cLender\u201d)",
+   "where": "Preliminary statement",
+   "part": 7,
+   "span": [
+    441158,
+    441367
+   ],
+   "n": 98
+  },
+  {
+   "qid": "facilities",
+   "fact": "The Lender has agreed to extend credit to the Borrower, and the secured obligations include principal and interest on the Term Loans.",
+   "quote": "In order to secure the payment of all principal of and interest on the Term Loans",
+   "where": "Preliminary statement",
+   "part": 7,
+   "span": [
+    441710,
+    441791
+   ],
+   "n": 99
+  },
+  {
+   "qid": "collateral",
+   "fact": "Excluded Assets include any Principal Domestic Property, letter-of-credit rights, Securitization Assets, L/C Assets and any real property that is not a Material Real Property.",
+   "quote": "Excluded Assets\u201d means: (a) any Principal Domestic Property; (b) any letter-of-credit rights; (c) any Securitization Assets; (d) any L/C Assets;",
+   "where": "Section 1.02 (Excluded Assets)",
+   "part": 7,
+   "span": [
+    445003,
+    445147
+   ],
+   "n": 100
+  },
+  {
+   "qid": "collateral",
+   "fact": "Pledged Equity excludes more than 65% of voting Equity Interests of a Material Foreign Subsidiary that is a direct Subsidiary of a Loan Party.",
+   "quote": "(b) more than 65% of the issued and outstanding voting Equity Interests of any Material Foreign Subsidiary that is a direct Subsidiary of a Loan Party;",
+   "where": "Section 1.02 (Excluded Security)",
+   "part": 7,
+   "span": [
+    448966,
+    449117
+   ],
+   "n": 101
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Equity Interests of an Unrestricted Subsidiary are Excluded Security until it becomes a Restricted Subsidiary, and each Unrestricted Subsidiary is an Excluded Subsidiary.",
+   "quote": "(d) any Equity Interests of any Unrestricted Subsidiary (until such time as any Unrestricted Subsidiary becomes a Restricted Subsidiary in accordance with the Credit Agreement);",
+   "where": "Section 1.02 (Excluded Security)",
+   "part": 7,
+   "span": [
+    449212,
+    449389
+   ],
+   "n": 102
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Excluded Subsidiaries include any Subsidiary that is not a Wholly Owned Subsidiary, Securitization Subsidiaries, Unrestricted Subsidiaries, Captive Insurance Subsidiaries and Immaterial Subsidiaries.",
+   "quote": "Excluded Subsidiary\u201d means (a) any Subsidiary that is not a Wholly Owned Subsidiary, (b) any Securitization Subsidiary,",
+   "where": "Section 1.02 (Excluded Subsidiary)",
+   "part": 7,
+   "span": [
+    450235,
+    450354
+   ],
+   "n": 103
+  },
+  {
+   "qid": "asset_sale_sweep",
+   "fact": "Excluded Subsidiaries are not required to guarantee; the Borrower may deem a Restricted Subsidiary not to be an Excluded Subsidiary.",
+   "quote": "provided that the Borrower may at any time and in its sole discretion, upon notice to the Administrative Agent, deem that any Restricted Subsidiary shall not be an Excluded Subsidiary",
+   "where": "Section 1.02 (Excluded Subsidiary)",
+   "part": 7,
+   "span": [
+    451414,
+    451597
+   ],
+   "n": 104
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Grantors means each of Holdings, the Borrower, and each Guarantor.",
+   "quote": "Grantor\u201d means each of Holdings, the Borrower, and each Guarantor.",
+   "where": "Section 1.02",
+   "part": 7,
+   "span": [
+    452246,
+    452312
+   ],
+   "n": 105
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Intercreditor Agreement means the Existing Intercreditor Agreement.",
+   "quote": "Intercreditor Agreement\u201d means the Existing Intercreditor Agreement.",
+   "where": "Section 1.02",
+   "part": 7,
+   "span": [
+    453298,
+    453366
+   ],
+   "n": 106
+  },
+  {
+   "qid": "collateral",
+   "fact": "Material Real Property means fee-owned US real property with a Fair Market Value in excess of $20,000,000 that is not in a special flood hazard zone.",
+   "quote": "with a Fair Market Value in excess of $20,000,000",
+   "where": "Section 1.02 (Material Real Property)",
+   "part": 7,
+   "span": [
+    455480,
+    455529
+   ],
+   "n": 107
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The agreement refers to the New York UCC, defined as the Uniform Commercial Code as in effect in the State of New York.",
+   "quote": "New York UCC\u201d means the Uniform Commercial Code as from time to time in effect in the State of New York.",
+   "where": "Section 1.02",
+   "part": 7,
+   "span": [
+    455727,
+    455831
+   ],
+   "n": 108
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The UCC means the Uniform Commercial Code as in effect in the State of New York unless otherwise specified.",
+   "quote": "the Uniform Commercial Code as from time to time in effect in the State of New York",
+   "where": "Definition of Uniform Commercial Code",
+   "part": 10,
+   "span": [
+    455747,
+    455830
+   ],
+   "n": 109
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Secured Parties include the Administrative Agent, the Lender, the Supplemental Administrative Agent and any co-agent or sub-agent appointed under the Credit Agreement.",
+   "quote": "Secured Parties\u201d means, collectively, the Administrative Agent, the Lender, the Supplemental Administrative Agent",
+   "where": "Section 1.02",
+   "part": 7,
+   "span": [
+    458934,
+    459047
+   ],
+   "n": 110
+  },
+  {
+   "qid": "collateral",
+   "fact": "Test Period for the Material Foreign Subsidiary test is the Borrower's four fiscal quarters ended June 30, 2026 before first financial statements are delivered.",
+   "quote": "the Test Period in effect shall be the period of four consecutive fiscal quarters of the Borrower ended June 30, 2026.",
+   "where": "Section 1.02 (Test Period)",
+   "part": 7,
+   "span": [
+    459824,
+    459942
+   ],
+   "n": 111
+  },
+  {
+   "qid": "collateral",
+   "fact": "Actions of the Administrative Agent regarding Collateral are generally taken at the direction of the Lender, and the Secured Obligations are secured by the Pledged Collateral pledged by each Grantor.",
+   "quote": "As security for the payment or performance, as the case may be, in full of the Secured Obligations, including the Guaranty, each Grantor hereby pledges to the Administrative Agent",
+   "where": "Section 2.01",
+   "part": 7,
+   "span": [
+    461281,
+    461460
+   ],
+   "n": 112
+  },
+  {
+   "qid": "collateral",
+   "fact": "Obligations are secured by a security interest in Article 9 Collateral (all Accounts, Deposit Accounts, General Intangibles, Investment Property and other listed personal property) of each Grantor, and by a pledge of Pledged Collateral, excluding Excluded Assets.",
+   "quote": "each Grantor hereby grants to the Administrative Agent, its successors and assigns, for the benefit of the Secured Parties, a security interest (the \u201cSecurity Interest\u201d) in all right, title or interest in or to any and all of the following assets and properties",
+   "where": "Section 3.01(a)",
+   "part": 7,
+   "span": [
+    479998,
+    480259
+   ],
+   "n": 113
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Security Interest is prior to any other Lien on the Article 9 Collateral, other than nonconsensual Liens permitted under Section 4.12 of the Credit Agreement with priority by law and Liens expressly permitted under Section 4.12.",
+   "quote": "The Security Interest is and shall be prior to any other Lien on any of the Article 9 Collateral, other than (i) any nonconsensual Lien that is expressly permitted pursuant to Section 4.12 of the Credit Agreement and has priority as a matter of law and (ii) Liens expressly permitted pursuant to Section 4.12 of the Credit Agreement.",
+   "where": "Section 3.02(d)",
+   "part": 7,
+   "span": [
+    488390,
+    488723
+   ],
+   "n": 114
+  },
+  {
+   "qid": "collateral",
+   "fact": "Commercial Tort Claims and Instruments are subject to a $10,000,000 threshold for certain security assignments.",
+   "quote": "(h) If any Grantor shall at any time hold or acquire a Commercial Tort Claim with a value in excess of $10,000,000",
+   "where": "Section 3.03(h)",
+   "part": 7,
+   "span": [
+    495619,
+    495733
+   ],
+   "n": 115
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Amendments or waivers of the Agreement require a writing entered into by the Administrative Agent and the relevant Grantors, subject to any consent required under Section 9.02 of the Credit Agreement.",
+   "quote": "Neither this Agreement nor any provision hereof may be waived, amended or modified except pursuant to an agreement or agreements in writing entered into by the Administrative Agent and the Grantor or Grantors with respect to which such waiver, amendment or modification is to apply, subject to any consent required in accordance with Section 9.02 of the Credit Agreement.",
+   "where": "Section 6.02(b)",
+   "part": 8,
+   "span": [
+    527426,
+    527797
+   ],
+   "n": 116
+  },
+  {
+   "qid": "governing_law",
+   "fact": "This Agreement and each other Loan Document are governed by the law of the State of New York.",
+   "quote": "THIS AGREEMENT AND EACH OTHER LOAN DOCUMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAW OF THE STATE OF NEW YORK (EXCEPT AS OTHERWISE EXPRESSLY PROVIDED THEREIN).",
+   "where": "Section 6.09(a)",
+   "part": 8,
+   "span": [
+    535955,
+    536137
+   ],
+   "n": 117
+  },
+  {
+   "qid": "collateral",
+   "fact": "Collateral subject to the Intercreditor Agreement is also subject to the Credit Agreement collateral sharing agreements under Section 4.12 of the Credit Agreement, which control in case of conflict.",
+   "quote": "the lien and security interest granted to the Administrative Agent, for the benefit of the Secured Parties, pursuant to this Agreement and the exercise of any right or remedy by the Administrative Agent and the other Secured Parties hereunder shall be subject to the provisions of any collateral sharing agreement executed in furtherance of Section 4.12 of the Credit Agreement.",
+   "where": "Section 6.13",
+   "part": 8,
+   "span": [
+    540224,
+    540602
+   ],
+   "n": 118
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "A Grantor is automatically released from its obligations and its Collateral security interest upon a permitted transaction by which it ceases to be a Subsidiary or is designated as an Unrestricted Subsidiary of Borrower.",
+   "quote": "A Grantor shall automatically be released from its obligations hereunder and the Security Interest in the Collateral of such Grantor shall be automatically released upon the consummation of any transaction permitted by the Credit Agreement as a result of which such Grantor ceases to be a Subsidiary or is designated as an Unrestricted Subsidiary of Borrower.",
+   "where": "Section 6.14(b)",
+   "part": 8,
+   "span": [
+    541250,
+    541609
+   ],
+   "n": 119
+  },
+  {
+   "qid": "guarantors",
+   "fact": "The obligations of each Grantor that is a Guarantor are limited as provided in the Guaranty.",
+   "quote": "it is noted that the obligations of each Grantor that is a Guarantor have been limited as expressly provided in the Guaranty and are limited hereunder as and to the same extent provided therein.",
+   "where": "Section 6.18",
+   "part": 8,
+   "span": [
+    550298,
+    550492
+   ],
+   "n": 120
+  },
+  {
+   "qid": "collateral",
+   "fact": "The security interest secures the Secured Obligations; the Liens granted are subject to the Intercreditor Agreement, which controls in case of conflict.",
+   "quote": "the lien and security interest granted to the Administrative Agent pursuant to this Agreement and the exercise of any right or remedy by the Administrative Agent hereunder are subject to the provisions of the Intercreditor Agreement. In the event of any conflict between the terms of the Intercreditor Agreement and this Agreement, the terms of the Intercreditor Agreement shall govern and control.",
+   "where": "Section 7.01",
+   "part": 8,
+   "span": [
+    550617,
+    551015
+   ],
+   "n": 121
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Each Loan Party listed on Annex A (fourteen subsidiaries, including lastminute.com LLC, Sabre International Newco, Inc., TVL LP and others) is a Grantor party to the Agreement, together with Holdings and the Borrower.",
+   "quote": "EACH OF THE LOAN PARTIES LISTED ON ANNEX A HERETO,",
+   "where": "Signature page; ANNEX A",
+   "part": 8,
+   "span": [
+    552967,
+    553017
+   ],
+   "n": 122
+  },
+  {
+   "qid": "parties",
+   "fact": "The Pledge and Security Agreement is dated as of September 28, 2026 among Sabre Holdings Corporation (Holdings), Sabre GLBL Inc. (the Borrower), certain Subsidiaries of the Borrower and Wilmington Trust, National Association, as Administrative Agent for the Secured Parties.",
+   "quote": "SABRE GLBL INC. (the \u201cBorrower\u201d), certain Subsidiaries of the Borrower from time to time party thereto and WILMINGTON TRUST, NATIONAL ASSOCIATION, as Administrative Agent for the Secured Parties",
+   "where": "Exhibit I (Supplement) preamble; Exhibit III and IV preambles",
+   "part": 8,
+   "span": [
+    559634,
+    559828
+   ],
+   "n": 123
+  },
+  {
+   "qid": "governing_law",
+   "fact": "Any Supplement to the Security Agreement is governed by the laws of the State of New York.",
+   "quote": "THIS SUPPLEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAWS OF THE STATE OF NEW YORK.",
+   "where": "Exhibit I, Section 6",
+   "part": 8,
+   "span": [
+    564375,
+    564481
+   ],
+   "n": 124
+  },
+  {
+   "qid": "collateral",
+   "fact": "Each Grantor grants a security interest in its Collateral, including Intellectual Property (patents, trademarks and copyrights) and Proceeds, to the Administrative Agent for the Secured Parties.",
+   "quote": "each Grantor, pursuant to and in accordance with the Security Agreement, did and hereby does grant to the Administrative Agent, its successors and assigns, for the benefit of the Secured Parties, a security interest in, all right, title and interest",
+   "where": "Exhibit III Section 2 (Patent Security Agreement); Exhibit IV and V Section 2",
+   "part": 8,
+   "span": [
+    568563,
+    568812
+   ],
+   "n": 125
+  },
+  {
+   "qid": "collateral",
+   "fact": "Security Agreement governs in case of conflict with the Copyright Security Agreement and the Copyright security interests are granted in furtherance of the Security Agreement.",
+   "quote": "In the event of any conflict between the terms of this Agreement and the Security Agreement, the terms of the Security Agreement shall govern.",
+   "where": "Copyright Security Agreement, Section 4",
+   "part": 9,
+   "span": [
+    571515,
+    571657
+   ],
+   "n": 126
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Copyright Collateral covers two U.S. Copyright registrations owned by Sabre GLBL Inc. (TripCase App Icon 2, VA0001985228; TripCase App Icon, VA0001904513).",
+   "quote": "1. TripCase App Icon 2 VA0001985228 9/21/2015 Sabre GLBL Inc. 2. TripCase App Icon VA0001904513 2/25/2014 Sabre GLBL Inc.",
+   "where": "Schedule I",
+   "part": 9,
+   "span": [
+    594415,
+    594536
+   ],
+   "n": 127
+  },
+  {
+   "qid": "cross_default",
+   "fact": "Intercompany Notes become due on the commencement of a bankruptcy proceeding of a Payor or on exercise of remedies including termination of Commitments under Section 6.02 of the Credit Agreement.",
+   "quote": "the earlier to occur of (x) the commencement of any bankruptcy, reorganization, arrangement, adjustment of debt, relief of debtors, dissolution, insolvency or liquidation or similar proceeding of any jurisdiction relating to the applicable Payor or (y) any exercise of remedies (including the termination of the Commitments) pursuant to Section 6.02 of the Credit Agreement",
+   "where": "Exhibits G-1, G-2, G-3 Intercompany Notes",
+   "part": 9,
+   "span": [
+    595641,
+    596014
+   ],
+   "n": 128
+  },
+  {
+   "qid": "date",
+   "fact": "The First Lien Pari Passu Credit Agreement is dated as of September 28, 2026.",
+   "quote": "First Lien Pari Passu Credit Agreement, dated as of September 28, 2026, among Sabre GLBL Inc.",
+   "where": "Exhibit G-1 Intercompany Note; Exhibit H-1",
+   "part": 9,
+   "span": [
+    596303,
+    596396
+   ],
+   "n": 129
+  },
+  {
+   "qid": "parties",
+   "fact": "Wilmington Trust, National Association is the administrative agent under the First Lien Pari Passu Credit Agreement, which is among Sabre GLBL Inc. as Borrower, Sabre Holdings Corporation as Holdings, and the lenders.",
+   "quote": "among Sabre GLBL Inc. (the \u201cBorrower\u201d), Sabre Holdings Corporation, (\u201cHoldings\u201d), Wilmington Trust, National Association, as administrative agent (in such capacity, the \u201cAdministrative Agent\u201d)",
+   "where": "Exhibit G-1 Intercompany Note, recital",
+   "part": 9,
+   "span": [
+    596375,
+    596567
+   ],
+   "n": 130
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The Intercompany Notes are governed by the law of the State of New York.",
+   "quote": "THIS NOTE SHALL BE CONSTRUED IN ACCORDANCE WITH AND GOVERNED BY THE LAW OF THE STATE OF NEW YORK.",
+   "where": "Exhibits G-1, G-2 and G-3 Intercompany Notes",
+   "part": 9,
+   "span": [
+    598540,
+    598637
+   ],
+   "n": 131
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Required Lenders are defined by reference to the Credit Agreement; the Intercompany Note Annex A may not be amended without the written consent of the Required Lenders.",
+   "quote": "Annex A shall not be amended, modified or supplemented without the written consent of the Required Lenders (as defined in the Credit Agreement referred to below)",
+   "where": "Exhibit G-3 Intercompany Note, subordination legend",
+   "part": 9,
+   "span": [
+    603788,
+    603949
+   ],
+   "n": 132
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "Annex A subordinates Intercompany Notes of Payors to Senior Indebtedness and Payors may not make payments on the Note while a Default or Event of Default exists.",
+   "quote": "all Senior Indebtedness has been paid in full in cash if any Default or Event of Default (each as defined below) is then in existence or would result therefrom",
+   "where": "Exhibit G-3 Annex A, Section 1.02(a)",
+   "part": 9,
+   "span": [
+    611008,
+    611167
+   ],
+   "n": 133
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Intercompany subordination Annex A defines Senior Indebtedness to include obligations under the Credit Agreement and each other Loan Document and Secured Hedge Agreements, and amendments to Annex A need Required Lenders consent.",
+   "quote": "Senior Indebtedness\u201d shall mean all Obligations of a Payor under, or in respect of, (i) the Credit Agreement and each other Loan Document (as defined in the Credit Agreement) to which such Payor is a party",
+   "where": "Exhibit G-3 Annex A, Section 1.07",
+   "part": 9,
+   "span": [
+    621371,
+    621576
+   ],
+   "n": 134
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Junior Lien Intercreditor Agreement form contemplates the Credit Agreement Administrative Agent as collateral agent for the Credit Agreement Secured Parties and a First-Lien Intercreditor Agreement subordinating junior liens on shared collateral.",
+   "quote": "Subordination of Liens",
+   "where": "Exhibit I Junior Lien Intercreditor Agreement, Table of Contents, Section 2.1",
+   "part": 9,
+   "span": [
+    634265,
+    634287
+   ],
+   "n": 135
+  },
+  {
+   "qid": "collateral",
+   "fact": "The First-Lien Obligations have priority over Liens on the Shared Collateral securing Junior-Lien Obligations, and all First-Lien Liens remain senior to Junior-Lien Liens for all purposes.",
+   "quote": "shall have priority over and be senior in all respects and prior to any Lien on the Shared Collateral securing any Junior-Lien Obligations",
+   "where": "Section 2.1",
+   "part": 10,
+   "span": [
+    669580,
+    669718
+   ],
+   "n": 136
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "Lien priority provisions in Section 2.1 cannot be altered by any amendment, supplement or modification, or any Refinancing, of the First-Lien Obligations or Junior-Lien Obligations, and First-Lien Obligations may be amended or increased without notice to or consent of Junior-Lien representatives.",
+   "quote": "The Lien priorities provided for in Section 2.1 shall not be altered or otherwise affected by any amendment, supplement or other modification, or any Refinancing, of any of the First-Lien Obligations or any of the Junior-Lien Obligations, or any portion thereof.",
+   "where": "Section 2.2",
+   "part": 10,
+   "span": [
+    672178,
+    672440
+   ],
+   "n": 137
+  },
+  {
+   "qid": "collateral",
+   "fact": "No Grantor may grant additional Liens to secure Junior-Lien Obligations unless it concurrently grants a Lien on the same asset to secure the First-Lien Obligations, while the Discharge of First-Lien Obligations has not occurred.",
+   "quote": "none of the Grantors shall grant or permit any additional Liens on any asset or property of any Grantor to secure any Junior-Lien Obligation unless it has granted, or concurrently therewith grants, a Lien on such asset or property of such Grantor to secure the First-Lien Obligations",
+   "where": "Section 2.4",
+   "part": 10,
+   "span": [
+    674719,
+    675002
+   ],
+   "n": 138
+  },
+  {
+   "qid": "collateral",
+   "fact": "The First-Lien Secured Parties have exclusive right to take Enforcement Action on Shared Collateral until Discharge of First-Lien Obligations, without consultation with or consent of Junior-Lien Secured Parties.",
+   "quote": "the First-Lien Secured Parties shall have the exclusive right to take and continue any Enforcement Action with respect to the Shared Collateral, without any consultation with or consent of any Junior-Lien Secured Party",
+   "where": "Section 3.1",
+   "part": 10,
+   "span": [
+    679697,
+    679915
+   ],
+   "n": 139
+  },
+  {
+   "qid": "collateral",
+   "fact": "Junior-Lien Secured Parties may exercise remedies on Shared Collateral only after a 180-day Standstill Period from delivery of notice certifying acceleration of Junior-Lien Obligations, and not if a First-Lien enforcement has begun or an Insolvency Proceeding has commenced.",
+   "quote": "after the passage of a period of 180 days (the \u201cStandstill Period\u201d) from the date of delivery of a notice in writing to the First-Lien Collateral Agents certifying that an acceleration of the Junior-Lien Obligations has occurred",
+   "where": "Section 3.2",
+   "part": 10,
+   "span": [
+    684511,
+    684739
+   ],
+   "n": 140
+  },
+  {
+   "qid": "collateral",
+   "fact": "Junior-Lien Secured Parties have an option to purchase all of the First-Lien Obligations, exercisable by Purchase Notice within thirty days after the earlier of receipt of the Enforcement Notice and becoming aware of the Enforcement Action.",
+   "quote": "no later than thirty days after the earlier to occur of (a) the Designated Junior-Lien Collateral Agent\u2019s receipt of the Enforcement Notice and (b) the Designated Junior-Lien Collateral Agent becoming aware of the Enforcement Action, to purchase all (but not less than all) of the First-Lien Obligations",
+   "where": "Section 3.7(a)",
+   "part": 10,
+   "span": [
+    692015,
+    692318
+   ],
+   "n": 141
+  },
+  {
+   "qid": "collateral",
+   "fact": "Proceeds of Shared Collateral are applied first to First-Lien Obligations until Discharge of First-Lien Obligations, then to Junior-Lien Obligations, with the balance to the Grantors.",
+   "quote": "FIRST, to the First-Lien Obligations in accordance with the terms of the First-Lien Debt Documents and the First-Lien Intercreditor Agreement",
+   "where": "Section 4.1",
+   "part": 10,
+   "span": [
+    698553,
+    698694
+   ],
+   "n": 142
+  },
+  {
+   "qid": "equity_cure",
+   "fact": "Junior-Lien parties agree not to assert Section 506(c) claims or Section 1111(b) rights until the Discharge of First-Lien Obligations has occurred.",
+   "quote": "until the Discharge of First-Lien Obligations has occurred, each Junior-Lien Authorized Representative and each Junior-Lien Collateral Agent",
+   "where": "Section 6.7 Waivers",
+   "part": 11,
+   "span": [
+    707795,
+    707935
+   ],
+   "n": 143
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Junior-Lien Secured Parties must accept DIP Financing subordination, with notice received two (2) calendar days before entry of an order approving cash collateral usage or financing being adequate notice.",
+   "quote": "agrees that notice received two (2) calendar days prior to the entry of an order approving such usage of cash collateral or approving such financing shall be adequate notice",
+   "where": "Section 6.2",
+   "part": 10,
+   "span": [
+    737021,
+    737194
+   ],
+   "n": 144
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "Junior-Lien parties may not seek relief from the automatic stay in respect of Shared Collateral without prior written consent of the Applicable First-Lien Collateral Agent.",
+   "quote": "none of them shall seek relief from the automatic stay or any other stay in any Insolvency or Liquidation Proceeding or take any action in derogation thereof, in each case in respect of any Shared Collateral, without the prior written consent of the Applicable First-Lien Collateral Agent",
+   "where": "Section 6.3",
+   "part": 10,
+   "span": [
+    737959,
+    738247
+   ],
+   "n": 145
+  },
+  {
+   "qid": "dip_milestones",
+   "fact": "The relative rights in Shared Collateral continue after a petition, subject to any court order approving financing or use of cash collateral by any Grantor.",
+   "quote": "subject to any court order approving the financing of, or use of cash collateral by, any Grantor.",
+   "where": "Section 6.6 Application",
+   "part": 11,
+   "span": [
+    744945,
+    745042
+   ],
+   "n": 146
+  },
+  {
+   "qid": "collateral",
+   "fact": "First-Lien Secured Parties' liens have priority over Junior-Lien liens on Shared Collateral; the Junior-Lien Secured Parties must turn over amounts to the First-Lien Collateral Agent and the First-Lien Secured Parties receive post-petition interest before distributions to Junior-Lien Obligations.",
+   "quote": "the First-Lien Secured Parties shall be entitled to receive, in addition to amounts distributed to them in respect of principal, pre-petition interest and other claims, all amounts owing in respect of post-petition interest (whether or not allowed or allowable) before any distribution is made in respect of the Junior-Lien Obligations",
+   "where": "Section 6.9",
+   "part": 11,
+   "span": [
+    748323,
+    748658
+   ],
+   "n": 147
+  },
+  {
+   "qid": "guarantors",
+   "fact": "Holdings, the Company and each other Grantor on the date of the Agreement are the original Grantors; each Subsidiary of the Company that becomes a Loan Party after the date must become a Grantor.",
+   "quote": "It is understood and agreed that Holdings, the Company and each other Grantor on the date of this Agreement shall constitute the original Grantors party hereto.",
+   "where": "Section 8.7 Additional Grantors",
+   "part": 11,
+   "span": [
+    767985,
+    768145
+   ],
+   "n": 148
+  },
+  {
+   "qid": "unrestricted_subs",
+   "fact": "The Company may incur Additional Junior-Lien Debt only to the extent permitted by the First-Lien and Junior-Lien Debt Documents then in effect, and secured by a junior Lien on Shared Collateral once the conditions are satisfied.",
+   "quote": "To the extent, but only to the extent, permitted by the provisions of the First-Lien Debt Documents and the Junior-Lien Debt Documents which are then in effect, the Company may incur or issue and sell one or more series or classes of Junior-Lien Debt after the date hereof.",
+   "where": "Section 8.8(a)",
+   "part": 11,
+   "span": [
+    769175,
+    769448
+   ],
+   "n": 149
+  },
+  {
+   "qid": "collateral",
+   "fact": "Additional First-Lien Debt may be secured by a senior Lien on Shared Collateral under the First-Lien Collateral Documents and the First-Lien Intercreditor Agreement.",
+   "quote": "Any class or series of Additional First-Lien Debt or any replacement Credit Agreement (and the related First-Lien Obligations) may be secured by a senior Lien on Shared Collateral",
+   "where": "Section 8.8(b)",
+   "part": 11,
+   "span": [
+    772709,
+    772888
+   ],
+   "n": 150
+  },
+  {
+   "qid": "required_lenders",
+   "fact": "The provisions for the benefit of First-Lien Secured Parties may not be modified to their detriment without the consent of the Authorized Representatives for each class of First-Lien Obligations then outstanding.",
+   "quote": "MAY NOT BE MODIFIED TO THEIR DETRIMENT WITHOUT THE CONSENT OF THE AUTHORIZED REPRESENTATIVES FOR EACH CLASS OF FIRST-LIEN OBLIGATIONS THEN OUTSTANDING.",
+   "where": "Section 8.8(b)",
+   "part": 11,
+   "span": [
+    775009,
+    775160
+   ],
+   "n": 151
+  },
+  {
+   "qid": "governing_law",
+   "fact": "The agreement is governed by the laws of the State of New York.",
+   "quote": "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAWS OF THE STATE OF NEW YORK.",
+   "where": "Section 8.12 Governing Law; Waiver of Jury Trial",
+   "part": 11,
+   "span": [
+    779480,
+    779585
+   ],
+   "n": 152
+  },
+  {
+   "qid": "parties",
+   "fact": "The Credit Agreement Administrative Agent is entering the agreement as administrative agent and collateral agent under the Credit Agreement.",
+   "quote": "the Credit Agreement Administrative Agent is entering into this Agreement in its capacities as administrative agent and collateral agent under the Credit Agreement",
+   "where": "Section 8.20 First-Lien Collateral Agent and Trustee",
+   "part": 11,
+   "span": [
+    784827,
+    784990
+   ],
+   "n": 153
+  },
+  {
+   "qid": "collateral",
+   "fact": "The Junior-Lien Obligations are secured by a junior Lien on Shared Collateral, and nothing grants Junior-Lien Secured Parties a lien on assets that are not Shared Collateral.",
+   "quote": "nothing in this Agreement shall grant or imply the grant of any Lien or other security interest in such assets in favor of any Junior-Lien Secured Party to secure any Junior-Lien Obligations.",
+   "where": "Section 8.23 Acknowledgement",
+   "part": 11,
+   "span": [
+    789371,
+    789562
+   ],
+   "n": 154
+  },
+  {
+   "qid": "parties",
+   "fact": "The Company is Sabre GLBL Inc. and Holdings is Sabre Holdings Corporation, both Delaware corporations; the Credit Agreement Administrative Agent and collateral agent is a bracketed placeholder.",
+   "quote": "Sabre Holdings Corporation, a Delaware corporation, Sabre GLBL Inc., a Delaware corporation, the other Grantors from time to time party thereto, [ ], as Credit Agreement Administrative Agent",
+   "where": "Annex II and Annex III preamble",
+   "part": 11,
+   "span": [
+    791230,
+    791420
+   ],
+   "n": 155
+  }
+ ],
+ "rejected": [
+  {
+   "part": 3,
+   "qid": "unrestricted_subs",
+   "quote": "Such designation will be permitted only if a Restricted Payment and/or Permitted Investment in such amount would be permitted at such time"
+  },
+  {
+   "part": 4,
+   "qid": "incremental",
+   "quote": "$100,000,000;"
+  },
+  {
+   "part": 11,
+   "qid": "required_lenders",
+   "quote": "such amendment, modification supplement or waiver (other than as provided in the immediately preceding proviso) will require the Company\u2019s consent if it amends, modifies, supplements or waives the rights, interests or liabilities, or directly affects the privileges of, any Grantor."
+  }
+ ]
+}
