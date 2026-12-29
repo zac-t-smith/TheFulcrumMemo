@@ -4,10 +4,6 @@ name: Phase backtest text check
 # phrase as stated or hypothetical. No site changes.
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-63y3vg]   # TEMP: remove before merge
-    paths:
-      - quant/research/phase_backtest/hits.csv.gz
 
 permissions:
   contents: write
