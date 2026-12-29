@@ -24,6 +24,7 @@ const Method = ({ radar: { meta, byCik } }: { radar: Radar }) => {
         <PhaseRules />
         <p>Word rules find the filing sentences, and every company page shows the sentence it used. The rules make mistakes: they can pick up another company’s forbearance or an old one. On December 29, 2026 we read the matched sentence for each restructuring and distressed name and removed the wrong ones we found. Names added since then have not had that check.</p>
         <p>Distressed holds two kinds of company. {ph.reliefOnly} of the {ph.counts[2]} are there on covenant relief alone, which in our tests went with about half the usual odds of a restructuring. They are labeled “Covenant relief”.</p>
+        <p>Healthy means no warning found. {ph.blind} of those companies tag neither interest cover nor leverage, so only their filings were checked. A subsidiary that files a joint report with its parent can also show the parent’s debt.</p>
       </Topic>
       <Topic title="Rank within a phase">
         <p>One model per step orders the companies in each phase by how likely they are to fall to the next one within 12 months. It uses ratios over the last four quarters, their one-year change, and counts of filings such as listing notices, late reports and going-concern doubts. The models are fixed; the weekly run doesn’t refit them.</p>

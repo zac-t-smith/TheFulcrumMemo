@@ -212,6 +212,7 @@ const meta = {
   radar: Object.fromEntries(['asOf', 'universe', 'scored', 'flagged', 'newThisQuarter', 'prevQuarterEnd', 'backtest', 'liveRecord'].map((k) => [k, radar[k]])),
   phases: { ...Object.fromEntries(['asOf', 'eventsThrough', 'prevQuarterEnd', 'counts', 'tests'].map((k) => [k, phases[k]])),
     reliefOnly: phases.companies.filter((p) => p.reliefOnly).length,
+    blind: phases.companies.filter((p) => p.phase === 0 && p.cov == null && p.lev == null).length,
     worse: [0, 1, 2, 3, 4].map((k) => phases.companies.filter((p) => p.phase === k && p.was != null && p.was < k).length) },
   record: radar.recentFilings.map((r) => ({ ...r, cik: bareCik(r.cik), name: tidy(r.name.replace(/\s+\([^)]*\)\s*$/, '')) })),
 };

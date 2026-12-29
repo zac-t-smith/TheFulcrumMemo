@@ -45,7 +45,8 @@ const PhaseCard = ({ p, c, radar: { meta } }: { p: Phase; c: Company; radar: Rad
           <b>{EVENT[p.why.s]}</b>, <a href={p.why.u} target="_blank" rel="noopener noreferrer">{p.why.f} of {fmtDate(p.why.d, true)}</a>
           {p.why.t && <blockquote>“{excerpt(p.why.t)}”</blockquote>}
           {p.ph !== 4 && <span className="small muted">Picked out by word rules, not read by a person. Open the filing before relying on it.</span>}
-        </> : p.ph === 1 ? `${phaseWhy(p)}, over the last four quarters` : 'Covers its interest, and no filing in 15 months shows a doubt, waiver, default or restructuring'}</Input>
+        </> : p.ph === 1 ? `${phaseWhy(p)}, over the last four quarters` : p.cov == null && p.lev == null ? 'No filing in 15 months shows a doubt, waiver, default or restructuring. Its interest cover and leverage aren’t tagged, so this is a weak read'
+          : 'No filing in 15 months shows a doubt, waiver, default or restructuring, and the ratios we have are not strained'}</Input>
         {p.rank && test && <Input label="What the rank has meant">
           <div className="track fifths">{[1, 2, 3, 4, 5].map((i) => <u key={i} className={i === p.fifth ? 'on' : ''} />)}</div>
           In past tests, {test.fifth_rate_pct[p.fifth! - 1].toFixed(0)}% of companies in this fifth of the phase {x.next} within 12 months. For the whole phase it was {test.all_rate_pct.toFixed(0)}%.</Input>}

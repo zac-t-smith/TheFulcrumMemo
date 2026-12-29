@@ -46,7 +46,7 @@ export interface Meta {
     liveRecord: { filings12m: number; inUniverse: number; flaggedBefore: number };
   };
   phases: {
-    asOf: string; eventsThrough: string; prevQuarterEnd: string; counts: number[]; reliefOnly: number; /** Moved down into each phase since the quarter-end */ worse: number[];
+    asOf: string; eventsThrough: string; prevQuarterEnd: string; counts: number[]; reliefOnly: number; /** Healthy with neither ratio tagged */ blind: number; /** Moved down into each phase since the quarter-end */ worse: number[];
     tests: { fifth_rate_pct: number[]; all_rate_pct: number; auc: number; auc_ratio_score: number; companies: number }[];
   };
   record: RecordRow[];
