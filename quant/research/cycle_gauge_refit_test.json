@@ -1,0 +1,168 @@
+{
+ "reproduce": {
+  "auc": 0.732,
+  "n": 249,
+  "base_rate": 0.137,
+  "last_table_month": "2026-11-30"
+ },
+ "staleness": {
+  "shipped_month": "2026-11-30",
+  "shipped_ebp_used": -0.2582627633018715,
+  "shipped_ebp_is_for": "2026-10-01",
+  "shipped_p": 0.1177,
+  "latest_complete_month": "2026-11-30",
+  "latest_complete_month_ebp": -0.2582627633018715,
+  "latest_complete_month_p": 0.1177,
+  "nowcast_date": "2026-12-24",
+  "nowcast_ebp": -0.07229472449092134,
+  "nowcast_ebp_is_for": "2026-11-01",
+  "nowcast_yc_min18m": -0.17,
+  "yc_today": 0.58,
+  "nowcast_p": 0.1564,
+  "nowcast_band_5_95": [
+   0.06,
+   0.316
+  ],
+  "ebp_needed_at_todays_curve": {
+   "Elevated": 0.11,
+   "High": 0.68
+  }
+ },
+ "coef_std": {
+  "ebp_level": 0.582,
+  "t10y3m_min_18m": -0.718
+ },
+ "events": [
+  "2000-01",
+  "2006-09",
+  "2015-01",
+  "2018-12",
+  "2022-06",
+  "2022-09"
+ ],
+ "eras": {
+  "2000-2009": {
+   "n": 69,
+   "positives": 22,
+   "auc": 0.881
+  },
+  "2010-2019": {
+   "n": 117,
+   "positives": 10,
+   "auc": 0.746
+  },
+  "2020-on": {
+   "n": 63,
+   "positives": 2,
+   "auc": 0.156
+  }
+ },
+ "auc_year_block_ci": [
+  0.549,
+  0.86
+ ],
+ "calibration": {
+  "brier": 0.1901,
+  "brier_base_rate": 0.1179,
+  "skill": -0.613,
+  "bins": [
+   {
+    "p_range": [
+     0,
+     0.07
+    ],
+    "months": 139,
+    "mean_p": 0.015,
+    "realized": 0.029
+   },
+   {
+    "p_range": [
+     0.07,
+     0.14
+    ],
+    "months": 14,
+    "mean_p": 0.096,
+    "realized": 0.071
+   },
+   {
+    "p_range": [
+     0.14,
+     0.21
+    ],
+    "months": 6,
+    "mean_p": 0.155,
+    "realized": 0.0
+   },
+   {
+    "p_range": [
+     0.21,
+     0.41
+    ],
+    "months": 27,
+    "mean_p": 0.307,
+    "realized": 0.667
+   },
+   {
+    "p_range": [
+     0.41,
+     1.01
+    ],
+    "months": 63,
+    "mean_p": 0.748,
+    "realized": 0.175
+   }
+  ]
+ },
+ "exploratory_features": {
+  "baseline_same_sample": 0.732,
+  "n": 249,
+  "baseline+bill_chg_12m": 0.713,
+  "bill_chg_12m_alone": 0.193,
+  "baseline+ebp_chg_3m": 0.729,
+  "ebp_chg_3m_alone": 0.526,
+  "baseline+baa_chg_6m": 0.722,
+  "baa_chg_6m_alone": 0.589
+ },
+ "today": {
+  "bill_chg_12m": 0.77,
+  "ebp_chg_3m": 0.15,
+  "baa_chg_6m": 0.06,
+  "bill_chg_12m_pctl": 0.778
+ },
+ "hy_context_3y_only": {
+  "hy_oas": {
+   "last": 3.53,
+   "date": "2026-12-24",
+   "from": "2023-12-29",
+   "min": 2.59,
+   "max": 4.61,
+   "one_year_ago": 2.84,
+   "pctl_in_3y": 0.916
+  },
+  "ccc_oas": {
+   "last": 13.36,
+   "date": "2026-12-24",
+   "from": "2023-12-29",
+   "min": 6.9,
+   "max": 14.17,
+   "one_year_ago": 8.75,
+   "pctl_in_3y": 0.964
+  },
+  "bb_oas": {
+   "last": 2.06,
+   "date": "2026-12-24",
+   "from": "2023-12-29",
+   "min": 1.5,
+   "max": 3.06,
+   "one_year_ago": 1.72,
+   "pctl_in_3y": 0.867
+  }
+ },
+ "label_series": {
+  "corblacbs_last": [
+   "2026-07-01",
+   "0.55"
+  ],
+  "chg_4q": -0.02
+ }
+}

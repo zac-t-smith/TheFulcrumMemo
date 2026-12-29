@@ -19,7 +19,9 @@ interface LadderRow { band: string; months: number; onsetRate: number | null; on
 interface GaugeData {
   asOf: string; baseRate: number; cuts: number[]; bandNames: string[]; auc: number; baaAuc: number; nLabeled: number;
   ladder: LadderRow[]; ebpLadder: { band: string; ch11Fwd: number | null; n: number }[];
-  ch11Through: string; corbThrough: string; latestBaa: { date: string; bps: number }; rows: GaugeRow[];
+  ch11Through: string; corbThrough: string;
+  nowcast: { date: string; p: number; band: number; lo: number; hi: number; ebpMonth: string };
+  trust: { eras: { era: string; months: number; upturns: number; auc: number | null }[]; aucLo: number; aucHi: number; upturnStarts: number; brierSkill: number }; latestBaa: { date: string; bps: number }; rows: GaugeRow[];
 }
 const D = gaugeData as unknown as GaugeData;
 
@@ -81,6 +83,9 @@ const CreditCycleGauge = () => {
             The gauge reads <b style={{ color: BAND_COLORS[band] }}>{D.bandNames[band]}</b>: a {pct(last.p ?? 0)} chance
             that business-loan charge-offs turn up within a year, against {pct(D.baseRate)} in an average month. It is built from
             the bond-market risk premium and the yield curve, not from spreads, because spreads move with defaults rather than ahead of them.
+            {' '}That is the month-end reading for {monthLabel(D.asOf)}. With every input published by {D.nowcast.date}, the same model
+            reads <b style={{ color: BAND_COLORS[D.nowcast.band] }}>{pct(D.nowcast.p)}</b> ({D.bandNames[D.nowcast.band]}), with a 5 to 95 percent
+            range of {pct(D.nowcast.lo)} to {pct(D.nowcast.hi)}.
           </>
         }
       />
@@ -216,6 +221,8 @@ const CreditCycleGauge = () => {
             ['The reading', `A logistic model of two inputs: the Excess Bond Premium (the part of corporate bond spreads not explained by expected defaults, from the Federal Reserve) and the lowest 10-year minus 3-month Treasury spread of the past 18 months. Each month it is refit only on outcomes that were already known, with publication lags applied, so every point on the chart is out of sample.`],
             ['The bands', `Cut at multiples of the ${pct(D.baseRate)} base rate: Low under half of it, Moderate up to 1.5 times, Elevated up to 3 times, High above 3 times (${D.cuts.map(c => pct(c)).join(', ')}).`],
             ['Why not spreads', `We tested the BAA spread percentile, the core of the old Fulcrum Index, on the same months. It scored an AUC of ${D.baaAuc.toFixed(2)} on charge-off upturns: spreads widen when defaults are already arriving. They stay on the chart as the line, so you can see the gauge turn red while they are still calm.`],
+            ['How far to trust it', `Treat the number as a ranking, not a calibrated probability. The whole test rests on ${D.trust.upturnStarts} separate upturns since 2000. Resampling by year puts the AUC anywhere from ${D.trust.aucLo.toFixed(2)} to ${D.trust.aucHi.toFixed(2)}. By period it scored ${D.trust.eras.map(e => `${e.auc == null ? 'n/a' : e.auc.toFixed(2)} in ${e.era} (${e.upturns} upturn months of ${e.months})`).join(', ')}. The post-2020 score is the weak point and it cannot be read cleanly: only two months since 2020 count as the start of an upturn, because charge-offs rose slowly through the long red stretch and the 12-month test mostly did not fire. That makes the gauge early by years, not obviously wrong, but the test cannot tell the two apart. Its squared error is also worse than quoting the base rate every month (skill ${D.trust.brierSkill.toFixed(2)}), because it reads very high for as long as the curve has recently been inverted. Use the band and the direction of travel, not the decimal.`],
+            ['Month-end and nowcast', `The chart and the headline use month-end values and wait 31 days for each Excess Bond Premium print, so they trail by one to two months. The nowcast uses the ${monthLabel(D.nowcast.ebpMonth)} premium and the curve to ${D.nowcast.date}, with the model fit on all outcomes known today.`],
             ['Caveats', `Charge-offs on bank business loans (FRED) through ${monthLabel(D.corbThrough)} stand in for corporate defaults; they are not a bond default rate. The Chapter 11 count is our own EDGAR record of 8-K bankruptcy filings since 2012, one case per company per year, so it covers only three default waves. Twelve-month windows overlap, so the real sample is far smaller than the month count. The gauge missed the 2016 energy wave, which ran through bonds more than bank loans.`],
           ].map(([h, b]) => (
             <div key={h} className="p-4" style={{ ...card, borderLeft: '3px solid var(--red)' }}>

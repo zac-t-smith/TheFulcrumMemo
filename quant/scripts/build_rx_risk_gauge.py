@@ -146,6 +146,54 @@ def main() -> int:
         "corb": r(row.corb, 2), "ch11": None if pd.isna(row.ch11) else int(row.ch11),
     } for d, row in tab.iterrows()]
 
+    # Nowcast: the same two-input model, fit on every labelled month, read
+    # with everything public today (the newest EBP print and the curve to the
+    # last trading day). The monthly rows apply a 31-day EBP lag at month-end,
+    # so they trail this by one to two months.
+    pf = fcp.PRIMARY_FEATURES
+    pidx = fcp.feature_idx(pf)
+    final = fcp.fit_final(X, y, pidx, pf)
+    mu = np.array([final["standardization"][n]["mean"] for n in pf])
+    sd = np.array([final["standardization"][n]["std"] for n in pf])
+    last_day = max(dt for dt, _ in s.t10y3m)
+    ebp_date, ebp_now = s.ebp[-1]
+    x_now = (np.array([ebp_now, fcp._t10y3m_min_18m(s.t10y3m, last_day)]) - mu) / sd
+
+    def _p(c):
+        return float(1 / (1 + np.exp(-(c["intercept"] + sum(c[n] * x_now[i] for i, n in enumerate(pf))))))
+
+    boots = [_p(b) for b in fcp.block_bootstrap_coefs(X, y, pidx, pf, final["standardization"])]
+    p_now = _p(final["coefficients"])
+    nowcast = {
+        "date": last_day.isoformat(), "p": round(p_now, 3),
+        "band": int(np.digitize([p_now], cuts)[0]),
+        "lo": round(float(np.percentile(boots, 5)), 3), "hi": round(float(np.percentile(boots, 95)), 3),
+        "ebpMonth": ebp_date.strftime("%Y-%m"),
+    }
+
+    # How far to trust the ranking: by era, and with years (not months)
+    # resampled, because months inside one cycle are not independent.
+    lab_p = tab.loc[lab.index, "p"]
+    eras = []
+    for name, a, b in (("2000-09", "2000", "2009"), ("2010-19", "2010", "2019"), ("2020 on", "2020", "2100")):
+        yy = lab[a:b].astype(int); pp = lab_p[a:b]
+        eras.append({"era": name, "months": int(len(yy)), "upturns": int(yy.sum()),
+                     "auc": None if yy.nunique() < 2 else round(float(roc_auc_score(yy, pp)), 2)})
+    rng = np.random.default_rng(7)
+    yrs = sorted(set(lab.index.year))
+    draws = []
+    for _ in range(2000):
+        ii = np.concatenate([np.where(lab.index.year == yr)[0] for yr in rng.choice(yrs, len(yrs))])
+        if lab.iloc[ii].nunique() == 2:
+            draws.append(roc_auc_score(lab.iloc[ii].astype(int), lab_p.iloc[ii]))
+    brier = float(((lab_p - lab) ** 2).mean()); brier0 = float(((base - lab) ** 2).mean())
+    trust = {
+        "eras": eras,
+        "aucLo": round(float(np.percentile(draws, 5)), 2), "aucHi": round(float(np.percentile(draws, 95)), 2),
+        "upturnStarts": int(((lab == 1) & (lab.shift(1) != 1)).sum()),
+        "brierSkill": round(1 - brier / brier0, 2),
+    }
+
     latest_baa_date = baa.index.max()
     out = {
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -160,6 +208,8 @@ def main() -> int:
         "ebpLadder": ebp_ladder,
         "ch11Through": ch.index.max().strftime("%Y-%m"),
         "corbThrough": corb.index.max().strftime("%Y-%m"),
+        "nowcast": nowcast,
+        "trust": trust,
         "latestBaa": {"date": latest_baa_date.strftime("%Y-%m-%d"), "bps": round(float(baa.iloc[-1]) * 100)},
         "rows": rows,
     }
