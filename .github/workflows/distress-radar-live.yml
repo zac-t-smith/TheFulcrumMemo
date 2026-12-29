@@ -5,6 +5,8 @@ name: Distress Radar (live watchlist)
 # of debt or liabilities and write src/data/distressRadar.json for
 # /trackers/distress-radar. Scoring is the backtested no-fit model from
 # distress-radar-backtest.yml; see quant/scripts/build_distress_watchlist.py.
+# Then place every covered company in a phase and rank it there
+# (src/data/distressPhases.json; see quant/scripts/build_radar_phases.py).
 #
 # Requires the repo secret SEC_USER_AGENT ("Name email@example.com"),
 # which SEC's fair-access policy demands on every request.
@@ -70,9 +72,17 @@ jobs:
       - name: Score and build watchlist
         run: python quant/scripts/build_distress_watchlist.py
 
+      # If EDGAR search is down, last week's events still rank; the page shows their date.
+      - name: Read new filings for phases
+        continue-on-error: true
+        run: python quant/scripts/build_radar_phases.py events
+
+      - name: Phase and rank within phase
+        run: python quant/scripts/build_radar_phases.py score
+
       - name: Commit if changed
         run: |
-          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv"
+          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv src/data/distressPhases.json quant/data/phase_events.csv"
           if [[ -z "$(git status --porcelain $FILES)" ]]; then
             echo "No changes."; exit 0
           fi

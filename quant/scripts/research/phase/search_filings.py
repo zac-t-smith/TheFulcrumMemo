@@ -15,8 +15,9 @@ Q={ # signal: (forms, [queries])
 "rxadv":("8-K",['"restructuring advisor"','"alvarez & marsal"','"ftI consulting" "restructuring"','"alixpartners"','"pjt partners"','"houlihan lokey" "restructuring"','"evercore" "restructuring"','"moelis" "restructuring"','"lazard" "restructuring"']),
 "stratalt":("8-K",['"strategic alternatives" "indebtedness" "liquidity"']),
 }
+CACHE="efts"
 def page(p):
-    h=hashlib.md5(json.dumps(p,sort_keys=True).encode()).hexdigest(); f=f"efts/{h}.json"
+    h=hashlib.md5(json.dumps(p,sort_keys=True).encode()).hexdigest(); f=f"{CACHE}/{h}.json"
     if os.path.exists(f): return json.load(open(f))
     j=json.loads(net.get(U+urllib.parse.urlencode(p))); hs=j["hits"]
     o={"n":hs["total"]["value"],"rel":hs["total"]["relation"],"h":[[x["_id"],x["_source"].get("ciks"),x["_source"].get("file_date"),x["_source"].get("form"),x["_source"].get("file_type"),x["_source"].get("items"),x["_source"].get("period_ending")] for x in hs["hits"]]}

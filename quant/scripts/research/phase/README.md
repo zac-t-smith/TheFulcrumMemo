@@ -13,5 +13,8 @@ Work in a scratch folder outside git (about 1.5 GB). Needs `SEC_USER_AGENT`, plu
     python $P/run_tests.py             # 8. 4 min
     python $P/run_checks.py            # 9. 2 min
     python $P/run_summary.py           # 10. 1 min
+    python $P/freeze_models.py         # 11. trees, test rates and recent events for the weekly run
+
+The weekly Radar run (`quant/scripts/build_radar_phases.py`) imports `panel.py`, `search_filings.py`, `text_check.py` and `event_rules.py` from here, so its numbers use the tested code. A change to those files changes the live Radar: rerun the tests and step 11 first. Wrong reads found by hand go in `quant/data/phase_reviewed.csv`.
 
 Do not commit `live.pkl` or any list of today's companies: the repo is public.
