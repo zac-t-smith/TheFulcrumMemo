@@ -4,9 +4,6 @@ name: Phase stock prices
 # fails-to-deliver files. No site changes.
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-63y3vg]
-    paths: [quant/scripts/research/phase_stocks/build_prices.py]
 
 permissions:
   contents: write
