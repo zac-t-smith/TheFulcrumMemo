@@ -1,0 +1,36 @@
+name: Phase backtest text check
+
+# Research run for the phase backtest: reads matched filings and labels each
+# phrase as stated or hypothetical. No site changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-63y3vg]   # TEMP: remove before merge
+    paths:
+      - quant/research/phase_backtest/hits.csv.gz
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python quant/scripts/research/phase/text_check.py
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: 4
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+      - run: |
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add quant/research/phase_backtest/checked_${{ matrix.shard }}.csv.gz
+          git diff --cached --quiet || (git commit -m "phase backtest: text check results" && for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep $((i*7)); done)
