@@ -92,15 +92,15 @@ def _fetch_page(ua: str, params: dict) -> dict:
     """One page of the EDGAR full-text search API with simple retry."""
     url = f"{SEARCH_URL}?{urlencode(params)}"
     last_err: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(6):  # EDGAR search returns a 500 on about one request in seven
         try:
             req = Request(url, headers={"User-Agent": ua, "Accept": "application/json"})
             with urlopen(req, timeout=30) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except (HTTPError, URLError, TimeoutError) as e:
             last_err = e
-            if attempt < 2:
-                time.sleep(1 + attempt * 2)
+            if attempt < 5:
+                time.sleep(2 ** attempt)
     raise RuntimeError(f"EDGAR search failed after retries: {last_err}")
 
 
