@@ -308,8 +308,8 @@ def within(e: dict, signals, day: date, days: int) -> list[tuple[str, str]]:
 def phase_of(r: dict, e: dict, day: date) -> tuple[int, tuple[str, str] | None]:
     for ph, signals, days in ((4, ("court",), COURT_LOOK), (3, RESTRUCTURING, LOOK), (2, DISTRESSED, LOOK)):
         hit = within(e, signals, day, days)
-        if hit:
-            return ph, hit[0]
+        if hit:  # show an 8-K where there is one: a 10-Q often only repeats the history
+            return ph, next((h for h in hit if (e[h[1]][h[0]] or {}).get("form", "").startswith("8-K")), hit[0])
     weak = (r["cov"] is not None and r["cov"] < 1) or (r["lev"] is not None and r["lev"] > 6)
     return int(weak and (r["debt_a"] or 0) >= 0.10), None
 
@@ -386,6 +386,8 @@ def score(src: Path, today: date, through: str, limit: int = 0) -> dict:
                    cov=rnd(r["cov"], 2), lev=rnd(r["lev"], 1), z=rnd(r["z"], 2), runway=rnd(r["runway"], 1),
                    debtM=rnd(r["debt"] / 1e6, 1) if r["debt"] is not None and r["debt"] < MAX_DEBT_USD else None, reported=r["reported"],
                    signals={k: n for k, n in x["counts"].items() if n})
+        if x["phase"] == 2 and not within(ev[c], ("gc",), today, LOOK):
+            row["reliefOnly"] = True  # covenant relief halves the odds of a restructuring, so say so
         if why:
             row["why"] = dict(signal=x["why"][1], filed=x["why"][0], form=why["form"], url=why["url"], text=why["sentence"])
         out.append(row)

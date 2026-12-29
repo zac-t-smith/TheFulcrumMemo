@@ -17,4 +17,4 @@ Work in a scratch folder outside git (about 1.5 GB). Needs `SEC_USER_AGENT`, plu
 
 The weekly Radar run (`quant/scripts/build_radar_phases.py`) imports `panel.py`, `search_filings.py`, `text_check.py` and `event_rules.py` from here, so its numbers use the tested code. A change to those files changes the live Radar: rerun the tests and step 11 first. Wrong reads found by hand go in `quant/data/phase_reviewed.csv`.
 
-Do not commit `live.pkl` or any list of today's companies: the repo is public.
+Do not commit `live.pkl` or other lists of today's companies: the repo is public. The one published list is the Radar's own `src/data/distressPhases.json`.

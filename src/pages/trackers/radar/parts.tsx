@@ -2,7 +2,7 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import PageLayout from '@/components/PageLayout';
-import { BASE, LEVELS, TAG, VERDICT, companyPath, useRadar, type Company, type Radar, type Verdict } from './data';
+import { BASE, LEVELS, PHASES, TAG, VERDICT, companyPath, fmtCount, phaseName, useRadar, type Company, type Phase, type Radar, type Verdict } from './data';
 import './radar.css';
 
 export const VerdictMark = ({ v }: { v: Verdict }) => <span className={`v ${v}`}>{VERDICT[v]}</span>;
@@ -10,6 +10,9 @@ export const Pips = ({ n, big = false }: { n: number; big?: boolean }) => (
   <span className={`pips p${n}${big ? ' big' : ''}`} aria-hidden="true">{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= n ? 'on' : ''} />)}</span>
 );
 export const Level = ({ n }: { n: number }) => <span className="lv"><Pips n={n} />{LEVELS[n].name}</span>;
+export const PhaseMark = ({ p }: { p: Phase }) => (
+  <span className="ph"><i style={{ background: PHASES[p.ph].color }} /><span>{phaseName(p)}{p.rank && <small className="muted">{fmtCount(p.rank)} of {fmtCount(p.of)}</small>}</span></span>
+);
 export const Tags = ({ tags, max = 9 }: { tags: string[]; max?: number }) =>
   tags.length ? <span className="tags">{tags.slice(0, max).map((t) => <span key={t} className="tag">{TAG[t] ?? t}</span>)}</span> : null;
 export const CompanyLink = ({ c }: { c: Company }) => (
@@ -26,6 +29,12 @@ export const LevelRules = ({ current }: { current?: number }) => (
   </ol>
 );
 
+export const PhaseRules = ({ current }: { current?: number }) => (
+  <ol className="steps two">
+    {PHASES.map((l, i) => <li key={l.name} className={i === current ? 'on' : ''}><span className="ph"><i style={{ background: l.color }} /><b>{l.name}</b></span><p className="small">{l.rule}</p></li>).reverse()}
+  </ol>
+);
+
 const Finder = ({ companies }: { companies: Company[] }) => {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState(false);
@@ -36,7 +45,7 @@ const Finder = ({ companies }: { companies: Company[] }) => {
   const word = q.trim().toLowerCase();
   const rank = (c: Company) => (c.tk?.toLowerCase() === word ? 2 : 0) + (c.n.toLowerCase().startsWith(word) ? 1 : 0);
   const hits = word ? companies.filter((c) => c.n.toLowerCase().includes(word) || c.tk?.toLowerCase().startsWith(word))
-    .sort((a, b) => rank(b) - rank(a) || b.lv - a.lv).slice(0, 7) : [];
+    .sort((a, b) => rank(b) - rank(a) || (b.p?.ph ?? 0) - (a.p?.ph ?? 0) || b.lv - a.lv).slice(0, 7) : [];
 
   useEffect(() => {
     const away = (e: PointerEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
@@ -61,11 +70,11 @@ const Finder = ({ companies }: { companies: Company[] }) => {
           <ul id={id} role="listbox" aria-label="Matching companies">
             {hits.map((c, i) => (
               <li key={c.c} id={`${id}-${i}`} role="option" aria-selected={i === at} onPointerEnter={() => setAt(i)} onClick={() => pick(c)}>
-                <span>{c.n} <span className="muted small">{c.tk}</span></span><Pips n={c.lv} />
+                <span>{c.n} <span className="muted small">{c.tk}</span></span>{c.p ? <span className="small muted">{phaseName(c.p)}</span> : <Pips n={c.lv} />}
               </li>
             ))}
           </ul>
-          {!hits.length && <p>No scored company matches. It may be private, foreign, or have no distress signal.</p>}
+          {!hits.length && <p>No company matches. It may be private, foreign, a financial, or under $100m with no distress filing.</p>}
         </div>
       )}
     </div>
@@ -92,7 +101,7 @@ export const RadarPage = ({ title, description, children }: { title: string; des
           {radar ? children(radar) : failed ? (
             <><h1>The filings didn’t load</h1><p className="lede">Check your connection, then reload the page.</p></>
           ) : <p className="muted" role="status">Loading the filings…</p>}
-          <p className="source">Source: SEC EDGAR filings and XBRL. Ratio score, signals and verdicts by The Fulcrum Memo. A research screen, not investment advice.</p>
+          <p className="source">Source: SEC EDGAR filings and XBRL. Phases, ranks, signals and verdicts by The Fulcrum Memo. A research screen, not investment advice.</p>
         </div>
       </div>
     </PageLayout>

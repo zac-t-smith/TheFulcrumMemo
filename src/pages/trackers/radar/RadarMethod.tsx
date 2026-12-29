@@ -1,8 +1,8 @@
 /** /trackers/distress-radar/method: coverage, scoring, tests, limits and the live record. */
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { VERDICT, companyPath, fmtCount, fmtDate, type Radar, type RecordRow, type Verdict } from './data';
-import { LevelRules, RadarPage, VerdictMark } from './parts';
+import { PHASES, VERDICT, companyPath, fmtCount, fmtDate, type Radar, type RecordRow, type Verdict } from './data';
+import { LevelRules, PhaseRules, RadarPage, VerdictMark } from './parts';
 
 const Topic = ({ title, children }: { title: string; children: ReactNode }) => <section className="meth"><h2>{title}</h2><div>{children}</div></section>;
 const CHAPTER: Record<string, string> = { chapter_11: 'Ch. 11', chapter_15: 'Ch. 15', chapter_7: 'Ch. 7' };
@@ -11,15 +11,31 @@ const outcome = (r: RecordRow) => (r.flaggedBefore ? `Yes, from ${fmtDate(r.firs
 
 const Method = ({ radar: { meta, byCik } }: { radar: Radar }) => {
   const { radar: r, verdicts, flags, lead } = meta;
-  const bt = r.backtest;
+  const bt = r.backtest, ph = meta.phases;
   const most = Math.max(...Object.values(verdicts));
   const weeks = Math.round((Date.parse(meta.newest) - Date.parse(meta.oldest)) / 6048e5);
   return (
     <>
       <h1>Method</h1>
-      <p className="lede">Two systems feed the Radar. One ranks balance sheets. The other reads filings. They cover different companies and have been tested to different standards.</p>
+      <p className="lede">The Radar places each company in a phase and ranks it there. A simpler ratio score and a daily filing reader sit beside it. Each has been tested to a different standard.</p>
 
-      <Topic title="Who is covered">
+      <Topic title="Phases">
+        <p>Each week {fmtCount(ph.counts.reduce((a, b) => a + b, 0))} non-financial filers with $100m or more of debt or liabilities get a phase. The first rule that fits, from the top, wins.</p>
+        <PhaseRules />
+        <p>Word rules find the filing sentences, and every company page shows the sentence it used. The rules make mistakes: they can pick up another company’s forbearance or an old one. On December 29, 2026 we read the matched sentence for each restructuring and distressed name and removed the wrong ones we found. Names added since then have not had that check.</p>
+        <p>Distressed holds two kinds of company. {ph.reliefOnly} of the {ph.counts[2]} are there on covenant relief alone, which in our tests went with about half the usual odds of a restructuring. They are labeled “Covenant relief”.</p>
+      </Topic>
+      <Topic title="Rank within a phase">
+        <p>One model per step orders the companies in each phase by how likely they are to fall to the next one within 12 months. It uses ratios over the last four quarters, their one-year change, and counts of filings such as listing notices, late reports and going-concern doubts. The models are fixed; the weekly run doesn’t refit them.</p>
+        <p>We tested them on 2015 to 2025, each year scored by a model that had seen only earlier years. AUC is the chance that a company that fell was ranked above one that didn’t; 0.50 is a coin flip.</p>
+        <table className="cards short"><thead><tr><th>Companies that were</th><th className="n">Riskiest fifth fell</th><th className="n">Safest fifth fell</th><th className="n">All fell</th><th className="n">AUC</th><th className="n">Ratio score AUC</th></tr></thead>
+          <tbody>{ph.tests.map((t, i) => (
+            <tr key={PHASES[i].name}><td><b>{PHASES[i].name}</b><div className="small muted">{PHASES[i].next}</div></td><td className="n" data-l="Riskiest fifth">{t.fifth_rate_pct[0].toFixed(1)}%</td><td className="n" data-l="Safest fifth">{t.fifth_rate_pct[4].toFixed(1)}%</td>
+              <td className="n" data-l="All">{t.all_rate_pct.toFixed(1)}%</td><td className="n" data-l="AUC">{t.auc.toFixed(2)}</td><td className="n" data-l="Ratio score">{t.auc_ratio_score.toFixed(2)}</td></tr>
+          ))}</tbody></table>
+        <p>We show ranks, not odds. In the last two phases the model’s own odds ran too high. The gain over the ratio score is also smallest from distressed to restructuring, so read that order loosely.</p>
+      </Topic>
+      <Topic title="Who else is covered">
         <p>The ratio score covers {fmtCount(r.universe)} US filers outside banks, insurers, lenders and REITs with at least $250m of debt or liabilities. {fmtCount(r.scored)} had every figure it needs, and the riskiest tenth, {r.flagged}, make the watchlist. Companies already in a bankruptcy case are left out for 24 months.</p>
         <p>The filing feed has no size floor. It holds {fmtCount(meta.nFilings)} filings from {fmtCount(meta.nIssuers)} companies since {fmtDate(meta.oldest, true)}, most of them small.</p>
       </Topic>
@@ -44,8 +60,8 @@ const Method = ({ radar: { meta, byCik } }: { radar: Radar }) => {
       <Topic title="Caution flags">
         <p>Rules mark filings that often turn out to be false alarms, such as {fmtCount(flags.early_stage_going_concern ?? 0)} going-concern filings from companies with little debt, or {fmtCount(flags.exhibit_only_mention ?? 0)} where the phrase sits only in an exhibit. A flag never removes a filing. You can leave flags out in Explore, and the debt filters always say what they hide.</p>
       </Topic>
-      <Topic title="Levels">
-        <p>The level takes the first rule that fits, from the top. It says how far along a company is, not how likely it is to default.</p>
+      <Topic title="Filing levels">
+        <p>The filing level looks only at the last 90 days, and covers small companies that have no phase. It takes the first rule that fits, from the top. It says how far along a company is, not how likely it is to default.</p>
         <LevelRules />
         <p>We don’t use letter grades. A letter implies a tested default rate for each grade and reads like an agency rating. These rules are new and untested.</p>
       </Topic>
@@ -71,7 +87,7 @@ const Method = ({ radar: { meta, byCik } }: { radar: Radar }) => {
 };
 
 const RadarMethod = () => (
-  <RadarPage title="How the Distress Radar works" description="Coverage, the ratio score and its backtest, how filings are read and checked, and the live record against new bankruptcies.">
+  <RadarPage title="How the Distress Radar works" description="The phases, the rank in each phase and its backtest, how filings are read and checked, and the live record against new bankruptcies.">
     {(radar) => <Method radar={radar} />}
   </RadarPage>
 );
