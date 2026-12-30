@@ -1,0 +1,422 @@
+"""
+build_radar_phases.py: phase and rank within phase for the Distress Radar.
+
+Phases (first rule that fits, from the bottom up):
+  4 Court          Item 1.03 8-K naming the registrant as debtor, last 24 months
+  3 Restructuring  forbearance, support agreement, missed interest, default or
+                   acceleration 8-K, or a T-3, last 15 months
+  2 Distressed     going-concern doubt or covenant relief, last 15 months
+  1 Strained       EBIT under 1x interest, or net debt over 6x EBITDA (or
+                   negative EBITDA), with debt at 10%+ of assets
+  0 Healthy        none of these
+Rank: order of the backtested model for the next move down, inside each phase.
+The models are frozen (quant/data/phase_models.json, written by
+scripts/research/phase/freeze_models.py), so a weekly run never refits.
+Definitions, tests and limits: quant/research/phase_backtest/README.md.
+
+  python build_radar_phases.py events   # read new filings into phase_events.csv
+  python build_radar_phases.py score    # write src/data/distressPhases.json
+
+Standard library only. Needs quant/.cache/sec/{companyfacts,submissions}.zip;
+`events` also needs SEC_USER_AGENT and www.sec.gov.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import gzip
+import json
+import math
+import re
+import sys
+import zipfile
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
+from multiprocessing import Pool
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+QUANT = HERE.parent
+sys.path.insert(0, str(HERE / "research" / "phase"))
+import panel  # noqa: E402  (the backtest's own point-in-time feature code)
+from event_rules import keep, misread  # noqa: E402
+
+MODELS = QUANT / "data/phase_models.json"
+EVENTS = QUANT / "data/phase_events.csv"
+REVIEWED = QUANT / "data/phase_reviewed.csv"
+COURT = [QUANT / "research/ch11_filings_classified.csv", QUANT / "research/ch11_recent_classified.csv"]
+OUT = QUANT.parent / "src/data/distressPhases.json"
+FIELDS = ["cik", "signal", "filed", "form", "url", "sentence"]
+
+LOOK, COURT_LOOK, COUNT_LOOK, KEEP_DAYS = 455, 730, 365, 735
+RESTRUCTURING, DISTRESSED = ("forb", "rsa", "missed", "default", "t3"), ("gc", "covrel")
+RENAMED = {"i204": "default", "forb8k": "forb", "forbQ": "forb"}
+ITEMS = {"3.01": "i301", "4.01": "i401", "4.02": "i402", "2.05": "i205", "2.06": "i206", "5.02": "i502", "1.02": "i102", "1.01": "i101", "2.03": "i203", "3.02": "i302"}
+MIN_USD, MAX_REPORT_AGE, MAX_DEBT_USD = 100e6, 270, 1e12  # nobody here owes $1tn: a bigger figure is a mis-scaled tag
+
+
+# ------------------------------------------------------------- company files
+def covered(sic: str | None) -> bool:
+    """Non-financial operating companies. No SIC code means mostly BDCs and funds."""
+    s = int(sic) if sic and str(sic).isdigit() else 0
+    return s > 0 and not (6000 <= s <= 6499 or s in (6798, 6770, 6726, 6189))
+
+
+def slim(j: dict) -> dict | None:
+    """Keep what the phases need from one submissions file (either layout)."""
+    if not covered(j.get("sic")):
+        return None
+    if "rows" in j:  # the backtest's own slim files
+        rows = j["rows"]
+    else:
+        r = j["filings"]["recent"]
+        rows = [list(x) for x in zip(r["form"], r["filingDate"], r["reportDate"], r["items"], r["accessionNumber"])]
+    return {"cik": int(j["cik"]), "name": j.get("name") or "", "sic": j["sic"], "desc": j.get("sicDescription") or "",
+            "tickers": [t for t in (j.get("tickers") or []) if t][:3], "rows": rows}
+
+
+def load_companies(src: Path, today: date) -> dict[int, dict]:
+    """Covered companies with a periodic report in the last 270 days."""
+    lo, out = (today - timedelta(days=MAX_REPORT_AGE)).isoformat(), {}
+
+    def files():
+        if (src / "subs").is_dir():
+            for p in (src / "subs").glob("*.gz"):
+                yield gzip.open(p).read()
+        else:
+            with zipfile.ZipFile(src / "submissions.zip") as z:
+                for m in z.namelist():
+                    if m.startswith("CIK") and "-submissions-" not in m:
+                        yield z.read(m)
+
+    for raw in files():
+        j = slim(json.loads(raw))
+        if j and any(r[0] in panel.PER and lo <= r[1] <= today.isoformat() for r in j["rows"]):
+            out[j["cik"]] = j
+    return out
+
+
+_zip = None
+
+
+def read_facts(src: Path, cik: int) -> dict:
+    global _zip
+    try:
+        if (src / "facts").is_dir():
+            return json.load(gzip.open(src / f"facts/{cik}.json.gz")).get("facts", {})
+        _zip = _zip or zipfile.ZipFile(src / "companyfacts.zip")
+        return json.loads(_zip.read(f"CIK{cik:010d}.json")).get("facts", {})
+    except (KeyError, FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+# -------------------------------------------------------------------- events
+def read_events() -> list[dict]:
+    return list(csv.DictReader(EVENTS.open(encoding="utf-8")))
+
+
+def reviewed() -> list[dict]:
+    return list(csv.DictReader(REVIEWED.open(encoding="utf-8"))) if REVIEWED.exists() else []
+
+
+def usable(e: dict, notes: list[dict]) -> bool:
+    """Drop events a person checked and found wrong. A 10-Q repeats old history each
+    quarter, so the note covers later periodic reports for a year, but never a later 8-K."""
+    if misread(e["signal"], e["sentence"]):
+        return False
+    for n in notes:
+        if n["cik"] == e["cik"] and n["signal"] == e["signal"]:
+            until = n["checked"] if e["form"].startswith("8-K") else (date.fromisoformat(n["checked"]) + timedelta(days=365)).isoformat()
+            if e["filed"] <= until:
+                return False
+    return True
+
+
+def update_events(src: Path, today: date) -> int:
+    """Search EDGAR for new distress phrases, read each filing, keep the stated events."""
+    import html
+    import tempfile
+    import urllib.parse
+    import net
+    import search_filings as sf
+    import text_check as tc
+
+    through = date.fromisoformat(json.loads(OUT.read_text())["eventsThrough"])
+    since = through - timedelta(days=7)  # EDGAR's search index can lag a few days
+    have = load_companies(src, today)
+    events = read_events()
+    seen = {(e["cik"], e["signal"], e["filed"], e["url"]) for e in events}
+    jobs = [(s, forms, q, since, today) for s, (forms, qs) in sf.Q.items() if s != "stratalt" for q in qs]
+    with tempfile.TemporaryDirectory() as tmp:
+        (Path(tmp) / "efts").mkdir()
+        sf.CACHE = f"{tmp}/efts"
+        with ThreadPoolExecutor(6) as pool:
+            hits = [h for r in pool.map(sf.run, jobs) for h in r]
+    todo, new = {}, []
+    for s, _q, i, ciks, filed, form, ftype, _items, _pe in hits:
+        c = [int(x) for x in ciks if int(x) in have]
+        if not c:
+            continue
+        main, exhibit = ftype == form, (ftype or "")
+        if s in ("cro", "rxadv"):  # counted, not read, as in the backtest
+            if main or exhibit.startswith("EX-99"):
+                new += [dict(cik=str(x), signal=s, filed=filed, form=form, url="", sentence="") for x in c]
+            continue
+        if not main and not ((s == "gc" and exhibit.startswith("EX-13")) or (s in ("rsa", "missed") and exhibit.startswith("EX-99"))):
+            continue
+        acc, doc = i.split(":", 1)
+        url = f"https://www.sec.gov/Archives/edgar/data/{c[0]}/{acc.replace('-', '')}/{doc}"
+        todo[(s, url)] = dict(signal=s, ciks=c, filed=filed, form=form, url=url)
+    for c, j in have.items():
+        for form, filed, _rp, items, acc in j["rows"]:
+            if form in ("8-K", "8-K/A") and filed >= since.isoformat() and "2.04" in items and "2.01" not in items and "5.01" not in items:
+                url = f"https://www.sec.gov/Archives/edgar/data/{c}/{acc.replace('-', '')}/{acc}.txt"
+                todo[("i204", url)] = dict(signal="i204", ciks=[c], filed=filed, form=form, url=url)
+    known = {(e["signal"], e["url"]) for e in events}
+    todo = [r for (s, url), r in todo.items() if (RENAMED.get(s, s), url) not in known]
+    print(f"{since} to {today}: {len(hits)} search hits, {len(todo)} filings to read", flush=True)
+
+    def read(r):
+        try:
+            b = net.get(r["url"])
+        except Exception as e:  # noqa: BLE001
+            return r, "error", str(e)[:80]
+        if b is None:
+            return r, "no", ""
+        t = re.sub(r"(?is)<(script|style|ix:header)\b.*?</\1>", " ", b.decode("utf-8", "replace"))
+        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", t)))
+        cls, _n, sentence = tc.classify(r["signal"], t)
+        return r, cls, sentence
+
+    tally = Counter()
+    with ThreadPoolExecutor(8) as pool:
+        for r, cls, sentence in pool.map(read, todo):
+            tally[r["signal"], cls] += 1
+            row = dict(signal=r["signal"], form=r["form"], filed=r["filed"], cls=cls, snippet=sentence)
+            if cls not in ("yes", "alleviated") or not keep(row) or (cls == "yes" and r["signal"] == "gc" and r["form"].endswith("/A")):
+                continue
+            k = "gc_allev" if cls == "alleviated" else RENAMED.get(r["signal"], r["signal"])
+            new += [dict(cik=str(c), signal=k, filed=r["filed"], form=r["form"], url=r["url"], sentence=sentence if cls == "yes" else "") for c in r["ciks"]]
+    errors = sum(n for (_, cls), n in tally.items() if cls == "error")
+    print(dict(tally), flush=True)
+    for e in new:
+        k = (e["cik"], e["signal"], e["filed"], e["url"])
+        if k not in seen:
+            seen.add(k)
+            events.append(e)
+            if e["signal"] in RESTRUCTURING:
+                print(f"  new {e['signal']}: {have[int(e['cik'])]['name']} {e['filed']} | {e['sentence'][:200]}")
+    lo = (today - timedelta(days=KEEP_DAYS)).isoformat()
+    events = sorted((e for e in events if e["filed"] >= lo), key=lambda e: (e["filed"], int(e["cik"]), e["signal"], e["url"]))
+    with EVENTS.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, FIELDS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(events)
+    if errors:  # leave the date alone, so next week reads this window again
+        print(f"::warning::{errors} filings could not be read; the window stays open")
+        return 0
+    d = json.loads(OUT.read_text())
+    d["eventsThrough"] = today.isoformat()
+    OUT.write_text(json.dumps(d, separators=(",", ":")) + "\n", encoding="utf-8")
+    return 0
+
+
+# ------------------------------------------------------------------ features
+def quarter_ends(today: date) -> tuple[date, date, date]:
+    """Quarter-end nearest one year back, last completed quarter-end, and its own year-back date."""
+    q = [date(y, m, d) for y in range(today.year - 3, today.year + 1) for m, d in ((3, 31), (6, 30), (9, 30), (12, 31))]
+    near = lambda t: min(q, key=lambda x: abs((t - timedelta(days=365) - x).days))  # noqa: E731
+    last = max(x for x in q if x < today)
+    return near(today), last, near(last)
+
+
+def features(job) -> tuple[int, dict | None, dict | None]:
+    """(cik, features today, features at the last quarter-end). Same arithmetic as panel.one()."""
+    src, j, today = job
+    facts = panel.load(read_facts(src, j["cik"]))
+    panel.St.fl = facts["float"]
+    S = {k: panel.St(v, k in panel.FLOW) for k, v in facts.items()}
+    reports = sorted(panel.O(r[1]) for r in j["rows"] if r[0] in panel.PER)
+    year_ago, last_q, last_q_ago = quarter_ends(today)
+    H = {}
+    for d in sorted({year_ago, last_q, last_q_ago, today}):
+        t = d.toordinal()
+        for s in S.values():
+            s.adv(t)
+        filed = [x for x in reports if x <= t]
+        if filed and t - filed[-1] <= MAX_REPORT_AGE:
+            H[d] = panel.feats(S, t)
+            H[d]["reported"] = date.fromordinal(filed[-1]).isoformat()
+
+    def row(d, back):
+        r, o = H.get(d), H.get(back)
+        if not r or not (panel.z(r["liab"]) >= MIN_USD or panel.z(r["debt"]) >= MIN_USD):
+            return None
+        r = dict(r)
+        for k in ("ebitda_a", "debt_a", "cash_a", "z", "eq_a", "ap_rev"):
+            r["d_" + k] = None if not o or r[k] is None or o[k] is None else r[k] - o[k]
+        r["d_rev"] = r["rev"] / o["rev"] - 1 if o and o["rev"] and o["rev"] > 0 and r["rev"] is not None else None
+        r["d_float"] = r["flt"] / o["flt"] - 1 if o and o["flt"] and r["flt"] is not None else None
+        r["revdraw"] = None if not o or r["revolver"] is None or o["revolver"] is None else float(
+            r["revolver"] - o["revolver"] >= 1e7 and r["revolver"] >= 1.25 * max(1, o["revolver"]))
+        return r
+
+    return j["cik"], row(today, year_ago), row(last_q, last_q_ago)
+
+
+# ------------------------------------------------------------ phase and rank
+def dated(companies: dict[int, dict]) -> dict[int, dict[str, list[tuple[str, dict | None]]]]:
+    """cik -> signal -> [(filed, evidence)]"""
+    ev: dict = defaultdict(lambda: defaultdict(dict))
+    notes = reviewed()
+    for e in read_events():
+        if usable(e, notes):
+            ev[int(e["cik"])][e["signal"]].setdefault(e["filed"], e)
+    for p in COURT:
+        for r in csv.DictReader(p.open(encoding="utf-8")):
+            if r["registrant_is_debtor"] == "True":
+                ev[int(r["cik"])]["court"].setdefault(r["filing_date"], dict(form="8-K", url=r.get("filing_url", ""), sentence=""))
+    for c, j in companies.items():
+        for form, filed, _rp, items, acc in j["rows"]:
+            its, k = set(items.split(",")), None
+            if form == "8-K":
+                for i, name in ITEMS.items():
+                    if i in its and not (i == "3.01" and {"2.01", "5.01"} & its):
+                        ev[c][name].setdefault(filed, None)
+            elif form in ("NT 10-K", "NT 10-Q"):
+                k = "nt"
+            elif form in ("424B5", "424B3"):
+                k = "atm"
+            elif form in ("SC 13D", "SCHEDULE 13D"):
+                k = "s13d"
+            elif form in ("10-K/A", "10-Q/A"):
+                k = "amend"
+            elif form == "T-3":
+                ev[c]["t3"].setdefault(filed, dict(form="T-3", sentence="", url=f"https://www.sec.gov/Archives/edgar/data/{c}/{acc.replace('-', '')}/"))
+            if k:
+                ev[c][k].setdefault(filed, None)
+    return ev
+
+
+def within(e: dict, signals, day: date, days: int) -> list[tuple[str, str]]:
+    """(filed, signal) inside the window, newest first."""
+    lo, hi = (day - timedelta(days=days)).isoformat(), day.isoformat()
+    return sorted(((d, k) for k in signals for d in e.get(k, ()) if lo < d <= hi), reverse=True)
+
+
+def phase_of(r: dict, e: dict, day: date) -> tuple[int, tuple[str, str] | None]:
+    for ph, signals, days in ((4, ("court",), COURT_LOOK), (3, RESTRUCTURING, LOOK), (2, DISTRESSED, LOOK)):
+        hit = within(e, signals, day, days)
+        if hit:  # show an 8-K where there is one: a 10-Q often only repeats the history
+            return ph, next((h for h in hit if (e[h[1]][h[0]] or {}).get("form", "").startswith("8-K")), hit[0])
+    weak = (r["cov"] is not None and r["cov"] < 1) or (r["lev"] is not None and r["lev"] > 6)
+    return int(weak and (r["debt_a"] or 0) >= 0.10), None
+
+
+def pct_rank(rows: dict[int, dict], k: str) -> dict[int, float]:
+    """pandas rank(pct=True): average rank on ties, blanks left out."""
+    xs = sorted((r[k], c) for c, r in rows.items() if r[k] is not None)
+    out, i = {}, 0
+    while i < len(xs):
+        j = i
+        while j + 1 < len(xs) and xs[j + 1][0] == xs[i][0]:
+            j += 1
+        for n in range(i, j + 1):
+            out[xs[n][1]] = ((i + j) / 2 + 1) / len(xs)
+        i = j + 1
+    return out
+
+
+def predict(move: dict, x: list[float | None]) -> float:
+    s = move["base"]
+    for tree in move["trees"]:
+        n = tree[0]
+        while not n[0]:
+            v = x[n[1]]
+            n = tree[n[4] if (n[3] if v is None else v <= n[2]) else n[5]]
+        s += n[1]
+    return s
+
+
+def rank(rows: dict[int, dict], ev: dict, day: date, models: dict) -> dict[int, dict]:
+    F = models["features"]
+    P = {k: pct_rank(rows, k) for k, kind, _ in F if kind == "rank"}
+    out, groups = {}, defaultdict(list)
+    for c, r in rows.items():
+        e = ev.get(c, {})
+        ph, why = phase_of(r, e, day)
+        counts = {k[2:]: len(within(e, (k[2:],), day, COUNT_LOOK)) for k, kind, _ in F if kind == "count"}
+        out[c] = dict(phase=ph, why=why, counts=counts, rank=None, of=None)
+        if ph < 4:
+            x = [(P[k][c] * sign if c in P[k] else None) if kind == "rank" else math.log1p(counts[k[2:]]) for k, kind, sign in F]
+            groups[ph].append((-predict(models["moves"][str(ph)], x), c))
+        else:
+            groups[ph].append((0, c))
+    for ph, g in groups.items():
+        for n, (_, c) in enumerate(sorted(g), 1):
+            out[c]["of"] = len(g)
+            if ph < 4:
+                out[c]["rank"] = n
+    return out
+
+
+def score(src: Path, today: date, through: str, limit: int = 0) -> dict:
+    models = json.loads(MODELS.read_text())
+    companies = load_companies(src, today)
+    print(f"{len(companies):,} covered companies with a recent report", flush=True)
+    jobs = [(src, j, today) for j in list(companies.values())[: limit or None]]
+    now, before = {}, {}
+    with Pool() as pool:
+        for c, a, b in pool.imap_unordered(features, jobs, 16):
+            if a:
+                now[c] = a
+            if b:
+                before[c] = b
+    ev = dated(companies)
+    last_q = quarter_ends(today)[1]
+    R = rank(now, ev, today, models)
+    rnd = lambda v, n: None if v is None or not math.isfinite(v) else round(v, n)  # noqa: E731
+    out = []
+    for c, r in now.items():
+        j, x = companies[c], R[c]
+        why = ev[c][x["why"][1]][x["why"][0]] if x["why"] else None
+        row = dict(cik=c, name=j["name"], tickers=j["tickers"], sic=str(j["sic"]), sicName=j["desc"], phase=x["phase"], rank=x["rank"],
+                   was=phase_of(before[c], ev.get(c, {}), last_q)[0] if c in before else None,
+                   cov=rnd(r["cov"], 2), lev=rnd(r["lev"], 1), z=rnd(r["z"], 2), runway=rnd(r["runway"], 1),
+                   debtM=rnd(r["debt"] / 1e6, 1) if r["debt"] is not None and r["debt"] < MAX_DEBT_USD else None, reported=r["reported"],
+                   signals={k: n for k, n in x["counts"].items() if n})
+        if x["phase"] == 2 and not within(ev[c], ("gc",), today, LOOK):
+            row["reliefOnly"] = True  # covenant relief halves the odds of a restructuring, so say so
+        if why:
+            row["why"] = dict(signal=x["why"][1], filed=x["why"][0], form=why["form"], url=why["url"], text=why["sentence"])
+        out.append(row)
+    out.sort(key=lambda r: (-r["phase"], r["rank"] or 0, r["name"]))
+    counts = Counter(r["phase"] for r in out)
+    return dict(asOf=today.isoformat(), eventsThrough=through, prevQuarterEnd=last_q.isoformat(), counts=[counts[i] for i in range(5)],
+                tests=[{k: v for k, v in models["moves"][str(i)].items() if k not in ("trees", "base")} for i in range(4)], companies=out)
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
+    ap.add_argument("step", choices=["events", "score"])
+    ap.add_argument("--cache-dir", type=Path, default=QUANT / ".cache/sec")
+    ap.add_argument("--as-of", type=date.fromisoformat, default=date.today())
+    ap.add_argument("--events-through", help="only for the first run, before the output exists")
+    ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--limit", type=int, default=0)
+    a = ap.parse_args()
+    if a.step == "events":
+        return update_events(a.cache_dir, a.as_of)
+    old = json.loads(a.out.read_text()) if a.out.exists() else {}
+    d = score(a.cache_dir, a.as_of, a.events_through or old["eventsThrough"], a.limit)
+    print("healthy, strained, distressed, restructuring, court:", d["counts"])
+    if not a.limit and old.get("counts") and sum(d["counts"]) < 0.7 * sum(old["counts"]):
+        print("::error::30% fewer companies than last time. Keeping the old file.")
+        return 1
+    a.out.write_text(json.dumps(d, separators=(",", ":")) + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

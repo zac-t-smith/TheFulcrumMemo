@@ -16,12 +16,20 @@ export interface Ratio {
   rank: number; pctl: number; tier: string | null; new: boolean; altman: number | null; coverage: number | null;
   netLeverage: number | null; runwayMonths: number | null; maturities24mM: number | null; lastFiled: string;
 }
+/** Where a company stands in the phase model, and its rank for the next move down (1 = most likely). */
+export interface Phase {
+  /** 0 Healthy to 4 Court */ ph: number; rank: number | null; /** Companies in the phase */ of: number; /** 1 = riskiest fifth */ fifth: number | null;
+  /** Phase at the last quarter-end */ was: number | null; /** Distressed on covenant relief alone */ relief?: boolean;
+  cov: number | null; lev: number | null; /** Runway, months; 999 = no burn */ run: number | null; z: number | null; /** Latest 10-K or 10-Q */ rep: string;
+  /** Signal and count, last 12 months */ sig: [string, number][];
+  /** The filing that set the phase */ why?: { s: string; d: string; f: string; u: string; t: string };
+}
 export interface Company {
   /** CIK */ c: string; /** Name */ n: string; /** Common ticker */ tk: string | null; /** Other lines */ tko: string[]; /** Warrants, units, rights */ tkw: string[];
   ind: string; sic: string | null; /** Level 0 to 5 */ lv: number; why: string; /** Cluster strength */ st: number;
   /** Signals counted */ sig: number; types: string[]; /** Cluster window */ ws: string | null; we: string | null;
   last: string | null; lastv: Verdict | null; /** Most serious verdict in 90 days */ worst: Verdict | null;
-  /** Funded debt, $m */ debt: number | null; debtSrc: 'feed' | 'ratio' | null; debtR: number | null; tags: string[]; ratio: Ratio | null;
+  /** Funded debt, $m */ debt: number | null; debtSrc: 'feed' | 'ratio' | 'phase' | null; debtR: number | null; tags: string[]; ratio: Ratio | null; p: Phase | null;
 }
 export interface RecordRow {
   date: string; name: string; cik: string; chapter: string; url: string; inUniverse: boolean;
@@ -36,6 +44,10 @@ export interface Meta {
     asOf: string; universe: number; scored: number; flagged: number; newThisQuarter: number; prevQuarterEnd: string | null;
     backtest: { auc_12m?: number; lift_12m?: number; top_decile_precision_12m_pct?: number; base_rate_12m_pct?: number };
     liveRecord: { filings12m: number; inUniverse: number; flaggedBefore: number };
+  };
+  phases: {
+    asOf: string; eventsThrough: string; prevQuarterEnd: string; counts: number[]; reliefOnly: number; /** Healthy with neither ratio tagged */ blind: number; /** Moved down into each phase since the quarter-end */ worse: number[];
+    tests: { fifth_rate_pct: number[]; all_rate_pct: number; auc: number; auc_ratio_score: number; companies: number }[];
   };
   record: RecordRow[];
 }
@@ -76,6 +88,29 @@ export const LEVELS = [
   { name: 'Restructuring', rule: 'An exchange, forbearance, RSA or other restructuring move in the last 90 days.', color: '#8A1818' },
   { name: 'In court', rule: 'An Item 1.03 bankruptcy 8-K in the last 12 months. It can cover a subsidiary only.', color: '#141414' },
 ];
+
+/** Index is the phase. The rules live in quant/scripts/build_radar_phases.py; keep the two in step. */
+export const PHASES = [
+  { name: 'Healthy', rule: 'None of the other rules fits.', next: 'became strained or worse', color: '#C9C2B4' },
+  { name: 'Strained', rule: 'EBIT under 1× interest, or net debt over 6× EBITDA.', next: 'became distressed or worse', color: '#E3BDB3' },
+  { name: 'Distressed', rule: 'A going-concern doubt or covenant relief in the last 15 months.', next: 'moved to restructuring or court', color: '#D98484' },
+  { name: 'Restructuring', rule: 'Forbearance, a support agreement, missed interest or a default in the last 15 months.', next: 'filed for bankruptcy', color: '#8A1818' },
+  { name: 'Court', rule: 'Filed for bankruptcy in the last 24 months, including companies that have since come out.', next: '', color: '#141414' },
+];
+export const phaseName = (p: Phase) => (p.relief ? 'Covenant relief' : PHASES[p.ph].name);
+export const EVENT: Record<string, string> = {
+  missed: 'Missed or deferred interest', default: 'Default or acceleration', forb: 'Forbearance', rsa: 'Support agreement', t3: 'T-3 indenture', gc: 'Going-concern doubt',
+  covrel: 'Covenant relief', i301: 'Listing notice', nt: 'Late filing', i402: 'Restatement', i401: 'Auditor change', cro: 'CRO named', i205: 'Exit costs', i206: 'Impairment', court: 'Bankruptcy 8-K',
+};
+/** What put a company in its phase, in a few words. */
+export const phaseWhy = (p: Phase) =>
+  p.why ? `${EVENT[p.why.s]}, ${fmtDate(p.why.d, true)}`
+    : [p.cov != null && p.cov < 1 && `EBIT ${fmtCoverage(p.cov)} interest`, p.lev != null && p.lev > 6 && (p.lev >= 999 ? 'EBITDA at or below zero' : `Net debt ${fmtLeverage(p.lev)} EBITDA`)].filter(Boolean).join(', ');
+
+/** For tables that already show the ratios: the filing behind the phase, or recent warning filings. */
+export const phaseSignals = (p: Phase) => (p.why ? phaseWhy(p) : p.sig.map(([k]) => EVENT[k]).slice(0, 3).join(', ') || 'None in 12 months');
+/** Sentences are cut from the filing at a fixed length, so mark the cuts. */
+export const excerpt = (t: string) => `${/^[a-z,;)]/.test(t) ? '…' : ''}${t}${/[.!?]$/.test(t) ? '' : '…'}`;
 
 /* ------------------------------------------------------------ formatting */
 const minus = (s: string) => s.replace('-', '−');
@@ -146,7 +181,7 @@ export function useFilingText(cik: string): { text: Record<string, FilingText> |
 }
 
 /* ----------------------------------------------------------------- query */
-export const LIST_KEYS = ['v', 't', 'tag', 'sig', 'ind', 'lv', 'xf'] as const;
+export const LIST_KEYS = ['v', 't', 'tag', 'sig', 'ind', 'lv', 'xf', 'ph'] as const;
 export type ListKey = (typeof LIST_KEYS)[number];
 export type Query = Partial<Record<ListKey, string[]>> & {
   /** 'c' lists companies; the default lists filings */ g?: string; sort?: string; q?: string; /** Minimum debt, $m */ dmin?: string;
@@ -172,6 +207,9 @@ export function writeQuery(q: Query): URLSearchParams {
 export const exploreLink = (q: Query) => { const s = writeQuery(q).toString(); return `${BASE}/explore${s ? `?${s}` : ''}`; };
 
 export const PRESETS: { label: string; q: Query }[] = [
+  { label: 'Strained, next to fall', q: { g: 'c', ph: ['1'], sort: 'phase' } },
+  { label: 'Distressed, next to fall', q: { g: 'c', ph: ['2'], sort: 'phase' } },
+  { label: 'In restructuring', q: { g: 'c', ph: ['3'], sort: 'phase' } },
   { label: 'Ratio watchlist', q: { g: 'c', wl: '1', sort: 'rank' } },
   { label: 'Missed coupons, last 30 days', q: { tag: ['missed_coupon'], days: '30' } },
   { label: 'Uptiers and drop-downs', q: { tag: ['uptier_priming', 'drop_down', 'double_dip', 'pari_plus'] } },
@@ -187,7 +225,7 @@ export function runQuery({ meta, companies, filings, byCik, filingsOf }: Radar, 
   const word = (q.q ?? '').trim().toLowerCase();
   const since = q.days ? daysBefore(meta.newest, +q.days) : '';
   const picks = (want: string[] | undefined, has: string[]) => !want?.length || want.some((x) => has.includes(x));
-  const rowOk = (c: Company) => picks(q.ind, [c.ind]) && picks(q.lv, [String(c.lv)])
+  const rowOk = (c: Company) => picks(q.ind, [c.ind]) && picks(q.lv, [String(c.lv)]) && picks(q.ph, c.p ? [String(c.p.ph)] : [])
     && (!q.smin || c.st >= +q.smin) && (!q.wl || !!c.ratio) && (!q.nw || !!c.ratio?.new)
     && (!q.cov || (c.ratio?.coverage != null && c.ratio.coverage < +q.cov)) && (!q.z || (c.ratio?.altman != null && c.ratio.altman < +q.z))
     && (!q.run || (c.ratio?.runwayMonths != null && c.ratio.runwayMonths < +q.run))
@@ -201,6 +239,7 @@ export function runQuery({ meta, companies, filings, byCik, filingsOf }: Radar, 
     const all = companies.filter((c) => rowOk(c) && (!q.wv || c.worst === q.wv) && (!byFiling || filingsOf.get(c.c)?.some(filingOk)));
     const rows = all.filter(debtOk);
     rows.sort(q.sort === 'debt' ? byDebt : q.sort === 'cluster' ? (a, b) => b.st - a.st || byDebt(a, b) : q.sort === 'name' ? (a, b) => a.n.localeCompare(b.n)
+      : q.sort === 'phase' ? (a, b) => (b.p?.ph ?? -1) - (a.p?.ph ?? -1) || (a.p?.rank ?? 0) - (b.p?.rank ?? 0) || a.n.localeCompare(b.n)
       : q.sort === 'rank' ? (a, b) => (a.ratio?.rank ?? 1e9) - (b.ratio?.rank ?? 1e9) || byDebt(a, b) : (a, b) => b.lv - a.lv || byDebt(a, b));
     return { kind: 'c', rows, hidden: q.dmin && q.unk !== '1' ? all.filter((c) => c.debt == null).length : 0 };
   }

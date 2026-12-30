@@ -6,7 +6,8 @@
  * merged data PR reaches the site on the next deploy with no pipeline change.
  *
  * Reads only:
- *   quant/data/distress_{filings,scores,issuers}.csv, src/data/distressRadar.json
+ *   quant/data/distress_{filings,scores,issuers}.csv, src/data/distressRadar.json,
+ *   src/data/distressPhases.json
  * Writes public/radar/ (gitignored):
  *   meta.json, companies.json, filings.json, text-00..31.json
  *
@@ -87,7 +88,7 @@ function tidy(raw) {
       .replace(/-(\w)/g, (_, c) => `-${c.toUpperCase()}`)
       .replace(/(?<=\w )(Of|And|The|For)(?= )/g, (w) => w.toLowerCase());
   }
-  name = name.replace(/,?\s+(Inc\.?|Corp\.?|Corporation\.?|Ltd\.?|PLC|L\.P\.|Co\.?|LLC)$/i, '');
+  name = name.replace(/(?<!&),?\s+(Inc\.?|Corp\.?|Corporation\.?|Ltd\.?|PLC|L\.P\.|Co\.?|LLC)$/i, '');
   return RENAME[name] ?? name;
 }
 
@@ -115,6 +116,8 @@ const scores = parseCsv(join(REPO, 'quant/data/distress_scores.csv'));
 const issuers = new Map(parseCsv(join(REPO, 'quant/data/distress_issuers.csv')).map((r) => [r.cik, r]));
 const radar = JSON.parse(readFileSync(join(REPO, 'src/data/distressRadar.json'), 'utf8'));
 const watchlist = new Map(radar.watchlist.map((w) => [bareCik(w.cik), w]));
+const phases = JSON.parse(readFileSync(join(REPO, 'src/data/distressPhases.json'), 'utf8'));
+const phased = new Map(phases.companies.map((p) => [String(p.cik), p]));
 const petitions = new Map(radar.recentFilings.map((r) => [bareCik(r.cik), r]));
 if (!scores.length || !radar.watchlist.length) throw new Error('No scored filings or an empty watchlist: refusing to build an empty Radar');
 
@@ -161,24 +164,38 @@ function levelOf({ court, recent, watch, strength }) {
   return [0, recent.length ? 'Every scored filing in 90 days read as a likely false alarm' : 'No scored filing in 90 days'];
 }
 
-const companies = uniq([...issuers.keys(), ...watchlist.keys()]).sort((a, b) => a - b).map((cik) => {
-  const i = issuers.get(cik), w = watchlist.get(cik), mine = filingsOf.get(cik) ?? [];
+// Filing counts worth showing. The rank also uses routine ones (new agreements, director changes).
+const SHOWN = ['missed', 'default', 'forb', 'rsa', 'gc', 'covrel', 'i301', 'nt', 'i402', 'i401', 'cro', 'i205', 'i206'];
+/** One company's phase, trimmed for the browser. `fifth` 1 is the riskiest fifth of its phase. */
+function phaseOf(p) {
+  if (!p) return null;
+  const of = phases.counts[p.phase];
+  return {
+    ph: p.phase, rank: p.rank, of, fifth: p.rank ? Math.ceil((p.rank / of) * 5) : null, was: p.was, relief: p.reliefOnly || undefined,
+    cov: p.cov, lev: p.lev, run: p.runway, z: p.z, rep: p.reported, sig: SHOWN.filter((k) => p.signals[k]).map((k) => [k, p.signals[k]]),
+    why: p.why && { s: p.why.signal, d: p.why.filed, f: p.why.form, u: p.why.url, t: p.why.text.replace(/[\u200b\s]+/g, ' ').trim() },
+  };
+}
+
+const companies = uniq([...issuers.keys(), ...watchlist.keys(), ...phased.keys()]).sort((a, b) => a - b).map((cik) => {
+  const i = issuers.get(cik), w = watchlist.get(cik), p = phased.get(cik), mine = filingsOf.get(cik) ?? [];
   const recent = mine.filter((f) => f.d >= cutoff);
   const strength = i?.cluster === 'yes' ? +i.cluster_strength : 0;
   const court = i?.bankruptcy_8k_date || petitions.get(cik)?.date || null;
   const [lv, why] = levelOf({ court, recent, watch: w, strength });
   const badDebt = +(i?.funded_debt_usd || 0) > MAX_DEBT_USD;
   if (badDebt) console.warn(`Ignoring ${i.company}'s debt of $${i.funded_debt_usd}: mis-scaled in XBRL`);
-  const feedDebt = i?.funded_debt_usd && !badDebt ? +i.funded_debt_usd / 1e6 : null, ratioDebt = w?.totalDebtM ?? null;
+  const feedDebt = i?.funded_debt_usd && !badDebt ? +i.funded_debt_usd / 1e6 : null, ratioDebt = w?.totalDebtM ?? null, phaseDebt = p?.debtM ?? null;
   return {
-    c: cik, n: tidy(w?.name ?? i.company), ...splitTickers(w ? w.tickers : [i.ticker || null]),
-    ind: groupFromSic(i?.sic) ?? (w && groupFromText(w.sector)) ?? 'Not classified', sic: w?.sector ?? null,
+    c: cik, n: tidy(w?.name ?? i?.company ?? p.name), ...splitTickers(w?.tickers ?? p?.tickers ?? [i.ticker || null]),
+    ind: groupFromSic(i?.sic || p?.sic) ?? (w && groupFromText(w.sector)) ?? 'Not classified', sic: w?.sector ?? p?.sicName ?? null,
     lv, why, st: strength, sig: i ? +i.total_signals : 0, types: list(i?.signal_types), ws: i?.window_start || null, we: i?.window_end || null,
     last: mine[0]?.d ?? null, lastv: mine[0]?.v ?? null, worst: BY_SEVERITY.find((v) => recent.some((f) => f.v === v)) ?? null,
-    debt: feedDebt ?? ratioDebt, debtSrc: feedDebt != null ? 'feed' : ratioDebt != null ? 'ratio' : null, debtR: ratioDebt,
+    debt: feedDebt ?? ratioDebt ?? phaseDebt, debtSrc: feedDebt != null ? 'feed' : ratioDebt != null ? 'ratio' : phaseDebt != null ? 'phase' : null, debtR: ratioDebt,
     tags: uniq(recent.filter((f) => f.v === REAL || f.v === LME).flatMap((f) => f.g)),
     ratio: w ? { rank: radar.watchlist.indexOf(w) + 1, pctl: w.pctl, tier: w.tier, new: w.new, altman: w.altman, coverage: w.coverage, netLeverage: w.netLeverage,
       runwayMonths: w.runwayMonths, maturities24mM: w.maturities24mM, lastFiled: w.lastFiled } : null,
+    p: phaseOf(p),
   };
 });
 
@@ -193,6 +210,10 @@ const meta = {
   secondReads: scores.filter((s) => s.passes_run === '2').length,
   lead: { petitions: petitioners.length, warned: leads.length, medianDays: leads[leads.length >> 1] ?? null },
   radar: Object.fromEntries(['asOf', 'universe', 'scored', 'flagged', 'newThisQuarter', 'prevQuarterEnd', 'backtest', 'liveRecord'].map((k) => [k, radar[k]])),
+  phases: { ...Object.fromEntries(['asOf', 'eventsThrough', 'prevQuarterEnd', 'counts', 'tests'].map((k) => [k, phases[k]])),
+    reliefOnly: phases.companies.filter((p) => p.reliefOnly).length,
+    blind: phases.companies.filter((p) => p.phase === 0 && p.cov == null && p.lev == null).length,
+    worse: [0, 1, 2, 3, 4].map((k) => phases.companies.filter((p) => p.phase === k && p.was != null && p.was < k).length) },
   record: radar.recentFilings.map((r) => ({ ...r, cik: bareCik(r.cik), name: tidy(r.name.replace(/\s+\([^)]*\)\s*$/, '')) })),
 };
 

@@ -2,7 +2,7 @@
 // Source: FRED series ICSA (Initial Claims, Unemployment Insurance (weekly))
 // Units: percent
 // Coverage: 1977-01-15 → 2026-12-19 (2606 obs)
-// Generated: 2026-12-28T21:37:40.935878Z
+// Generated: 2026-12-29T18:59:17.723189Z
 
 import type { DailyDataPoint } from "./types";
 

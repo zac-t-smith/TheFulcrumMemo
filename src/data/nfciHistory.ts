@@ -2,7 +2,7 @@
 // Source: FRED series NFCI (Chicago Fed National Financial Conditions Index)
 // Units: percent
 // Coverage: 1977-01-14 → 2026-12-18 (2606 obs)
-// Generated: 2026-12-28T21:37:39.671585Z
+// Generated: 2026-12-29T18:59:16.605451Z
 
 import type { DailyDataPoint } from "./types";
 
