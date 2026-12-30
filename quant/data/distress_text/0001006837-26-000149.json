@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001006837-26-000149",
+ "cik": "1006837",
+ "company": "INNOVATE Corp.",
+ "form": "8-K",
+ "filed_date": "2026-12-30",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000149/hchc-20261229.htm",
+  "chars_total": 3931,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement On December 29, 2026, INNOVATE Corp. (the “Company”), INNOVATE 2 Corp., as subsidiary guarantor, and certain beneficial owners of a majority in principal amount of each series of the Company’s outstanding 9.50% Convertible Senior Secured Notes due 2027 (the “Convertible Notes”) and 10.50% Senior Secured Notes due 2027 (the “Senior Secured Notes” and, together with the Convertible Notes, the “Notes”) agreed to an extension of the forbearance period under the previously disclosed Forbearance Agreement among the same parties, dated December 17, 2026 (the “Forbearance Agreement”), from 5:00 p.m. (New York time) on December 31, 2026 to 5:00 p.m. (New York time) on January 8, 2027. As previously disclosed, on December 18, 2026, the Company did not redeem its outstanding Convertible Notes as required under the applicable indenture, which constituted an event of default under the Convertible Notes and resulted in a cross-default under the Senior Secured Notes (the “Redemption Defaults”). The Company obtained the Forbearance Agreement in respect of the Redemption Defaults from certain beneficial owners of the Notes and is engaged in negotiations regarding a potential consensual restructuring of the Company’s obligations. Although the Company is engaged in these negotiations, there can be no assurance that any agreement will be reached or that the forbearance period will be further extended. Please see the Company’s Current Report on Form 8-K filed December 18, 2026 for a more detailed description of the Forbearance Agreement.",
+    "chars_total": 1595,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000149/hchc-20261229.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000149/hchc-20261229_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000149/hchc-20261229_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1006837/000100683726000149/hchc-20261229_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001654954-26-010891",
+ "cik": "725363",
+ "company": "CEL SCI CORP",
+ "form": "NT 10-K",
+ "filed_date": "2026-12-30",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/725363/000165495426010891/cvm_nt10k.htm",
+  "chars_total": 3519,
+  "nt_narrative": {
+   "text": "The Company did not complete the text of the 10-K in sufficient time to allow the filing of the 10-K report by December 29, 2026. _________________________________",
+   "chars_total": 163,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

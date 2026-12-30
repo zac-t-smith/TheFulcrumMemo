@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001493152-26-058449",
+ "cik": "1568385",
+ "company": "Bright Mountain Media, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-28",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226058449/form8-k.htm",
+  "chars_total": 7181,
+  "items": {
+   "2.03": {
+    "text": "Item 2.03. Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. Bright Mountain Media, Inc. (the “ Company ”) and its subsidiaries are parties to an Amended and Restated Senior Secured Credit Agreement between itself, the lenders party thereto (the “ Lenders ”), and Centre Lane Partners Master Credit Fund II, L.P., as Administrative Agent and Collateral Agent (“ Centre Lane Partners ”), dated June 5, 2020, as amended (the “ Credit Agreement ”). On December 21, 2026, the Company and its subsidiaries, CL Media Holdings LLC, Bright Mountain LLC, MediaHouse, Inc., Deep Focus Agency LLC, and BV Insights LLC, Centre Lane Partners, and the Lenders entered into the Twenty-Eighth Amendment to Amended and Restated Senior Secured Credit Agreement (the “ Twenty-Eighth Amendment ”) to amend certain terms of the Credit Agreement. All capitalized terms used below and not defined have the respective meanings ascribed to them in the Twenty-Eighth Amendment. The principal changes to the Credit Agreement made in the Twenty-Eighth Amendment include, but are not limited to, the following: (i) Extending the maturity date of the First Out Loans from December 20, 2026 to June 30, 2027; (ii) Extending the maturity date of the Second Out Loans from December 20, 2026 to June 30, 2028, subject to one six-month extension in the sole discretion of Centre Lane Partners assuming certain conditions are met; (iii) Extending the maturity date of the Third Out Loans from December 20, 2026 to December 31, 2029; (iv) Adjusting the interest to be paid with respect to the Second Out Loans such that (a) interest for each Interest Period commencing on or after July 1, 2026 and ending on or prior to June 30, 2027 will accrue at a rate of 4.5% per annum to be paid in kind, (b) interest for each Interest Period commencing on or after July 1, 2027 and ending on or prior to December 31, 2027 will accrue at a rate of (I) 3.0% per annum to be paid in cash and (II) 1.5% per annum to paid in kind, and (c) interest for each Interest Period commencing on or after January 1, 2028 will accrue at a rate of (I) 4.0% per annum to be paid in cash, which rate will increase by 1.0% on January 1, 2029 and each anniversary thereof, and (II) 0.5% per annum to be paid in kind, which rate will decrease to 0.0% on January 1, 2029; (v) Adjusting the amortization of the First Out Loans such that (a) the quarterly installment due on September 30, 2026 would equal $505,000, less the interest payment with respect to the First Out Loans due on that date, which adjustment memorialized a prior agreement among the parties with respect to such quarterly installment as the parties negotiated the Twenty-Eighth Amendment, (c) the quarterly installment due on December 31, 2026 would equal $270,000, less the interest payment with respect to the First Out Loans due on that date, and (d) the quarterly installment due on March 31, 2027 would equal $500,000, less the interest payment with respect to the First Out Loans due on that date; (vi) Adjusting the amortization of the Second Out Loans such that the quarterly installments due on September 30, 2026, December 31, 2026, March 31, 2027, and June 30, 2027 with respect to the Second Out Loans, which totaled approximately $840,000, were deferred in their entirety, which adjustment with respect to the quarterly installment due on September 30, 2026 memorialized a prior agreement among the parties with respect to such quarterly installment as the parties negotiated the Twenty-Eighth Amendment, and that commencing with the fiscal quarter ending on September 30, 2027, the quarterly installments due with respect to the Second Out Loans would equal 1.0% of the outstanding aggregate principal amount of the Second Out Loans; (vii) Providing for (a) an exit fee with respect to the First Out Loans equal to $210,000, (b) an exit fee with respect to the Second Out Loans equal to 12.0% of the greater of (I) the outstanding Second Out obligations or (II) the amount of principal advanced under the Second Out Loans, and (c) an exit fee with respect to the Third Out Loans equal to 15.0% of the amount of principal advanced under the Third Out Loans, each of which exit fees would be payable upon the maturity date, prepayment, refinancing, or acceleration of the underlying obligations or a change of control or sale, material asset sales, insolvency or restructuring of the Company; and (viii) Providing for certain ongoing reporting, financial, and operating covenants on behalf of the Company. Approximately $270,000 will be due under the Credit Agreement on December 31, 2026, and approximately $2,628,000 will be due under the Credit Agreement in 2027, including approximately $500,000 due on March 31, 2027, approximately $554,000 due on June 30, 2027, approximately $789,000 due on September 30, 2027, and approximately $785,000 due on December 31, 2027.",
+    "chars_total": 4947,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226058449/bmtm-20261221.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226058449/bmtm-20261221_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1568385/000149315226058449/bmtm-20261221_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

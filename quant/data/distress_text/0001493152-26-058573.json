@@ -1,0 +1,65 @@
+{
+ "accession_no": "0001493152-26-058573",
+ "cik": "1410738",
+ "company": "Voip-pal.com Inc",
+ "form": "10-K",
+ "filed_date": "2026-12-29",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/form10-k.htm",
+  "chars_total": 147909,
+  "going_concern": [
+   "the Shareholders and Directors of Voip-Pal.com Inc. Opinion on the consolidated Financial Statements We have audited the accompanying consolidated balance sheets of Voip-Pal.com Inc. (the “Company”) as of September 30, 2026 and 2025, and the related consolidated statements of loss and comprehensive loss, changes in stockholders’ equity, and cash flows for the years ended , and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of September 30, 2026 and 2025, and the results of its operations and its cash flows for the years ended September 30, 2026 and September 30, 2025, in conformity with accounting principles generally accepted in the United States of America. Going Concern The accompanying financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the financial statements, the Company is in various stages of product development and continues to incur losses and, as at September 30, 2026, had an accumulated deficit of $114,714,605. These material uncertainties raise substantial doubt about its ability to continue as a going concern. Management’s plans in regard to these matters are also described in Note1. The financial statements do not include any adjustments that might result from the outcome of this uncertainty. Basis for Opinion These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on these financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (“PCAOB”) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits we a",
+   "operates as one reportable segment. Its activities are managed within a single telecommunications technology business encompassing intellectual property and related technology and service-development initiatives. All recognized intangible assets are located in the United States of America. In 2013, the Company completed the acquisition of Digifonica (International) Limited, a private company controlled by the CEO of the Company, whose assets included several telecommunications software, infrastructure technologies and associated patents and intellectual property. These consolidated financial statements have been prepared on the basis of a going concern, which contemplates the realization of assets and discharge of liabilities in the normal course of business. The Company is in various stages of product development and continues to incur losses and, as at September 30, 2026, had an accumulated deficit of $ 114,714,605 (September 30, 2025 - $ 109,584,935 ). The ability of the Company to continue operations as a going concern is dependent upon raising additional working capital, settling outstanding debts and the exercise of warrants from investors. These material uncertainties raise substantial doubt about the Company’s ability to continue as a going concern. Should the going concern assumption not continue to be appropriate, further adjustments to carrying values of assets and liabilities may be required. There can be no assurance that capital will be available as necessary to meet these continued developments and operating costs or, if the capital is available, that it will be on terms acceptable to the Company. The issuances of additional stock by the Company may result in a significant dilution in the equity interests of its current shareholders. Obtaining commercial loans, assuming those loans would be available, will increase the Company’s liabilities and future cash commitments. If the Company is unable to obtain financing in the amounts and on terms deemed acceptable, its business and future success may be adversely affected. The Company’s business objectives include the development and commercialization of telecommunications infrastructure and services, together with the protection, licensing and potential monetization of its intellectual property. The Company continues to pursue litigation to protect and enforce certain patent rights. Intellectual pr"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-10.3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/ex10-3.htm",
+   "description": "EX-10.3"
+  },
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-31.2",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/ex31-2.htm",
+   "description": "EX-31.2"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/vplm-20260930.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/vplm-20260930_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/vplm-20260930_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/vplm-20260930_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410738/000149315226058573/vplm-20260930_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

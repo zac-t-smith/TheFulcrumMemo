@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-134129",
+ "cik": "1792941",
+ "company": "Genvor Inc",
+ "form": "NT 10-K",
+ "filed_date": "2026-12-30",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1792941/000121390026134129/ea0317047-nt10k_genvor.htm",
+  "chars_total": 4293,
+  "nt_narrative": {
+   "text": "The Registrant’s Form 10-K for its fiscal year ended September 30, 2026 could not be filed within the prescribed time period without unreasonable effort or expense because the audit of the Registrant’s financial statements for the fiscal year ended September 30, 2026 had not been completed prior to the close of business on December 29, 2026.",
+   "chars_total": 343,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

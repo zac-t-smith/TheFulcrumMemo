@@ -1,0 +1,62 @@
+{
+ "accession_no": "0001213900-26-133568",
+ "cik": "2028834",
+ "company": "21Shares Solana Staking ETF",
+ "form": "8-K",
+ "filed_date": "2026-12-29",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea0316726-8k_21shares.htm",
+  "chars_total": 4116,
+  "items": {
+   "1.02": {
+    "text": "Item 1.02 Termination of a Material Definitive Agreement. Termination of Service Agreements In connection with the closure and liquidation of 21Shares Solana Staking ETF (the “Trust”) (described more fully below in Item 2.02), the service agreements between the Trust and its service providers will terminate shortly after the liquidation of the Trust and the redemption of shareholders’ shares.",
+    "chars_total": 395,
+    "truncated": false
+   },
+   "2.02": {
+    "text": "Item 2.02 Results of Operations and Financial Condition. Closure and Liquidation of Trust On December 29, 2026, 21Shares US LLC, the sponsor (the “Sponsor”) of the Trust, announced through a press release that it will voluntarily close and liquidate the Trust. Shares of the Trust are expected to cease trading on Cboe BZX Exchange, Inc. (“Cboe”) at the close of regular trading on January 28, 2027. In anticipation of the liquidation, the Trust’s portfolio is expected to be repositioned into cash, cash equivalents, or other liquid assets on or prior to February 4, 2027 (the “Liquidation Date”). Shareholders who continue to hold shares of any of the Trust after the last day of trading will automatically have their shares redeemed for cash in an amount equal to the net asset value (NAV) of their shares as of the Liquidation Date.",
+    "chars_total": 836,
+    "truncated": false
+   },
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. Voluntary Delisting In connection with the closure and liquidation of the Trust, the Sponsor has notified Cboe that it will voluntarily delist the shares of the Trust from Cboe, after which they will no longer be traded on an exchange.",
+    "chars_total": 346,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+   "description": "PRESS RELEASE DATED DECEMBER 29, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/tsol-20261229.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/tsol-20261229_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/tsol-20261229_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+   "description": "PRESS RELEASE DATED DECEMBER 29, 2026",
+   "text": "EX-99.1 2 ea031672601ex99-1.htm PRESS RELEASE DATED DECEMBER 29, 2026 Exhibit 99.1 21shares Announces Closure and Liquidation of Three U.S. ETFs NEW YORK, December 29, 2026 – 21shares, one of the world’s largest issuers of digital asset exchange-traded funds (ETFs), today announced that it will close and liquidate three U.S.-listed ETFs (each a “Trust” and collectively the “Trusts”). The decision follows a routine review of 21shares’ U.S. product suite. The three Trusts scheduled for closure are: Fund names Ticker Listing exchange 21shares Ethereum Staking ETF TETH Cboe BZX Exchange, Inc. 21shares Solana Staking ETF TSOL Cboe BZX Exchange, Inc. 21shares Dogecoin ETF TDOG The Nasdaq Stock Market, LLC Key dates and shareholder information ● Last day of trading: shares of the Trusts are expected to cease trading on their respective exchanges at the close of regular trading on January 28, 2027. Investors may sell their shares on the secondary market through their broker prior to the close of trading on that date, subject to standard brokerage commissions. During the time between market close on January 28, 2027, and the liquidation date on February 4, 2027, shareholders will be unable to dispose of their shares on Nasdaq or Cboe, as applicable, and there may not be a trading market for the Trusts’ shares. ● Portfolio transition: in anticipation of the liquidation, each Trust’s portfolio is expected to be repositioned into cash, cash equivalents, or other liquid assets on or prior to the liquidation date. During this transition period, the Trusts will deviate from and may no longer pursue their stated investment objectives and strategies. ● Liquidating distribution: shareholders who continue to hold shares of any of the Trusts after the last day of trading will automatically have their shares redeemed for cash in an amount equal to the net asset value (NAV) of their shares as of the liquidation date (February 4, 2027), which will be distributed through their brokerage accounts. No action is required from shareholders to receive the liquidating distribution. For more information, please visit www.21shares.com . About 21shares 21shares is one of the world’s leading cryptocurrency exchange traded product (ETP) providers and offers one of the largest suites of crypto ETPs in the market. The company was founded to make cryptocurrency more accessible to investors, and to bridge the gap between traditional finance and decentralized finance. 21shares listed the world’s first physically-backed crypto ETP in 2018, building an eight-year track record of creating crypto ETPs that are listed on some of the biggest, most liquid securities exchanges globally. Backed by a specialized research team, proprietary technology, and deep capital markets expertise, 21shares delivers innovative, simple and cost-efficient investment solutions. 21shares is a subsidiary of FalconX, one of the world’s largest digital asset prime brokers. 21shares maintains independent operations from FalconX while strategically leveraging the resources and reach of FalconX to accelerate its mission and unlock new growth. For more information, please visit www.21shares.com . Media Contact Audrey Belloff: audrey.belloff@21Shares.com Important Information The 21shares Ethereum Staking ETF (TETH), 21shares Solana Staking ETF (TSOL), and 21shares Dogecoin ETF (TDOG) (referred to collectively as the “Trusts”), are not registered under the Investment Company Act of 1940 (the “40 Act”) and therefore are not subject to the same regulations and protections as 40 Act registered ETFs and mutual funds. Investing involves significant risk, including possible loss of principal. An investment in the Trusts is subject to a high degree of risk and heightened volatility and not suitable for all investors. The Trusts are not suitable for an investor who cannot afford the loss of the entire investment. An investment in the Trusts is not a direct investment in ETH, SOL, or DOGE. Investing involves significant risk, including the possible loss of principal. There is no assurance that the Trusts will generate a profit for investors. Ethereum, Solana, and Dogecoin are relatively new asset classes, and the market for these assets is subject to rapid changes and uncertainty. Ethereum, Solana, and Dogecoin are largely unregulated and these investments may be more susceptible to fraud and manipulation than more regulated investments. Must be preceded or accompanied by the prospectuses for TETH ( here ), TSOL ( here ), and TDOG ( here ). 2 The Staking Trusts (TETH and TSOL) participate in staking a portion of their holdings in order to generate additional rewards. Staking involves committing assets to support the operations of a blockchain and, in return, may provide rewards to the relevant Trusts. While staking can potentially enhance returns, it also introduces additional risks, including operational, technological, regulatory, and counterparty risks. Staking Ethereum or Solana introduces several risks, including the possibility of losing staked Ethereum or Solana through penalties, slashing, or inactivity leaks if validators behave poorly, go offline, or violate protocol rules. Staked Ethereum and Solana can also be locked for long and unpredictable periods due to activation and exit queues, creating liquidity constraints and making it harder to meet redemptions. Because staking depends heavily on third-party providers, operational failures, outages, cybersecurity breaches, or mismanagement by these providers could lead to lost assets or reduced rewards. Rewards themselves are uncertain and can fluctuate based on network conditions, validator performance, governance changes, commission rates, and downtime. Additionally, staking may create conflicts of interest if operators are incentivized to stake more Ethereum or Solana than is prudent, increasing liquidity risk. Ethereum, Solana, and Dogecoin are subject to unique and substantial risks, including significant price volatility, lack of liquidity, and theft. The value of an investment in any of the Trusts could decline significantly and without warning, including to zero. Ethereum, Solana, and Dogecoin are subject to rapid price swings, including as a result of actions and statements by influencers and the media, changes in supply and demand, and other factors. There is no assurance that Ethereum, Solana, or Dogecoin will maintain their value over the long-term. Failure by a Trust’s Custodian to exercise due care in the safekeeping of the Trust’s underlying digital assets, as applicable, could result in a loss to the Trust. Shareholders cannot be assured that a Custodian will maintain adequate insurance with respect to the digital assets held by the custodian on behalf of the Trust. The Trusts are not actively managed and will not take any actions to take advantage, or mitigate the impacts, of volatility in the price of their underlying digital assets, as applicable. An investment in a Trust is not a direct investment in Ethereum, Solana, or Dogecoin. Investors will also forgo certain rights conferred by owning these digital assets directly. Shares of a Trust are generally bought and sold at market price (not NAV) and are not individually redeemed from the Trust. Only Authorized Participants may trade directly with a Trust and only in large blocks of Shares called “creation units.” Your brokerage commissions will reduce returns. Shares in the Trusts are not FDIC insured, may lose value, and have no bank guarantee. The Marketing Agent for each Trust is Foreside Global Services, LLC. 21shares US LLC is the Sponsor to each Trust. 21shares is not affiliated with Foreside Global Services, LLC. FalconX is not affiliated with Foreside Global Services, LLC. © 2026 21shares US LLC. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission. ### 3",
+   "chars_total": 7925,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

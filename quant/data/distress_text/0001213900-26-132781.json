@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001213900-26-132781",
+ "cik": "2033770",
+ "company": "CID Holdco, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-28",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/ea0316651-8k_cidhold.htm",
+  "chars_total": 10344,
+  "items": {
+   "1.03": {
+    "text": "Item 1.03 Bankruptcy or Receivership. Voluntary Petition for Bankruptcy On December 27, 2026 (the “Petition Date”), CID HoldCo, Inc. (the “Company”) filed a voluntary petition to commence a proceeding under chapter 7 (the “Proceeding”) of title 11 of the United States Code (the “Bankruptcy Code”) in the U.S. Bankruptcy Court for the District of Delaware (the “Bankruptcy Court”) under the caption “ In re: CID HoldCo, Inc. ,” Case No. 26-12044. The Company’s Board of Directors (the “Board”) approved the filing of the petition at a special meeting held on December 23, 2026, after the Company was unable to secure sufficient additional financing that would allow the Company to meet its anticipated obligations by December 31, 2026. The Company’s subsidiaries, including Envoy Technologies, Inc. (“Envoy”), are not debtors in, and have not filed petitions for relief under, the Proceeding. The Company expects that a chapter 7 trustee will be appointed by the Office of the United States Trustee to administer the Company’s estate, and that the trustee will assume control of the Company’s assets and affairs. In accordance with Section 362 of the Bankruptcy Code, the filing of the Proceeding created an automatic injunction or “stay” of most actions against the Company or its property, including actions to (a) collect or enforce “prepetition” claims or debts (i.e., claims or debts arising prior to the Petition Date), (b) commence or continue litigation (or any legal proceeding) that could have been commenced prepetition, or (c) exercise control over any of the Company’s property. This automatic stay is subject to certain statutory exceptions (for example, governmental authorities may determine to continue actions brought under their police and regulatory powers). Otherwise, the automatic stay remains in force unless and until the Bankruptcy Court modifies it or lifts it, typically upon the motion of a party in interest.",
+    "chars_total": 1938,
+    "truncated": false
+   },
+   "5.02": {
+    "text": "Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. On December 23, 2026, Avi Cohen notified the Board of his resignation as a member of the Board, effective immediately. In his notice, Mr. Cohen stated that, following the Board’s decision to pursue a chapter 7 proceeding, the objectives and circumstances that led him to join the Board, which related to the development of the Company’s business following the contemplated acquisition of Envoy, had fundamentally changed, and that he did not believe he could meaningfully contribute to the Company’s future as a member of the Board. Mr. Cohen’s resignation was not the result of any disagreement with the Company on any matter relating to the Company’s operations, policies or practices.",
+    "chars_total": 844,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "Item 7.01 shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such a filing. 1 Additional Information on the Proceeding U.S. Bankruptcy Court filings and other information related to the Proceeding are available for a fee at the U.S. Bankruptcy Court’s website. The documents and other information available via website or elsewhere are not part of this Current Report on Form 8-K (this “Report”) and shall not be deemed incorporated herein. Cautionary Note Regarding the Company’s Securities The Company cautions that trading in the Common Stock and the Warrants during the pendency of the Proceeding is highly speculative and poses substantial risks. Trading prices for the Common Stock and the Warrants may bear little or no relationship to the actual recovery, if any, by holders of the Common Stock or the Warrants in the Proceeding. The Company expects that its stockholders and warrant holders could experience a significant or complete loss on their investment, depending on the outcome of the Proceeding. Cautionary Statement Concerning Forward-Looking Statements This Report contains certain “forward-looking statements.” All statements other than statements of historical fact are “forward-looking” statements for purposes of the U.S. federal and state securities laws. These statements may be identified by the use of forward-looking terminology such as “anticipate,” “believe,” “continue,” “could,” “estimate,” “expect,” “intend,” “may,” “might,” “our vision,” “plan,” “potential,” “preliminary,” “predict,” “should,” “will,” or “would” or the negative thereof or other variations thereof or comparable terminology. These forward-looking statements are subject to a number of factors and uncertainties that could cause the Company’s actual results to differ materially from those expressed in or contemplated by the forward-looking statements. Such factors include, but are not limited to: risks attendant to the bankruptcy process, including the appointment of a chapter 7 trustee and rulings of the Bankruptcy Court in the Proceeding; the effects of the Proceeding, including increased legal and other professional costs necessary to execute the Company’s liquidation, on the Company’s liquidity; the effects of the Proceeding on the interests of various constituents and financial stakeholders; objections during the course of the Proceeding or other pleadings filed that could protract the Proceeding; risks associated with third-party motions in the Proceeding; the outcome of the Proceeding in general; the departure of directors and the Company’s ability to retain management and other key personnel due to the distractions and uncertainties caused by the Proceeding; risks relating to the delisting of the Common Stock and the Warrants from Nasdaq; the impact of litigation and regulatory proceedings; and other factors discussed in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 and subsequent Quarterly Reports on Form 10-Q filed with the U.S. Securities and Exchange Commission (the “SEC”). These risks and uncertainties may cause the Company’s actual results, liquidity or achievements to differ materially from any future results, liquidity or achievements expressed or implied by these forward-looking statements. For a further list and description of such risks and uncertainties, please refer to the Company’s filings with the SEC that are available at www.sec.gov. The Company cautions you that the list of important factors included in the Company’s SEC filings may not contain all of the material factors that are important to you. In addition, in light of these risks and uncertainties, the matters referred to in the forward-looking statements contained in this Report may not in fact occur. The Company undertakes no obligation to publicly update or revise any forward-looking statement as a result of new information, future events or otherwise, except as otherwise required by law.",
+    "chars_total": 4274,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/daic-20261223.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/daic-20261223_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/daic-20261223_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/daic-20261223_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

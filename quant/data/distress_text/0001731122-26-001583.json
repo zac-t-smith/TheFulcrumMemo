@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001731122-26-001583",
+ "cik": "2038439",
+ "company": "VisionWave Holdings, Inc.",
+ "form": "NT 10-K",
+ "filed_date": "2026-12-30",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001583/e8150_nt10k.htm",
+  "chars_total": 8025,
+  "nt_narrative": {
+   "text": "VisionWave Holdings, Inc. (the “Registrant”) is unable to file its Annual Report on Form 10-K for the fiscal year ended September 30, 2026 (the “Form 10-K”) within the prescribed time period without unreasonable effort or expense. During and after fiscal 2026, the Registrant completed a number of acquisitions, asset acquisitions and financing transactions and effected two reverse stock splits of its common stock. As a result, additional time is required for the Registrant to complete the accounting for those transactions, to complete its assessment of the recoverability of its intangible assets, goodwill, investments and notes receivable, and to complete its evaluation of its ability to continue as a going concern. The Registrant is also evaluating the accounting treatment of certain transactions and the resulting impact, if any, on previously issued interim financial statements. Additional time is also required for the Registrant to compile and analyze certain information and documentation, complete the preparation of its consolidated financial statements and finalize certain disclosures required to be included in the Form 10-K, and for its independent registered public accounting firm to complete its audit of those financial statements. The Registrant currently expects to file the Form 10-K as soon as practicable and no later than the fifteenth calendar day following the prescribed due date, in accordance with Rule 12b-25.",
+   "chars_total": 1448,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

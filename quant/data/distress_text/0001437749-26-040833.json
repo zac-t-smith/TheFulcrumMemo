@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001437749-26-040833",
+ "cik": "39092",
+ "company": "FRIEDMAN INDUSTRIES INC",
+ "form": "8-K",
+ "filed_date": "2026-12-29",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926040833/frd20261229_8k.htm",
+  "chars_total": 3881,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement Credit Facility Amendment On December 22, 2026, the Company entered into an Eighth Amendment (the “ Amendment ”) to that certain Amended and Restated Credit Agreement by and among the Company, as a borrower, Century Metals & Supplies, LLC, a Texas limited liability company, as a borrower, Behrens Manufacturing, LLC, a Delaware limited liability company, as a borrower, the lenders party thereto and JPMorgan Chase Bank, N.A., as administrative agent. The Amendment amends that certain Amended and Restated Credit Agreement dated as of May 19, 2021 (as amended to date, “ A&R Credit Agreement ”) to, among other things, increase the aggregate commitments under the A&R Credit Agreement from $200 million to $225 million and make certain conforming changes to threshold amounts. This expansion was completed to adjust the Company’s credit facility size with growth in the underlying borrowing base. The foregoing description of the Amendment is not complete and is qualified in its entirety by reference to the full text of the Amendment, which will be filed as an exhibit to the Company’s Quarterly Report on Form 10-Q for the quarter ending December 31, 2026 and is incorporated herein by reference.",
+    "chars_total": 1254,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant The information provided in Item 1.01 of this Current Report on Form 8-K under the heading “ Credit Facility Amendment ” is incorporated by reference into this",
+    "chars_total": 283,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926040833/frd-20261222.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926040833/frd-20261222_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926040833/frd-20261222_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926040833/frd-20261222_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

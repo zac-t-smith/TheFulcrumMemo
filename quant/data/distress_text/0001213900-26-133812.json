@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001213900-26-133812",
+ "cik": "2003750",
+ "company": "Maitong Sunshine Cultural Development Co., Ltd",
+ "form": "NT 10-K",
+ "filed_date": "2026-12-30",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2003750/000121390026133812/ea0316949-nt10k_maitong.htm",
+  "chars_total": 3921,
+  "nt_narrative": {
+   "text": "Maitong Sunshine Cultural Development Co., Ltd. is unable to file its Annual Report on Form 10-K within the required time because there was a delay in completing the calculations necessary to close the books for the year.",
+   "chars_total": 221,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}

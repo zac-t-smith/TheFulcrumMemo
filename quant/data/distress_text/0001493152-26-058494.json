@@ -1,0 +1,57 @@
+{
+ "accession_no": "0001493152-26-058494",
+ "cik": "1378140",
+ "company": "Ocean Power Technologies, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-28",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/form8-k.htm",
+  "chars_total": 5667,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01 Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 22, 2026, Ocean Power Technologies, Inc. (the “Company”) received a notice from NYSE Regulation stating that the Company was not in compliance with the continued listing standards of the NYSE American (the “Exchange”) under the timely filing criteria included in Section 1007 of the NYSE American Company Guide (the “Company Guide”) because the Company failed to file by the extended due date of December 21, 2026, its Quarterly Report on Form 10-Q for the quarter ended October 31, 2026 (the “Form 10-Q”). On December 23, 2026, the Company filed the Form 10-Q. As a result, the compliance failure under the Company Guide has been cured and the Company’s common stock will not trade with a late filer indicator (as discussed in further detail below). In accordance with Section 1007 of the Company Guide, the Company had six months from the date of the filing delinquency, or until February 13, 2027 (the “Initial Cure Period”), to file the Form 10-Q with the Securities and Exchange Commission (the “SEC”). If the Company had failed to file the Form 10-Q during the Initial Cure Period, the Exchange may, in its sole discretion, have provided an additional six-month cure period depending on the Company’s specific circumstances (the “Additional Cure Period”). Notwithstanding the foregoing, however, the Exchange may in its sole discretion have decided (i) not to afford the Company any Initial Cure Period or Additional Cure Period, as the case may be, at all or (ii) at any time during the Initial Cure Period or Additional Cure Period, to truncate the Initial Cure Period or Additional Cure Period, as the case may be, and immediately commence suspension and delisting procedures if the Company is subject to delisting pursuant to any other provision of the Company Guide, including if the Exchange believes, in the Exchange’s sole discretion, that continued listing and trading of the Company’s securities on the Exchange is inadvisable or unwarranted in accordance with Sections 1001 through 1006 thereof. During the Initial Cure Period and the Additional Cure Period, if applicable, the Company’s securities would have continued to trade on the Exchange, subject to the Company’s compliance with other continued listing requirements, with a late filer (“.LF”) indicator. Cautionary Statement Regarding Forward-Looking Statements Statements contained in this Current Report on Form 8-K that are not historical facts may be forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. Such forward-looking statements may relate to, among other things, the Company’s expectations relating to the filing of the Form 10-K and the financial information to be included therein. Such forward-looking statements do not constitute guarantees of future performance and are subject to a variety of risks and uncertainties. The Company does not undertake any obligation to update forward-looking statements as a result of new information, future events or developments or otherwise, except as required by applicable law or regulation.",
+    "chars_total": 3194,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/ex99-1.htm",
+   "description": "EX-99.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/optt-20261222.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/optt-20261222_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/optt-20261222_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/optt-20261222_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226058494/ex99-1.htm",
+   "description": "EX-99.1",
+   "text": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 Ocean Power Technologies, Inc. Receives Notice from NYSE American Regarding Late Filing of Quarterly Report on Form 10-Q MONROE TOWNSHIP, N.J., December 28, 2026. Ocean Power Technologies, Inc. (“OPT” or the “Company”) (NYSE American: OPTT), a leader in maritime operational infrastructure and autonomous ocean systems, announced that on December 22, 2026, it received a notice from NYSE Regulation stating that the Company was not in compliance with the continued listing standards of the NYSE American (the “Exchange”) under the timely filing criteria set forth in Section 1007 of the NYSE American Company Guide (the “Company Guide”). The non-compliance resulted from the Company’s failure to timely file its Quarterly Report on Form 10-Q for the quarter ended October 31, 2026 (the “Delinquent Report”) by the filing due date of December 21, 2026 (the “Filing Delinquency”). On December 23, 2026, the Company filed the Delinquent Report with the SEC and cured the Filing Delinquency. In accordance with Section 1007 of the Company Guide, the Company had six months from the date of the Filing Delinquency, or until June 21, 2027 (the “Initial Cure Period”), to file the Form 10-Q with the SEC. If the Company had failed to file the Form 10-Q during the Initial Cure Period, the Exchange could have, in its sole discretion, provided an additional six-month cure period (the “Additional Cure Period”). The Company has regained compliance with the Exchange’s continued listing standards during the Initial Cure Period by filing the Form 10-Q with the SEC. For more information about Ocean Power Technologies, visit www.OceanPowerTechnologies.com . ABOUT OCEAN POWER TECHNOLOGIES OPT provides intelligent maritime solutions and services that enable safer, cleaner, and more productive ocean operations for the defense and security, oil and gas, science and research, and offshore wind markets, including Merrows™, which provides AI capable seamless integration of Maritime Domain Awareness Systems across platforms. Our PowerBuoy® platforms provide clean and reliable electric power and real-time data communications for remote maritime and subsea applications. We also provide WAM-V® unmanned surface vessels (USVs) and marine robotics services. The Company’s headquarters is in Monroe Township, New Jersey, with an additional office in Richmond, California. To learn more about OPT’s products, services and solutions, visit www.OceanPowerTechnologies.com . FORWARD-LOOKING STATEMENTS This release may contain forward-looking statements that are within the safe harbor provisions of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are identified by certain words or phrases such as “may”, “will”, “aim”, “will likely result”, “believe”, “expect”, “will continue”, “anticipate”, “estimate”, “intend”, “plan”, “contemplate”, “seek to”, “future”, “objective”, “goal”, “project”, “should”, “will pursue” and similar expressions or variations of such expressions. These forward-looking statements reflect the Company’s current expectations about its future plans and performance. These forward-looking statements rely on a number of assumptions and estimates that could be inaccurate and subject to risks and uncertainties, and successfully deploy its technologies and services in support of those task orders, the delivery of customer services, the conversion of potential customers to contracts and the realization of the potential revenue thereunder. Actual results could vary materially from those anticipated or expressed in any forward-looking statement made by the Company. Please refer to the Company’s most recent Forms 10-Q and 10-K and subsequent filings with the U.S. Securities and Exchange Commission for further discussion of these risks and uncertainties. The Company disclaims any obligation or intent to update the forward-looking statements in order to reflect events or circumstances after the date of this release. Contact Information Investors: 203-561-6945 or investorrelations@oceanpowertech.com Media: 609-730-0400 x402 or MediaRelations@oceanpowertech.com 1",
+   "chars_total": 4154,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

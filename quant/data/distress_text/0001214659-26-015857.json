@@ -1,0 +1,19 @@
+{
+ "accession_no": "0001214659-26-015857",
+ "cik": "1141964",
+ "company": "PUBLIC Co MANAGEMENT CORP",
+ "form": "NT 10-K",
+ "filed_date": "2026-12-29",
+ "extracted_at": "2026-12-30T23:01:54Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1141964/000121465926015857/w1228261nt10k.htm",
+  "chars_total": 4565,
+  "nt_narrative": {
+   "text": "(Attach extra Sheets if Needed) Public Company Management Corporation has encountered difficulties in completing the accounting and reporting for certain disclosures and could not complete the report in sufficient time to permit the filing of the Form 10-K without unreasonable expense and effort. Additional time needed also includes the ability to the review of the financial statements and disclosures and to complete the tagging as required by the SEC, i.e., to convert the financial data into XBRL format to allow investors, financial institutions, analysts, and regulators who rely on financial data to compare and analyze the issuer's financial data.",
+   "chars_total": 657,
+   "truncated": false
+  }
+ },
+ "exhibits_listed": [],
+ "exhibits": []
+}
