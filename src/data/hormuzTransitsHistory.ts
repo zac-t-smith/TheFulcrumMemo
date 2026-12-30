@@ -4,7 +4,7 @@
 //   https://portwatch.imf.org/
 //   Full history since 2019 is in quant/data/portwatch_hormuz.csv.
 // Coverage: 2025-01-01 → 2026-12-27 (726 obs). Published with ~1 week lag.
-// Generated: 2026-12-29T19:58:52.128219Z
+// Generated: 2026-12-30T23:00:48.674004Z
 
 export interface HormuzTransitPoint {
   /** YYYY-MM-DD (UTC). */
