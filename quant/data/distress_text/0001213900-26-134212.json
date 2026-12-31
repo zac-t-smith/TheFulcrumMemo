@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001213900-26-134212",
+ "cik": "2034037",
+ "company": "Siddhi Acquisition Corp (Cayman Islands)",
+ "form": "8-K",
+ "filed_date": "2026-12-31",
+ "extracted_at": "2026-12-31T20:33:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134212/ea0316913-8k_siddhi.htm",
+  "chars_total": 5245,
+  "items": {
+   "3.01": {
+    "text": "Item 3.01. Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing. On December 29, 2026, Siddhi Acquisition Corp. (the “Company”) received a written notice (the “Notice”) from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) indicating that the Company is not in compliance with Nasdaq Listing Rule 5450(a)(2) (the “Total Holders Rule”), which requires companies listed on The Nasdaq Global Market to maintain a minimum of 400 total holders for continued listing. The Notice has no immediate effect on the listing of the Company’s securities, which will continue to trade on The Nasdaq Global Market under the symbol “SDHI” and the Company’s units and rights under the symbols “SDHIU” and “SDHIR”, respectively, subject to the Company’s compliance with the other continued listing requirements of Nasdaq. Under Nasdaq’s Listing Rules, the Company has 45 calendar days, or until February 12, 2027, to submit a plan to regain compliance with the Total Holders Rule. If Nasdaq accepts the Company’s plan, Nasdaq may grant the Company an extension of up to 180 calendar days from the date of the Notice, or until June 27, 2027, to evidence compliance. If Nasdaq does not accept the Company’s plan, the Company will have the opportunity to appeal that decision to a Nasdaq Hearings Panel pursuant to Nasdaq Listing Rule 5815(a). The Company intends to submit a plan to regain compliance with the Total Holders Rule within the required timeframe. However, there can be no assurance that Nasdaq will accept the Company’s plan, that the Company will be able to regain compliance with the Total Holders Rule or that the Company will maintain compliance with any other Nasdaq listing requirement. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the Company’s intention to submit a plan to regain compliance with Nasdaq’s continued listing requirements, Nasdaq’s acceptance of any such plan, and the Company’s ability to regain and maintain compliance with Nasdaq’s listing requirements. These statements are based on current expectations and are subject to risks and uncertainties that could cause actual results to differ materially, including those described under “Risk Factors” in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 and its subsequent filings with the Securities and Exchange Commission. The Company undertakes no obligation to update these statements, except as required by law. 1",
+    "chars_total": 2655,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134212/sdhi-20261229.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134212/sdhi-20261229_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134212/sdhi-20261229_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134212/sdhi-20261229_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

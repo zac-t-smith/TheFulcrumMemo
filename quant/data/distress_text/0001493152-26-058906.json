@@ -1,0 +1,55 @@
+{
+ "accession_no": "0001493152-26-058906",
+ "cik": "1515139",
+ "company": "WASTE ENERGY CORP.",
+ "form": "10-Q",
+ "filed_date": "2026-12-30",
+ "extracted_at": "2026-12-31T20:33:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/form10-q.htm",
+  "chars_total": 105639,
+  "going_concern": [
+   "24, 2022, the Company changed its name from CurrencyWorks Inc. to MetaWorks Platforms, Inc (“MWRKS”). 8 On May 13, 2024, we incorporated a new Florida subsidiary, Energy Works, Inc., (“EnergyWorks”), which was formed to support the Company’s waste-to-energy business and related operations. On September 6, 2024, the Company changed its name from MetaWorks Platforms, Inc. to Waste Energy Corp. Going Concern The accompanying condensed interim consolidated financial statements have been prepared on a going concern basis, which contemplates the realization of assets and the satisfaction of liabilities in the normal course of business. On a consolidated basis, the Company has incurred significant operating losses since its inception. For the nine months ended September 30, 2026 and 2025, the Company incurred losses of $ 460,752 and $ 985,026 , respectively. On September 30, 2026 and December 31, 2025, the Company has an accumulated deficit of $ 51,495,976 and $ 51,035,224 , negative working capital of $ 4,317,026 and $ 4,497,343 , respectively, and cash balances of $ 15,792 and $ 68,244 , respectively. Further losses are anticipated as the Company pursues business opportunities, raising substantial doubt about the Company’s ability to continue as a going concern. The ability to continue as a going concern is dependent upon the Company generating profits, adequate cash flows and/or obtaining the necessary financing to meet its obligations and repay its liabilities arising from normal business operations when they come due. Management intends to finance operating costs over the next twelve months with existing cash on hand, loans from third parties, related party debt and proceeds from the issuance of stock. There are no assurances that the Company will be able to secure funding on terms that are acceptable to the Company or at all. The financial statements do not include any adjustments relating to the recoverability and classification of assets or the amounts and classifications of liabilities that might be necessary should the Company be unable to continue as a going concern. 2. SUMMARY OF SIGNIFICANT ACCOUNTING POLICIES Basis of Presentation The accompanying unaudited condensed interim consolidated financial statements have been prepared in conformity with accounting principles generally accepted in the United States of America (“US GAAP”) as found in the Accoun",
+   "lders. The incurrence of indebtedness will result in debt service obligations, could cause additional dilution to our stockholders, and could require us to agree to financial covenants that could restrict our operations or modify our plans to source new business opportunities. Financing may not be available in amounts or on terms acceptable to us, if at all. Failure to raise additional funds could materially adversely affect our ability to continue as a going concern and could cause our company to fail. 27 Going Concern The accompanying condensed interim consolidated financial statements have been prepared on a going concern basis. On a consolidated basis, the Company has incurred significant operating losses since its inception. For the nine months ended September 30, 2026 and 2025, the Company incurred a loss of $460,752 and a loss of $985,026, respectively. On September 30, 2026 and December 31, 2025, the Company has an accumulated deficit of $51,495,976 and $51,035,224, negative working capital of $4,317,026 and $4,497,343, respectively, and cash balances of $15,792 and $68,244, respectively. Further losses are anticipated as the Company pursues business opportunities, raising substantial doubt about the Company’s ability to continue as a going concern. Off-Balance Sheet Arrangements We have no off-balance sheet arrangements that have or are reasonably likely to have a current or future effect on our financial condition, changes in financial condition, revenues or expenses, results of operations, liquidity, capital expenditures or capital resources. ITEM 3. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK. We are a smaller reporting company as defined by Rule 12b-2 of the Securities Exchange Act of 1934, as amended, and are not required to provide the information under this item. ITEM 4. CONTROLS AND PROCEDURES. Disclosure Controls and Procedures During the fiscal quarter ended September 30, 2026, the Company continued implementing improvements to its internal control over financial reporting. The Company continued to utilize an outside accounting firm with public-company accounting and SEC-reporting experience to assist management with financial reporting procedures, account reconciliations, supporting schedules, and the preparation and review of periodic reports. Management, including the Company’s Principal Executive Officer and Principal Fi"
+  ],
+  "shell_company": "false"
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-31.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/ex31-1.htm",
+   "description": "EX-31.1"
+  },
+  {
+   "type": "EX-32.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/ex32-1.htm",
+   "description": "EX-32.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/wast-20260331.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/wast-20260331_cal.xml",
+   "description": "XBRL CALCULATION FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/wast-20260331_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/wast-20260331_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1515139/000149315226058906/wast-20260331_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": []
+}

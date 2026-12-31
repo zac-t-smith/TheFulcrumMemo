@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001628280-26-081545",
+ "cik": "1767837",
+ "company": "Richmond Mutual Bancorporation, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-31",
+ "extracted_at": "2026-12-31T20:33:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/rmbi-20261229.htm",
+  "chars_total": 8498,
+  "items": {
+   "2.06": {
+    "text": "ITEM 2.06. Material Impairments On December 29, 2026, management of Richmond Mutual Bancorporation, Inc. (the “Company”), the holding company for First Bank Midwest (the “Bank”), concluded that a material charge for impairment is required under generally accepted accounting principles for a single commercial lending relationship of the Bank. The relationship primarily consists of multiple commercial real estate and commercial and industrial loans with aggregate outstanding principal of approximately $16.2 million before the charge-off described below. The conclusion was based on deterioration in the borrowers’ financial condition, following tariff-related disruptions and elevated interest rates that delayed customers’ capital projects, and on updated appraisals of the equipment and real estate collateral that were significantly below prior values. The Company expects to record a provision for credit losses related to this relationship of approximately $9.9 million before tax, or approximately $7.5 million after tax and $0.46 per share, for the quarter ending December 31, 2026. The Bank recorded a charge-off of approximately $10.3 million during the quarter, leaving a remaining principal balance of approximately $5.9 million. The Company does not currently expect additional material future cash expenditures related to this relationship, other than legal and other collection costs. The Company believes the loss is specific to this relationship. The amount of the charge is an estimate. The ultimate amount of loss may differ, and additional losses are possible.",
+    "chars_total": 1583,
+    "truncated": false
+   },
+   "7.01": {
+    "text": "ITEM 7.01. Regulation FD Disclosure In December 2026, the Company completed a strategic repositioning of a portion of its available-for-sale (“AFS”) investment securities portfolio. A wholly owned subsidiary of the Bank (the “Subsidiary”) sold AFS securities with an amortized cost of approximately $123.3 million, consisting primarily of collateralized mortgage obligations, municipal securities and mortgage-backed securities, with a weighted average tax-equivalent book yield of 1.83% and an effective duration of approximately 4.4 years. The securities sold represented approximately 31% of the amortized cost of the Company’s total investment securities portfolio, on a consolidated basis. The Subsidiary reinvested approximately $103.2 million of the proceeds in higher-yielding, fixed-rate AFS securities, consisting primarily of agency multifamily, SBA-guaranteed, collateralized mortgage obligation and mortgage-backed securities, with a weighted average tax-equivalent yield of 5.41% and an effective duration of approximately 3.9 years. The repositioning resulted in a pre-tax loss on the sale of securities of approximately $19.7 million, which will be recognized in the fourth quarter ending December 31, 2026, and, together with the provision for credit losses described in Item 2.06 above, is expected to result in a net loss for the quarter and fiscal year. The Subsidiary is not a bank for federal income tax purposes, so the loss is expected to be treated as a capital loss, and the Company does not expect to recognize an income tax benefit as it will be capital in nature. The after-tax loss is therefore also approximately $19.7 million, or $1.21 per share. Because a significant portion of the unrealized loss was already reflected in accumulated other comprehensive loss, net of tax, the reversal of the related deferred tax benefit is expected to reduce shareholders’ equity by approximately $4.1 million, or $0.25 per share. The Company expects the repositioning to increase annual net interest income, on a tax-equivalent, pre-tax basis, by approximately $3.3 million, increase the net interest margin by approximately 22 basis points, and increase diluted earnings per share by approximately $0.16 on an annualized basis. These estimates compare the securities purchased with the securities sold, as if the sold securities had been retained, and assume a 21% tax rate, 16.2 million diluted shares, and no material change in market interest rates, prepayments or other balance sheet composition. The Bank remains well capitalized following the repositioning, and the Company expects the Bank to remain well capitalized after recording the provision for credit loss described in Item 2.06 above, regardless of the final amount of the provision. On a pro forma basis as of September 30, 2026, giving effect to the repositioning with no related tax benefit and to the estimated provision, the Bank’s Tier 1 leverage ratio under the community bank leverage ratio framework would have been approximately 9.07%, compared to 9.99% as reported, above the 8.00% requirement. The information in this Item 7.01 is being furnished and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (“Exchange Act”), or otherwise subject to the liabilities of that section, nor shall it be deemed incorporated by reference into any filing under the Securities Act of 1933, as amended, or the Exchange Act, except as expressly set forth by specific reference in such filing. Forward-Looking Statements This Current Report contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the expected effects of the securities repositioning, the expected net loss, tax treatment, regulatory capital, and expected losses on the lending relationship described above. These statements are subject to risks and uncertainties that could cause actual results to differ materially, including changes in interest rates and prepayment speeds; completion of year-end closing, audit, and tax determinations; changes in collateral values and the borrowers’ ability to perform; and those described in the Company’s filings with the Securities and Exchange Commission. The amounts in this Current Report are preliminary and unaudited and remain subject to completion of the Company’s year-end closing and audit procedures. The Company undertakes no obligation to update any forward-looking statement, except as required by law.",
+    "chars_total": 4545,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/rmbi-20261229.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/rmbi-20261229_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/rmbi-20261229_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

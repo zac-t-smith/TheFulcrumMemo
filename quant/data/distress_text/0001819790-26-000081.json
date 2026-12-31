@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001819790-26-000081",
+ "cik": "1819790",
+ "company": "Tarsus Pharmaceuticals, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-29",
+ "extracted_at": "2026-12-31T20:33:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000081/tars-20261224.htm",
+  "chars_total": 9535,
+  "items": {
+   "1.01": {
+    "text": "Item 1.01 Entry into a Material Definitive Agreement. On December 24, 2026, Tarsus Pharmaceuticals, Inc., a Delaware corporation (the “Company”), entered into an Amended and Restated Loan Agreement (the “A&R Loan Agreement”) with BioPharma Credit Investments V (Master) LP and BPCR Limited Partnership, funds managed by Pharmakon Advisors, LP, as lenders (the “Lenders”), BioPharma Credit PLC, as collateral agent for the Lenders, and the guarantors party thereto. The A&R Loan Agreement amends and restates in its entirety the Loan Agreement, dated as of April 19, 2024, among the Company, the Lenders, the collateral agent and the other parties thereto (the “Prior Loan Agreement”), under which $75.0 million in principal was outstanding. The amendment and restatement does not constitute a novation or termination of the Company’s obligations under the Prior Loan Agreement, which continue as amended and restated. The A&R Loan Agreement increases the initial term loan to $175.0 million (the “Tranche A Loan”), consisting of the $75.0 million outstanding under the Prior Loan Agreement, which continues under the A&R Loan Agreement, and $100.0 million of new borrowings funded on December 24, 2026 (the “Tranche A Closing Date”). At closing, the Company paid a prepayment premium of $2.25 million under the Prior Loan Agreement, a funding fee equal to approximately $2.3 million and certain lender expenses, each of which was deducted from the proceeds of the Tranche A Loan. The Company intends to use the remaining net proceeds for general corporate purposes, which may include additional commercial investment, acquisitions, or in-license of assets. The A&R Loan Agreement also provides for two potential additional term loan tranches, to be drawn at the Company’s option, in principal amounts of up to $50.0 million each, subject to customary conditions to funding, including the absence of any default, material adverse change or certain product withdrawal events, and no prior prepayment of the Term Loans (each such additional term loan, a “Subsequent Tranche Loan” and, collectively with the Tranche A Loan, the “Term Loans” and each, a “Term Loan”), which may be requested on or prior to November 16, 2027 and May 16, 2028, respectively, and funded no later than December 31, 2027 and June 30, 2028, respectively. Unlike the Prior Loan Agreement, the availability of the Subsequent Tranche Loans is not subject to the achievement of net sales milestones. A funding fee of 1.75% of the applicable commitment is payable upon the drawing of any Subsequent Tranche Loan. All Term Loans will mature on the fifth anniversary of the Tranche A Closing Date, December 24, 2031 (the “Maturity Date”). Interest on the funded Term Loans is paid quarterly in arrears on the last day of each calendar quarter until the Maturity Date, with the unpaid principal amount of outstanding Term Loans due and payable on the Maturity Date. The funded Term Loans will bear interest at a floating rate based upon the three-month term secured overnight financing rate (“SOFR”), plus a margin of 5.40% per annum, compared to a margin of 6.75% per annum under the Prior Loan Agreement. SOFR is subject to a 3.25% floor, compared to a 3.75% floor under the Prior Loan Agreement. The Company is required to prepay the funded Term Loans in full upon the occurrence of a change of control. The Company may voluntarily prepay the funded Term Loans in whole, but not in part, at any time upon five business days’ notice. Prepayments of each Term Loan (including upon a change of control or acceleration following an event of default) are subject to (i) if made prior to the first anniversary of the funding date of such Term Loan, a make-whole amount equal to the interest that would have accrued on such Term Loan through that anniversary and (ii) a prepayment premium equal to 3.0% of the principal prepaid if made prior to the third anniversary of such funding date, 2.0% if made on or after the third anniversary but prior to the fourth anniversary, and 1.0% thereafter prior to the Maturity Date. The Term Loans are non-dilutive and there is no obligation for the Company to issue warrants to the Lenders. The A&R Loan Agreement contains representations and warranties and affirmative and negative covenants, in each case customary for financings of this type. Certain of the customary negative covenants limit the ability of the Company to, among other things, dispose of assets, engage in mergers, acquisitions and similar transactions, incur additional indebtedness, grant liens, make investments, pay dividends or make distributions or certain other restricted payments in respect of equity, prepay other indebtedness, enter into restrictive agreements, undertake fundamental changes or amend certain material contracts, in each case subject to certain customary exceptions and negotiated carve-outs. Among other changes, the A&R Loan Agreement permits the Company to incur up to $400.0 million of unsecured convertible indebtedness, subject to certain conditions, including that such indebtedness not be guaranteed by the Company’s subsidiaries and not mature or be redeemable at the holder’s option earlier than six months after the Maturity Date. There are no financial covenants. The A&R Loan Agreement contains default provisions customary for facilities of this type, which are subject to customary grace periods and materiality thresholds, including, among others, defaults related to payment failures, failure to comply with covenants, material misrepresentations, payment defaults on, or acceleration of, certain other indebtedness, certain judgments and settlements, the occurrence of a material adverse change, the withdrawal of, or loss of marketing authorization for, XDEMVY in the United States, a going concern qualification in the Company’s financial statements that is not timely removed, and bankruptcy and related events. If an event of default occurs under the A&R Loan Agreement, the Lenders may, among other things, declare all outstanding Term Loans to be immediately due and payable and terminate any commitment to advance Subsequent Tranche Loans. During the continuance of an event of default, past due amounts bear interest at a rate of 3.00% per annum above the otherwise applicable rate. The Company’s obligations under the A&R Loan Agreement are guaranteed by the guarantors party thereto and secured by a lien on substantially all assets of the Company and such guarantors, subject to certain exclusions. The foregoing description of the material terms of the A&R Loan Agreement does not purport to be complete and is subject to, and is qualified in its entirety by reference to, the full text of the A&R Loan Agreement, which will be filed as an exhibit to the Company’s Annual Report on Form 10-K for the year ending December 31, 2026.",
+    "chars_total": 6856,
+    "truncated": false
+   },
+   "2.03": {
+    "text": "Item 2.03 Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant. The information set forth under Item 1.01 of this Current Report on Form 8-K is incorporated into this",
+    "chars_total": 227,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000081/tars-20261224.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000081/tars-20261224_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000081/tars-20261224_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
