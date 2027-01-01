@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-045193",
+ "cik": "1716166",
+ "company": "Vivos Therapeutics, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-01",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226045193/form8-k.htm",
+  "chars_total": 7622,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm On September 29, 2026, the Audit Committee (the “Audit Committee”) of the Board of Directors of Vivos Therapeutics, Inc. (the “Company”) approved the dismissal of Baker Tilly US, LLP (“Baker Tilly”) as the Company’s independent registered public accounting firm, effective as of that date. Baker Tilly, as successor to Moss Adams LLP (“Moss Adams”) in the merger described below, served as the Company’s independent registered public accounting firm from May 3, 2023 through September 30, 2026, and its review of the Company’s unaudited condensed consolidated financial statements for the quarter ended June 30, 2026 was the final service performed by Baker Tilly for the Company. On June 3, 2025, the Company was formally notified that Moss Adams, the Company’s independent registered public accounting firm, merged with Baker Tilly US, LLP effective on June 3, 2025. In connection with the notification of the merger, Moss Adams resigned as the auditors of the Company and the Audit Committee of the Company’s Board of Directors approved the appointment of Baker Tilly, as the successor to Moss Adams, as the Company’s independent registered public accounting firm. Baker Tilly’s report on the Company’s consolidated financial statements as of and for the fiscal year ended December 31, 2025, and Moss Adams’ report on the Company’s consolidated financial statements as of and for the fiscal year ended December 31, 2024, did not contain an adverse opinion or a disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope or accounting principles, except that both such reports included explanatory paragraphs expressing substantial doubt regarding the Company’s ability to continue as a going concern. During the Company’s two most recent fiscal years ended December 31, 2025 and 2024 and the subsequent period through the date of dismissal, there were (i) no disagreements (as that term is defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and Baker Tilly on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of Baker Tilly, would have caused Baker Tilly to make reference to the subject matter of the disagreements in connection with its reports on the Company’s consolidated financial statements, and (ii) no “reportable events” (as that term is defined in Item 304(a)(1)(v) of Regulation S-K). The Company provided Baker Tilly with a copy of the disclosures set forth under this Item 4.01 and requested that Baker Tilly furnish the Company with a letter addressed to the U.S. Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made herein and, if not, stating the respects in which it does not agree. Baker Tilly’s letter with respect thereto is filed as Exhibit 16.1 to this Current Report. (b) Engagement of New Independent Registered Public Accounting Firm On September 29, 2026, the Audit Committee approved the engagement of Haynie & Company (“Haynie”) as the Company’s independent registered public accounting firm for the fiscal year ending December 31, 2026, effective as of that date. Haynie will audit the Company’s consolidated financial statements as of and for the fiscal year ending December 31, 2026 and will review the Company’s unaudited condensed consolidated financial statements beginning with the quarter ended September 30, 2026. During the Company’s two most recent fiscal years ended December 31, 2025 and 2024 and the subsequent period through September 29, 2026, neither the Company nor anyone on its behalf consulted Haynie regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements, or (ii) any matter that was either the subject of a disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a reportable event (as described in Item 304(a)(1)(v) of Regulation S-K), except that, in August 2026, the Company discussed with Haynie a proposed joint venture transaction under evaluation by the Company. During those discussions, Haynie identified and discussed accounting guidance that could be relevant to an analysis of the proposed structure, including ASC 323, Investments—Equity Method and Joint Ventures, and ASC 810, Consolidation. Haynie did not provide a conclusion regarding the appropriate accounting treatment of the proposed transaction and advised the Company that additional facts and analysis would be necessary before any accounting determination could be made. The proposed transaction was ultimately neither signed nor consummated by the Company. The Company did not consult Baker Tilly regarding the issues that were the subject of the consultation with Haynie.",
+    "chars_total": 5070,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226045193/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226045193/vvos-20260929.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226045193/vvos-20260929_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226045193/vvos-20260929_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

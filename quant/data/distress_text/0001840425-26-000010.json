@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001840425-26-000010",
+ "cik": "1840425",
+ "company": "OSR Health, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-13",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/osrh-20261106.htm",
+  "chars_total": 4632,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. On November 6, 2026, Shinhan Accounting Corporation (“Shinhan”), a member of RSM International, resigned as the independent registered public accounting firm engaged to audit the consolidated financial statements of OSR Health, Inc. (the “Company”), effective immediately. Shinhan stated that overdue fees for its audit of the Company’s 2025 financial statements may create a self-interest threat to its independence. On November 6, 2026, the Audit Committee of the Board of Directors (the “Audit Committee”) accepted the resignation and has begun the process of engaging a successor firm. Shinhan’s report on the Company’s financial statements for the fiscal years ended December 31, 2025 and 2024 contained no adverse opinion or disclaimer of opinion and was not qualified or modified as to uncertainty, audit scope or accounting principles, except for an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. During those years and through November 6, 2026, there were no disagreements with Shinhan of the type described in Item 304(a)(1)(iv) of Regulation S-K, and no reportable events as described in Item 304(a)(1)(v) of Regulation S-K, except for the material weaknesses in internal control over financial reporting disclosed in Item 9A of the Company’s Annual Report on Form 10-K for 2025. The Audit Committee discussed the material weaknesses identified as of December 31, 2025 with Shinhan in March 2026, and the Company has authorized Shinhan to respond fully to any successor firm’s inquiries about them. The Company provided Shinhan with a copy of this disclosure and requested a letter addressed to the SEC stating whether Shinhan agrees with it. A copy of Shinhan’s letter, dated November 11, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K.",
+    "chars_total": 1888,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/ex16-1.htm",
+   "description": "LETTER FROM SHINHAN ACCOUNTING CORPORATION"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/osrh-20261106_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/osrh-20261106_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/osrh-20261106_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1840425/000184042526000010/osrh-20261106.xsd",
+   "description": "XBRL SCHEMA FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001625297-26-000036",
+ "cik": "1625297",
+ "company": "Supernus, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-24",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/supn-20261124.htm",
+  "chars_total": 8023,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm On November 20, 2026, the Audit Committee (the “Audit Committee”) of the Board of Directors of the Company (i) appointed KPMG LLP (“KPMG”) to serve as the Company’s independent registered public accounting firm for the fiscal year ending December 31, 2026 and, therefore, effectively (ii) dismissed PricewaterhouseCoopers LLP (“PwC”) as the Company’s independent registered public accounting firm, effective immediately. The Company notified PwC of its decision on November 20, 2026. The reports of PwC on the consolidated financial statements of Indivior PLC (the predecessor of Indivior and predecessor registrant) as of and for the fiscal years ended December 31, 2025 and December 31, 2024 did not contain an adverse opinion or disclaimer of opinion, nor were they qualified or modified as to uncertainty, audit scope, or accounting principles. PwC did not have an audit relationship with Supernus prior to the Merger. During Indivior’s fiscal years ended December 31, 2025 and December 31, 2024, and the subsequent interim period through the effective time of the Merger on November 2, 2026, there were no (i) “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between Indivior and PwC on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which, if not resolved to PwC’s satisfaction, would have caused PwC to make reference to the subject matter of the disagreements in conjunction with its report on Indivior PLC’s consolidated financial statements for the relevant year, or (ii) “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K). Additionally, during the interim period from the effective time of the Merger on November 2, 2026 through November 20, 2026, there were no (i) “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and PwC on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which, if not resolved to PwC’s satisfaction, would have caused PwC to make reference to the subject matter of the disagreements in conjunction with its report on the Indivior PLC’s consolidated financial statements for the relevant year, or (ii) “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K). The Company has provided PwC with a copy of the disclosure under this",
+    "chars_total": 2564,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/lettertothesecchangeince.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/supn-20261124.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/supn-20261124_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000036/supn-20261124_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

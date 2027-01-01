@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001628280-26-075306",
+ "cik": "1854270",
+ "company": "Senti Biosciences Holdings, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-20",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117.htm",
+  "chars_total": 7426,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Dismissal of Independent Registered Public Accounting Firm KPMG LLP (“KPMG”) previously served as the independent registered public accounting firm of Senti Biosciences Holdings, Inc. (the “Company”) and, prior to the Company’s holding company reorganization effective April 24, 2026, of Senti Biosciences, Inc. (“Former Senti”), to which the Company is the successor issuer pursuant to Rule 12g-3(a) under the Securities Exchange Act of 1934, as amended. References to the Company for periods prior to April 24, 2026 refer to Former Senti. On November 17, 2026, the Company informed KPMG that it was dismissing KPMG as the Company’s independent registered public accounting firm, effective as of that date. The decision to dismiss KPMG was approved by the Audit Committee of the Board of Directors of the Company (the “Audit Committee”). KPMG’s audit reports on the Company’s consolidated financial statements as of and for the fiscal years ended December 31, 2025 and 2024 did not contain an adverse opinion or a disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope, or accounting principles, except that such reports contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern due to the Company’s recurring losses, negative cash flows from operations, and accumulated deficit. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through November 17, 2026, there were (i) no “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and KPMG on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which, if not resolved to the satisfaction of KPMG, would have caused KPMG to make reference to the subject matter of the disagreements in connection with its reports on the Company’s consolidated financial statements for such years, and (ii) no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K), except for the material weakness in the Company’s internal control over financial reporting that existed as of December 31, 2024, as previously disclosed in Part II, Item 9A of the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2024. The material weakness related to a lack of sufficient and adequate resources in the finance and accounting function that resulted in ineffective process level control activities over non-routine, unusual, or complex transactions. As disclosed in the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025, management concluded that the material weakness was remediated during the year ended December 31, 2025. The Audit Committee discussed the subject matter of the material weakness described above with KPMG. The Company has authorized KPMG to respond fully to the inquiries of KNAV (as defined below), as the Company’s successor independent registered public accounting firm, concerning the subject matter of the material weakness. The Company provided KPMG with a copy of the disclosures made in this Current Report on Form 8-K prior to its filing with the Securities and Exchange Commission (the “SEC”) and requested that KPMG furnish the Company with a letter addressed to the SEC stating whether it agrees with the statements made above and, if not, stating the respects in which it does not agree. A copy of KPMG’s letter is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Engagement of New Independent Registered Public Accounting Firm On November 20, 2026, the Audit Committee approved the engagement of KNAV CPA LLP (“KNAV”) as the Company’s new independent registered public accounting firm for the fiscal year ending December 31, 2026. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period prior to the engagement of KNAV, neither the Company nor anyone acting on its behalf consulted with KNAV regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements, and neither a written report nor oral advice was provided to the Company that KNAV concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was either the subject of a disagreement or a reportable event.",
+    "chars_total": 4619,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/ex161_kpmgletter.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001683168-26-009528",
+ "cik": "1980295",
+ "company": "IMA Tech",
+ "form": "8-K",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1980295/000168316826009528/imaa_8k.htm",
+  "chars_total": 5022,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01(a) and has requested, but has not yet received from Lawal & Co. a letter addressed to the Securities and Exchange Commission advising whether or not Lawal & Co. agrees with the above statements. Upon receipt of a copy of such letter from Lawal & Co., the Company will file a copy of such letter by amendment to this Current Report on Form 8-K. (b) New Independent Registered Public Accounting Firm. On December 10, 2026, the Company appointed Vilki & Co., Chartered Accountants ( “Vilki & Co.” ) as the Company’s new independent registered public accounting firm, effective immediately. During the Company’s two most recent fiscal years ended April 30, 2026 and 2025, and the subsequent interim period through December 10, 2026, neither the Company nor anyone acting on behalf of the Company had consulted Vilki & Co. regarding either: (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, nor did Vilki & Co. provide a written report or oral advice to the Company that Vilki & Co. concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issues; or (ii) any matter that was either the subject of a “disagreement” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a “reportable event” (as described in Item 304(a)(1)(v) of Regulation S-K). 2",
+    "chars_total": 1506,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980295/000168316826009528/imaa-20261210.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980295/000168316826009528/imaa-20261210_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1980295/000168316826009528/imaa-20261210_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

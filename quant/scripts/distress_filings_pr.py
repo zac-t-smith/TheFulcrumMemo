@@ -41,6 +41,7 @@ LABELS = {
     "t3": "Form T-3 (indenture for an exchange or plan)",
     "8k_2.04": "Acceleration or default trigger (8-K 2.04)",
     "8k_3.01": "Delisting notice (8-K 3.01)",
+    "auditor_change": "Auditor change (8-K 4.01)",
     "8k_4.02": "Prior financials unreliable (8-K 4.02)",
     "nt_10k": "Late annual report (NT 10-K)",
     "nt_10q": "Late quarterly report (NT 10-Q)",

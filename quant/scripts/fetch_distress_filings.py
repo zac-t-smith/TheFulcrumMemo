@@ -18,6 +18,9 @@ Signals (see quant/DEFERRED.md for the ones left out and why):
   Tier 2  8k_2.04                    8-K Item 2.04, acceleration / triggering event
           8k_3.01                    8-K Item 3.01, delisting notice
           8k_4.02                    8-K Item 4.02, non-reliance on prior financials
+          auditor_change             8-K Item 4.01, change of certifying accountant. Stays
+                                     Tier 2; enrich_distress_filings.py records why a change
+                                     needs attention (tier_reason) or looks routine (risk flag)
           nt_10k, nt_10q             late annual / quarterly report notice
           going_concern              10-K / 10-Q containing both "substantial doubt" and
                                      "going concern" (a text match, NOT a judgement)
@@ -108,6 +111,7 @@ ITEM_SIGNALS = {            # 8-K item -> (signal, tier)
     "1.03": ("8k_1.03", 1),
     "2.04": ("8k_2.04", 2),
     "3.01": ("8k_3.01", 2),
+    "4.01": ("auditor_change", 2),
     "4.02": ("8k_4.02", 2),
     "2.06": ("8k_2.06", 3),
 }

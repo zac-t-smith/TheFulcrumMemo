@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001520138-26-000444",
+ "cik": "1883835",
+ "company": "ESG Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-29",
+ "extracted_at": "2026-12-25T02:16:48Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh-20260521.htm",
+  "chars_total": 5204,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. (a) Former Independent Registered Public Accounting Firm. On October 26, 2026, TQ International, PLLC (formerly Tang Qian & Associates, PLLC) (“TQ”) resigned as the independent registered public accounting firm of ESG Inc. (the “Company”), effective October 26, 2026. TQ’s resignation was not a dismissal by the Company. TQ’s report on the Company’s financial statements for the fiscal year ended December 31, 2025 did not contain an adverse opinion or a disclaimer of opinion and was not qualified or modified as to audit scope or accounting principles, except that the report included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. TQ did not issue an audit report on the Company’s financial statements for the fiscal year ended December 31, 2024. During the Company’s two most recent fiscal years and the subsequent interim period through October 26, 2026, there were no disagreements with TQ on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure that, if not resolved to TQ’s satisfaction, would have caused TQ to make reference to the subject matter of the disagreement in connection with its report. During the same period, there were no reportable events of the type described in Item 304(a)(1)(v) of Regulation S-K. The Company provided TQ with a copy of the disclosures contained in this Item 4.01 and requested that TQ furnish a letter addressed to the Securities and Exchange Commission stating whether it agrees with the statements made herein. TQ’s letter is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Engagement of New Independent Registered Public Accounting Firm. On October 26, 2026, the Board of Directors approved the engagement of Shah Teelani & Associates (“Shah Teelani”), PCAOB Registration No. 7161, as the Company’s independent registered public accounting firm. The Company’s executed engagement letter with Shah Teelani initially covers the review of the Company’s interim financial information for the three- and nine-month periods ended September 30, 2026 in accordance with PCAOB AS 4105, Reviews of Interim Financial Information. During the Company’s two most recent fiscal years and the subsequent interim period through October 26, 2026, neither the Company nor anyone acting on its behalf consulted Shah Teelani regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, or (ii) any matter that was the subject of a disagreement, as defined in Item 304(a)(1)(iv) of Regulation S-K, or a reportable event, as described in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 2841,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh10262026ex16.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh-20260521.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh-20260521_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1883835/000152013826000444/esgh-20260521_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

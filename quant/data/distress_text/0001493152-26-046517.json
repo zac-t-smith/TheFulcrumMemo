@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-046517",
+ "cik": "1506929",
+ "company": "VERDE RESOURCES, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-09",
+ "extracted_at": "2026-12-25T02:12:29Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226046517/form8-k.htm",
+  "chars_total": 5707,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. On October 6, 2026, the board of directors of Verde Resources, Inc. (the “ Company ”) approved the dismissal of J&S Associate PLT (the “J&S”) as the Company’s independent registered public accounting firm, effective immediately, and concurrently approved the appointment of MBP Global LLP (“MBP Global”) as the Company’s independent registered public accounting firm for the fiscal year ending June 30, 2027, effective immediately. The audit report of J&S on the Company’s consolidated financial statements as of and for the fiscal years ended June 30, 2026 and 2025 did not contain an adverse opinion or a disclaimer of opinion, and was not qualified or modified as to uncertainty, audit scope, or accounting principles, except as follows: ● J&S’ report on the consolidated financial statements of the Company as of and for the fiscal years ended June 30, 2026 and 2025, contained a separate section relating to Critical Audit Matters regarding the Impairment Assessment of Intellectual Properties. During the Company’s fiscal years ended June 30, 2026 and 2025, and the subsequent period through October 6, 2026, there were no (i) “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and J&S on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of J&S, would have caused J&S to make reference to the subject matter of the disagreement in their reports on the financial statements for such years, or (ii) “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K and the related instructions), except that there were material weaknesses in the Company’s internal control over financial reporting reported by the Company in its Annual Reports on Form 10-K for the periods ended June 30, 2026 and 2025 related to (i) insufficient segregation of duties, (ii) insufficiently formalized policies, procedures and documentation, (iii) lack of formalized regulatory reporting process and oversight, (iv) lack of an internal audit function, and (v) lack of an audit committee of the board of directors. Prior to engaging MBP Global, the Company did not consult with MBP Global regarding the application of accounting principles to a specific completed or contemplated transaction or regarding the type of audit opinions that might be rendered by MBP Global on the Company’s financial statements, and MBP Global did not provide any written or oral advice that was an important factor considered by the Company in reaching a decision as to any such accounting, auditing or financial reporting issue. In accordance with Item 304(a)(3) of Regulation S-K, the Company has provided J&S with a copy of the foregoing disclosures and has requested that J&S furnish the Company with a letter addressed to the Securities and Exchange Committee stating whether J&S agrees with the statements made by the Company set forth above, and if it does not agree, the respects in which it does not agree. A copy of the letter, dated October 9, 2026, is filed as Exhibit 16.1 (which is incorporated by reference herein) to this Current Report on Form 8-K.",
+    "chars_total": 3280,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226046517/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226046517/vrdr-20261009.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226046517/vrdr-20261009_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1506929/000149315226046517/vrdr-20261009_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,38 @@
+{
+ "accession_no": "0001213900-26-107056",
+ "cik": "1358190",
+ "company": "IT TECH PACKAGING, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-06",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026107056/ea0307827-8k_ittech.htm",
+  "chars_total": 3522,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. On October 6, 2026, IT Tech Packaging, Inc. (the “Company”) engaged Audit Alliance LLP (“Audit Alliance”) to serve as the Company’s independent registered public accounting firm, effective immediately. The decision to engage Audit Alliance as the Company’s independent registered public accounting firm was approved by the Audit Committee of the Board of Directors of the Company on October 5, 2026. During the Company’s two most recent fiscal years, and any subsequent interim period prior to engaging Audit Alliance, the Company did not consult with Audit Alliance regarding (i) the application of accounting principles to a specific completed or proposed transaction, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements and no written or oral advice was provided by Audit Alliance that was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issue or (ii) any matter that was either the subject of a disagreement or event as set forth in Item 304(a)(1)(iv) or Item 304(a)(1)(v) of Regulation S-K. 1",
+    "chars_total": 1180,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026107056/itp-20261006.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026107056/itp-20261006_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1358190/000121390026107056/itp-20261006_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

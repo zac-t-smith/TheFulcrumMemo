@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-044432",
+ "cik": "1583771",
+ "company": "Hepion Pharmaceuticals, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-09-28",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226044432/form8-k.htm",
+  "chars_total": 6727,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. On September 21, 2026, the audit committee of the Board of Directors of Hepion Pharmaceuticals, Inc. (the “Company”) approved the dismissal of Grassi & Co., CPAs, P.C. (“Grassi”) as the Company’s independent registered public accounting firm and approved the engagement of Rosenberg Rich Baker Berman P.A. (“RRBB”) as the Company’s independent registered public accounting firm to audit the Company’s consolidated financial statements for the year ended December 31, 2026. Accordingly, on September 22, 2026, Grassi was informed that it would be dismissed as the Company’s independent registered public accounting firm, effective immediately. The report of Grassi on the Company’s consolidated balance sheets as of December 31, 2025 and 2024, and the related consolidated statements of operations, comprehensive loss, changes in stockholders’ equity and cash flows for the years then ended did not contain an adverse opinion or a disclaimer of opinion, nor was it qualified or modified as to uncertainty, audit scope or accounting principles, except that such reports contained an explanatory paragraph which noted that there was substantial doubt as to the Company’s ability to continue as a going concern because the Company has suffered significant operating losses and negative cash flows from operations since inception . During the fiscal years ended December 31, 2025 and 2024, and the subsequent interim period through September 21, 2026, there have been no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K), except for the material weaknesses in the Company’s internal control over financial reporting described in Part II, Item 9A, “Controls and Procedures,” in the Company’s annual reports on Form 10-K for the years ended December 31, 2025 and 2024, respectively and in Part I, Item 4, “Controls and Procedures,” in the Company’s quarterly reports on Form 10-Q for the quarters ended March 31, 2026 and June 30, 2026 filed with the SEC on May 14, 2026 and August 13, 2026, respectively. The Audit Committee has discussed the material weaknesses in the Company’s internal control over financial reporting with Grassi and has authorized Grassi to respond fully to the inquiries of RRBB, the Company’s new independent registered public accountants, concerning such weakness. During the years ended December 31, 2025 and 2024 through September 21, 2026, there were no disagreements between the Company and Grassi on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of Grassi, would have caused it to make reference to the subject matter of the disagreement in connection with its report covering such period. During the years ended December 31, 2025 and 2024 and through September 21, 2026, the date the audit committee of the Board approved the engagement of RRBB as the Company’s independent registered public accounting firm, neither the Company nor anyone on the Company’s behalf consulted with RRBB regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and no written report or oral advice was provided to the Company by the Company that the Company concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issue; or (ii) any matter that was either the subject of a disagreement, as that term is described in Item 304(a)(1)(iv) of Regulation S-K under the Exchange Act, or a reportable event, as that term is defined in Item 304(a)(1)(v) of Regulation S-K under the Exchange Act. The Company provided Grassi with a copy of the foregoing disclosures prior to the filing of this Report and requested that Grassi furnish the Company with a letter addressed to the SEC stating whether it agrees with the statements made by the Company set forth above. A copy of Grassi’s letter, dated September 24, 2026, is attached as Exhibit 16.1 to this Report.",
+    "chars_total": 4188,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226044432/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226044432/hepa-20260921.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226044432/hepa-20260921_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226044432/hepa-20260921_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -1,0 +1,28 @@
+{
+ "accession_no": "0001193125-26-465507",
+ "cik": "1820190",
+ "company": "Scilex Holding Co",
+ "form": "8-K",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526465507/sclx-20261111.htm",
+  "chars_total": 6381,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. Dismissal of Independent Registered Public Accounting Firm On November 11, 2026, the audit committee (the “Committee”) of the board of directors of Scilex Holding Company (the “Company”) approved the dismissal of BPM LLP (“BPM”) as the Company’s independent registered public accounting firm. The Company notified BPM of the dismissal on November 16, 2026. The reports of BPM on the consolidated financial statements of the Company for the fiscal years ended December 31, 2025 and December 31, 2024 did not contain an adverse opinion or a disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope or accounting principles, except for an explanatory paragraph in each such report regarding substantial doubt about the Company’s ability to continue as a going concern. During the fiscal years ended December 31, 2025 and December 31, 2024, and the subsequent interim period through the date of BPM’s dismissal, there were no disagreements (as defined in Item 304(a)(1)(iv) of Regulation S-K) with BPM on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedures, which disagreements, if not resolved to the satisfaction of BPM, would have caused BPM to make reference to the subject matter of the disagreements in its reports covering such periods. In addition, no “reportable events,” as defined in Item 304(a)(1)(v) of Regulation S-K, occurred within the period of BPM’s engagement and the subsequent interim period preceding BPM’s dismissal. The Company provided BPM with a copy of the foregoing disclosure and requested BPM to furnish the Company with a letter addressed to the Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made herein. As of the filing of this Current Report on Form 8-K, BPM has not yet furnished the Company with a letter addressed to the SEC stating whether it agrees with the statements made herein. If BPM provides such a letter, the Company will file an amendment to this Current Report on Form 8-K to include a copy of such letter as an exhibit to such amendment. Appointment of Pipara & Co LLP On November 13, 2026, the Committee appointed and engaged Pipara & Co LLP (“Pipara”) as the Company’s independent registered public accounting firm for the quarter and nine months ending September 30, 2026 and the fiscal year ending December 31, 2026. Pipara’s appointment as the Company’s independent registered public accounting firm was subject to the completion of customary client acceptance procedures. Pipara currently serves as the independent registered public accounting firm of Semnur Pharmaceuticals, Inc., a majority-owned subsidiary of the Company (“Semnur”). During the Company’s two most recent fiscal years ended December 31, 2025 and December 31, 2024, and the subsequent interim period through the date of Pipara’s engagement, neither the Company nor anyone on its behalf consulted with Pipara regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and no written report or oral advice was provided to the Company that Pipara concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was the subject of a disagreement within the meaning of Item 304(a)(1)(iv) of Regulation S-K or any reportable event within the meaning of Item 304(a)(1)(v) of Regulation S-K, in each case other than in connection with Pipara’s engagement as the independent registered public accounting firm of Semnur. 2",
+    "chars_total": 3779,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526465507/sclx-20261111.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA WITH EMBEDDED LINKBASES DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

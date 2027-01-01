@@ -1,0 +1,52 @@
+{
+ "accession_no": "0001683168-26-009552",
+ "cik": "1816554",
+ "company": "EVENTIKO INC.",
+ "form": "8-K",
+ "filed_date": "2026-12-16",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/eventiko_8k.htm",
+  "chars_total": 3736,
+  "items": {
+   "4.01": {
+    "text": "ITEM 4.01 CHANGES IN REGISTRANT’S CERTIFYING ACCOUNTANT On October 8, 2026, Eventiko Inc (the “Company”) terminated its relationship with its independent registered public accounting firm, Boladale Lawal & Co. (“BLC”). On October 8, 2026, the Company engaged Vilki & Co. (“VIL”), as BLC’s replacement. The decision to change independent registered public accounting firms was made with the recommendation and approval of the Company’s Board of Directors. BLC’s audit reports on the Company’s financial statements as of and for the fiscal years ended April 30, 2025, did not contain an adverse opinion or a disclaimer of opinion and were not qualified or modified as to audit scope or accounting principles. During the fiscal years ended April 30, 2025 and the subsequent interim period through the date of this report, there were no disagreements, as that term is defined in Item 304(a)(1)(iv) of Regulation S-K, between the Company and BLC on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to BLC’s satisfaction, would have caused BLC to make reference to such disagreements in its audit reports.",
+    "chars_total": 1201,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/eventiko_ex0401.htm",
+   "description": "LETTER OF BOLADALE LAWAL & CO. DATED DECEMBER 11, 2025"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/evtk-20261008.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/evtk-20261008_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/evtk-20261008_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [
+  {
+   "type": "EX-4.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1816554/000168316826009552/eventiko_ex0401.htm",
+   "description": "LETTER OF BOLADALE LAWAL & CO. DATED DECEMBER 11, 2025",
+   "text": "EX-4.1 2 eventiko_ex0401.htm LETTER OF BOLADALE LAWAL & CO. DATED DECEMBER 11, 2025 Exhibit 4.1 December 16, 2026 United States Securities and Exchange Commission Office of the Chief Accountant 100 F Street, N.E. Washington, D.C. 20549 Dear Sirs/Madams, Re: Eventiko, Inc. We have read the statements under item 4.01 in Form 8-K dated December 15, 2026, of Eventiko, Inc. to be filed with the Securities and Exchange Commission and we agree with such statements therein as related to our firm. Regards, Yours faithfully, For: Boladale Lawal& Co Boladale Lawal FCA Managing Partner/CEO",
+   "chars_total": 584,
+   "truncated": false
+  }
+ ],
+ "exhibits_skipped": 0
+}

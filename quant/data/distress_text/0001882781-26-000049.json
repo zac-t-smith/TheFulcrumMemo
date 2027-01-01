@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001882781-26-000049",
+ "cik": "1882781",
+ "company": "C2 Blockchain, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/form8kcblo12926o.htm",
+  "chars_total": 4958,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. (a) Michael Gillespie & Associates, PLLC On December 4, 2026, C2 Blockchain, Inc. (the “Company”) dismissed Michael Gillespie & Associates, PLLC (“MGA”) as its independent registered public accounting firm. The Company’s Board of Directors approved the dismissal. MGA’s report dated September 4, 2025, on the Company’s financial statements for the fiscal years ended June 30, 2025, and 2024 expressed an unqualified opinion and included an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. The report did not contain an adverse opinion or a disclaimer of opinion. Except for the going-concern disclosure, the report was not qualified or modified as to uncertainty, audit scope, or accounting principles. In connection with the audit for the fiscal year ended June 30, 2026, the Company and MGA discussed the valuation of the Company’s preferred stock. Despite the Company’s efforts, the parties were unable to reach a resolution regarding the valuation requirements. During the fiscal years ended June 30, 2026, and 2025 and the subsequent interim period through the date of dismissal, there were no disagreements with MGA within the meaning of Item 304(a)(1)(iv) of Regulation S-K on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure. There were no reportable events under Item 304(a)(1)(v) of Regulation S-K during the same period. The Company provided MGA with a copy of the disclosures in this Item 4.01 and requested that MGA furnish a letter addressed to the Securities and Exchange Commission stating whether it agrees with the Company’s statements and, if it does not agree, identifying the statements with which it disagrees. MGA’s letter is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Shah Teelani & Associates On December 5, 2026, with the approval of its Board of Directors, the Company engaged Shah Teelani & Associates as its independent registered public accounting firm to audit the Company’s financial statements for the fiscal year ended June 30, 2026. During the fiscal years ended June 30, 2026, and 2025 and the subsequent interim period before the engagement, neither the Company nor anyone acting on its behalf consulted Shah Teelani & Associates on any matter described in Item 304(a)(2)(i) or (ii) of Regulation S-K.",
+    "chars_total": 2439,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/ex161.htm",
+   "description": "LETTER FROM MICHAEL GILLESPIE & ASSOCIATES, PLLC"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/cblo-20261204.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/cblo-20261204_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/cblo-20261204_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

@@ -18,6 +18,7 @@ export type DistressSignal =
   | 't3'              // Form T-3: indenture qualification (exchange offers, plan debt)
   | '8k_2.04'         // 8-K Item 2.04: acceleration / triggering event on an obligation
   | '8k_3.01'         // 8-K Item 3.01: delisting notice or listing-rule failure
+  | 'auditor_change'  // 8-K Item 4.01: the certifying accountant changed
   | '8k_4.02'         // 8-K Item 4.02: prior financials can no longer be relied on
   | 'nt_10k'          // NT 10-K: annual report will be late
   | 'nt_10q'          // NT 10-Q: quarterly report will be late
@@ -41,6 +42,8 @@ export type DistressRiskFlag =
   | 'acquired_delisting'         // Item 3.01 filed with a change in control (Item 5.01)
   | 'impairment_only'            // Item 2.06 in an 8-K with no debt or liquidity language
   | 'early_stage_going_concern'  // going-concern language at a company reporting under $1M of funded debt
+  | 'routine_auditor_rotation'   // Item 4.01 dismissal with nothing else pointing to trouble
+  | 'auditor_firm_event'         // Item 4.01 caused by the audit firm's own merger, closure or bar
   | 'routine_amendment'          // credit-agreement change with no waiver, default, pricing, maturity or collateral change
   | 'abs_vehicle'                // asset-backed issuer: SIC 6189 or a securitization-trust name
   | 'fund_or_bdc'                // BDC, closed-end or interval fund, matched by name
@@ -103,6 +106,6 @@ export interface DistressFiling {
   fetchedAt: string;          // ISO timestamp of the run that first saw it
   matchIn: string;            // 'filing', or the exhibit type (e.g. 'EX-99.1') that carried the match
   riskFlags: DistressRiskFlag[]; // empty when no false-alarm rule fired
-  tierReason: string | null;  // 'bankruptcy_warning' when a Tier 3 row was raised to Tier 2 because its text warns of a filing
+  tierReason: string | null;  // 'bankruptcy_warning' when a Tier 3 row was raised to Tier 2 because its text warns of a filing; for auditor_change, the reasons it needs attention, joined by ';'
   score: DistressScore | null; // null until the filing has been scored
 }

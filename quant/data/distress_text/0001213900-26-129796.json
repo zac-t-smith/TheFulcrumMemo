@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001213900-26-129796",
+ "cik": "1739174",
+ "company": "Tessera Defense & Homeland Security Inc.",
+ "form": "8-K/A",
+ "filed_date": "2026-12-15",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm",
+  "chars_total": 6895,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01(a) and has requested that Barzily furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether Barzily agrees with the statements made herein and, if not, stating the respects in which it does not agree. As of the date of this report, the Company has not received from Barzily the separate letter requested by the Company pursuant to Item 304(a)(3) of Regulation S-K. Upon receipt of the requested letter from Barzily, the Company intends to promptly file the letter in accordance with the applicable requirements of Item 304 of Regulation S-K. (b) Engagement of New Independent Registered Public Accounting Firm. On November 30, 2026, the audit committee (the “Audit Committee”) approved, and the Board ratified and confirmed, the engagement of Vilki & Co Chartered Accountants (“Vilki”) as the Company’s new independent registered public accounting firm for the fiscal year ending December 31, 2026 and to review the Company’s interim financial statements for the period ending September 30, 2026. 2 During the Company’s two most recent fiscal years ended December 31, 2024 and December 31, 2025, and the subsequent interim period prior to Vilki’s’s engagement, neither the Company nor anyone on its behalf consulted with Vilki regarding either (i) the application of accounting principles to a specified completed or proposed transaction, or the type of audit opinion that might be rendered on the Company’s financial statements, and no written report or oral advice was provided to the Company by Vilki that was an important factor considered by the Company in reaching a decision as to any accounting, auditing, or financial reporting issue, or (ii) any matter that was either the subject of a “disagreement,” as defined in Item 304(a)(1)(iv) of Regulation S-K, or a “reportable event,” as defined in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 1893,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea031561601ex16-1.htm",
+   "description": "LETTER FROM BARZILY & CO. DATED DECEMBER 10, 2026"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/hlsq-20261130.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/hlsq-20261130_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/hlsq-20261130_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

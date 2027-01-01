@@ -20,6 +20,10 @@ Runs after fetch_distress_filings.py. No model calls.
      impairment_only            Item 2.06 in an 8-K with no debt or liquidity language
      early_stage_going_concern  going-concern language at a company reporting under
                                 $1M of funded debt in XBRL
+     routine_auditor_rotation   Item 4.01 dismissal with no disagreement, reportable
+                                event, pending letter, repeat change or nearby stress filing
+     auditor_firm_event         Item 4.01 caused by the audit firm itself (merger, closure,
+                                regulatory bar), which hits many clients at once
      routine_amendment          credit-agreement change with no waiver, forbearance,
                                 default, pricing step-up, maturity or collateral change
      exhibit_only_mention       the signal's phrase is only in an exhibit
@@ -314,6 +318,66 @@ def bankruptcy_warning(entry: dict | None) -> bool:
     return bool(entry and BK_WARNING_RE.search(entry_text(entry)))
 
 
+
+# ----------------------------------------------------------------- auditor changes (8-K Item 4.01)
+
+AUD_RESIGNED_RE = re.compile(
+    r"\bresign(ed|ation|s|ing)?\b|declin\w+ to stand for re-?(election|appointment)|"
+    r"(will|would|does|did) not (stand|seek|be standing) for re-?(election|appointment)", re.I)
+AUD_TOPIC_RE = re.compile(r"reportable events?|disagreements?", re.I)
+AUD_POSITIVE_RE = re.compile(
+    r"except|other than|with the exception|came to (its|their|the firm'?s) attention|advised the (company|audit committee|board)|"
+    r"informed the (company|audit committee|board)|material weakness|unable to (rely|complete)|"
+    r"unwilling to (rely|be associated)|expand(ed)? (significantly )?the scope|illegal act", re.I)
+AUD_LETTER_PENDING_RE = re.compile(
+    r"(file|filed|furnish)\w* (by|as an|in an) amendment|by amendment to this|upon (its )?receipt|"
+    r"when (it is |it has been )?received|has not yet (received|provided|furnished)|"
+    r"(letter|exhibit 16(\.1)?)[^.]{0,120}(will be|to be) (filed|furnished)", re.I)
+AUD_FIRM_EVENT_RE = re.compile(
+    r"(combin|merg)\w+ (its |their )?(practice|with|into)|practice (was |has been )?(acquired|combined|merged)|"
+    r"(ceas|discontinu)\w+ (its |their )?(operations|audit(ing)? (services|practice)|providing audit)|"
+    r"joined [A-Z][^.]{0,60}(LLP|LLC|P\.?C\.?|PLLC)|deregister|no longer registered with the PCAOB|"
+    r"(SEC|Commission|PCAOB)[^.]{0,80}(barr|suspend|revok|order)", re.I)
+# Going-concern language is in about half the feed, so it gets its own, weaker reason.
+AUD_STRESS_SIGNALS = {"nt_10k", "nt_10q", "8k_4.02", "8k_1.03", "8k_2.04", "8k_missed_payment"}
+AUD_STRESS_DAYS = 90
+AUD_REPEAT_DAYS = 365
+AUD_SAME_EVENT_DAYS = 14     # an 8-K/A or follow-up 8-K about the same change is not a second change
+
+
+def auditor_reasons(r: dict, entry: dict | None, issuer_rows: list[dict]) -> tuple[list[str], list[str]]:
+    """Why an Item 4.01 row needs attention (reasons, kept in tier_reason) and why it may be
+    routine (flags). Text rules read the 8-K's own Item 4.01 section; history rules read the
+    issuer's other rows in the feed. Nothing here drops or hides the row."""
+    reasons, flags = [], []
+    t = (entry_text(entry, ("4.01",)) or entry_text(entry)) if entry else (r.get("snippet") or "")
+    if t:
+        if AUD_RESIGNED_RE.search(t):
+            reasons.append("auditor_resigned")
+        for sent in re.split(r"(?<=[.;])\s+", t):
+            if AUD_TOPIC_RE.search(sent) and AUD_POSITIVE_RE.search(sent):
+                reasons.append("auditor_reportable_event")
+                break
+        if AUD_LETTER_PENDING_RE.search(t):
+            reasons.append("auditor_letter_pending")
+        if AUD_FIRM_EVENT_RE.search(t):
+            flags.append("auditor_firm_event")
+    d0 = date.fromisoformat(r["filed_date"])
+    for o in issuer_rows:
+        if o["accession_no"] == r["accession_no"]:
+            continue
+        gap = (d0 - date.fromisoformat(o["filed_date"])).days
+        if o["signal"] == "auditor_change" and AUD_SAME_EVENT_DAYS < gap <= AUD_REPEAT_DAYS:
+            reasons.append("auditor_second_change")
+        if o["signal"] in AUD_STRESS_SIGNALS and abs(gap) <= AUD_STRESS_DAYS:
+            reasons.append("auditor_change_near_stress")
+        if o["signal"] == "going_concern" and abs(gap) <= AUD_STRESS_DAYS:
+            reasons.append("auditor_change_near_going_concern")
+    reasons = sorted(set(reasons))
+    if t and not reasons and "auditor_firm_event" not in flags:
+        flags.append("routine_auditor_rotation")
+    return reasons, flags
+
 # ----------------------------------------------------------------- issuer roll-up
 
 def rollup(rows: list[dict], debt: dict, newest: str) -> list[dict]:
@@ -441,7 +505,10 @@ def main() -> int:
     for r in rows:
         if r["signal"] == "8k_1.03":
             first_103[r["cik"]] = min(first_103.get(r["cik"], r["filed_date"]), r["filed_date"])
-    raised = 0
+    raised = auditor_attention = 0
+    rows_by_cik: dict[str, list[dict]] = defaultdict(list)
+    for r in rows:
+        rows_by_cik[r["cik"]].append(r)
     for r in rows:
         e = entries[r["accession_no"]]
         flags = row_flags(r, e, shell_ciks, debt, xbrl,
@@ -451,6 +518,13 @@ def main() -> int:
         # Tier 3 rows whose own text warns of a possible bankruptcy filing move to Tier 2.
         if str(r["severity_tier"]) == "3" and bankruptcy_warning(e):
             r["severity_tier"], r["tier_reason"] = "2", "bankruptcy_warning"
+        if r["signal"] == "auditor_change":
+            reasons, aflags = auditor_reasons(r, e, rows_by_cik[r["cik"]])
+            r["tier_reason"] = ";".join(reasons)
+            if aflags:
+                r["risk_flags"] = ";".join(flags + aflags)
+                counts.update(aflags)
+            auditor_attention += bool(reasons)
         r.setdefault("tier_reason", "")
         raised += r["tier_reason"] == "bankruptcy_warning"
     feed.write_csv(rows)
@@ -482,6 +556,7 @@ def main() -> int:
         "rows_by_tier": dict(sorted(Counter(str(r["severity_tier"]) for r in rows).items())),
         "risk_flag_rows": dict(counts.most_common()),
         "rows_raised_to_tier2_bankruptcy_warning": raised,
+        "auditor_changes_needing_attention": auditor_attention,
         "rows_with_any_flag": sum(1 for r in rows if r["risk_flags"]),
         "issuers": len(issuers), "clusters": sum(1 for i in issuers if i["cluster"] == "yes"),
         "shell_ciks_from_cover_page": len(shell_ciks),

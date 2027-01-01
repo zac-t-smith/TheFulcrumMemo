@@ -1,0 +1,48 @@
+{
+ "accession_no": "0001493152-26-044337",
+ "cik": "1847986",
+ "company": "Dragonfly Energy Holdings Corp.",
+ "form": "8-K",
+ "filed_date": "2026-09-25",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/form8-k.htm",
+  "chars_total": 5937,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. On September 25, 2026, the Audit Committee of the Board of Directors of Dragonfly Energy Holdings Corp. (the “Company”) approved the dismissal of CBIZ CPAs P.C. (“CBIZ CPAs”), the Company’s independent registered public accounting firm, and approved the engagement of MaloneBailey LLP (“MaloneBailey”) as its new independent registered public accounting firm as of and for the year ended December 31, 2026. As described below, the change in independent registered public accounting firm is not the result of any disagreement with CBIZ CPAs. CBIZ CPAs’ audit report on the Company’s consolidated financial statements for the year ended December 31, 2025 did not contain an adverse opinion or a disclaimer of opinion, nor was such report qualified or modified as to uncertainty, audit scope, or accounting principles. As previously disclosed in the Company’s Current Report on Form 8-K filed on March 24, 2025, Marcum LLP notified the Company on March 21, 2025, of its intention to resign effective upon the filing of the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2024. Following the filing of the Form 10-K on March 31, 2025, Marcum LLP’s resignation became effective and CBIZ CPAs was appointed as the Company’s independent registered public accounting firm. From the period starting March 31, 2025 through September 25, 2026, there were: (i) no disagreements within the meaning of Item 304(a)(1)(iv) of Regulation S-K and the related instructions between the Company and CBIZ CPAs on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreement(s), if not resolved to the satisfaction of CBIZ CPAs, would have caused it to make reference to the subject matter of the disagreement(s) in connection with its report; and (ii) no “reportable events” within the meaning of Item 304(a)(1)(v) of Regulation S-K. During the fiscal years ended December 31, 2024 and 2025 and the subsequent interim periods through September 25, 2026, neither the Company nor anyone on its behalf has consulted with MaloneBailey regarding: (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report was provided to the Company nor oral advice was provided that MaloneBailey concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issue; or (ii) any matter that was either the subject of a disagreement within the meaning of Item 304(a)(1)(iv) of Regulation S-K and the related instructions or a reportable event within the meaning of Item 304(a)(1)(v) of Regulation S-K. The Company has provided CBIZ CPAs with a copy of the disclosures in this Form 8-K and has requested that CBIZ CPAs furnish the Company with a letter addressed to the Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made herein and, if not, stating the respects in which it does not agree. A copy of CBIZ CPAs’ letter, dated September 25, 2026, is filed as Exhibit 16.1 to this Form 8-K.",
+    "chars_total": 3285,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/dfli-20260925.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/dfli-20260925_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/dfli-20260925_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226044337/dfli-20260925_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

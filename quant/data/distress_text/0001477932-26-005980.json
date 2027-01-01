@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001477932-26-005980",
+ "cik": "1289047",
+ "company": "AI Technology Group Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-02",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg_8k.htm",
+  "chars_total": 6490,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant's Certifying Accountant. (a) Dismissal of Previous Independent Registered Public Accounting Firm On May 7, 2026, the Board of Directors requested that Michael Gillespie & Associates, PLLC (“Gillespie & Associates”) resign as the Company’s independent registered public accounting firm. Gillespie & Associates subsequently tendered its resignation on the same date. Gillespie & Associates’s audit reports on the Company’s consolidated financial statements for the fiscal years ended December 31, 2023 and December 31, 2024 did not contain any adverse opinions or disclaimers of opinion and were not qualified or modified as to uncertainty, audit scope, or accounting principles, other than an explanatory paragraph regarding going concern. During the fiscal years ended December 31, 2023 and December 31, 2024, and the subsequent interim periods through to September 30, 2025, there were (i) no disagreements between the Company and Gillespie & Associates on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of Gillespie & Associates, would have caused Gillespie & Associates to make reference to the subject matter of the disagreement in their reports on the Company's consolidated financial statements for such years, and (ii) no \"reportable events\" as that term is defined in Item 304(a)(1)(v) of Regulation S-K. However, during the period subsequent to September 30, 2025, Gillespie & Associates commenced preliminary audit procedures in connection with the Company’s financial statements for the year ended December 31, 2025. In connection with those procedures, Gillespie & Associates received preliminary accounting records and working papers and raised questions and requested additional documentation regarding the accounting treatment of the agreement dated December 15, 2025 between the Company, Biomed 360 Solutions Corp. (“Biomed”) and AVM Biotechnology Inc. (“AVM Nevada”), pursuant to which the Company acquired 100% of the issued and outstanding shares of AVM Nevada from Biomed, including the accounting treatment of certain loans of AVM Nevada. At the time such questions were raised, management’s accounting assessment of the transaction was preliminary and had not been finalized. The engagement with Gillespie & Associates was terminated before management completed and provided its updated accounting analysis and supporting documentation to Gillespie & Associates. Accordingly, Gillespie & Associates did not complete its audit of the Company’s financial statements for the year ended December 31, 2025 and did not issue an audit report or express an opinion with respect to those financial statements. The Company requested that Gillespie & Associates furnish a letter addressed to the SEC stating whether or not it agrees with the statements made herein. A copy of Gillespie & Associates's letter, dated September 22, 2026, is attached hereto as Exhibit 16.1. (b) Engagement of New Independent Accountant On August 31, 2026, upon the recommendation of the Company’s board, the Company finalized its engagement with Fruci & Associates II, PLLC (“ Fruci”) Spokane, Washington. As its new independent registered public accounting firm effective immediately. Fruci, will audit the Company’s financial statements for the fiscal year ending December 31, 2025 and will conduct reviews of the Company’s unaudited quarterly financial statements required on an ongoing basis. The Company nor anyone on its behalf consulted with Fruci with respect to (1) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company's financial statements, and neither a written report was provided to the Company nor oral advice was provided that Fruci concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing, or financial reporting issue or (2) any matter that was either the subject of a \"disagreement\" (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a \"reportable event\" (as described in Item 304(a)(1)(v) of Regulation S-K).",
+    "chars_total": 4279,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg_ex161.htm",
+   "description": "LETTER"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg-20261002.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg-20261002_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg-20261002_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg-20261002_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1289047/000147793226005980/aipg-20261002_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
