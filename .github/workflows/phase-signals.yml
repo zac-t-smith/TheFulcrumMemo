@@ -4,9 +4,6 @@ name: Phase signals (research)
 # for the phase-backtest companies. No site changes.
 on:
   workflow_dispatch:
-  push:  # TEMP: remove before merging
-    branches: [claude/project-thread-63y3vg]
-    paths: [quant/scripts/research/phase_stocks/fetch_signals.py]
 permissions:
   contents: write
 
@@ -17,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        what: [nport]  # TEMP: insider, short
+        what: [insider, short, nport]
     env:
       SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
     steps:

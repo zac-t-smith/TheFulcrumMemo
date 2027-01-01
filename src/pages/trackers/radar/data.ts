@@ -20,7 +20,10 @@ export interface Ratio {
 export interface Phase {
   /** 0 Healthy to 4 Court */ ph: number; rank: number | null; /** Companies in the phase */ of: number; /** 1 = riskiest fifth */ fifth: number | null;
   /** Phase at the last quarter-end */ was: number | null; /** Distressed on covenant relief alone */ relief?: boolean;
-  cov: number | null; lev: number | null; /** Runway, months; 999 = no burn */ run: number | null; z: number | null; /** Stock price change over 12 months, percent; null = no traded stock found */ px: number | null; /** Latest 10-K or 10-Q */ rep: string;
+  cov: number | null; lev: number | null; /** Runway, months; 999 = no burn */ run: number | null; z: number | null; /** Stock price change over 12 months, percent; null = no traded stock found */ px: number | null;
+  /** What funds value its bonds and loans at: median and lowest price per 100 of face, median yield over Treasuries (points), fund reports, holdings, newest report date, holdings marked in default. Shown, not ranked on. */
+  mk?: { p: number; lo: number; s: number | null; f: number; n: number; d: string; df?: number };
+  /** Latest 10-K or 10-Q */ rep: string;
   /** Signal and count, last 12 months */ sig: [string, number][];
   /** The filing that set the phase */ why?: { s: string; d: string; f: string; u: string; t: string };
 }

@@ -53,6 +53,9 @@ const PhaseCard = ({ p, c, radar: { meta } }: { p: Phase; c: Company; radar: Rad
         <Input label="Last four quarters">EBIT / interest <b>{fmtCoverage(p.cov)}</b>, net debt / EBITDA <b>{fmtLeverage(p.lev)}</b>, Altman Z″ <b>{fmtZ(p.z)}</b>. <span className="muted">Latest report {fmtDate(p.rep, true)}.</span></Input>
         <Input label="Stock, 12 months">{p.px != null ? <><b>{fmtChange(p.px)}</b>{meta.phases.pricesThrough && <span className="muted"> to {fmtDate(meta.phases.pricesThrough, true)}.</span>} {p.rank ? 'The rank uses this, how much the price swings and how far it sits below its three-year high.' : ''}</>
           : p.rank ? 'No traded stock found, so the rank uses filings alone.' : 'No traded stock found.'}</Input>
+        {p.mk && <Input label="Debt, as funds value it"><b>{p.mk.p.toFixed(0)} cents on the dollar</b>{p.mk.lo < p.mk.p - 2 && <>, lowest {p.mk.lo.toFixed(0)}</>}{p.mk.s != null && <>, a yield about {p.mk.s.toFixed(1)} points {p.mk.s < 0 ? 'under' : 'over'} Treasuries</>}.
+          {p.mk.df ? <> {p.mk.df} of the holdings {p.mk.df === 1 ? 'is' : 'are'} marked in default.</> : null}
+          <span className="muted"> The middle of {p.mk.n} bond and loan holdings in {p.mk.f} mutual fund reports, the newest for {fmtDate(p.mk.d, true)}. Shown for reference; the rank doesn’t use it.</span></Input>}
         <Input label="Signals, 12 months">{p.sig.length ? <span className="tags">{p.sig.map(([k, n]) => <span key={k} className="tag">{EVENT[k]}{n > 1 && ` ×${n}`}</span>)}</span> : 'None'}</Input>
         {p.relief && <Input label="Read this first">Covenant relief alone is the milder half of the distressed phase. In our tests it went with about half the usual odds of a restructuring.</Input>}
         {newer && <Input label="Bankruptcy 8-K">{c.why.replace(/\d{4}-\d\d-\d\d/, (d) => fmtDate(d, true))}. The phase counts only filings that name this company as the debtor, and updates weekly.</Input>}
