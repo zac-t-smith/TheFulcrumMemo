@@ -26,6 +26,7 @@ import RadarCompany from "./pages/trackers/radar/RadarCompany";
 import RadarMethod from "./pages/trackers/radar/RadarMethod";
 import CreditCycleGauge from "./pages/trackers/CreditCycleGauge";
 import HormuzTracker from "./pages/trackers/HormuzTracker";
+import CubaMigrationTracker from "./pages/trackers/CubaMigrationTracker";
 import FieldNoteDay from "./pages/field-notes/FieldNoteDay";
 import ClosingDispatch from "./pages/field-notes/ClosingDispatch";
 import Scorecard from "./pages/Scorecard";
@@ -77,6 +78,7 @@ const App = () => (
             <Route path="/trackers/distress-radar/method" element={<RadarMethod />} />
             <Route path="/trackers/credit-cycle" element={<CreditCycleGauge />} />
             <Route path="/trackers/hormuz" element={<HormuzTracker />} />
+            <Route path="/trackers/cuba-migration" element={<CubaMigrationTracker />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/casework" element={<Navigate to="/casework/restoration" replace />} />

@@ -314,7 +314,12 @@ def build_monthly_table(s: SeriesBundle) -> tuple[list[date], np.ndarray, dict[s
     same sample — apples-to-apples in the backtest table).
     """
     data_start = date(1990, 7, 31)
-    data_end = max(dt for (dt, _) in s.ebp)
+    # Run the grid to the newest complete month, not to the newest EBP date.
+    # EBP is dated the first of its month, so stopping at max(ebp) froze the
+    # latest row a month early and, with the 31-day lag, left the "current"
+    # reading on an EBP value three months old. The publication lags in
+    # compute_features still decide which observation each month may use.
+    data_end = max(dt for (dt, _) in s.t10y3m)
 
     months = _month_ends(data_start, data_end)
 
