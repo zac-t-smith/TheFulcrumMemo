@@ -2,7 +2,7 @@
 import type { ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import {
-  BASE, EVENT, FLAG, LEVELS, PHASES, daysBefore, edgarUrl, excerpt, exploreLink, fmtCount, fmtCoverage, fmtDate, fmtLeverage, fmtMoney, fmtRunway, fmtZ, phaseName, phaseWhy, useFilingText,
+  BASE, EVENT, FLAG, LEVELS, PHASES, daysBefore, edgarUrl, excerpt, exploreLink, fmtChange, fmtCount, fmtCoverage, fmtDate, fmtLeverage, fmtMoney, fmtRunway, fmtZ, phaseName, phaseWhy, useFilingText,
   type Company, type Filing, type FilingText, type Phase, type Radar,
 } from './data';
 import { CompanyLink, Level, LevelRules, PhaseMark, PhaseRules, Pips, RadarPage, Tags, VerdictMark } from './parts';
@@ -51,6 +51,8 @@ const PhaseCard = ({ p, c, radar: { meta } }: { p: Phase; c: Company; radar: Rad
           <div className="track fifths">{[1, 2, 3, 4, 5].map((i) => <u key={i} className={i === p.fifth ? 'on' : ''} />)}</div>
           In past tests, {test.fifth_rate_pct[p.fifth! - 1].toFixed(0)}% of companies in this fifth of the phase {x.next} within 12 months. For the whole phase it was {test.all_rate_pct.toFixed(0)}%.</Input>}
         <Input label="Last four quarters">EBIT / interest <b>{fmtCoverage(p.cov)}</b>, net debt / EBITDA <b>{fmtLeverage(p.lev)}</b>, Altman Z″ <b>{fmtZ(p.z)}</b>. <span className="muted">Latest report {fmtDate(p.rep, true)}.</span></Input>
+        <Input label="Stock, 12 months">{p.px != null ? <><b>{fmtChange(p.px)}</b>{meta.phases.pricesThrough && <span className="muted"> to {fmtDate(meta.phases.pricesThrough, true)}.</span>} {p.rank ? 'The rank uses this, how much the price swings and how far it sits below its three-year high.' : ''}</>
+          : p.rank ? 'No traded stock found, so the rank uses filings alone.' : 'No traded stock found.'}</Input>
         <Input label="Signals, 12 months">{p.sig.length ? <span className="tags">{p.sig.map(([k, n]) => <span key={k} className="tag">{EVENT[k]}{n > 1 && ` ×${n}`}</span>)}</span> : 'None'}</Input>
         {p.relief && <Input label="Read this first">Covenant relief alone is the milder half of the distressed phase. In our tests it went with about half the usual odds of a restructuring.</Input>}
         {newer && <Input label="Bankruptcy 8-K">{c.why.replace(/\d{4}-\d\d-\d\d/, (d) => fmtDate(d, true))}. The phase counts only filings that name this company as the debtor, and updates weekly.</Input>}

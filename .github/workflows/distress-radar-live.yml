@@ -7,6 +7,7 @@ name: Distress Radar (live watchlist)
 # distress-radar-backtest.yml; see quant/scripts/build_distress_watchlist.py.
 # Then place every covered company in a phase and rank it there
 # (src/data/distressPhases.json; see quant/scripts/build_radar_phases.py).
+# The rank also uses three stock-price measures from Yahoo Finance.
 #
 # Requires the repo secret SEC_USER_AGENT ("Name email@example.com"),
 # which SEC's fair-access policy demands on every request.
@@ -77,12 +78,17 @@ jobs:
         continue-on-error: true
         run: python quant/scripts/build_radar_phases.py events
 
+      # If Yahoo is down, last week's prices still rank (up to 35 days old); after that, filings alone.
+      - name: Stock prices for the rank
+        continue-on-error: true
+        run: python quant/scripts/build_radar_phases.py prices
+
       - name: Phase and rank within phase
         run: python quant/scripts/build_radar_phases.py score
 
       - name: Commit if changed
         run: |
-          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv src/data/distressPhases.json quant/data/phase_events.csv"
+          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv src/data/distressPhases.json quant/data/phase_events.csv quant/data/phase_prices.csv"
           if [[ -z "$(git status --porcelain $FILES)" ]]; then
             echo "No changes."; exit 0
           fi
