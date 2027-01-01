@@ -1,0 +1,2186 @@
+{
+ "doc": "sabre",
+ "arm": "combined",
+ "tries": {
+  "parties": [
+   {
+    "qid": "parties",
+    "found": true,
+    "answer": "Borrower is Sabre GLBL Inc., a Delaware corporation (Holdings is Sabre Holdings Corporation, Lender is Sabre Financial Borrower, LLC). Wilmington Trust, National Association is Administrative Agent and also collateral agent under the Loan Documents and Pledge and Security Agreement.",
+    "figures": [],
+    "quotes": [
+     "SABRE GLBL INC., a Delaware corporation (the \u201cBorrower\u201d)",
+     "Administrative Agent\u201d means Wilmington Trust, National Association, in its capacity as administrative agent and collateral agent under the Loan Documents"
+    ],
+    "where": "Preamble; Section 1.01 Definitions; Section 7.01(b)",
+    "confidence": "high",
+    "gaps": "No other borrower named; the ledger gives no additional borrowers.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      5907,
+      5963
+     ],
+     [
+      9157,
+      9310
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "parties",
+    "found": true,
+    "answer": "Borrower is Sabre GLBL Inc., a Delaware corporation; Wilmington Trust, National Association is Administrative Agent and also collateral agent under the Loan Documents. Sabre Financial Borrower, LLC is the Lender.",
+    "figures": [],
+    "quotes": [
+     "SABRE GLBL INC., a Delaware corporation (the \u201cBorrower\u201d)",
+     "Administrative Agent\u201d means Wilmington Trust, National Association, in its capacity as administrative agent and collateral agent under the Loan Documents"
+    ],
+    "where": "Preamble; Section 1.01 definitions of Borrower and Administrative Agent",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      5907,
+      5963
+     ],
+     [
+      9157,
+      9310
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "parties",
+    "found": true,
+    "answer": "Borrower is Sabre GLBL Inc., a Delaware corporation. Wilmington Trust, National Association is Administrative Agent and also collateral agent under the Loan Documents. Holdings is Sabre Holdings Corporation; the Lender is Sabre Financial Borrower, LLC.",
+    "figures": [],
+    "quotes": [
+     "SABRE GLBL INC., a Delaware corporation (the \u201cBorrower\u201d)",
+     "\"Administrative Agent\u201d means Wilmington Trust, National Association, in its capacity as administrative agent and collateral agent under the Loan Documents"
+    ],
+    "where": "Preamble; Section 1.01; Section 7.01(b)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      5907,
+      5963
+     ],
+     [
+      9157,
+      9310
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "date": [
+   {
+    "qid": "date",
+    "found": true,
+    "answer": "The agreement is dated as of September 28, 2026 and is effective as of that date.",
+    "figures": [
+     "September 28, 2026"
+    ],
+    "quotes": [
+     "FIRST LIEN PARI PASSU CREDIT AGREEMENT Dated as of September 28, 2026",
+     "This FIRST LIEN PARI PASSU CREDIT AGREEMENT (this \u201cAgreement\u201d) is effective as of September 28, 2026"
+    ],
+    "where": "Cover page; Preamble",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      64,
+      133
+     ],
+     [
+      5799,
+      5899
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "date",
+    "found": true,
+    "answer": "The agreement is dated as of September 28, 2026, effective as of that date.",
+    "figures": [
+     "September 28, 2026"
+    ],
+    "quotes": [
+     "FIRST LIEN PARI PASSU CREDIT AGREEMENT Dated as of September 28, 2026"
+    ],
+    "where": "Cover page; Preamble",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      64,
+      133
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "date",
+    "found": true,
+    "answer": "The agreement is dated as of September 28, 2026 and is effective as of that date.",
+    "figures": [
+     "September 28, 2026"
+    ],
+    "quotes": [
+     "FIRST LIEN PARI PASSU CREDIT AGREEMENT Dated as of September 28, 2026"
+    ],
+    "where": "Cover page; Preamble",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      64,
+      133
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "facilities": [
+   {
+    "qid": "facilities",
+    "found": true,
+    "answer": "A single Term Loan of $1,350,000,000 made on the Closing Date in U.S. dollars, funded against the Closing Date Commitment. No revolver, DIP facility or letter of credit sublimit is found in the ledger.",
+    "figures": [
+     "$1,350,000,000"
+    ],
+    "quotes": [
+     "The Borrower has requested that the Lender extend credit to the Borrower in the form of a Term Loan in an aggregate amount of $1,350,000,000.",
+     "the Lender agrees to make to the Borrower a single term loan on the Closing Date denominated in U.S. dollars"
+    ],
+    "where": "Preliminary Statements; Section 2.01(a); Section 1.01 Closing Date Commitment",
+    "confidence": "high",
+    "gaps": "No revolver, DIP or letter of credit sublimit appears in the ledger.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      6770,
+      6911
+     ],
+     [
+      152969,
+      153077
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "facilities",
+    "found": true,
+    "answer": "A single fixed term loan of $1,350,000,000 made on the Closing Date. No revolver, DIP facility or letter of credit sublimit appears in the ledger.",
+    "figures": [
+     "$1,350,000,000"
+    ],
+    "quotes": [
+     "$1,350,000,000 FIRST LIEN PARI PASSU CREDIT AGREEMENT",
+     "The Borrower has requested that the Lender extend credit to the Borrower in the form of a Term Loan in an aggregate amount of $1,350,000,000."
+    ],
+    "where": "Cover page; Preliminary Statements; Section 2.01(a)",
+    "confidence": "high",
+    "gaps": "Whether any revolver, DIP or LC facility exists elsewhere",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      49,
+      102
+     ],
+     [
+      6770,
+      6911
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "facilities",
+    "found": true,
+    "answer": "A single fixed-rate U.S. dollar Term Loan of $1,350,000,000 funded on the Closing Date. No revolver, DIP facility or letter of credit sublimit appears in the ledger.",
+    "figures": [
+     "$1,350,000,000"
+    ],
+    "quotes": [
+     "The Borrower has requested that the Lender extend credit to the Borrower in the form of a Term Loan in an aggregate amount of $1,350,000,000.",
+     "the Lender agrees to make to the Borrower a single term loan on the Closing Date denominated in U.S. dollars"
+    ],
+    "where": "Preliminary Statements; Section 2.01(a); Section 1.01 Closing Date Commitment",
+    "confidence": "high",
+    "gaps": "Any revolver or DIP facility terms",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      6770,
+      6911
+     ],
+     [
+      152969,
+      153077
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "maturity": [
+   {
+    "qid": "maturity",
+    "found": true,
+    "answer": "Maturity Date is October 15, 2032; the Borrower repays the Term Loan outstanding on that date. Applicable Premium applies to prepayments before October 15, 2029. No springing or earlier maturity trigger is found.",
+    "figures": [
+     "October 15, 2032",
+     "October 15, 2029"
+    ],
+    "quotes": [
+     "Maturity Date\u201d means October 15, 2032.",
+     "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date."
+    ],
+    "where": "Section 1.01 Definitions, Maturity Date; Section 3.04(b); Section 3.07(a)",
+    "confidence": "high",
+    "gaps": "No springing maturity found.",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 2029"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      90294,
+      90332
+     ],
+     [
+      155839,
+      155974
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "2029"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "maturity",
+    "found": true,
+    "answer": "Term Loan matures October 15, 2032. Before October 15, 2029 the Borrower may prepay at 100% plus the Applicable Premium. No springing maturity trigger appears in the ledger.",
+    "figures": [
+     "October 15, 2032",
+     "October 15, 2029",
+     "100%"
+    ],
+    "quotes": [
+     "Maturity Date\u201d means October 15, 2032.",
+     "At any time prior to October 15, 2029, the Borrower may repay all or a part of the Term Loan, at a price equal to 100% of the principal amount of the amount repaid plus the Applicable Premium"
+    ],
+    "where": "Section 1.01 Maturity Date; Section 3.07(a)",
+    "confidence": "high",
+    "gaps": "Any springing or earlier maturity trigger",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      90294,
+      90332
+     ],
+     [
+      165506,
+      165697
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "maturity",
+    "found": true,
+    "answer": "Maturity Date is October 15, 2032. Applicable Premium applies to Term Loan prepayments before October 15, 2029. No springing or earlier maturity trigger appears in the ledger.",
+    "figures": [
+     "October 15, 2032",
+     "October 15, 2029"
+    ],
+    "quotes": [
+     "\"Maturity Date\u201d means October 15, 2032.",
+     "At any time prior to October 15, 2029, the Borrower may repay all or a part of the Term Loan, at a price equal to 100% of the principal amount of the amount repaid plus the Applicable Premium"
+    ],
+    "where": "Section 1.01 Maturity Date; Section 3.07(a)",
+    "confidence": "high",
+    "gaps": "Springing maturity or acceleration-based early maturity",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      90294,
+      90332
+     ],
+     [
+      165506,
+      165697
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "pricing": [
+   {
+    "qid": "pricing",
+    "found": true,
+    "answer": "Term Loan bears fixed interest of 9.875% per annum from September 28, 2026 to maturity. No margin over SOFR or base rate and no floor is stated. Overdue amounts bear the Term Loan rate.",
+    "figures": [
+     "9.875%",
+     "September 28, 2026"
+    ],
+    "quotes": [
+     "at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date"
+    ],
+    "where": "Section 3.05(a); Section 3.05(b)",
+    "confidence": "high",
+    "gaps": "No SOFR margin or base rate margin; absence of floor inferred from silence only in part.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      156227,
+      156307
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "pricing",
+    "found": true,
+    "answer": "Fixed interest rate of 9.875% per annum from September 28, 2026 to maturity. No SOFR or base rate margin and no rate floor appear in the ledger.",
+    "figures": [
+     "9.875%",
+     "September 28, 2026"
+    ],
+    "quotes": [
+     "at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date"
+    ],
+    "where": "Section 3.05(a)",
+    "confidence": "medium",
+    "gaps": "SOFR or base rate margin and any floor",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      156227,
+      156307
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "pricing",
+    "found": true,
+    "answer": "Term Loan bears fixed interest at 9.875% per annum from September 28, 2026 to maturity. No margin over SOFR or base rate and no rate floor appear in the excerpt.",
+    "figures": [
+     "9.875%",
+     "September 28, 2026"
+    ],
+    "quotes": [
+     "The Borrower will pay interest on the outstanding principal amount of the Term Loan at a rate per annum equal 9.875% from September 28, 2026 until the Maturity Date."
+    ],
+    "where": "Section 3.05(a)",
+    "confidence": "high",
+    "gaps": "Floor and margin are absent because the rate is fixed",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      156143,
+      156308
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "amortization": [
+   {
+    "qid": "amortization",
+    "found": true,
+    "answer": "No scheduled amortization: the Term Loan is repaid in full at maturity, and the Borrower is not required to make mandatory repayments or sinking fund payments.",
+    "figures": [],
+    "quotes": [
+     "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan.",
+     "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date."
+    ],
+    "where": "Section 3.08; Section 3.04(b)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      168636,
+      168753
+     ],
+     [
+      155839,
+      155974
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "amortization",
+    "found": true,
+    "answer": "No scheduled amortization. The Borrower is not required to make mandatory repayments or sinking fund payments; the full principal is repaid at the Maturity Date.",
+    "figures": [],
+    "quotes": [
+     "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan.",
+     "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date."
+    ],
+    "where": "Section 3.08; Section 3.04(b)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      168636,
+      168753
+     ],
+     [
+      155839,
+      155974
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "amortization",
+    "found": true,
+    "answer": "No scheduled amortization. The Borrower must repay the full Term Loan outstanding on the Maturity Date and is not required to make mandatory repayments or sinking fund payments.",
+    "figures": [],
+    "quotes": [
+     "The Borrower shall repay to the Lender, on the Maturity Date, the aggregate principal amount of the Term Loan outstanding on such date.",
+     "The Borrower is not required to make any mandatory repayments or sinking fund payments with respect to the Term Loan."
+    ],
+    "where": "Section 3.04(b); Section 3.08",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      155839,
+      155974
+     ],
+     [
+      168636,
+      168753
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "financial_covenants": [
+   {
+    "qid": "financial_covenants",
+    "found": true,
+    "answer": "No maintenance financial covenant found. Fixed Charge Coverage Ratio (2.0 to 1.0 for ratio debt) and Senior Secured Leverage Ratio (5.0 to 1.0) apply only as conditions to Restricted Payments and debt/lien baskets, not as maintenance tests. Consolidated Leverage Ratio is defined but its test levels are partly cited.",
+    "figures": [
+     "5.0 to 1.0",
+     "2.0 to 1.0",
+     "$1.00"
+    ],
+    "quotes": [
+     "the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0",
+     "would have been at least 2.0 to 1.0, determined on a pro forma basis"
+    ],
+    "where": "Section 4.07(a)(2); Section 4.09(a); Section 1.01 Consolidated Leverage Ratio",
+    "confidence": "medium",
+    "gaps": "Whether any maintenance covenant is tested on a schedule; no test dates or minimum liquidity/EBITDA found.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      185996,
+      186071
+     ],
+     [
+      220262,
+      220330
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "no",
+    "status": "verified"
+   },
+   {
+    "qid": "financial_covenants",
+    "found": true,
+    "answer": "No maintenance financial covenant appears in the ledger. Leverage and fixed charge ratios act only as conditions to Restricted Payments and ratio debt: Senior Secured Leverage Ratio at or below 5.0 to 1.0.",
+    "figures": [
+     "$1.00",
+     "5.0 to 1.0"
+    ],
+    "quotes": [
+     "(i) the Borrower could incur $1.00 of additional Indebtedness pursuant to the Fixed Charge Coverage Ratio test set forth in Section 4.09(a) hereof (the \u201cFixed Charge Coverage Test\u201d) and (ii) other than in the case of any Restricted Investment, the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0"
+    ],
+    "where": "Section 4.07(a)(2)",
+    "confidence": "low",
+    "gaps": "Any maintenance covenant tests and levels outside the excerpt",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      185752,
+      186071
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "financial_covenants",
+    "found": true,
+    "answer": "No maintenance covenant appears. Fixed Charge Coverage Ratio of at least 2.0 to 1.0 and Senior Secured Leverage Ratio at or below 5.0 to 1.0 are conditions to Restricted Payments and debt incurrence, not maintenance tests. Consolidated Leverage Ratio is defined, with a 6.0 to 1.0 test in a basket.",
+    "figures": [
+     "2.0 to 1.0",
+     "5.0 to 1.0",
+     "6.0 to 1.0"
+    ],
+    "quotes": [
+     "the Borrower could incur $1.00 of additional Indebtedness pursuant to the Fixed Charge Coverage Ratio test set forth in Section 4.09(a) hereof",
+     "the Senior Secured Leverage Ratio shall be equal to or less than 5.0 to 1.0",
+     "would be no greater than 6.0 to 1.0"
+    ],
+    "where": "Section 4.07(a)(2); Section 4.09(a); Section 4.07(b)(11)",
+    "confidence": "medium",
+    "gaps": "Whether any maintenance covenant is tested; full Consolidated Leverage Ratio terms",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 2"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      185756,
+      185898
+     ],
+     [
+      185996,
+      186071
+     ],
+     [
+      204230,
+      204265
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "2"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   }
+  ],
+  "incremental": [
+   {
+    "qid": "incremental",
+    "found": true,
+    "answer": "No accordion is found. Debt is permitted under a Fixed Charge Coverage Ratio test of at least 2.0 to 1.0 pro forma, plus baskets such as Credit Facilities of $4,265,000,000, general debt of the greater of $350,000,000 and 5.0% of Total Assets, and $100,000,000 foreign subsidiary debt.",
+    "figures": [
+     "2.0 to 1.0",
+     "$4,265,000,000",
+     "$350,000,000",
+     "5.0% of Total Assets",
+     "$100,000,000"
+    ],
+    "quotes": [
+     "would have been at least 2.0 to 1.0, determined on a pro forma basis",
+     "up to an aggregate principal amount of $4,265,000,000;",
+     "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets"
+    ],
+    "where": "Section 4.09(a); Section 4.09(b)(1); Section 4.09(b)(12)(b); Section 4.09(b)(23)",
+    "confidence": "medium",
+    "gaps": "No accordion or uncapped incremental facility found; the interplay of baskets not fully set out.",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 100000000"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      220262,
+      220330
+     ],
+     [
+      221277,
+      221331
+     ],
+     [
+      228577,
+      228682
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "100000000"
+     ],
+     "nowhere": []
+    },
+    "verdict": "no",
+    "status": "unverified"
+   },
+   {
+    "qid": "incremental",
+    "found": true,
+    "answer": "Yes. Credit Facilities basket of $4,265,000,000; ratio debt requires Fixed Charge Coverage Ratio of 2.0 to 1.0; general basket greater of $350,000,000 and 5.0% of Total Assets.",
+    "figures": [
+     "$4,265,000,000",
+     "2.0 to 1.0",
+     "$350,000,000",
+     "5.0%"
+    ],
+    "quotes": [
+     "up to an aggregate principal amount of $4,265,000,000;",
+     "would have been at least 2.0 to 1.0, determined on a pro forma basis",
+     "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets"
+    ],
+    "where": "Section 4.09(a), (b)(1), (b)(12)(b)",
+    "confidence": "medium",
+    "gaps": "Any separate incremental facility or accordion clause",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      221277,
+      221331
+     ],
+     [
+      220262,
+      220330
+     ],
+     [
+      228577,
+      228682
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "verified"
+   },
+   {
+    "qid": "incremental",
+    "found": true,
+    "answer": "Ratio debt requires Fixed Charge Coverage Ratio of at least 2.0 to 1.0 pro forma. General debt basket is the greater of $350,000,000 and 5.0% of Total Assets; non-Guarantor Restricted Subsidiary cap is the greater of $300,000,000 and 4.5%. Credit Facilities basket is $4,265,000,000.",
+    "figures": [
+     "2.0 to 1.0",
+     "$350,000,000",
+     "5.0% of Total Assets",
+     "$300,000,000",
+     "4.5% of Total Assets",
+     "$4,265,000,000"
+    ],
+    "quotes": [
+     "would have been at least 2.0 to 1.0, determined on a pro forma basis",
+     "does not at any one time outstanding exceed the greater of (i) $350,000,000 and (ii) 5.0% of Total Assets",
+     "up to an aggregate principal amount of $4,265,000,000;"
+    ],
+    "where": "Section 4.09(a); Section 4.09(b)(1); Section 4.09(b)(12)(b)",
+    "confidence": "medium",
+    "gaps": "Whether an accordion or incremental facility exists; baskets are from the debt covenant and not a separate incremental clause",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 4.5, 300000000"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      220262,
+      220330
+     ],
+     [
+      228577,
+      228682
+     ],
+     [
+      221277,
+      221331
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "4.5",
+      "300000000"
+     ],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "unverified"
+   }
+  ],
+  "asset_sale_sweep": [
+   {
+    "qid": "asset_sale_sweep",
+    "found": true,
+    "answer": "Net Proceeds of Asset Sales must be applied within 450 days (extendable 180 days by binding commitment), with an equal and ratable Term Loan offer at 100% of principal plus accrued interest. An Asset Sale Offer is triggered when Excess Proceeds exceed $100,000,000. The percentage for repayment is not stated beyond that.",
+    "figures": [
+     "450 days",
+     "180 days",
+     "$100,000,000",
+     "100%"
+    ],
+    "quotes": [
+     "Within 450 days after the receipt of any Net Proceeds of any Asset Sale, the Borrower or such Restricted Subsidiary, at its option, may apply the Net Proceeds",
+     "When the aggregate amount of Excess Proceeds exceeds $100,000,000, the Borrower shall make an offer to the Lender"
+    ],
+    "where": "Section 4.10(i); Section 4.10(j); Section 3.09",
+    "confidence": "medium",
+    "gaps": "Mandatory prepayment percentage in Section 4.10 not set out; casualty events not covered; Section 3.09 offer period also described.",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 100, 180"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      247498,
+      247656
+     ],
+     [
+      252803,
+      252916
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "100",
+      "180"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "asset_sale_sweep",
+    "found": true,
+    "answer": "Asset Sale Offer is required within ten Business Days after Excess Proceeds exceed $100,000,000, at 100% of principal. Net Proceeds may be reinvested within 450 days, extended 180 days by a binding commitment.",
+    "figures": [
+     "ten Business Days",
+     "$100,000,000",
+     "100%",
+     "450 days",
+     "180 days"
+    ],
+    "quotes": [
+     "The Borrower will commence an Asset Sale Offer with respect to Excess Proceeds within ten Business Days after the date that Excess Proceeds exceed $100,000,000",
+     "Within 450 days after the receipt of any Net Proceeds of any Asset Sale, the Borrower or such Restricted Subsidiary, at its option, may apply the Net Proceeds",
+     "a binding commitment entered into not later than such 450th day shall extend the period for such Investment or other payment for an additional 180 days"
+    ],
+    "where": "Section 4.10(i), (j); Section 3.09",
+    "confidence": "medium",
+    "gaps": "Exact sweep percentage of Net Proceeds",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 100"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      253715,
+      253874
+     ],
+     [
+      247498,
+      247656
+     ],
+     [
+      251445,
+      251596
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "100"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "asset_sale_sweep",
+    "found": true,
+    "answer": "Excess Proceeds above $100,000,000 trigger an Asset Sale Offer at 100% of principal plus accrued interest. Net Proceeds may be reinvested or applied within 450 days, extended by 180 days for a binding commitment. Sub-$75,000,000 dispositions are excluded from Asset Sale. Cash Equivalents must be at least 75% of consideration.",
+    "figures": [
+     "$100,000,000",
+     "100%",
+     "450 days",
+     "180 days",
+     "$75,000,000",
+     "75%"
+    ],
+    "quotes": [
+     "When the aggregate amount of Excess Proceeds exceeds $100,000,000, the Borrower shall make an offer to the Lender",
+     "Within 450 days after the receipt of any Net Proceeds of any Asset Sale",
+     "at least 75% of the consideration therefor received by the Borrower or such Restricted Subsidiary, as the case may be, is in the form of Cash Equivalents"
+    ],
+    "where": "Section 4.10(h), (i), (j); Section 1.01 Asset Sale; Section 3.09",
+    "confidence": "medium",
+    "gaps": "Casualty event sweep; exact repayment percentage for Term Loan",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 100, 180, 75000000"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      252803,
+      252916
+     ],
+     [
+      247498,
+      247569
+     ],
+     [
+      244791,
+      244944
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "100",
+      "180",
+      "75000000"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   }
+  ],
+  "ecf_sweep": [
+   {
+    "qid": "ecf_sweep",
+    "found": false,
+    "answer": "No excess cash flow sweep appears in the ledger. Section 3.08 states no mandatory repayments are required. Consolidated Net Income and Applicable Premium entries do not set an ECF percentage.",
+    "figures": [],
+    "quotes": [],
+    "where": "Section 3.08; Section 1.01 Consolidated Net Income",
+    "confidence": "medium",
+    "gaps": "No ECF clause found; readers found nothing on it.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   },
+   {
+    "qid": "ecf_sweep",
+    "found": false,
+    "answer": "No excess cash flow sweep appears in the ledger.",
+    "figures": [],
+    "quotes": [],
+    "where": "No ledger entry",
+    "confidence": "low",
+    "gaps": "Any excess cash flow provision",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   },
+   {
+    "qid": "ecf_sweep",
+    "found": false,
+    "answer": "No excess cash flow sweep appears in the ledger. Mandatory repayments are limited to asset sale proceeds and change of control.",
+    "figures": [],
+    "quotes": [],
+    "where": "Section 3.08",
+    "confidence": "low",
+    "gaps": "Any ECF sweep provision",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   }
+  ],
+  "restricted_payments": [
+   {
+    "qid": "restricted_payments",
+    "found": true,
+    "answer": "Restricted Payments need no Default, Fixed Charge Coverage Test capacity of $1.00 and Senior Secured Leverage Ratio at or below 5.0 to 1.0 (not for Restricted Investments). Builder basket starts at $2,820 million plus 50% of Consolidated Net Income. General basket is greater of $175,000,000 and 3.0% of Total Assets if Consolidated Leverage Ratio is 6.0 to 1.0 or less.",
+    "figures": [
+     "$2,820 million",
+     "50%",
+     "$175,000,000",
+     "3.0% of Total Assets",
+     "6.0 to 1.0",
+     "5.0 to 1.0",
+     "$1.00"
+    ],
+    "quotes": [
+     "(A) (i) $2,820 million, less (ii) the amount of any net cash proceeds received by the Borrower prior to the Closing Date",
+     "the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets"
+    ],
+    "where": "Section 4.07(a)(2), (a)(3)(A)-(B); Section 4.07(b)(11)",
+    "confidence": "medium",
+    "gaps": "Dividend basket 4.07(b)(9) exact terms beyond 6.0% partly cited; Section 4.07(b)(20) holding-company dividends noted.",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 5, 50"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      186606,
+      186726
+     ],
+     [
+      204078,
+      204287
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "5",
+      "50"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "restricted_payments",
+    "found": true,
+    "answer": "General basket is greater of $175,000,000 and, if Consolidated Leverage Ratio is at most 6.0 to 1.0, 3.0% of Total Assets. Builder basket starts at $2,820 million plus 50% of Consolidated Net Income; Senior Secured Leverage Ratio at most 5.0 to 1.0 required.",
+    "figures": [
+     "$175,000,000",
+     "6.0 to 1.0",
+     "3.0%",
+     "$2,820 million",
+     "50%",
+     "5.0 to 1.0"
+    ],
+    "quotes": [
+     "not to exceed the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets",
+     "(A) (i) $2,820 million, less (ii) the amount of any net cash proceeds received by the Borrower prior to the Closing Date",
+     "50% of the Consolidated Net Income of Holdings, the Borrower and its Restricted Subsidiaries for the period (taken as one accounting period) beginning on January 1, 2020",
+     "(other than for Restricted Investments) the Senior Secured Leverage Ratio is at most 5.0 to 1.0"
+    ],
+    "where": "Section 4.07(a)(2), (a)(3)(A)-(B), (b)(11)",
+    "confidence": "medium",
+    "gaps": "Full builder basket components beyond those quoted",
+    "path": "ledger",
+    "problems": [
+     "quote not in document: \"(other than for Restricted Investments) the Senior Secured Leverage Ratio is at most 5.0 to 1.0\"",
+     "numbers not in the quotes: 5"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      204064,
+      204287
+     ],
+     [
+      186606,
+      186726
+     ],
+     [
+      187037,
+      187206
+     ],
+     null
+    ],
+    "bad_quotes": [
+     "invented"
+    ],
+    "unsupported": {
+     "elsewhere": [
+      "5"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "restricted_payments",
+    "found": true,
+    "answer": "Restricted Payments need no Default, a 2.0 to 1.0 FCCR test and Senior Secured Leverage at or below 5.0 to 1.0 (other than Restricted Investments). Builder basket starts at $2,820 million plus 50% of Consolidated Net Income. General basket is greater of $175,000,000 and 3.0% of Total Assets if Consolidated Leverage at most 6.0 to 1.0.",
+    "figures": [
+     "$2,820 million",
+     "50%",
+     "$175,000,000",
+     "3.0% of Total Assets",
+     "6.0 to 1.0",
+     "5.0 to 1.0"
+    ],
+    "quotes": [
+     "(A) (i) $2,820 million, less (ii) the amount of any net cash proceeds received by the Borrower prior to the Closing Date",
+     "not to exceed the greater of (a) $175,000,000 and (b) so long as at the time of incurrence and after giving pro forma effect thereto, the Consolidated Leverage Ratio would be no greater than 6.0 to 1.0, 3.0% of Total Assets"
+    ],
+    "where": "Section 4.07(a)(2), (a)(3)(A)-(B), (b)(11)",
+    "confidence": "medium",
+    "gaps": "Full builder basket components beyond the starting amount; dividend basket detail",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 2, 5, 50"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      186606,
+      186726
+     ],
+     [
+      204064,
+      204287
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "2",
+      "5",
+      "50"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   }
+  ],
+  "unrestricted_subs": [
+   {
+    "qid": "unrestricted_subs",
+    "found": true,
+    "answer": "Yes. Borrower may designate a Subsidiary as Unrestricted unless it holds Equity or debt of, or liens on property of, the Borrower or a Subsidiary; must file board resolution and Officer's Certificate; redesignation needs $1.00 of Fixed Charge Coverage capacity. Investments in Unrestricted Subsidiaries are capped at the greater of $75,000,000 and 1.0% of Total Assets. No specific IP restriction found.",
+    "figures": [
+     "$75,000,000",
+     "1.0% of Total Assets",
+     "$1.00"
+    ],
+    "quotes": [
+     "The Borrower may designate any Subsidiary of the Borrower (including any existing Subsidiary and any newly acquired or newly formed Subsidiary) to be an Unrestricted Subsidiary unless",
+     "not to exceed the greater of (a) $75,000,000 and (b) 1.0% of Total Assets"
+    ],
+    "where": "Section 1.01 Unrestricted Subsidiary; Section 4.07(b)(7); Section 4.07(c)",
+    "confidence": "medium",
+    "gaps": "No limit on moving IP or key assets found; Unrestricted Subsidiary proviso list partly cited.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      147308,
+      147491
+     ],
+     [
+      202078,
+      202151
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "verified"
+   },
+   {
+    "qid": "unrestricted_subs",
+    "found": true,
+    "answer": "Yes. Borrower may designate a Subsidiary unless it owns Borrower equity, debt or liens, by board resolution and Officer's Certificate; investments in Unrestricted Subsidiaries capped at greater of $75,000,000 and 1.0% of Total Assets. No specific IP transfer limit found.",
+    "figures": [
+     "$75,000,000",
+     "1.0%"
+    ],
+    "quotes": [
+     "The Borrower may designate any Subsidiary of the Borrower (including any existing Subsidiary and any newly acquired or newly formed Subsidiary) to be an Unrestricted Subsidiary unless such Subsidiary or any of its Subsidiaries owns any Equity Interests or Indebtedness of, or owns or holds any Lien on, any property of, the Borrower or any Subsidiary of the Borrower",
+     "not to exceed the greater of (a) $75,000,000 and (b) 1.0% of Total Assets"
+    ],
+    "where": "Section 1.01 Unrestricted Subsidiary; Section 4.07(b)(7)",
+    "confidence": "medium",
+    "gaps": "Express limit on moving intellectual property or key assets to Unrestricted Subsidiaries",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      147308,
+      147674
+     ],
+     [
+      202078,
+      202151
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "verified"
+   },
+   {
+    "qid": "unrestricted_subs",
+    "found": true,
+    "answer": "Yes. Borrower may designate a Subsidiary as Unrestricted unless it holds Equity Interests, Indebtedness or Liens of the Borrower or a Subsidiary, and subject to Section 4.07 and a no-recourse condition. Board resolution and Officer's Certificate required. Investments in Unrestricted Subsidiaries capped at greater of $75,000,000 and 1.0% of Total Assets. Collateral-based IP transfer restriction is not in the ledger.",
+    "figures": [
+     "$75,000,000",
+     "1.0% of Total Assets"
+    ],
+    "quotes": [
+     "The Borrower may designate any Subsidiary of the Borrower (including any existing Subsidiary and any newly acquired or newly formed Subsidiary) to be an Unrestricted Subsidiary unless",
+     "not to exceed the greater of (a) $75,000,000 and (b) 1.0% of Total Assets"
+    ],
+    "where": "Section 1.01 Unrestricted Subsidiary; Section 4.07(b)(7); Section 4.10(i)(2)",
+    "confidence": "medium",
+    "gaps": "Restriction on moving IP or key assets to Unrestricted Subsidiaries",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      147308,
+      147491
+     ],
+     [
+      202078,
+      202151
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "verified"
+   }
+  ],
+  "cross_default": [
+   {
+    "qid": "cross_default",
+    "found": true,
+    "answer": "Cross-default under other Indebtedness is an Event of Default at an aggregate principal amount of $65,000,000 or more. Final judgments over $65,000,000 unpaid for more than 60 days are also an Event of Default.",
+    "figures": [
+     "$65,000,000",
+     "60 days"
+    ],
+    "quotes": [
+     "aggregate $65,000,000 or more at any one time outstanding;",
+     "which final judgments remain unpaid, undischarged and unstayed for a period of more than 60 days"
+    ],
+    "where": "Section 6.01(4)(B); Section 6.01(5)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      284555,
+      284613
+     ],
+     [
+      285084,
+      285180
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "cross_default",
+    "found": true,
+    "answer": "Cross-default on other Indebtedness applies at aggregate principal of $65,000,000 or more outstanding; final judgments over $65,000,000 unpaid for more than 60 days are also an Event of Default.",
+    "figures": [
+     "$65,000,000",
+     "60 days"
+    ],
+    "quotes": [
+     "aggregate $65,000,000 or more at any one time outstanding;",
+     "to pay final judgments aggregating in excess of $65,000,000"
+    ],
+    "where": "Section 6.01(4)(B), (5)",
+    "confidence": "high",
+    "gaps": "Full wording of the cross-acceleration trigger",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 60"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      284555,
+      284613
+     ],
+     [
+      284936,
+      284995
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "60"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "cross_default",
+    "found": true,
+    "answer": "Cross-default to other Indebtedness applies at $65,000,000 or more aggregate principal outstanding. Judgment default threshold is also $65,000,000, unpaid for more than 60 days.",
+    "figures": [
+     "$65,000,000",
+     "60 days"
+    ],
+    "quotes": [
+     "aggregate $65,000,000 or more at any one time outstanding;",
+     "to pay final judgments aggregating in excess of $65,000,000"
+    ],
+    "where": "Section 6.01(4)(B); Section 6.01(5)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 60"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      284555,
+      284613
+     ],
+     [
+      284936,
+      284995
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "60"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   }
+  ],
+  "change_of_control": [
+   {
+    "qid": "change_of_control",
+    "found": true,
+    "answer": "Yes, a Change of Control triggers an offer to repay the Term Loan at 101% of principal plus accrued interest, with notice within 30 days. Change of Control includes acquisition by non-Permitted Holders of more than 50% of the total voting power of the Borrower's Voting Stock. It is a prepayment trigger via offer, not an explicit event of default in the ledger.",
+    "figures": [
+     "101%",
+     "30 days",
+     "50%",
+     "10 days",
+     "60 days",
+     "five days"
+    ],
+    "quotes": [
+     "equal to 101% of the aggregate principal amount thereof plus accrued and unpaid interest, if any, to the date of repayment.",
+     "Within 30 days following any Change of Control, the Borrower will deliver notice of such Change of Control Offer",
+     "of more than 50% of the total voting power of the Voting Stock of the Borrower; or"
+    ],
+    "where": "Section 1.01 Change of Control; Section 4.15(a)",
+    "confidence": "high",
+    "gaps": "Whether a Change of Control is an event of default is not found.",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 10, 60"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      271349,
+      271472
+     ],
+     [
+      271473,
+      271585
+     ],
+     [
+      27045,
+      27127
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "10",
+      "60"
+     ],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "unverified"
+   },
+   {
+    "qid": "change_of_control",
+    "found": true,
+    "answer": "Yes, a prepayment trigger: Borrower must offer to repay the Term Loan at 101% plus accrued interest. Change of Control is acquisition by persons other than Permitted Holders of more than 50% of the Borrower's voting power. Event of default status not in ledger.",
+    "figures": [
+     "101%",
+     "50%",
+     "30 days"
+    ],
+    "quotes": [
+     "at a price in cash (the \u201cChange of Control Payment\u201d) equal to 101% of the aggregate principal amount thereof plus accrued and unpaid interest, if any, to the date of repayment.",
+     "of more than 50% of the total voting power of the Voting Stock of the Borrower; or",
+     "Within 30 days following any Change of Control, the Borrower will deliver notice of such Change of Control Offer"
+    ],
+    "where": "Section 4.15(a); Section 1.01 Change of Control",
+    "confidence": "medium",
+    "gaps": "Whether change of control is an event of default",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      271296,
+      271472
+     ],
+     [
+      27045,
+      27127
+     ],
+     [
+      271473,
+      271585
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "verified"
+   },
+   {
+    "qid": "change_of_control",
+    "found": true,
+    "answer": "Yes, a prepayment trigger: on Change of Control the Borrower must offer to repay the Term Loan at 101% plus accrued interest. Change of Control includes acquisition by non-Permitted Holders of more than 50% of the total voting power of Borrower's Voting Stock, and sale of substantially all assets to non-Permitted Holders.",
+    "figures": [
+     "101%",
+     "50%"
+    ],
+    "quotes": [
+     "equal to 101% of the aggregate principal amount thereof plus accrued and unpaid interest, if any, to the date of repayment.",
+     "of more than 50% of the total voting power of the Voting Stock of the Borrower; or"
+    ],
+    "where": "Section 4.15(a); Section 1.01 Change of Control (1)-(2)",
+    "confidence": "high",
+    "gaps": "Whether a Change of Control is an event of default",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      271349,
+      271472
+     ],
+     [
+      27045,
+      27127
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "yes",
+    "status": "verified"
+   }
+  ],
+  "required_lenders": [
+   {
+    "qid": "required_lenders",
+    "found": true,
+    "answer": "The Lender is the sole lender; Required Lenders definition is not in the excerpt. Lender Notes holders by majority act for waivers, remedies and Security Document matters. Amendments extending or increasing the Lender's Commitment, reducing payments or principal, or releasing substantially all Collateral need the Lender's consent. Subordinating the Agent's lien on substantially all Collateral requires each adversely affected Lender Notes holder. Pro rata sharing is not addressed.",
+    "figures": [
+     "majority in aggregate principal amount of the Lender Notes"
+    ],
+    "quotes": [
+     "Holders of a majority in aggregate principal amount of the then outstanding Lender Notes, through the Lender Notes Trustee, may direct the Lender",
+     "without the consent of each Holder of the Lender Notes adversely affected thereby"
+    ],
+    "where": "Section 6.05; Section 6.02; Section 9.02; Section 1.01 Lender",
+    "confidence": "medium",
+    "gaps": "Required Lenders definition and pro rata sharing terms absent.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      296542,
+      296687
+     ],
+     [
+      348307,
+      348388
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "required_lenders",
+    "found": true,
+    "answer": "Required Lenders percentage is not in the ledger. Each Lender must consent to increasing its commitment or extending payment terms. Subordinating the agent's lien on substantially all Collateral needs each adversely affected Lender Notes holder's consent.",
+    "figures": [],
+    "quotes": [
+     "(a) extend or increase the Commitment of the Lender without the written consent of the Lender;",
+     "without the consent of each Holder of the Lender Notes adversely affected thereby (which consent shall be given and deemed satisfied via a Lender Notes Trustee Direction in respect thereof), an amendment, supplement or waiver may not modify any Security Document"
+    ],
+    "where": "Section 9.02(a)-(g); Section 9.02 final paragraph",
+    "confidence": "low",
+    "gaps": "Required Lenders definition; pro rata sharing and waterfall amendment rules",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      344828,
+      344922
+     ],
+     [
+      348307,
+      348569
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "required_lenders",
+    "found": true,
+    "answer": "Sole lender is Sabre Financial Borrower, LLC; Required Lenders threshold not in excerpt. Lender Notes holders' majority (via Lender Notes Trustee) may waive Defaults other than payment defaults. Lender Notes holder consent: lien subordination to third-party debt needs each adversely affected holder unless pro rata participation is offered. Change of the Administrative Agent Fee Letter needs only Borrower and Agent. Adverse Lender Notes amendments need Trustee, Collateral Agent and Holders of Lender Notes.",
+    "figures": [],
+    "quotes": [
+     "The holders of a majority in aggregate principal amount of the then outstanding Lender Notes, through the Lender Notes Trustee, by written notice to the Administrative Agent may on behalf of the holders of all of the Lender Notes waive any existing Default",
+     "Amendments to the Administrative Agent Fee Letter require only the consent of the Borrower and the Administrative Agent.",
+     "without the consent of each Holder of the Lender Notes adversely affected thereby"
+    ],
+    "where": "Section 6.02; Section 9.02; Section 13.18",
+    "confidence": "low",
+    "gaps": "Required Lenders percentage; unanimous-consent list for pro rata sharing and payment waterfall amendments",
+    "path": "ledger",
+    "problems": [
+     "quote not in document: \"Amendments to the Administrative Agent Fee Letter require only the consent of the Borrower and the Administrative Agent.\""
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      293276,
+      293532
+     ],
+     null,
+     [
+      348307,
+      348388
+     ]
+    ],
+    "bad_quotes": [
+     "invented"
+    ],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   }
+  ],
+  "collateral": [
+   {
+    "qid": "collateral",
+    "found": true,
+    "answer": "Obligations are secured by first-priority liens on Collateral under the Security Documents, equally and ratably with the Senior Credit Facilities and the Secured Notes, subject to Permitted Liens. Liens are subject to the Intercreditor Agreement dated May 9, 2012, which controls in conflict. Junior-Lien Obligations are junior under the Junior Lien Intercreditor Agreement form.",
+    "figures": [
+     "May 9, 2012"
+    ],
+    "quotes": [
+     "a valid and enforceable perfected first priority Lien in and on all the Collateral, in favor of the Administrative Agent for the benefit of the Secured Parties, equally and ratably with all Indebtedness owing under the Senior Credit Facilities and the Secured Notes",
+     "IN THE EVENT OF ANY CONFLICT OR INCONSISTENCY BETWEEN THE PROVISIONS OF ANY INTERCREDITOR AGREEMENT AND THIS AGREEMENT, THE PROVISIONS OF SUCH INTERCREDITOR AGREEMENT SHALL CONTROL."
+    ],
+    "where": "Section 10.01; Section 13.22(b); Section 1.01 Intercreditor Agreement; Pledge and Security Agreement Section 7.01",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [
+     "numbers not in the quotes: 9, 2012"
+    ],
+    "notes": [],
+    "quote_spans": [
+     [
+      352429,
+      352694
+     ],
+     [
+      403337,
+      403518
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [
+      "9",
+      "2012"
+     ],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "unverified"
+   },
+   {
+    "qid": "collateral",
+    "found": true,
+    "answer": "Term Loan has first-priority lien on all Collateral, equally and ratably with Senior Credit Facilities and Secured Notes, subject to Permitted Liens. Liens are subject to the Intercreditor Agreement, and the Term Loan is pari passu with Existing First Lien Obligations.",
+    "figures": [],
+    "quotes": [
+     "equally and ratably with all Indebtedness owing under the Senior Credit Facilities and the Secured Notes",
+     "(iii) the Obligations hereunder shall be pari passu with the Existing First Lien Obligations.",
+     "ARE SUBJECT TO THE PROVISIONS OF THE INTERCREDITOR AGREEMENT."
+    ],
+    "where": "Section 10.01; Section 4.01(g); Pledge and Security Agreement Section 7.01",
+    "confidence": "medium",
+    "gaps": "Junior Lien Intercreditor Agreement terms and full lien release provisions",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      352590,
+      352694
+     ],
+     [
+      376819,
+      376912
+     ],
+     [
+      437844,
+      437905
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "collateral",
+    "found": true,
+    "answer": "Term Loan is secured by first-priority Liens on all Collateral equally and ratably with Senior Credit Facilities and Secured Notes, subject to Permitted Liens and the Intercreditor Agreement, which controls in conflict. Junior-Lien Debt is junior and subordinate on Shared Collateral; Junior-Lien parties may not take enforcement action before 180-day Standstill Period.",
+    "figures": [
+     "180 days"
+    ],
+    "quotes": [
+     "equally and ratably with all Indebtedness owing under the Senior Credit Facilities and the Secured Notes, superior to and prior to the rights of all third Persons and subject to no other Liens than Permitted Liens.",
+     "IN THE EVENT OF ANY CONFLICT OR INCONSISTENCY BETWEEN THE PROVISIONS OF ANY INTERCREDITOR AGREEMENT AND THIS AGREEMENT, THE PROVISIONS OF SUCH INTERCREDITOR AGREEMENT SHALL CONTROL.",
+     "after the passage of a period of 180 days (the \u201cStandstill Period\u201d)"
+    ],
+    "where": "Section 10.01; Section 13.22(b); Junior Lien Intercreditor Agreement Sections 2.1, 3.2",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      352590,
+      352804
+     ],
+     [
+      403337,
+      403518
+     ],
+     [
+      684511,
+      684578
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "guarantors": [
+   {
+    "qid": "guarantors",
+    "found": true,
+    "answer": "Guarantors are Holdings and each Subsidiary Guarantor, which guarantee the Term Loan jointly and severally under Article 11. Signatories include Sabre Holdings Corporation, lastminute.com LLC, PRISM Group, Inc., TVL entities and others; Annex A lists fourteen Loan Party subsidiaries.",
+    "figures": [
+     "fourteen"
+    ],
+    "quotes": [
+     "Guarantor\u201d means Holdings and each Subsidiary Guarantor.",
+     "each of the Guarantors hereby, jointly and severally, unconditionally guarantees to the Lender and the Administrative Agent"
+    ],
+    "where": "Section 1.01 Guarantor; Section 11.01(a); Annex A",
+    "confidence": "high",
+    "gaps": "Non-Guarantor subsidiary joinder under 4.17 is not fully traced.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      70317,
+      70373
+     ],
+     [
+      359657,
+      359780
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "guarantors",
+    "found": true,
+    "answer": "Holdings and each Subsidiary Guarantor jointly and severally, unconditionally guarantee the Term Loan. Annex A to the security agreement lists fourteen subsidiaries as Loan Parties.",
+    "figures": [
+     "fourteen"
+    ],
+    "quotes": [
+     "each of the Guarantors hereby, jointly and severally, unconditionally guarantees to the Lender and the Administrative Agent and its successors and assigns",
+     "Guarantor\u201d means Holdings and each Subsidiary Guarantor.",
+     "List of Subsidiaries that are Loan Parties"
+    ],
+    "where": "Section 11.01(a); Section 1.01 Guarantor; Pledge and Security Agreement Annex A",
+    "confidence": "medium",
+    "gaps": "Exact list of Subsidiary Guarantors under the Credit Agreement",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      359657,
+      359811
+     ],
+     [
+      70317,
+      70373
+     ],
+     [
+      553189,
+      553231
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "guarantors",
+    "found": true,
+    "answer": "Each Guarantor, being Holdings and each Subsidiary Guarantor, jointly and severally and unconditionally guarantees the Term Loan as payment not collection. Guarantor obligations are limited to the maximum not constituting a fraudulent transfer. Signatories named include lastminute.com LLC, PRISM Group, Inc., SabreMark G.P., LLC and others.",
+    "figures": [],
+    "quotes": [
+     "each of the Guarantors hereby, jointly and severally, unconditionally guarantees to the Lender and the Administrative Agent",
+     "the obligations of such Guarantor will be limited to the maximum amount that will"
+    ],
+    "where": "Section 11.01(a); Section 11.02; Section 1.01 Guarantor; signature pages",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      359657,
+      359780
+     ],
+     [
+      364630,
+      364711
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ],
+  "equity_cure": [
+   {
+    "qid": "equity_cure",
+    "found": false,
+    "answer": "No equity cure provision for financial covenants appears in the ledger. Maintenance covenants were not found, so no cure right is stated.",
+    "figures": [],
+    "quotes": [],
+    "where": "Article 6",
+    "confidence": "medium",
+    "gaps": "Equity cure clause absent from excerpt.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   },
+   {
+    "qid": "equity_cure",
+    "found": false,
+    "answer": "No equity cure provision for financial covenant breaches appears in the ledger.",
+    "figures": [],
+    "quotes": [],
+    "where": "Article 6 (no equity cure entry)",
+    "confidence": "low",
+    "gaps": "Any equity cure right",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   },
+   {
+    "qid": "equity_cure",
+    "found": false,
+    "answer": "No equity cure right for financial covenant breaches appears in the excerpt. Article 6 contains no such provision.",
+    "figures": [],
+    "quotes": [],
+    "where": "Article 6",
+    "confidence": "low",
+    "gaps": "Any equity cure provision",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   }
+  ],
+  "dip_milestones": [
+   {
+    "qid": "dip_milestones",
+    "found": false,
+    "answer": "No bankruptcy case milestones such as sale order or plan deadlines found. Intercreditor terms bind junior lenders to DIP financing, with two calendar days' notice adequate, and a 180-day standstill applies.",
+    "figures": [
+     "two (2) calendar days",
+     "180 days"
+    ],
+    "quotes": [
+     "agrees that notice received two (2) calendar days prior to the entry of an order approving such usage of cash collateral or approving such financing shall be adequate notice",
+     "after the passage of a period of 180 days (the \u201cStandstill Period\u201d)"
+    ],
+    "where": "Junior Lien Intercreditor Agreement Sections 6.2, 3.2",
+    "confidence": "medium",
+    "gaps": "No Borrower-level case milestones in the Credit Agreement.",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      737021,
+      737194
+     ],
+     [
+      684511,
+      684578
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   },
+   {
+    "qid": "dip_milestones",
+    "found": true,
+    "answer": "No bankruptcy case milestones appear in the credit agreement. Junior-lien intercreditor only requires two calendar days' notice before a cash collateral or financing order. Bankruptcy defaults under Section 6.01(8) and (9) accelerate the Term Loan.",
+    "figures": [
+     "two (2) calendar days"
+    ],
+    "quotes": [
+     "In the case of an Event of Default specified in clause (8) or (9) of Section 6.01 hereof",
+     "agrees that notice received two (2) calendar days prior to the entry of an order approving such usage of cash collateral or approving such financing shall be adequate notice"
+    ],
+    "where": "Section 6.02; Intercreditor Section 6.2",
+    "confidence": "medium",
+    "gaps": "Full text of Section 6.01(8) and (9)",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      292288,
+      292376
+     ],
+     [
+      737021,
+      737194
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "no",
+    "status": "verified"
+   },
+   {
+    "qid": "dip_milestones",
+    "found": false,
+    "answer": "No bankruptcy case milestones such as sale order or plan deadlines appear. The excerpt only lists bankruptcy Events of Default in Section 6.01(8)-(9) and Junior-Lien standstill and DIP-related terms.",
+    "figures": [],
+    "quotes": [],
+    "where": "Section 6.01(8)-(9); Section 6.02",
+    "confidence": "low",
+    "gaps": "Any milestone deadlines",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "not_found"
+   }
+  ],
+  "governing_law": [
+   {
+    "qid": "governing_law",
+    "found": true,
+    "answer": "The agreement, Term Loan, Guarantees and Security Documents are governed by the laws of the State of New York.",
+    "figures": [],
+    "quotes": [
+     "THIS AGREEMENT, THE TERM LOAN, THE GUARANTEES AND, EXCEPT AS OTHERWISE EXPRESSLY PROVIDED THEREIN, THE SECURITY DOCUMENTS AND OTHER LOAN DOCUMENTS WILL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK."
+    ],
+    "where": "Section 13.07(a)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      382388,
+      382622
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "governing_law",
+    "found": true,
+    "answer": "New York law governs the Credit Agreement and Term Loan, except as otherwise provided. Intercreditor provisions are also governed by New York law, with exclusive jurisdiction in New York courts.",
+    "figures": [],
+    "quotes": [
+     "THIS AGREEMENT, THE TERM LOAN, THE GUARANTEES AND, EXCEPT AS OTHERWISE EXPRESSLY PROVIDED THEREIN, THE SECURITY DOCUMENTS AND OTHER LOAN DOCUMENTS WILL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK.",
+     "THIS AGREEMENT SHALL BE GOVERNED BY, AND CONSTRUED IN ACCORDANCE WITH, THE LAWS OF THE STATE OF NEW YORK."
+    ],
+    "where": "Section 13.07(a); Section 8.12",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      382388,
+      382622
+     ],
+     [
+      779480,
+      779585
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   },
+   {
+    "qid": "governing_law",
+    "found": true,
+    "answer": "New York law governs the Credit Agreement, the Term Loan, the Guarantees and the Security Documents, except as expressly provided otherwise.",
+    "figures": [],
+    "quotes": [
+     "THIS AGREEMENT, THE TERM LOAN, THE GUARANTEES AND, EXCEPT AS OTHERWISE EXPRESSLY PROVIDED THEREIN, THE SECURITY DOCUMENTS AND OTHER LOAN DOCUMENTS WILL BE GOVERNED BY AND CONSTRUED IN ACCORDANCE WITH THE LAWS OF THE STATE OF NEW YORK."
+    ],
+    "where": "Section 13.07(a)",
+    "confidence": "high",
+    "gaps": "",
+    "path": "ledger",
+    "problems": [],
+    "notes": [],
+    "quote_spans": [
+     [
+      382388,
+      382622
+     ]
+    ],
+    "bad_quotes": [],
+    "unsupported": {
+     "elsewhere": [],
+     "nowhere": []
+    },
+    "verdict": "n/a",
+    "status": "verified"
+   }
+  ]
+ }
+}
