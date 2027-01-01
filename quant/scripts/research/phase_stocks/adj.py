@@ -1,5 +1,5 @@
-import pandas as pd,numpy as np,bisect,sys
-R="/home/user/fulcrummemo/quant/research/phase_stocks/"
+import pandas as pd,numpy as np,bisect,sys,os
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../research/phase_stocks/")
 USEY="noy" not in sys.argv
 D=pd.read_csv(R+"prices.csv.gz",dtype={"cusip":str,"sym":str},keep_default_na=False); 
 for c in("first","last","hi","lo","ssq"): D[c]=D[c].astype(float)

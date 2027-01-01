@@ -98,6 +98,10 @@ class Store:
         self.put(key, body)
         return True
 
+    def report(self) -> None:
+        print(f"Bucket: {len(self.sizes)} objects, {sum(self.sizes.values()) / 1e6:.1f} MB of 10,000 MB free. "
+              f"This run made {self.requests} requests of 50,000 free a month.")
+
 
 # ----------------------------------------------------------------- filing text
 
@@ -213,19 +217,23 @@ def pull(store: Store) -> int:
     return 0
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("command", choices=["push", "verify", "pull"])
-    command = ap.parse_args().command
+def require_settings() -> bool:
     missing = [v for v in ("AWS_ACCESS_KEY_ID", "AWS_SECRET_ACCESS_KEY", "ORACLE_S3_ENDPOINT",
                            "ORACLE_S3_REGION", "ORACLE_BUCKET") if not os.environ.get(v)]
     if missing:
         print(f"::error::Not set: {', '.join(missing)}")
+    return not missing
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("command", choices=["push", "verify", "pull"])
+    command = ap.parse_args().command
+    if not require_settings():
         return 1
     store = Store()
     code = {"push": push, "verify": verify, "pull": pull}[command](store)
-    print(f"Bucket: {len(store.sizes)} objects, {sum(store.sizes.values()) / 1e6:.1f} MB of 10,000 MB free. "
-          f"This run made {store.requests} requests of 50,000 free a month.")
+    store.report()
     return code
 
 

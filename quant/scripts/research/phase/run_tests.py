@@ -5,6 +5,9 @@ exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"phase_lib.py"
 import json,sys
 from multiprocessing import Pool
 SETS={"ratios":list(RAT),"ratios+changes":list(RAT)+list(CHG),"+float":list(RAT)+list(CHG)+list(MKT),"filings only":list(FIL)+list(EVT),"all":list(ALL)}
+# The live rank is this set (filings plus three price measures), so it is tested wherever pf.pkl is present.
+HAS_PRICE=all("p_"+k in P for k in PRICE)
+if HAS_PRICE: SETS["all+price"]=list(ALL)+list(PRICE)
 def job(a):
     m,h=a; out={}
     r,y=label(m,h); D0=P[r&(P.yr>=2013)].copy(); D0["y"]=y[D0.index]
@@ -31,7 +34,7 @@ def job(a):
     W["ens"]=(W.groupby("yr")["all|lr"].rank(pct=True)+W.groupby("yr")["all|gb"].rank(pct=True))/2
     cols=[c for c in W if c not in("cik","t","y","yr")]
     big=P.loc[W.index,"debt"]>=250e6
-    KEY=["base3_fy","base3","ratios|gb","filings only|gb","all|gb"]
+    KEY=["base3_fy","base3","ratios|gb","filings only|gb","all|gb"]+(["all+price|gb"] if HAS_PRICE else [])
     ci=boot(W,"y",KEY,n=60 if len(W)>50000 else 200,diff=("all|gb","base3_fy")); ci2=boot(W,"y",["all|gb","ratios|gb"],n=60 if len(W)>50000 else 200,diff=("all|gb","ratios|gb"))
     for c in cols: ci.setdefault(c,[np.nan,np.nan])
     out["oos"]=dict(n=len(W),ev=int(W.y.sum()),evf=int(W.cik[W.y==1].nunique()),base=float(W.y.mean()),diff=list(map(float,ci["diff"])),diff_vs_ratios=list(map(float,ci2["diff"])))

@@ -12,8 +12,10 @@ does, from the tables committed in this repo.
 | Filings, scores, issuers, debt tables | 8 MB | **yes**: the site build reads them and the daily pull request shows them | daily copy in `snapshots/YYYY-MM-DD/`, deleted after 365 days |
 | Claude's verdicts, last copy of each month | 5 MB | current version only | `scores/filings/YYYY-MM.csv.gz`, kept |
 | Weekly watchlist, `src/data/distressRadar.json` | small | current version only | `scores/watchlist/YYYY-MM-DD.json.gz`, kept |
+| Backtest datasets (ratios, filings, prices, phases by company and quarter) | about 1.5 GB of SEC downloads to rebuild | no | `scores/backtests/panels/<id>/`, kept |
+| Every backtest result | small | latest report only | `scores/backtests/runs/<time>.json.gz`, kept |
 
-The two `scores/` sets are the point-in-time record of what the Radar said and when. They must not go
+The `scores/` sets are the record of what the Radar said and when, and of how each test scored. They must not go
 under `snapshots/`, because the bucket's lifecycle rule deletes that folder's objects after a year.
 
 SEC bulk files (about 3 GB) and satellite bands stay in the Actions cache. They can be downloaded
@@ -35,6 +37,15 @@ A paid Oracle account gets 10 GB of Standard storage and 50,000 requests a month
 They need `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` (an Oracle customer secret key; the names are
 what S3 tools expect) plus `ORACLE_S3_ENDPOINT`, `ORACLE_S3_REGION` and `ORACLE_BUCKET`, whose values
 are in `.github/workflows/oracle-store.yml`.
+
+## Backtests
+
+Run the "Phase backtest" workflow with a few words on what is being tested. It fetches the stored
+dataset, runs the tests on that branch's code, stores the result, and prints each AUC with its change from
+the previous run on the same dataset. Results on different datasets are never compared.
+
+The stored files are Parquet, so they can also be read with pandas or DuckDB after
+`backtest_store.py load-panel`. Code: `quant/scripts/backtest_store.py`.
 
 ## Working with filing text
 

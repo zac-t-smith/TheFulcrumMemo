@@ -1,0 +1,7 @@
+# Phase backtest (.github/workflows/phase-backtest.yml). Exact versions, so a change in AUC comes from
+# the idea being tested and not from a library update.
+numpy==2.6.0
+pandas==3.1.2
+pyarrow==27.0.0
+scikit-learn==1.10.0
+boto3>=1.40,<2

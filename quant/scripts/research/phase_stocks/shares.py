@@ -1,6 +1,6 @@
 import gzip,json,glob,os,csv
 from multiprocessing import Pool
-W={int(x) for x in open("/home/user/fulcrummemo/quant/research/phase_stocks/ciks.txt").read().split()}
+W={int(x) for x in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../research/phase_stocks/ciks.txt")).read().split()}
 def f(p):
     c=int(os.path.basename(p).split(".")[0])
     if c not in W: return []
