@@ -172,7 +172,7 @@ function phaseOf(p) {
   const of = phases.counts[p.phase];
   return {
     ph: p.phase, rank: p.rank, of, fifth: p.rank ? Math.ceil((p.rank / of) * 5) : null, was: p.was, relief: p.reliefOnly || undefined,
-    cov: p.cov, lev: p.lev, run: p.runway, z: p.z, rep: p.reported, sig: SHOWN.filter((k) => p.signals[k]).map((k) => [k, p.signals[k]]),
+    cov: p.cov, lev: p.lev, run: p.runway, z: p.z, px: p.chg12 ?? null, rep: p.reported, sig: SHOWN.filter((k) => p.signals[k]).map((k) => [k, p.signals[k]]),
     why: p.why && { s: p.why.signal, d: p.why.filed, f: p.why.form, u: p.why.url, t: p.why.text.replace(/[\u200b\s]+/g, ' ').trim() },
   };
 }
@@ -210,7 +210,7 @@ const meta = {
   secondReads: scores.filter((s) => s.passes_run === '2').length,
   lead: { petitions: petitioners.length, warned: leads.length, medianDays: leads[leads.length >> 1] ?? null },
   radar: Object.fromEntries(['asOf', 'universe', 'scored', 'flagged', 'newThisQuarter', 'prevQuarterEnd', 'backtest', 'liveRecord'].map((k) => [k, radar[k]])),
-  phases: { ...Object.fromEntries(['asOf', 'eventsThrough', 'prevQuarterEnd', 'counts', 'tests'].map((k) => [k, phases[k]])),
+  phases: { ...Object.fromEntries(['asOf', 'eventsThrough', 'pricesThrough', 'priced', 'prevQuarterEnd', 'counts', 'tests'].map((k) => [k, phases[k] ?? null])),
     reliefOnly: phases.companies.filter((p) => p.reliefOnly).length,
     blind: phases.companies.filter((p) => p.phase === 0 && p.cov == null && p.lev == null).length,
     worse: [0, 1, 2, 3, 4].map((k) => phases.companies.filter((p) => p.phase === k && p.was != null && p.was < k).length) },
