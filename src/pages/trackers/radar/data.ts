@@ -126,7 +126,7 @@ export const fmtZ = (v: number | null) => (v == null ? 'n/a' : v < -20 ? 'below 
 export const fmtLeverage = (v: number | null) => (v == null ? 'n/a' : v >= 999 ? 'EBITDA ≤ 0' : `${minus(v.toFixed(1))}×`);
 export const fmtRunway = (v: number | null) => (v == null ? 'No cash burn' : v > 60 ? '60+ months' : v < 1 ? 'Under 1 month' : `${Math.round(v)} month${Math.round(v) === 1 ? '' : 's'}`);
 export const fmtCount = (n: number) => n.toLocaleString('en-US');
-export const fmtChange = (v: number) => (v > 0 ? `+${fmtCount(v)}%` : `${minus(String(v))}%`);
+export const fmtChange = (v: number) => (v > 0 ? `+${fmtCount(v)}%` : v <= -100 ? 'Down more than 99%' : `${minus(String(v))}%`);
 export const edgarUrl = (cik: string) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=&dateb=&owner=include&count=40`;
 
 /* --------------------------------------------------------------- loading */
