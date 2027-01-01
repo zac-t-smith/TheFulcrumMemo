@@ -244,6 +244,23 @@ def main():
         tickers = tickers[: int(sys.argv[1])]
     print(len(tickers), "Nasdaq tickers", flush=True)
 
+    if os.environ.get("CHECK_SPLITS"):  # how do Yahoo's closes behave on a reverse-split day? Ratios only.
+        out = []
+        for t in tickers[:1500]:
+            d = yahoo(t.replace(".", "-"))
+            if d is None or not d.rs.any():
+                continue
+            for i in np.flatnonzero(d.rs.values):
+                if 5 < i < len(d) - 5:
+                    out.append((d.a[i] / d.a[i - 1], d.c[i] / d.c[i - 1], d.c[i - 1], d.a[i + 5] / d.a[i - 5], d.ts[i] >= 1735689600))
+        X = pd.DataFrame(out, columns=["adj_jump", "raw_jump", "raw_before", "adj_10d", "recent"])
+        print(len(X), "reverse splits")
+        print(X.describe(percentiles=[.05, .25, .5, .75, .95]).round(3).to_string())
+        print("adjusted close jumps 3x or more on the day:", (X.adj_jump >= 3).mean().round(3), "| falls to a third or less:", (X.adj_jump <= 1 / 3).mean().round(3))
+        print("raw close jumps 3x or more:", (X.raw_jump >= 3).mean().round(3), "| raw roughly flat (0.5-2x):", X.raw_jump.between(0.5, 2).mean().round(3))
+        print(X.groupby("recent")[["adj_jump", "raw_jump"]].median().round(3).to_string())
+        return
+
     def one(t):
         d = yahoo(t.replace(".", "-"))
         return None if d is None else days(d, t)

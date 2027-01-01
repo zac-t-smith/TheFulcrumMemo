@@ -22,6 +22,8 @@ jobs:
           python-version: "3.11"
       - run: pip install -q pandas numpy
       - run: python quant/scripts/research/tenth_close/tenth_close.py
+        env:
+          CHECK_SPLITS: "1"  # TEMP
       - run: |
           git config user.name "fulcrum-data-bot"
           git config user.email "fulcrum-data-bot@users.noreply.github.com"
