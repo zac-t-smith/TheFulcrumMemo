@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001062993-26-006335",
+ "cik": "1997296",
+ "company": "Medicus Pharma Ltd.",
+ "form": "8-K",
+ "filed_date": "2026-11-30",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm",
+  "chars_total": 7640,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant's Certifying Accountant. (a) Previous Independent Registered Public Accounting Firm On November 24, 2026, Medicus Pharma Ltd. (the \"Company\") dismissed KPMG LLP (\"KPMG\") as the Company's independent registered public accounting firm. The decision to change accountants was recommended by the audit committee (the \"Audit Committee\") of the board of directors (the \"Board\") of the Company, and approved by the Board. KPMG had served as the Company's independent registered public accounting firm since June 4, 2025. The report of KPMG on the consolidated financial statements of the Company as of and for the fiscal year ended December 31, 2025 did not contain an adverse opinion or a disclaimer of opinion, and was not qualified or modified as to uncertainty, audit scope or accounting principles, except that such report, dated March 25, 2026, contained a separate paragraph stating that \"The accompanying consolidated financial statements have been prepared assuming that the Company will continue as a going concern. As discussed in Note 1 to the consolidated financial statements, the Company has incurred significant operating losses and cash outflows from operating activities that raise substantial doubt about its ability to continue as a going concern. Management's plans in regard to these matters are also described in Note 1. The consolidated financial statements do not include any adjustments that might result from the outcome of this uncertainty.\" During the fiscal year ended December 31, 2025 and the subsequent interim period through November 24, 2026, there were (i) no \"disagreements\" (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) between the Company and KPMG on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which, if not resolved to KPMG's satisfaction, would have caused KPMG to make reference to the subject matter of the disagreement in connection with its report on the Company's consolidated financial statements, and (ii) no \"reportable events\" (as defined in Item 304(a)(1)(v) of Regulation S-K). The Company provided KPMG with a copy of the disclosures in this Current Report on Form 8-K prior to its filing with the Securities and Exchange Commission (the \"SEC\") and requested that KPMG furnish the Company with a letter addressed to the SEC stating whether it agrees with the statements made by the Company in this Item 4.01 and, if not, stating the respects in which it does not agree. A copy of KPMG's letter, dated November 30, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Re-Engagement of Former Independent Registered Public Accounting Firm On November 24, 2026, the Board, upon the recommendation of the Audit Committee, approved the re-engagement of EisnerAmper LLP (\"EisnerAmper\") as the Company's independent registered public accounting firm to audit the Company's consolidated financial statements for the fiscal year ending December 31, 2026. The decision to re-engage EisnerAmper was made after taking into account the results of a review process and other business factors. EisnerAmper previously served as the Company's independent registered public accounting firm from December 19, 2024 through June 3, 2025 (the \"Prior EisnerAmper Engagement Period\"). During the Prior EisnerAmper Engagement Period, EisnerAmper audited the Company's consolidated financial statements as of and for the fiscal year ended December 31, 2024 and reviewed the Company's interim condensed consolidated financial statements for the quarterly period ended March 31, 2025. As previously reported in the Company's Current Report on Form 8-K filed with the SEC on June 5, 2025, EisnerAmper's prior engagement ended on June 3, 2025. During the fiscal years ended December 31, 2025 and 2024 and the subsequent interim period through November 24, 2026, other than in the ordinary course of EisnerAmper’s services as the Company’s independent registered public accounting firm during the Prior EisnerAmper Engagement Period, neither the Company nor anyone acting on its behalf consulted with EisnerAmper regarding either (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements, and neither a written report nor oral advice was provided to the Company that EisnerAmper concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was either the subject of a “disagreement” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a “reportable event” (as defined in Item 304(a)(1)(v) of Regulation S-K).",
+    "chars_total": 4867,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/exhibit16-1.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/mdcx-20261124.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/mdcx-20261124_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/mdcx-20261124_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/mdcx-20261124_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/mdcx-20261124_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

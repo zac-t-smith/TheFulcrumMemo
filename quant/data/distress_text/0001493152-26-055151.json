@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-055151",
+ "cik": "1414767",
+ "company": "Netcapital Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm",
+  "chars_total": 8109,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. Engagement of New Independent Registered Public Accounting Firm On December 1, 2026, the Audit Committee of the Board of Directors (the “Audit Committee”) of Netcapital Inc. (the “Company”) approved the engagement of, and the Company engaged, Suri & Co., Chartered Accountants (“Suri”), as the Company’s independent registered public accounting firm. Suri is registered with the Public Company Accounting Oversight Board (“PCAOB”). The engagement was made pursuant to an engagement letter dated November 30, 2026, which was executed by each member of the Audit Committee. Suri has been engaged to audit the consolidated financial statements of the Company and its subsidiaries as of and for the fiscal years ended April 30, 2025 and April 30, 2026. The engagement for the fiscal year ended April 30, 2025 is a re-audit of that year’s consolidated financial statements, as prepared by management, including any restatement adjustments that management determines to be necessary. The engagement for the fiscal year ended April 30, 2026 is an initial audit. Because the opening balances as of May 1, 2024 are treated as unaudited, Suri will also perform audit procedures on the transactions recorded during the fiscal years ended April 30, 2022, 2023 and 2024, including any adjustments made by management for those years, to the extent necessary to obtain sufficient appropriate audit evidence regarding the opening balances and comparative information. Suri will not express an opinion on the financial statements for those earlier fiscal years. Any change in the fiscal years to be audited or reported on would be made through an addendum to the engagement letter. Background As previously reported in the Company’s Current Report on Form 8-K filed with the Securities and Exchange Commission (the “SEC”) on August 18, 2026 (the “August 8-K”), Fruci & Associates II, PLLC (“Fruci”) resigned as the Company’s independent registered public accounting firm effective August 12, 2026. The disclosures required by Item 304(a)(1) of Regulation S-K with respect to Fruci were included in the August 8-K. As previously reported in Amendment No. 1 on Form 8-K/A filed with the SEC on November 17, 2026, the proposed engagement of Adeptus Partners, LLC (“Adeptus”) was not completed. Adeptus did not perform any audit or review services for the Company, did not issue any report on the Company’s financial statements, and will not serve as the Company’s independent registered public accounting firm. Fruci therefore remains the Company’s most recent former independent registered public accounting firm for purposes of Item 304(a) of Regulation S-K, and Suri succeeds Fruci. Item 304(a)(2) of Regulation S-K During the Company’s two most recent fiscal years ended April 30, 2025 and April 30, 2026, and the subsequent interim period through December 1, 2026, neither the Company nor anyone acting on its behalf consulted with Suri regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report nor oral advice was provided to the Company that Suri concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing or financial reporting issue, or (ii) any matter that was either the subject of a “disagreement” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a “reportable event” (as described in Item 304(a)(1)(v) of Regulation S-K). Previously Issued Financial Statements As previously disclosed under Item 4.02 of the August 8-K, the Company’s previously issued audited consolidated financial statements for the fiscal years ended April 30, 2022, 2023, 2024 and 2025, the related audit reports, and the unaudited interim financial statements for the quarterly periods identified in the August 8-K should no longer be relied upon, in each case as and to the extent described in the August 8-K. Suri will not use or place reliance on the reports of Fruci for any of these periods. The Company has authorized Fruci to respond fully to the inquiries of Suri. The Company has not yet filed its Annual Report on Form 10-K for the fiscal year ended April 30, 2026 or its Quarterly Report on Form 10-Q for the quarter ended July 31, 2026. Suri’s fieldwork will begin after management delivers complete draft financial statements, trial balances and supporting records for the periods covered by the engagement. The Company cannot provide assurance as to when the audits will be completed, the nature or amount of any restatement adjustments, or when the Company will file its delinquent periodic reports. Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the scope, timing and completion of the audits of the Company’s financial statements, any restatement of previously issued financial statements, and the filing of the Company’s delinquent periodic reports. These statements are based on current expectations and are subject to risks and uncertainties that could cause actual results to differ materially, including the timing and outcome of the work of the Company’s independent registered public accounting firm and advisors, the availability of records and audit evidence for prior periods, the Company’s liquidity, and the other risks described in the Company’s filings with the SEC. The Company undertakes no obligation to update any forward-looking statement, except as required by law.",
+    "chars_total": 5746,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/ncpl-20261201.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/ncpl-20261201_def.xml",
+   "description": "XBRL DEFINITION FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/ncpl-20261201_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/ncpl-20261201_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

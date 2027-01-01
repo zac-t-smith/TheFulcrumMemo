@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001376474-26-000654",
+ "cik": "1530185",
+ "company": "Globaltek Ventures, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-10-19",
+ "extracted_at": "2026-12-25T02:12:29Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000654/atvk-20261015_8k.htm",
+  "chars_total": 3387,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant (b) Appointment of New Independent Registered Public Accounting Firm Further to the information under Items 4.01 and 4.02 in the Form 8-K dated October 14, 2026 and filed with the Securities and Exchange Commission on October 15, 2026 (the \"October 15 Form 8-K\"), Globaltek Ventures, Inc. (the \"Company\") has engaged Bansal & Co LLP (“Bansal”) as the Company's independent registered public accounting firm to review the interim financial statements of the Company prepared by management for the six months ended June 30, 2026. The engagement terminates upon the completion of the review. Except as discussed in the October 15 Form 8-K, during the fiscal years ended December 31, 2025 and December 31, 2024 and the subsequent interim period through October 15, 2026 (the date of Bansal's engagement), neither the Company nor anyone on its behalf consulted with Bansal regarding (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements, and neither a written report nor oral advice was provided to the Company by Bansal that was an important factor considered by the Company in reaching a decision as to any accounting, auditing, or financial reporting issue, or (ii) any matter that was either the subject of a disagreement, as that term is defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions thereto, or a reportable event, as that term is defined in Item 304(a)(1)(v) of Regulation S-K. - 3 -",
+    "chars_total": 1624,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000654/atvk-20261015_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000654/atvk-20261015_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABELS LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000654/atvk-20261015_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1530185/000137647426000654/atvk-20261015.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

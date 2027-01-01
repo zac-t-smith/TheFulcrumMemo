@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-052894",
+ "cik": "1392694",
+ "company": "SurgePays, Inc.",
+ "form": "8-K",
+ "filed_date": "2026-11-17",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226052894/form8-k.htm",
+  "chars_total": 6401,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. Previous Independent Accounting Firm On November 13, 2026, Sadler, Gibb & Associates, LLC (the “ Former Accounting Firm ”) notified the audit committee of SurgePays, Inc. (the “ Company ”) of its resignation as the Company’s independent registered public accounting firm. The Former Accounting Firm has not rendered any report on the Company’s financial statements as of and for the years ended December 31, 2025, or 2024, or any other period. During the period in which the Former Accounting Firm was engaged (September 11, 2026, through November 13, 2026), and during the fiscal years ended December 31, 2025 and 2024, and the interim period through November 13, 2026, there were no disagreements with the Former Accounting Firm on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure which, if not resolved to the satisfaction of the Former Accounting Firm, would have caused it to make reference to the subject matter of the disagreement in connection with its report. During the period in which the Former Accounting Firm was engaged, there was a reportable event of the type described in Item 304(a)(1)(v)(C) of Regulation S-K. The Former Accounting Firm advised the Company that information had come to its attention that, if further investigated, may materially impact the fairness or reliability of the financial statements to be issued covering the fiscal periods subsequent to the date of the most recent financial statements covered by an audit report. Due to its resignation, the Former Accounting Firm did not expand the scope of its work or conduct such further investigation. The subject matter of the reportable event was the Company’s accounting for the disposition of the ClearLine assets. The Company has authorized the Former Accounting Firm to respond fully to the inquiries of any successor accountant concerning the subject matter of the reportable event. During the fiscal years ended December 31, 2025 and 2024, and the interim period through November 13, 2026, there were no other reportable events of the kind referenced in Item 304(a)(1)(v) of Regulation S-K. The Company provided the Former Accounting Firm a copy of this Current Report on Form 8-K prior to filing and requested that the Former Accounting Firm furnish it with a letter addressed to the Securities and Exchange Commission stating whether it agrees with the disclosures the Company is making in response to Item 304(a) of Reg. S-K, and, if not, stating the respects in which it does not agree. A copy of the letter from the Former Accounting Firm is filed as Exhibit 16.1 hereto. New Independent Accounting Firm On November 13, 2026, the Company engaged Fruci & Associates II, PLLC (the “ New Accounting Firm ”) as its independent registered public accounting firm. The Company has not consulted with the New Accounting Firm during the two most recent fiscal years or during the subsequent interim period through November 13, 2026, regarding (i) the application of accounting principles to a specified transaction, either completed or proposed; (ii) the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report was provided to the Company nor oral advice was provided that the New Accounting Firm concluded was an important factor considered by the Company in reaching a decision as to an accounting, auditing or financial reporting issue; or (iii) any matter that was either the subject of disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or a reportable event (within the meaning of Item 304(a)(1)(v) of Regulation S-K), except that the Company notified the New Accounting Firm of the subject matter of the reportable event described above raised by the Former Accounting Firm to the Company.",
+    "chars_total": 3909,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226052894/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226052894/surg-20261113.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226052894/surg-20261113_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226052894/surg-20261113_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

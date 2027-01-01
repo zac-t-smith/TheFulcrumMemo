@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001104659-26-136595",
+ "cik": "1604191",
+ "company": "GridAI Power Corp.",
+ "form": "8-K",
+ "filed_date": "2026-12-11",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm",
+  "chars_total": 6151,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01. Changes in Registrant’s Certifying Accountant. Resignation of Independent Registered Public Accounting Firm On December 8, 2026, Macias Gini & O’Connell LLP (“MGO”) notified the Audit Committee (the “Audit Committee”) of the Board of Directors of GridAI Power Corp. (the “Company”) that it had resigned, effective immediately, as the Company’s independent registered public accounting firm for the fiscal year ending December 31, 2026. In its resignation letter, MGO stated that its decision was not related to any disagreement regarding accounting principles, financial statement disclosures, internal controls, or management integrity. MGO’s reports on the Company’s consolidated financial statements as of and for the fiscal years ended December 31, 2025 and 2024 did not contain an adverse opinion or a disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope or accounting principles, except that each such report contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern. During the Company’s two most recent fiscal years ended December 31, 2025 and 2024, and the subsequent interim period through December 8, 2026, there were no “disagreements” (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) with MGO on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of MGO, would have caused MGO to make reference to the subject matter of the disagreements in connection with its reports. During the same period, there were no “reportable events” (as defined in Item 304(a)(1)(v) of Regulation S-K), except for the material weakness in the Company’s internal control over financial reporting previously disclosed in Item 9A of the Company’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025, related to the integration of Grid AI Corp., including insufficient accounting resources and processes to ensure the timely and accurate preparation, review, and consolidation of financial information in accordance with U.S. GAAP. The Audit Committee discussed the subject matter of such material weakness with MGO, and the Company has authorized MGO to respond fully to the inquiries of any successor independent registered public accounting firm concerning such matter. As disclosed in the Company’s Quarterly Reports on Form 10-Q for the quarterly periods ended March 31, 2026, June 30, 2026 and September 30, 2026, such material weakness had not been remediated as of September 30, 2026. The Company provided MGO with a copy of the disclosures it is making in this Current Report on Form 8-K prior to the time this report was filed with the Securities and Exchange Commission (the “SEC”) and requested that MGO furnish a letter addressed to the SEC stating whether or not it agrees with the statements made herein. A copy of MGO’s letter, dated December 8, 2026, is filed as Exhibit 16.1 to this Current Report on Form 8-K. Engagement of New Independent Registered Public Accounting Firm The Audit Committee has commenced a process to identify and select a new independent registered public accounting firm with the appropriate experience and expertise to audit the Company following the completion of its recent acquisition of Pronghorn Resources, LLC. The Company will disclose the engagement of a new independent registered public accounting firm in accordance with applicable SEC rules once the engagement has been approved.",
+    "chars_total": 3603,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_ex16-1.htm",
+   "description": "EXHIBIT 16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/fwbi-20261208.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/fwbi-20261208_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/fwbi-20261208_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

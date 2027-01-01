@@ -1,0 +1,53 @@
+{
+ "accession_no": "0001477932-26-006099",
+ "cik": "1035422",
+ "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
+ "form": "8-K",
+ "filed_date": "2026-10-07",
+ "extracted_at": "2026-12-25T02:03:59Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth_8k.htm",
+  "chars_total": 2805,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. CTT Pharmaceutical Holdings, Inc. (OTCQB:CTTH) has parted ways with it’s auditor. There were no disagreements to accounting practices. The auditor is simply not handling SEC reporting companies moving forward. CTT Pharma will start looking for a new auditor and will reach out to another auditor the company has worked with before.",
+    "chars_total": 388,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth_ex161.htm",
+   "description": "LETTER"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth-20261002.xsd",
+   "description": "XBRL TAXONOMY EXTENSION SCHEMA"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth-20261002_lab.xml",
+   "description": "XBRL TAXONOMY EXTENSION LABEL LINKBASE"
+  },
+  {
+   "type": "EX-101.CAL",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth-20261002_cal.xml",
+   "description": "XBRL TAXONOMY EXTENSION CALCULATION LINKBASE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth-20261002_pre.xml",
+   "description": "XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE"
+  },
+  {
+   "type": "EX-101.DEF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1035422/000147793226006099/ctth-20261002_def.xml",
+   "description": "XBRL TAXONOMY EXTENSION DEFINITION LINKBASE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

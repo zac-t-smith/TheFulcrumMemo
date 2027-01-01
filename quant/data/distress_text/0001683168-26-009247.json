@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001683168-26-009247",
+ "cik": "2079546",
+ "company": "Cibatella Corp.",
+ "form": "8-K",
+ "filed_date": "2026-12-03",
+ "extracted_at": "2026-12-25T02:32:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826009247/cibatella_8k.htm",
+  "chars_total": 5542,
+  "items": {
+   "4.01": {
+    "text": "ITEM 4.01 CHANGE IN REGISTRANT’S CERTIFYING ACCOUNTANT. Former Independent Registered Public Accounting Firm On November 24, 2026, Victor Mokuolu, CPA PLLC resigned as the independent accounting firm of Cibatella Corp. (the “Company”). The audit reports of Victor Mokuolu, CPA PLLC on the Company’s financial statements as of and for the fiscal years ended June 30, 2025 and 2026 contained no adverse opinion or disclaimer of opinion and were not qualified or modified as to uncertainty, audit scope or accounting principles. During the Company’s two most recent fiscal years ended June 30, 2025 and 2026 , the Company had no “disagreements” (as described in Item 304 (a)(1)(iv) of Regulation S-K) with Victor Mokuolu, CPA PLLC on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements, if not resolved to the satisfaction of Victor Mokuolu, CPA PLLC , would have caused it to make reference in connection with its opinion to the subject matter of the disagreements. During the Company’s two most recent fiscal years ended June 30, 2025 and 2026 , there was no “reportable event,” as that term is defined in Item 304(a)(1)(v) of Regulation S-K and the instructions related thereto. In accordance with Item 304(a)(3) of Regulation S-K, the Company furnished Victor Mokuolu, CPA PLLC with a copy of this Current Report on Form 8-K on November 24, 2026, providing Victor Mokuolu, CPA PLLC with the opportunity to furnish the Company with a letter addressed to the Securities and Exchange Commission (the “SEC”) stating whether it agrees with the statements made by the Company herein in response to Item 304(a) of Regulation S-K and if not, stating the respects in which it does not agree. Attached as Exhibit 16.1 is a copy of Victor Mokuolu, CPA PLLC ’s letter addressed to the SEC relating to the statements made by the Company in this report. New Independent Registered Public Accounting Firm On November 24 , 2026, the Audit Committee and the Board of Directors of the Company appointed Aloba, Awomolo & Partners (AAP) as its new independent registered public accounting firm to audit and review the Company’s financial statements. During the Company’s two most recent fiscal years ended June 30, 2025 and 2026 , and for the subsequent interim period through the date hereof prior to the engagement of Aloba, Awomolo & Partners (AAP), neither the Company nor anyone on its behalf consulted Aloba, Awomolo & Partners (AAP) regarding (i) the application of accounting principles to a specified transaction, either completed or proposed; or on the type of audit opinion that might be rendered on the consolidated financial statements of the Company, and neither a written report nor oral advice was provided to the Company that Aloba, Awomolo & Partners (AAP) concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issue; or (ii) any matter that was either the subject of a disagreement as defined in Item 304(a)(1)(iv) of Regulation S-K or a reportable event as described in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 3172,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826009247/cibatella_ex1601.htm",
+   "description": "ACCOUNTANT LETTER"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826009247/ciba-20261124.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826009247/ciba-20261124_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2079546/000168316826009247/ciba-20261124_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

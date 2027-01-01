@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-051118",
+ "cik": "1823635",
+ "company": "CXJ GROUP CO., Ltd",
+ "form": "8-K",
+ "filed_date": "2026-11-12",
+ "extracted_at": "2026-12-25T02:24:10Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226051118/form8-k.htm",
+  "chars_total": 6750,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes In Registrant’s Certifying Accountant (a) Resignation of Independent Registered Public Accounting Firm. On November 4, 2026, J & S Associate PLT. (“J&S”) notified CXJ Group Co., Limited (the “Company”) of its resignation as the Company’s independent registered public accounting firm, effective immediately. The resignation of J&S as the Company’s independent registered public accounting firm was approved by the Company’s board directors (the “Board”). The Board wishes to thank J&S for its services. The audit reports of J&S on the consolidated financial statements of the Company as of and for the fiscal years ended May 31, 2026, May 31, 2025 and May 31, 2024, dated September 11, 2026, September 15, 2025 and November 8, 2024, respectively, did not contain any adverse opinion or disclaimer of opinion, and were not qualified or modified as to uncertainty, audit scope or accounting principles, except that each such report contained an explanatory paragraph stating that there was substantial doubt about the Company’s ability to continue as a going concern. For the years ended May 31, 2024, May 31, 2025, May 31, 2026 and the subsequent interim period preceding such resignation, there were no disagreements with J&S on any matter of accounting principles or practices, financial statement disclosure or auditing scope or procedure, which disagreements, if not resolved to J&S’s satisfaction would have caused J&S to make reference to the subject matter of the disagreement in connection with their reports. There were no reportable events as defined in Item 304(a)(1)(v) of Regulation S-K, except for the material weaknesses in the Company’s internal control over financial reporting disclosed in the Company’s Annual Reports on Form 10-K for the fiscal years ended May 31, 2024, 2025 and 2026, as follows: (1) lack of well-established procedures to identify, approve and review related party transactions; (2) inadequate design of controls related to business combination transactions accounting given the accounting complexities of business combinations, including, but not limited to, lack of mindset and methods to assess the value of the business prior to acquisition, inadequate process to determine the purchase price, lack of professional understanding to determine when the control of the business acquired is transferred or when the transaction is completed, and inability to make the appropriate disclosure; and (3) the Board does not have a director who qualifies as an audit committee financial expert as defined in Item 407(d)(5)(ii) of Regulation S-K. The Company provided J&S with the disclosures under this Item 4.01 of Form 8-K and requested that J&S furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether it agrees with the statements made by the Company in this Item 4.01 of Form 8-K and, if not, stating the respects in which it does not agree. J&S’s letter is filed as Exhibit 16.1 to this Current Report on Form 8-K. (b) Appointment of New Independent Registered Public Accounting Firm. On November 5, 2026, the Board approved the appointment of WSJ and Partners (“WSJ”) as the Company’s new independent registered public accounting firm for the fiscal year ending May 31, 2027 (including two quarters’ reports for 2027) with effective immediately. During the Company’s two most recent fiscal years ended May 31, 2025 and 2026 and until the engagement of WSJ, neither the Company nor anyone acting on its behalf consulted with WSJ with respect to: (i) the application of accounting principles to a specified transaction, either completed or proposed, or the type of audit opinion that might be rendered on the Company’s consolidated financial statements, and WSJ did not provide either a written report or oral advice to the Company that WSJ concluded was an important factor considered by the Company in reaching a decision as to any accounting, auditing, or financial reporting issue, or (ii) (a) any matter that was either the subject of a disagreement (as defined in Item 304(a)(1)(iv) of Regulation S-K and the related instructions) or (b) a “reportable event” as described in Item 304(a)(1)(v) of Regulation S-K.",
+    "chars_total": 4216,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226051118/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226051118/ecxj-20261112.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226051118/ecxj-20261112_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1823635/000149315226051118/ecxj-20261112_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

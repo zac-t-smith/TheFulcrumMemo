@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001683168-26-009348",
+ "cik": "2010982",
+ "company": "Palisades Venture Inc.",
+ "form": "8-K",
+ "filed_date": "2026-12-08",
+ "extracted_at": "2026-12-25T02:40:43Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_8k.htm",
+  "chars_total": 6284,
+  "items": {
+   "4.01": {
+    "text": "ITEM 4.01. Changes in Registrant’s Certifying Accountant (1) Previous Independent Auditors : a. On December 1, 2026, the Company was informed that our registered independent public accountant, Raj Gupta & Co has resigned from their position as the Company’s independent auditor b. Raj Gupta and Co.’s report on the financial statements for the year ended December 30, 2025 contained no adverse opinion or disclaimer of opinion and was not qualified or modified as to audit scope or accounting, except that the report contained an explanatory paragraph stating that there was substantial doubt about the Company’s ability to continue as a going concern. c. Our Board of Directors participated in and approved the decision to change independent accountants. Through the period covered by the financial audit for the year ended December 31, 2025, through the review of quarter ended September 30, 2026, and since that date there have been no disagreements with Raj Gupta & Co. on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements if not resolved to the satisfaction of Raj Gupta & Co.. would have caused them to make reference thereto in their report on the financial statements. Through the interim period until December 1, 2026 (the date of notification), there have been no disagreements with Raj Gupta & Co. on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedure, which disagreements if not resolved to the satisfaction of Raj Gupta & Co. would have caused them to make reference thereto in their report on the financial statements. d. We have authorized Raj Gupta & Co. to respond fully to the inquiries of the successor accountant. e. During the years ended December 31, 2025, and the interim period through September 30, 2026, there have been no reportable events with us as set forth in Item 304(a)(1)(iv) of Regulation S-K. f. The Company provided a copy of the foregoing disclosures to Raj Gupta & Co. prior to the date of the filing of this Report and requested that Raj Gupta & Co furnish it with a letter addressed to the Securities & Exchange Commission stating whether or not it agrees with the statements in this Report. A copy of such letter is filed as Exhibit 16.1 to this Form 8-K. (2) New Independent Accountants: a. The Company is currently working with a new firm of auditors who will be announced as soon as they are officially appointed. 2",
+    "chars_total": 2506,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_ex1601.htm",
+   "description": "LETTER FROM RAJ GUPTA & CO REGARDING CHANGE IN CERTIFYING ACCOUNTANT"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/none-20261202.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/none-20261202_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/none-20261202_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}

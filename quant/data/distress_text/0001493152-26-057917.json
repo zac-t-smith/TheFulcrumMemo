@@ -1,0 +1,43 @@
+{
+ "accession_no": "0001493152-26-057917",
+ "cik": "1952853",
+ "company": "Massimo Group",
+ "form": "8-K",
+ "filed_date": "2026-12-22",
+ "extracted_at": "2026-12-25T02:52:34Z",
+ "primary": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/form8-k.htm",
+  "chars_total": 5254,
+  "items": {
+   "4.01": {
+    "text": "Item 4.01 Changes in Registrant’s Certifying Accountant. On December 16, 2026, the audit committee of Massimo Group (the “Company”) selected HCL, PLLC (“HCL”) to serve as the Company’s independent registered public accounting firm. As a result, the audit committee dismissed HHL LLP (“HHL”), with HHL no longer serving as the Company’s independent registered public accounting firm, effective December 18, 2026. HHL’s audit report related to the Company’s financial statements for the year ended December 31, 2025 contained no adverse opinion or disclaimer of opinion, and was not qualified or modified as to uncertainty, audit scope or accounting principles. For the year ended December 31, 2025 and through the date of this Current Report on Form 8-K, the Company has had no “disagreements” (as defined in Regulation S-K, Item 304(a)(1)(iv) and the related instructions) with HHL on any matter of accounting principles or practices, financial statement disclosure, or auditing scope or procedures, which disagreements if not resolved to the satisfaction of HHL would have caused them to make reference thereto in their reports on the financial statements for such periods. There were no reportable events as defined in item 304(a)(1)(v) of Regulation S-K for the year ended December 31, 2025 except for the material weaknesses in internal control over financial reporting for the fiscal year ended December 31, 2025, as disclosed in Part II, Item 9A of the Company’s Annual Report on Form 10-K for the year ended December 31, 2025. For the year ended December 31, 2025, prior to retaining HCL, the Company did not consult with HCL regarding either: (i) the application of accounting principles to a specified transaction, either contemplated or proposed, or the type of audit opinion that might be rendered on the Company’s financial statements, and neither a written report nor oral advice was provided to the Company that HCL concluded was an important factor considered by the Company in reaching a decision as to the accounting, auditing or financial reporting issue; or (ii) any matter that was the subject of a “disagreement” or a “reportable event” (as those terms are defined in Item 304(a)(1)(iv) and (a)(1)(v) of Regulation S-K, respectively). On December 21, 2026, the Company provided HHL with the disclosures contained in this Current Report on Form 8-K disclosing the dismissal of HHL and requested in writing that HHL furnish the Company with a letter addressed to the Securities and Exchange Commission stating whether HHL agrees with the statements made by the Company in this Current Report and, if not, stating the respects, if any, in which HHL does not agree with such statements. HHL’s response is filed as Exhibit 16.1 to this Current Report on Form 8-K.",
+    "chars_total": 2779,
+    "truncated": false
+   }
+  }
+ },
+ "exhibits_listed": [
+  {
+   "type": "EX-16.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/ex16-1.htm",
+   "description": "EX-16.1"
+  },
+  {
+   "type": "EX-101.SCH",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/mamo-20261216.xsd",
+   "description": "XBRL SCHEMA FILE"
+  },
+  {
+   "type": "EX-101.LAB",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/mamo-20261216_lab.xml",
+   "description": "XBRL LABEL FILE"
+  },
+  {
+   "type": "EX-101.PRE",
+   "url": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/mamo-20261216_pre.xml",
+   "description": "XBRL PRESENTATION FILE"
+  }
+ ],
+ "exhibits": [],
+ "exhibits_skipped": 0
+}
