@@ -67,7 +67,7 @@ jobs:
       - name: Rebuild the dataset from SEC data
         if: inputs.rebuild || github.event_name == 'push'
         env:
-          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
         run: |
           cd "$WORK"
           for step in phase/fetch_universe phase/fetch_companies phase/search_filings phase/panel phase/states \
