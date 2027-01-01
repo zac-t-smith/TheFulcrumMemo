@@ -3,9 +3,6 @@ name: Tenth close pilot (research)
 # Research run: does the tenth straight close above $1 look pushed? Writes summary tables only. No site changes.
 on:
   workflow_dispatch:
-  push:  # TEMP: remove before merging
-    branches: [claude/project-thread-63y3vg]
-    paths: [quant/scripts/research/tenth_close/tenth_close.py]
 permissions:
   contents: write
 
