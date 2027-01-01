@@ -65,7 +65,7 @@ jobs:
           mkdir -p "$WORK"/{subs,facts,efts}
 
       - name: Rebuild the dataset from SEC data
-        if: inputs.rebuild || github.event_name == 'push'
+        if: inputs.rebuild
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
         run: |
@@ -80,7 +80,7 @@ jobs:
           python "$Q/backtest_store.py" save-panel
 
       - name: Get the stored dataset
-        if: ${{ !inputs.rebuild && github.event_name != 'push' }}
+        if: ${{ !inputs.rebuild }}
         run: |
           cd "$WORK"
           python "$Q/backtest_store.py" load-panel --id "$DATASET"
