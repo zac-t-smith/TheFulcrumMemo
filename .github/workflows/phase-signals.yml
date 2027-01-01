@@ -4,10 +4,6 @@ name: Phase signals (research)
 # for the phase-backtest companies. No site changes.
 on:
   workflow_dispatch:
-  push:  # TEMP: remove before merging
-    branches: [claude/project-thread-63y3vg]
-    paths: [quant/scripts/research/phase_stocks/fetch_signals.py, .github/workflows/phase-signals.yml]
-
 permissions:
   contents: write
 
