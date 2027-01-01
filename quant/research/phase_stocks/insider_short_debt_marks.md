@@ -2,7 +2,7 @@
 
 Run January 1, 2027. Question: do any of three free data sets improve the Distress Radar ranking beyond filings plus stock price, or pick the beaten-down names that rebound?
 
-**Answer: none of the three improves the ranking for companies that have a stock price. Fund marks on debt do help for companies with no traded stock. None of them finds rebounds reliably.**
+**Answer: none of the three improves the ranking. Fund marks on debt looked helpful for companies with no traded stock in a first test, but that did not survive a stricter re-test (section 4). None of them finds rebounds reliably.**
 
 ## Data
 
@@ -45,6 +45,24 @@ A real build needs one fix first. The raw mark also falls when interest rates ri
 
 Lead time before court (51 filers with fund marks since mid-2021): the stock was down 50% first in 48% of cases, the mark was under 90 first in 24%, same quarter in 29%. Debt marks do not see trouble earlier than the stock.
 
+## 4. Re-test of the stand-in with the interest-rate fix (later on January 1)
+
+The fund reports were pulled again with each holding's coupon and maturity, and loans of any issuer type (833 companies with loans, up from about 450). Each mark became a spread over Treasuries: the yield the mark implies, less the Treasury yield for the same term (3-month bills for floating-rate debt). Two stricter rules were also applied: a mark counts only once the SEC's quarterly data-set file holding it is out (what the weekly job would really see, 5 to 8 months old), and the model was refit each year on earlier years only.
+
+**The gain in section 2 did not hold up.** Companies with no stock price, 2021 to 2025, model refit with the spread as an input:
+
+| Move | Now | With spread | 95% range of gain |
+|---|---|---|---|
+| Healthy gets worse (4,945 rows, 520 cases) | 0.777 | 0.776 | -0.003 to +0.001 |
+| Strained gets worse (1,516 rows, 106 cases) | 0.755 | 0.756 | -0.003 to +0.007 |
+| Anyone to court (7,106 rows, 72 cases) | 0.919 | 0.920 | 0.000 to +0.003 |
+
+A simple unfitted blend of the current score with the spread also showed no reliable gain (strained gets worse 0.756 to 0.763, range -0.051 to +0.056, 39 cases). The raw unadjusted mark still showed a gain in the blend (0.765 to 0.816), but a measure that works only before the interest-rate effect is removed, on 46 cases, is not one to rank on.
+
+Conclusion: keep fund marks out of the ranking. The mark remains a useful fact to show for a company with no stock (section 2: 23% reached court within a year at 70 or less).
+
+Scripts: `marks_standin.py` (refit), `marks_standin_blend.py` (blend).
+
 ## 3. Rebounds (strained or worse, stock down 50% or more in a year)
 
 | Group | Doubled in a year | Halved in a year |
@@ -62,7 +80,7 @@ Returns: buying what insiders bought lagged the S&P 500 in every phase. Shorting
 ## What this means for the radar
 
 1. Leave insider trades and short interest out of the ranking.
-2. Fund debt marks are worth a second look only as the price stand-in for companies with no stock, after the interest-rate fix.
+2. Keep fund debt marks out of the ranking too (section 4). They are worth showing as a fact on pages of companies with no stock.
 3. Three tests now agree (price, debt due dates, these): for listed companies the stock price already holds what these market data sets know. Anything earlier has to come from somewhere the market does not watch closely.
 
 ## Scripts

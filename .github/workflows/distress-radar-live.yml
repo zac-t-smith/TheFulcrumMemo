@@ -83,12 +83,17 @@ jobs:
         continue-on-error: true
         run: python quant/scripts/build_radar_phases.py prices
 
+      # Shown on company pages, not ranked on. If the SEC file is unreachable, last week's marks stay.
+      - name: Fund marks on company debt
+        continue-on-error: true
+        run: python quant/scripts/build_radar_phases.py marks
+
       - name: Phase and rank within phase
         run: python quant/scripts/build_radar_phases.py score
 
       - name: Commit if changed
         run: |
-          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv src/data/distressPhases.json quant/data/phase_events.csv quant/data/phase_prices.csv"
+          FILES="src/data/distressRadar.json quant/research/ch11_recent.csv quant/research/ch11_recent_classified.csv src/data/distressPhases.json quant/data/phase_events.csv quant/data/phase_prices.csv quant/data/phase_marks.csv"
           if [[ -z "$(git status --porcelain $FILES)" ]]; then
             echo "No changes."; exit 0
           fi

@@ -172,7 +172,7 @@ function phaseOf(p) {
   const of = phases.counts[p.phase];
   return {
     ph: p.phase, rank: p.rank, of, fifth: p.rank ? Math.ceil((p.rank / of) * 5) : null, was: p.was, relief: p.reliefOnly || undefined,
-    cov: p.cov, lev: p.lev, run: p.runway, z: p.z, px: p.chg12 ?? null, rep: p.reported, sig: SHOWN.filter((k) => p.signals[k]).map((k) => [k, p.signals[k]]),
+    cov: p.cov, lev: p.lev, run: p.runway, z: p.z, px: p.chg12 ?? null, mk: p.marks ? { p: p.marks.mark, lo: p.marks.low, s: p.marks.spread, f: p.marks.funds, n: p.marks.holdings, d: p.marks.asOf, df: p.marks.defaulted || undefined } : undefined, rep: p.reported, sig: SHOWN.filter((k) => p.signals[k]).map((k) => [k, p.signals[k]]),
     why: p.why && { s: p.why.signal, d: p.why.filed, f: p.why.form, u: p.why.url, t: p.why.text.replace(/[\u200b\s]+/g, ' ').trim() },
   };
 }
