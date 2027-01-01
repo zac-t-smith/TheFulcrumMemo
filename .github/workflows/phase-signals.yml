@@ -1,0 +1,41 @@
+name: Phase signals (research)
+
+# Research run: insider trades, short interest and fund marks on company debt
+# for the phase-backtest companies. No site changes.
+on:
+  workflow_dispatch:
+  push:  # TEMP: remove before merging
+    branches: [claude/project-thread-63y3vg]
+    paths: [quant/scripts/research/phase_stocks/fetch_signals.py, .github/workflows/phase-signals.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        what: [insider, short, nport]
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache/restore@v4
+        with:
+          path: quant/.cache/sec
+          key: sec-bulk-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            sec-bulk-${{ runner.os }}-
+      - run: python quant/scripts/research/phase_stocks/fetch_signals.py ${{ matrix.what }}
+      - run: |
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add quant/research/phase_stocks
+          git commit -m "phase signals: ${{ matrix.what }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push && break; sleep 7; done
