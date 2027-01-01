@@ -1,7 +1,7 @@
 """Throttled SEC requests (user agent from SEC_USER_AGENT).
 Run from the work folder (see README.md)."""
 import os,time,threading,gzip,json,urllib.request,urllib.error
-UA=os.environ["SEC_USER_AGENT"]; _l=threading.Lock(); _n=[0.0]; GAP=float(os.environ.get("GAP","0.1333"))
+UA=os.environ["SEC_USER_AGENT"].strip(); _l=threading.Lock(); _n=[0.0]; GAP=float(os.environ.get("GAP","0.1333"))
 def get(url,missing=(404,)):
     for a in range(8):
         with _l:

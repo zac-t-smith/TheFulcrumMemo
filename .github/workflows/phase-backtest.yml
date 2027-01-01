@@ -1,0 +1,92 @@
+# Tests the Distress Radar's phase models on a dataset kept in the private Oracle bucket, and stores the
+# result there, so every AUC can be compared with earlier ones on identical data.
+#
+# Normal run: fetch the stored dataset, run the tests on this branch's code, print the comparison in the
+# run summary. To try an idea, change run_tests.py or phase_lib.py on a branch and run this on it.
+# Rebuild: make the dataset again from SEC data first (about an hour). Needed only when panel.py,
+# states.py or the committed filing checks change.
+#
+# This repo is public, and so is the summary. Print scores here, never lists of today's companies.
+name: Phase backtest
+
+on:
+  workflow_dispatch:
+    inputs:
+      label:
+        description: 'What is being tested, in a few words'
+        required: false
+        default: ''
+      dataset:
+        description: 'Stored dataset id (blank = newest)'
+        required: false
+        default: ''
+      rebuild:
+        description: 'Rebuild the dataset from SEC data first (about an hour)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phase-backtest
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      ORACLE_S3_ENDPOINT: https://idawswxpzk9u.compat.objectstorage.us-ashburn-1.oci.customer-oci.com
+      ORACLE_S3_REGION: us-ashburn-1
+      ORACLE_BUCKET: distress-radar
+      # One thread per model; run_tests.py already uses a process per core.
+      OMP_NUM_THREADS: 1
+      LABEL: ${{ inputs.label }}
+      DATASET: ${{ inputs.dataset }}
+      Q: ${{ github.workspace }}/quant/scripts
+      WORK: ${{ github.workspace }}/../phase-work
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install
+        run: |
+          pip install -q -r quant/requirements-backtest.txt
+          mkdir -p "$WORK"/{subs,facts,efts}
+
+      - name: Rebuild the dataset from SEC data
+        if: inputs.rebuild
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+        run: |
+          cd "$WORK"
+          for step in phase/fetch_universe phase/fetch_companies phase/search_filings phase/panel phase/states \
+                      phase_stocks/shares phase_stocks/adj phase_stocks/pf; do
+            echo "== $step ($(date -u +%H:%M))"
+            # Some steps print company tables, and this log is public. Show only the last line of each.
+            python "$Q/research/$step.py" > log.txt 2>&1 || { tail -5 log.txt; exit 1; }
+            tail -1 log.txt | cut -c1-200
+          done
+          python "$Q/backtest_store.py" save-panel
+
+      - name: Get the stored dataset
+        if: ${{ !inputs.rebuild }}
+        run: |
+          cd "$WORK"
+          python "$Q/backtest_store.py" load-panel --id "$DATASET"
+
+      - name: Run the tests
+        run: |
+          cd "$WORK"
+          python "$Q/research/phase/run_tests.py" | tail -3
+
+      - name: Store the result and compare
+        run: |
+          cd "$WORK"
+          python "$Q/backtest_store.py" record --label "$LABEL"

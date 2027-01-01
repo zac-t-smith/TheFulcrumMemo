@@ -1,5 +1,9 @@
 # Phase backtest: how to rerun
 
+**Short way:** run the "Phase backtest" workflow on GitHub. It fetches the dataset (`rows.pkl`, `pf.pkl`, `events.json`) from the Oracle bucket, runs step 8 and compares the result with earlier runs on the same dataset. Tick "rebuild" to redo steps 1 to 4, 7 and 10b first. Steps 5 and 6 are only needed for new filings; their output is committed. The dataset's end date is fixed in `panel.py` and `states.py`.
+
+**By hand:**
+
 Work in a scratch folder outside git (about 1.5 GB). Needs `SEC_USER_AGENT`, plus pandas, numpy, scikit-learn, matplotlib.
 
     P=$PWD/quant/scripts/research/phase; mkdir -p ~/phase-work/{subs,facts,efts}; cd ~/phase-work

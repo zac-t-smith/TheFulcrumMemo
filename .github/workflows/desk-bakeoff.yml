@@ -5,7 +5,8 @@ name: Desk Reader Bake-off
 #
 # It spends Claude API money, capped by budget_usd in the request file, so it starts only when
 # quant/research/desk_bakeoff/run_request.json itself changes on a claude/ branch, or by hand.
-# A merge to main never starts it.
+# A merge to main never starts it. Nor does bringing a branch up to date with main: GitHub counts that
+# as a change to the request file, so the check job stops a push whose request is the one already on main.
 
 on:
   workflow_dispatch:
@@ -21,7 +22,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.new.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: new
+        env:
+          F: quant/research/desk_bakeoff/run_request.json
+        run: |
+          git fetch -q --depth=1 origin main
+          git show "FETCH_HEAD:$F" > "$RUNNER_TEMP/main.json"
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && cmp -s "$F" "$RUNNER_TEMP/main.json"; then
+            echo "::notice::The request is the one already on main, so no paid run was started."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   bakeoff:
+    needs: check
+    if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
