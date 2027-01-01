@@ -160,7 +160,38 @@ def short():
 
 # -------------------------------------------------------------------- nport
 KEEP_CAT = {"DBT", "LON"}
-_name = _cusip = None
+_name = _cusip = _curve = None
+FRED = Path(__file__).resolve().parents[3] / "data"
+
+
+def curve():
+    """Month-end Treasury yields (3 months, 2 years, 10 years) from the FRED files in quant/data."""
+    def load(nm):
+        o = {}
+        for r in csv.DictReader(open(FRED / f"fred_{nm}.csv")):
+            v = num(r.get("value") or r.get(nm))
+            d = r.get("date") or r.get("DATE") or r.get("observation_date")
+            if v is not None and d:
+                o[int(d[:4]) * 100 + int(d[5:7])] = v  # the last day of the month wins
+        return o
+    t10, s2, s3 = load("DGS10"), load("T10Y2Y"), load("T10Y3M")
+    return {ym: (t10[ym] - s3[ym], t10[ym] - s2[ym], t10[ym]) for ym in t10 if ym in s2 and ym in s3}
+
+
+def treasury(ym, t):
+    c = _curve.get(ym) or _curve[max(k for k in _curve if k <= ym)]
+    if t <= 0.25:
+        return c[0]
+    if t <= 2:
+        return c[0] + (c[1] - c[0]) * (t - 0.25) / 1.75
+    if t <= 10:
+        return c[1] + (c[2] - c[1]) * (t - 2) / 8
+    return c[2]
+
+
+def med(a):
+    p = sorted(a)
+    return p[len(p) // 2] if p else ""
 
 
 def nport_one(job):
@@ -183,7 +214,7 @@ def nport_one(job):
     for r in it:
         d, fd = when(r[ir]), when(r[ifd])
         if d:
-            sub[r[ia]] = (d.year * 100 + d.month, f"{fd:%Y%m%d}" if fd else "")
+            sub[r[ia]] = (d.year * 100 + d.month, f"{fd:%Y%m%d}" if fd else "", d)
     it = rows(z, "FUND_REPORTED_HOLDING"); h = next(it)
     g = {k: h.index(k) for k in ("ACCESSION_NUMBER", "HOLDING_ID", "ISSUER_NAME", "ISSUER_CUSIP", "BALANCE", "UNIT", "CURRENCY_CODE", "CURRENCY_VALUE", "ASSET_CAT", "ISSUER_TYPE", "FAIR_VALUE_LEVEL")}
     hold, cats, total, how = {}, defaultdict(int), 0, defaultdict(int)
@@ -193,7 +224,7 @@ def nport_one(job):
             continue
         cat = r[g["ASSET_CAT"]]
         cats[(cat, r[g["ISSUER_TYPE"]], r[g["UNIT"]])] += 1
-        if cat not in KEEP_CAT or r[g["ISSUER_TYPE"]] != "CORP" or r[g["UNIT"]] != "PA" or r[g["CURRENCY_CODE"]] != "USD" or r[g["ACCESSION_NUMBER"]] not in sub:
+        if cat not in KEEP_CAT or (cat == "DBT" and r[g["ISSUER_TYPE"]] != "CORP") or r[g["UNIT"]] != "PA" or r[g["CURRENCY_CODE"]] != "USD" or r[g["ACCESSION_NUMBER"]] not in sub:
             continue
         c = _name.get(norm(r[g["ISSUER_NAME"]]))
         via = "name"
@@ -208,26 +239,54 @@ def nport_one(job):
         if px > 130:  # convertibles trading on the stock, or a unit error
             continue
         how[via] += 1
-        hold[r[g["HOLDING_ID"]]] = [c, sub[r[g["ACCESSION_NUMBER"]]], cat, bal, val, px, r[g["FAIR_VALUE_LEVEL"]] == "3", r[g["ACCESSION_NUMBER"]], 0, 0, 0]
+        hold[r[g["HOLDING_ID"]]] = [c, sub[r[g["ACCESSION_NUMBER"]]], cat, bal, val, px, r[g["FAIR_VALUE_LEVEL"]] == "3", r[g["ACCESSION_NUMBER"]], 0, 0, 0, None, None]
     it = rows(z, "DEBT_SECURITY"); h = next(it)
     ih, idf, iar, ipk = h.index("HOLDING_ID"), h.index("IS_DEFAULT"), h.index("ARE_ANY_INTEREST_PAYMENT"), h.index("IS_ANY_PORTION_INTEREST_PAID")
+    imt, ict, irt = h.index("MATURITY_DATE"), h.index("COUPON_TYPE"), h.index("ANNUALIZED_RATE")
+    kinds = defaultdict(int)
     for r in it:
         x = hold.get(r[ih])
         if x:
             x[8], x[9], x[10] = int(r[idf].strip().upper() == "Y"), int(r[iar].strip().upper() == "Y"), int(r[ipk].strip().upper() == "Y")
+            # Spread over Treasuries: what the mark implies the debt yields, less the Treasury yield
+            # for the same term (3-month bills for floating-rate debt). Takes the interest-rate
+            # effect out of the price.
+            kind, mat, rate = r[ict].strip().lower(), when(r[imt]), num(r[irt])
+            kinds[kind] += 1
+            if mat and rate is not None and 0 <= rate < 40 and kind in ("fixed", "floating", "variable") and x[5] > 0.5:
+                t = min(max((mat - x[1][2]).days / 365.25, 1.0), 30.0)
+                y = 100 * (rate + (100 - x[5]) / t) / ((100 + x[5]) / 2)
+                x[11] = max(-5.0, min(60.0, y - treasury(x[1][0], 0.25 if kind != "fixed" else t)))
+                x[12] = t
+    try:  # convertibles trade on the stock, so their spread says nothing
+        it = rows(z, "CONVERTIBLE_SECURITY_CURRENCY"); h = next(it); ih = h.index("HOLDING_ID")
+        for r in it:
+            x = hold.get(r[ih])
+            if x:
+                x[11] = None
+    except (StopIteration, ValueError):
+        pass
     z.close(); tmp.unlink()
     A = {}
-    for c, (ym, fd), cat, bal, val, px, l3, acc, df, ar, pk in hold.values():
-        a = A.setdefault((c, ym, cat), [array("f"), set(), 0.0, 0.0, 0, 0, 0, 0, fd or "99999999"])
-        a[0].append(px); a[1].add(acc); a[2] += bal; a[3] += val; a[4] += df; a[5] += ar; a[6] += pk; a[7] += l3
-        if fd and fd < a[8]:
-            a[8] = fd
+    for c, (ym, fd, _), cat, bal, val, px, l3, acc, df, ar, pk, sp, t in hold.values():
+        for k in (cat, "ALL"):
+            a = A.setdefault((c, ym, k), [array("f"), set(), 0.0, 0.0, 0, 0, 0, 0, fd or "99999999", array("f"), array("f"), fd or "0"])
+            a[0].append(px); a[1].add(acc); a[2] += bal; a[3] += val; a[4] += df; a[5] += ar; a[6] += pk; a[7] += l3
+            if fd and fd < a[8]:
+                a[8] = fd
+            if fd and fd > a[11]:
+                a[11] = fd
+            if sp is not None:
+                a[9].append(sp); a[10].append(t)
+    print(q, "coupon kinds:", dict(kinds), flush=True)
     print(q, f"{total:,} holdings, {len(hold):,} matched ({dict(how)}), {len(A):,} company-months; top kinds:", sorted(cats.items(), key=lambda kv: -kv[1])[:6], flush=True)
     return A
 
 
 def nport():
-    global _name, _cusip
+    global _name, _cusip, _curve
+    _curve = curve()
+    print(len(_curve), "months of Treasury yields, last", max(_curve), _curve[max(_curve)], flush=True)
     _, name = companies()
     _name = {n: next(iter(c)) for n, c in name.items() if len(c) == 1}
     cu = defaultdict(set)
@@ -248,12 +307,13 @@ def nport():
                     m[0].extend(a[0]); m[1] |= a[1]
                     for i in range(2, 8):
                         m[i] += a[i]
-                    m[8] = min(m[8], a[8])
+                    m[8] = min(m[8], a[8]); m[9].extend(a[9]); m[10].extend(a[10]); m[11] = max(m[11], a[11])
     with gzip.open(D / "debt_marks.csv.gz", "wt", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow("cik,ym,cat,n,funds,face,value,p_med,p_min,p_max,n_default,n_arrears,n_pik,n_level3,first_filed".split(","))
+        w = csv.writer(f, lineterminator="\n"); w.writerow("cik,ym,cat,n,funds,face,value,p_med,p_min,p_max,n_default,n_arrears,n_pik,n_level3,first_filed,last_filed,s_n,s_med,s_max,term".split(","))
         for (c, ym, cat), a in sorted(M.items()):
             p = sorted(a[0])
-            w.writerow([c, ym, cat, len(p), len(a[1]), round(a[2]), round(a[3]), round(p[len(p) // 2], 2), round(p[0], 2), round(p[-1], 2), a[4], a[5], a[6], a[7], a[8]])
+            w.writerow([c, ym, cat, len(p), len(a[1]), round(a[2]), round(a[3]), round(p[len(p) // 2], 2), round(p[0], 2), round(p[-1], 2), a[4], a[5], a[6], a[7], a[8], a[11], len(a[9]),
+                        round(med(a[9]), 2) if a[9] else "", round(max(a[9]), 2) if a[9] else "", round(med(a[10]), 1) if a[10] else ""])
     print(len(M), "rows", len({k[0] for k in M}), "companies")
 
 
