@@ -3,9 +3,6 @@ name: Late-filing notice text (research)
 # Research run: the explanation text of late-filing notices, for a wording test. No site changes.
 on:
   workflow_dispatch:
-  push:  # TEMP: remove before merging
-    branches: [claude/project-thread-63y3vg]
-    paths: [quant/scripts/research/nt_wording/fetch_nt_text.py, .github/workflows/nt-wording.yml]
 permissions:
   contents: write
 
