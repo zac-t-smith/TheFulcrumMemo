@@ -24,10 +24,6 @@ on:
         description: 'Rebuild the dataset from SEC data first (about an hour)'
         type: boolean
         default: false
-  # TEMPORARY, for the first run from this branch: a new workflow cannot be started by hand until it is on main.
-  push:
-    branches: [claude/project-thread-mlculd]
-    paths: ['.github/workflows/phase-backtest.yml']
 
 permissions:
   contents: read
