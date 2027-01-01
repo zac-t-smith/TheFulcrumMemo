@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:  # TEMP: remove before merging
     branches: [claude/project-thread-63y3vg]
-    paths: [quant/scripts/research/tenth_close/tenth_close.py, .github/workflows/tenth-close.yml]
+    paths: [quant/scripts/research/tenth_close/tenth_close.py]
 permissions:
   contents: write
 
@@ -22,8 +22,6 @@ jobs:
           python-version: "3.11"
       - run: pip install -q pandas numpy
       - run: python quant/scripts/research/tenth_close/tenth_close.py
-        env:
-          CHECK_SPLITS: "1"  # TEMP
       - run: |
           git config user.name "fulcrum-data-bot"
           git config user.email "fulcrum-data-bot@users.noreply.github.com"

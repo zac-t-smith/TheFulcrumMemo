@@ -154,7 +154,8 @@ def extra(U, E):
     for lab, x in t.items():
         md.append(f"| {lab} | {x['a']:.4f} | {x['b']:.4f} | {x['a'] - x['b']:+.4f} | {x['lo']:+.4f} to {x['hi']:+.4f} | {x['n_a']} | {x['tickers_a']} |")
     N = E[(E.kind == "notice") & (E.full == 1)]
-    q = lambda s: f"median {s.median():+.1%}, mean {s.mean():+.1%}, lost half or more {(s <= -0.5).mean():.0%}"  # noqa: E731
+    # Medians and shares only: about 1 split in 100 is mis-dated in Yahoo's adjusted closes, which wrecks a mean.
+    q = lambda s: f"median {s.dropna().median():+.1%}, lost half or more {(s.dropna() <= -0.5).mean():.0%}, gained {(s.dropna() > 0).mean():.0%} ({s.notna().sum():,} cases)"  # noqa: E731
     md.extend(["", "## What follows", "", f"After the 30th close under $1 ({len(N):,} cases with a year of prices after, {N.tk.nunique():,} tickers):",
                f"- within a year: {N.flag2.mean():.0%} did a reverse split, {(N.flag.eq(1) & N.flag2.eq(0)).mean():.0%} regained with 10 straight closes at $1 or more and no reverse split, {(N.flag.eq(0) & N.flag2.eq(0)).mean():.0%} did neither",
                f"- stock over the next 60 trading days: {q(N.r1)}", f"- over 120 days: {q(N.r2)}", f"- over 250 days: {q(N.r3)}"])
