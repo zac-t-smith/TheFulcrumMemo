@@ -1,0 +1,384 @@
+{
+ "cbp": {
+  "source": "https://www.cbp.gov/sites/default/files/2026-12/nationwide-encounters-fy24-fy27-nov-aor.csv",
+  "page": "https://www.cbp.gov/document/stats/nationwide-encounters",
+  "checked": "2026-12-29T15:16:36Z",
+  "rows": [
+   {
+    "m": "2023-10",
+    "total": 18064,
+    "sw": 12489,
+    "north": 28,
+    "other": 5547,
+    "miamiSector": 4,
+    "miamiPorts": 4392
+   },
+   {
+    "m": "2023-11",
+    "total": 20072,
+    "sw": 14501,
+    "north": 24,
+    "other": 5547,
+    "miamiSector": 4,
+    "miamiPorts": 4460
+   },
+   {
+    "m": "2023-12",
+    "total": 25048,
+    "sw": 17564,
+    "north": 26,
+    "other": 7458,
+    "miamiSector": 14,
+    "miamiPorts": 6226
+   },
+   {
+    "m": "2024-01",
+    "total": 22942,
+    "sw": 15028,
+    "north": 33,
+    "other": 7881,
+    "miamiSector": 68,
+    "miamiPorts": 6524
+   },
+   {
+    "m": "2024-02",
+    "total": 20817,
+    "sw": 13972,
+    "north": 49,
+    "other": 6796,
+    "miamiSector": 40,
+    "miamiPorts": 5883
+   },
+   {
+    "m": "2024-03",
+    "total": 19560,
+    "sw": 13409,
+    "north": 17,
+    "other": 6134,
+    "miamiSector": 27,
+    "miamiPorts": 5291
+   },
+   {
+    "m": "2024-04",
+    "total": 17873,
+    "sw": 11359,
+    "north": 31,
+    "other": 6483,
+    "miamiSector": 69,
+    "miamiPorts": 5598
+   },
+   {
+    "m": "2024-05",
+    "total": 18984,
+    "sw": 11465,
+    "north": 31,
+    "other": 7488,
+    "miamiSector": 23,
+    "miamiPorts": 6467
+   },
+   {
+    "m": "2024-06",
+    "total": 17559,
+    "sw": 11316,
+    "north": 37,
+    "other": 6206,
+    "miamiSector": 28,
+    "miamiPorts": 5177
+   },
+   {
+    "m": "2024-07",
+    "total": 15639,
+    "sw": 10509,
+    "north": 37,
+    "other": 5093,
+    "miamiSector": 40,
+    "miamiPorts": 4169
+   },
+   {
+    "m": "2024-08",
+    "total": 11742,
+    "sw": 10423,
+    "north": 49,
+    "other": 1270,
+    "miamiSector": 35,
+    "miamiPorts": 1028
+   },
+   {
+    "m": "2024-09",
+    "total": 9315,
+    "sw": 8960,
+    "north": 36,
+    "other": 319,
+    "miamiSector": 49,
+    "miamiPorts": 225
+   },
+   {
+    "m": "2024-10",
+    "total": 8246,
+    "sw": 8039,
+    "north": 31,
+    "other": 176,
+    "miamiSector": 3,
+    "miamiPorts": 137
+   },
+   {
+    "m": "2024-11",
+    "total": 8348,
+    "sw": 8213,
+    "north": 24,
+    "other": 111,
+    "miamiSector": 4,
+    "miamiPorts": 86
+   },
+   {
+    "m": "2024-12",
+    "total": 8975,
+    "sw": 8798,
+    "north": 43,
+    "other": 134,
+    "miamiSector": 33,
+    "miamiPorts": 76
+   },
+   {
+    "m": "2025-01",
+    "total": 6294,
+    "sw": 6136,
+    "north": 19,
+    "other": 139,
+    "miamiSector": 63,
+    "miamiPorts": 54
+   },
+   {
+    "m": "2025-02",
+    "total": 148,
+    "sw": 111,
+    "north": 12,
+    "other": 25,
+    "miamiSector": 3,
+    "miamiPorts": 11
+   },
+   {
+    "m": "2025-03",
+    "total": 132,
+    "sw": 73,
+    "north": 10,
+    "other": 49,
+    "miamiSector": 21,
+    "miamiPorts": 17
+   },
+   {
+    "m": "2025-04",
+    "total": 129,
+    "sw": 90,
+    "north": 10,
+    "other": 29,
+    "miamiSector": 7,
+    "miamiPorts": 11
+   },
+   {
+    "m": "2025-05",
+    "total": 150,
+    "sw": 97,
+    "north": 9,
+    "other": 44,
+    "miamiSector": 16,
+    "miamiPorts": 12
+   },
+   {
+    "m": "2025-06",
+    "total": 139,
+    "sw": 65,
+    "north": 15,
+    "other": 59,
+    "miamiSector": 29,
+    "miamiPorts": 18
+   },
+   {
+    "m": "2025-07",
+    "total": 116,
+    "sw": 50,
+    "north": 15,
+    "other": 51,
+    "miamiSector": 30,
+    "miamiPorts": 9
+   },
+   {
+    "m": "2025-08",
+    "total": 154,
+    "sw": 106,
+    "north": 9,
+    "other": 39,
+    "miamiSector": 17,
+    "miamiPorts": 15
+   },
+   {
+    "m": "2025-09",
+    "total": 225,
+    "sw": 166,
+    "north": 9,
+    "other": 50,
+    "miamiSector": 37,
+    "miamiPorts": 8
+   },
+   {
+    "m": "2025-10",
+    "total": 197,
+    "sw": 124,
+    "north": 7,
+    "other": 66,
+    "miamiSector": 30,
+    "miamiPorts": 31
+   },
+   {
+    "m": "2025-11",
+    "total": 167,
+    "sw": 95,
+    "north": 10,
+    "other": 62,
+    "miamiSector": 43,
+    "miamiPorts": 13
+   },
+   {
+    "m": "2025-12",
+    "total": 156,
+    "sw": 84,
+    "north": 2,
+    "other": 70,
+    "miamiSector": 56,
+    "miamiPorts": 7
+   },
+   {
+    "m": "2026-01",
+    "total": 145,
+    "sw": 73,
+    "north": 7,
+    "other": 65,
+    "miamiSector": 31,
+    "miamiPorts": 26
+   },
+   {
+    "m": "2026-02",
+    "total": 123,
+    "sw": 78,
+    "north": 7,
+    "other": 38,
+    "miamiSector": 27,
+    "miamiPorts": 8
+   },
+   {
+    "m": "2026-03",
+    "total": 151,
+    "sw": 78,
+    "north": 7,
+    "other": 66,
+    "miamiSector": 47,
+    "miamiPorts": 12
+   },
+   {
+    "m": "2026-04",
+    "total": 189,
+    "sw": 99,
+    "north": 11,
+    "other": 79,
+    "miamiSector": 60,
+    "miamiPorts": 16
+   },
+   {
+    "m": "2026-05",
+    "total": 173,
+    "sw": 101,
+    "north": 8,
+    "other": 64,
+    "miamiSector": 28,
+    "miamiPorts": 31
+   },
+   {
+    "m": "2026-06",
+    "total": 153,
+    "sw": 106,
+    "north": 5,
+    "other": 42,
+    "miamiSector": 19,
+    "miamiPorts": 16
+   },
+   {
+    "m": "2026-07",
+    "total": 153,
+    "sw": 87,
+    "north": 12,
+    "other": 54,
+    "miamiSector": 25,
+    "miamiPorts": 18
+   },
+   {
+    "m": "2026-08",
+    "total": 156,
+    "sw": 71,
+    "north": 10,
+    "other": 75,
+    "miamiSector": 42,
+    "miamiPorts": 25
+   },
+   {
+    "m": "2026-09",
+    "total": 102,
+    "sw": 50,
+    "north": 4,
+    "other": 48,
+    "miamiSector": 21,
+    "miamiPorts": 19
+   },
+   {
+    "m": "2026-10",
+    "total": 133,
+    "sw": 46,
+    "north": 4,
+    "other": 83,
+    "miamiSector": 53,
+    "miamiPorts": 21
+   },
+   {
+    "m": "2026-11",
+    "total": 106,
+    "sw": 61,
+    "north": 6,
+    "other": 39,
+    "miamiSector": 21,
+    "miamiPorts": 9
+   }
+  ]
+ },
+ "uscg": {
+  "feed": "https://content.govdelivery.com/accounts/USDHSCG/feed.rss",
+  "checked": "2026-12-29T15:16:36Z",
+  "watchingSince": "2026-12-29",
+  "releases": [],
+  "fyHistory": [
+   {
+    "fy": 2016,
+    "cubans": 5396
+   },
+   {
+    "fy": 2017,
+    "cubans": 1468
+   },
+   {
+    "fy": 2018,
+    "cubans": 259
+   },
+   {
+    "fy": 2019,
+    "cubans": 313
+   },
+   {
+    "fy": 2020,
+    "cubans": 49
+   },
+   {
+    "fy": 2021,
+    "cubans": 838
+   }
+  ],
+  "fyHistorySource": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/329eca7"
+ }
+}

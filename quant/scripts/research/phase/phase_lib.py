@@ -4,7 +4,12 @@ import pandas as pd,numpy as np,sys,warnings; warnings.filterwarnings("ignore")
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.metrics import roc_auc_score
-P=pd.read_pickle("rows.pkl"); P["yr"]=P.t.dt.year
+import os
+P=pd.read_pickle("rows.pkl")
+# Stock-price measures known at each quarter-end (pf.pkl from research/phase_stocks/pf.py), where there is a price.
+PRICE={"m12":-1,"vol":1,"dd":-1}   # one-year price change, one-year price swings, drop from the three-year high
+if os.path.exists("pf.pkl"): P=P.merge(pd.read_pickle("pf.pkl")[["cik","t"]+list(PRICE)],on=["cik","t"],how="left",validate="1:1")
+P["yr"]=P.t.dt.year
 P["d_cov_worse"]=0
 # next-year strained state for H->S
 P=P.sort_values(["cik","t"]); g=P.groupby("cik")
@@ -19,6 +24,8 @@ EVT={"s_"+k:1 for k in["gc","covrel","forb","rsa","missed","default"]}
 ALL={**RAT,**CHG,**MKT,**FIL,**EVT}
 CONT=list(RAT)+list(CHG)+list(MKT)
 for k in CONT: P["p_"+k]=P.groupby("t")[k].rank(pct=True)*ALL[k]
+for k in PRICE:
+    if k in P: P["p_"+k]=P.groupby("t")[k].rank(pct=True)*PRICE[k]
 for k in("cov_fy","lev_fy","z_fy"): P["p_"+k]=P.groupby("t")[k].rank(pct=True)*(1 if "lev" in k else -1)
 P["base3"]=P[["p_cov","p_lev","p_z"]].mean(axis=1,skipna=False); P["base3_fy"]=P[["p_cov_fy","p_lev_fy","p_z_fy"]].mean(axis=1,skipna=False)
 P["base3"]=P.base3.fillna(P[["p_cov","p_lev","p_z"]].mean(axis=1)); P["base3_fy"]=P.base3_fy.fillna(P[["p_cov_fy","p_lev_fy","p_z_fy"]].mean(axis=1))

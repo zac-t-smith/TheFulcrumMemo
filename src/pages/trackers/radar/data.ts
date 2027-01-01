@@ -20,7 +20,7 @@ export interface Ratio {
 export interface Phase {
   /** 0 Healthy to 4 Court */ ph: number; rank: number | null; /** Companies in the phase */ of: number; /** 1 = riskiest fifth */ fifth: number | null;
   /** Phase at the last quarter-end */ was: number | null; /** Distressed on covenant relief alone */ relief?: boolean;
-  cov: number | null; lev: number | null; /** Runway, months; 999 = no burn */ run: number | null; z: number | null; /** Latest 10-K or 10-Q */ rep: string;
+  cov: number | null; lev: number | null; /** Runway, months; 999 = no burn */ run: number | null; z: number | null; /** Stock price change over 12 months, percent; null = no traded stock found */ px: number | null; /** Latest 10-K or 10-Q */ rep: string;
   /** Signal and count, last 12 months */ sig: [string, number][];
   /** The filing that set the phase */ why?: { s: string; d: string; f: string; u: string; t: string };
 }
@@ -46,8 +46,8 @@ export interface Meta {
     liveRecord: { filings12m: number; inUniverse: number; flaggedBefore: number };
   };
   phases: {
-    asOf: string; eventsThrough: string; prevQuarterEnd: string; counts: number[]; reliefOnly: number; /** Healthy with neither ratio tagged */ blind: number; /** Moved down into each phase since the quarter-end */ worse: number[];
-    tests: { fifth_rate_pct: number[]; all_rate_pct: number; auc: number; auc_ratio_score: number; companies: number }[];
+    asOf: string; eventsThrough: string; /** Last trading day in the price file; null = ranked on filings alone */ pricesThrough: string | null; /** Companies ranked with a price */ priced: number | null; prevQuarterEnd: string; counts: number[]; reliefOnly: number; /** Healthy with neither ratio tagged */ blind: number; /** Moved down into each phase since the quarter-end */ worse: number[];
+    tests: { fifth_rate_pct: number[]; all_rate_pct: number; auc: number; /** Same test without stock prices */ auc_filings?: number; auc_ratio_score: number; companies: number }[];
   };
   record: RecordRow[];
 }
@@ -126,6 +126,7 @@ export const fmtZ = (v: number | null) => (v == null ? 'n/a' : v < -20 ? 'below 
 export const fmtLeverage = (v: number | null) => (v == null ? 'n/a' : v >= 999 ? 'EBITDA ≤ 0' : `${minus(v.toFixed(1))}×`);
 export const fmtRunway = (v: number | null) => (v == null ? 'No cash burn' : v > 60 ? '60+ months' : v < 1 ? 'Under 1 month' : `${Math.round(v)} month${Math.round(v) === 1 ? '' : 's'}`);
 export const fmtCount = (n: number) => n.toLocaleString('en-US');
+export const fmtChange = (v: number) => (v > 0 ? `+${fmtCount(v)}%` : v <= -100 ? 'Down more than 99%' : `${minus(String(v))}%`);
 export const edgarUrl = (cik: string) => `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${cik}&type=&dateb=&owner=include&count=40`;
 
 /* --------------------------------------------------------------- loading */

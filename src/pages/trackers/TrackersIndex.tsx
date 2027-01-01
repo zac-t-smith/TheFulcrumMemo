@@ -52,6 +52,13 @@ const TRACKERS = [
     to: '/trackers/hormuz',
     cta: 'Open the tracker →',
   },
+  {
+    kicker: 'CBP + Coast Guard · monthly and twice daily',
+    title: 'Cuba migration',
+    summary: 'Cuban nationals met by U.S. border agents each month, and every Coast Guard repatriation release. The early warning for a boat exodus after the December 28 strike on Havana.',
+    to: '/trackers/cuba-migration',
+    cta: 'Open the tracker →',
+  },
 ];
 
 const TrackersIndex = () => (

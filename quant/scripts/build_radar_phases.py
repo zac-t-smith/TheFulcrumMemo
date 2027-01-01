@@ -10,15 +10,19 @@ Phases (first rule that fits, from the bottom up):
                    negative EBITDA), with debt at 10%+ of assets
   0 Healthy        none of these
 Rank: order of the backtested model for the next move down, inside each phase.
+It uses the filings and three stock-price measures (one-year change, one-year
+swings, drop from the three-year high); a company with no traded stock is
+ranked on filings alone.
 The models are frozen (quant/data/phase_models.json, written by
 scripts/research/phase/freeze_models.py), so a weekly run never refits.
 Definitions, tests and limits: quant/research/phase_backtest/README.md.
 
   python build_radar_phases.py events   # read new filings into phase_events.csv
+  python build_radar_phases.py prices   # three price measures into phase_prices.csv
   python build_radar_phases.py score    # write src/data/distressPhases.json
 
 Standard library only. Needs quant/.cache/sec/{companyfacts,submissions}.zip;
-`events` also needs SEC_USER_AGENT and www.sec.gov.
+`events` also needs SEC_USER_AGENT and www.sec.gov; `prices` needs Yahoo Finance.
 """
 from __future__ import annotations
 
@@ -29,6 +33,10 @@ import json
 import math
 import re
 import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 import zipfile
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -45,6 +53,9 @@ from event_rules import keep, misread  # noqa: E402
 MODELS = QUANT / "data/phase_models.json"
 EVENTS = QUANT / "data/phase_events.csv"
 REVIEWED = QUANT / "data/phase_reviewed.csv"
+PRICES = QUANT / "data/phase_prices.csv"
+PRICE_FIELDS = ["cik", "ticker", "through", "m12", "vol", "dd"]
+PRICE_STALE, PRICE_MAX_AGE = 45, 35  # days: a stock that last traded longer ago is gone; an older price file is not used
 COURT = [QUANT / "research/ch11_filings_classified.csv", QUANT / "research/ch11_recent_classified.csv"]
 OUT = QUANT.parent / "src/data/distressPhases.json"
 FIELDS = ["cik", "signal", "filed", "form", "url", "sentence"]
@@ -265,6 +276,95 @@ def features(job) -> tuple[int, dict | None, dict | None]:
     return j["cik"], row(today, year_ago), row(last_q, last_q_ago)
 
 
+# -------------------------------------------------------------------- prices
+def price_measures(days: list[tuple[date, float]], today: date) -> dict | None:
+    """The three measures the models were tested on (research/phase_stocks/pf.py), from daily closes.
+    m12  change from the close a year before the last one
+    vol  squared daily log changes over the last year, per calendar day, as a yearly figure
+    dd   last close against the highest month-end close of the last three years
+    """
+    days = sorted((d, p) for d, p in days if p and p > 0)
+    if len(days) < 2 or (today - days[-1][0]).days > PRICE_STALE:
+        return None
+    end, last = days[-1]
+    ago = [p for d, p in days if timedelta(days=365) <= end - d <= timedelta(days=440)]
+    year = [(d, p) for d, p in days if end - d <= timedelta(days=365)]
+    span = (year[-1][0] - year[0][0]).days
+    vol = None
+    if span > 120:
+        vol = math.sqrt(sum(math.log(b[1] / a[1]) ** 2 for a, b in zip(year, year[1:])) / span * 365)
+    month_end = {}
+    for d, p in days:
+        if end - d <= timedelta(days=36 * 30.44 + 31):
+            month_end[(d.year, d.month)] = p
+    return dict(through=end.isoformat(), m12=last / ago[-1] - 1 if ago else None, vol=vol, dd=last / max(month_end.values()) - 1)
+
+
+def yahoo_days(ticker: str) -> list[tuple[date, float]] | None:
+    """Daily closes for five years, adjusted for splits but not dividends. None if Yahoo has no such ticker."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(ticker)}?range=5y&interval=1d"
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            r = json.loads(urllib.request.urlopen(req, timeout=30).read())["chart"]["result"][0]
+            closes = r["indicators"]["quote"][0]["close"]
+            return [(date.fromtimestamp(t), c) for t, c in zip(r.get("timestamp") or [], closes) if c]
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404):
+                return None
+            time.sleep(3 * (attempt + 1))
+        except Exception:  # noqa: BLE001  (timeouts, resets, a half-sent body)
+            time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"Yahoo gave no answer for {ticker}")
+
+
+def update_prices(src: Path, today: date, limit: int = 0) -> int:
+    """Write the three price measures for every covered company with a ticker. Keeps the old file if Yahoo mostly fails."""
+    companies = [j for j in load_companies(src, today).values() if j["tickers"]][: limit or None]
+
+    def one(j):
+        failed = False
+        for t in j["tickers"]:
+            try:
+                days = yahoo_days(t.replace(".", "-"))
+            except RuntimeError:
+                failed = True
+                continue
+            m = days and price_measures(days, today)
+            if m:
+                return dict(cik=j["cik"], ticker=t, **m), False
+        return None, failed
+
+    with ThreadPoolExecutor(6) as pool:
+        got = list(pool.map(one, companies))
+    rows, failed = [r for r, _ in got if r], sum(f for r, f in got if not r)
+    print(f"{len(companies):,} companies with a ticker: {len(rows):,} priced, {failed:,} unanswered, {len(companies) - len(rows) - failed:,} not trading")
+    if not companies or failed > 0.1 * len(companies) or len(rows) < 0.5 * len(companies):
+        print("::warning::Too many prices missing. Keeping the old price file.")
+        return 1
+    if limit:
+        return 0
+    rnd = lambda v: "" if v is None else round(v, 4)  # noqa: E731
+    with PRICES.open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(PRICE_FIELDS)
+        w.writerows([r["cik"], r["ticker"], r["through"], rnd(r["m12"]), rnd(r["vol"]), rnd(r["dd"])] for r in sorted(rows, key=lambda r: r["cik"]))
+    return 0
+
+
+def read_prices(today: date) -> tuple[dict[int, dict], str | None]:
+    """Price measures by company, and the latest trading day in the file. Nothing if the file is missing or old."""
+    if not PRICES.exists():
+        return {}, None
+    num = lambda v: float(v) if v else None  # noqa: E731
+    rows = list(csv.DictReader(PRICES.open(encoding="utf-8")))
+    through = max((r["through"] for r in rows), default=None)
+    if not through or (today - date.fromisoformat(through)).days > PRICE_MAX_AGE:
+        return {}, None
+    return {int(r["cik"]): dict(m12=num(r["m12"]), vol=num(r["vol"]), dd=num(r["dd"])) for r in rows
+            if (today - date.fromisoformat(r["through"])).days <= PRICE_STALE + PRICE_MAX_AGE}, through
+
+
 # ------------------------------------------------------------ phase and rank
 def dated(companies: dict[int, dict]) -> dict[int, dict[str, list[tuple[str, dict | None]]]]:
     """cik -> signal -> [(filed, evidence)]"""
@@ -375,6 +475,10 @@ def score(src: Path, today: date, through: str, limit: int = 0) -> dict:
                 before[c] = b
     ev = dated(companies)
     last_q = quarter_ends(today)[1]
+    prices, prices_through = read_prices(today)
+    for c, r in now.items():
+        r.update(prices.get(c) or dict(m12=None, vol=None, dd=None))
+    print(f"{sum(c in prices for c in now):,} of {len(now):,} ranked with a stock price (through {prices_through})", flush=True)
     R = rank(now, ev, today, models)
     rnd = lambda v, n: None if v is None or not math.isfinite(v) else round(v, n)  # noqa: E731
     out = []
@@ -386,6 +490,8 @@ def score(src: Path, today: date, through: str, limit: int = 0) -> dict:
                    cov=rnd(r["cov"], 2), lev=rnd(r["lev"], 1), z=rnd(r["z"], 2), runway=rnd(r["runway"], 1),
                    debtM=rnd(r["debt"] / 1e6, 1) if r["debt"] is not None and r["debt"] < MAX_DEBT_USD else None, reported=r["reported"],
                    signals={k: n for k, n in x["counts"].items() if n})
+        if r["m12"] is not None:
+            row["chg12"] = rnd(100 * r["m12"], 0)  # stock price change over 12 months, percent
         if x["phase"] == 2 and not within(ev[c], ("gc",), today, LOOK):
             row["reliefOnly"] = True  # covenant relief halves the odds of a restructuring, so say so
         if why:
@@ -393,13 +499,14 @@ def score(src: Path, today: date, through: str, limit: int = 0) -> dict:
         out.append(row)
     out.sort(key=lambda r: (-r["phase"], r["rank"] or 0, r["name"]))
     counts = Counter(r["phase"] for r in out)
-    return dict(asOf=today.isoformat(), eventsThrough=through, prevQuarterEnd=last_q.isoformat(), counts=[counts[i] for i in range(5)],
+    return dict(asOf=today.isoformat(), eventsThrough=through, pricesThrough=prices_through, priced=sum(c in prices for c in now),
+                prevQuarterEnd=last_q.isoformat(), counts=[counts[i] for i in range(5)],
                 tests=[{k: v for k, v in models["moves"][str(i)].items() if k not in ("trees", "base")} for i in range(4)], companies=out)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    ap.add_argument("step", choices=["events", "score"])
+    ap.add_argument("step", choices=["events", "prices", "score"])
     ap.add_argument("--cache-dir", type=Path, default=QUANT / ".cache/sec")
     ap.add_argument("--as-of", type=date.fromisoformat, default=date.today())
     ap.add_argument("--events-through", help="only for the first run, before the output exists")
@@ -408,6 +515,8 @@ def main() -> int:
     a = ap.parse_args()
     if a.step == "events":
         return update_events(a.cache_dir, a.as_of)
+    if a.step == "prices":
+        return update_prices(a.cache_dir, a.as_of, a.limit)
     old = json.loads(a.out.read_text()) if a.out.exists() else {}
     d = score(a.cache_dir, a.as_of, a.events_through or old["eventsThrough"], a.limit)
     print("healthy, strained, distressed, restructuring, court:", d["counts"])
