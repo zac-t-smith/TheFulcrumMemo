@@ -47,6 +47,19 @@ the previous run on the same dataset. Results on different datasets are never co
 The stored files are Parquet, so they can also be read with pandas or DuckDB after
 `backtest_store.py load-panel`. Code: `quant/scripts/backtest_store.py`.
 
+## Searching the filing text
+
+Run the "Search filings" workflow, with queries separated by `|`. It prints the best passages word for word,
+each with its company, date, section and SEC link, in about half a minute. It uses no Claude API credit.
+The run and its queries are public, like the repo.
+
+A Claude session cannot reach the bucket, but it can use the same workflow (`gh api` with the workflow's
+`dispatches` URL, then read the job log). With the bucket key at hand, run the script directly:
+`quant/scripts/filing_search.py`. Its header explains the options and what text is covered.
+
+Rules for an LLM answering from it: try several wordings, quote the passage and give its SEC link, and treat
+no match as "not in the text we keep", never as "the filing does not say it".
+
 ## Working with filing text
 
 Run `pull` before anything that reads filing text: `enrich_distress_filings.py`,
