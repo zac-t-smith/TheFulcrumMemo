@@ -1,0 +1,57 @@
+# Searches the text of every filing in the Distress Radar feed (kept in the private Oracle bucket) and prints
+# the best passages in the run summary and log. No Claude API use. The queries are public, like the repo.
+name: Search filings
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: 'What to look for; separate several wordings with |'
+        required: true
+      company:
+        description: 'Only this company (name, ticker or CIK)'
+        default: ''
+      form:
+        description: 'Only this form, such as 8-K'
+        default: ''
+      since:
+        description: 'Filed on or after (YYYY-MM-DD)'
+        default: ''
+      limit:
+        description: 'Passages per query'
+        default: '8'
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      ORACLE_S3_ENDPOINT: https://idawswxpzk9u.compat.objectstorage.us-ashburn-1.oci.customer-oci.com
+      ORACLE_S3_REGION: us-ashburn-1
+      ORACLE_BUCKET: distress-radar
+      QUERIES: ${{ inputs.queries }}
+      COMPANY: ${{ inputs.company }}
+      FORM: ${{ inputs.form }}
+      SINCE: ${{ inputs.since }}
+      LIMIT: ${{ inputs.limit }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install
+        run: pip install -q -r quant/requirements-storage.txt
+
+      - name: Search
+        run: |
+          set -o pipefail
+          IFS='|' read -ra q <<< "$QUERIES"
+          python quant/scripts/filing_search.py --limit "$LIMIT" --company "$COMPANY" --form "$FORM" \
+            --since "$SINCE" -- "${q[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
