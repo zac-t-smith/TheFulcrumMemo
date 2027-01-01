@@ -1,0 +1,29 @@
+name: Late-filing notice text (research)
+
+# Research run: the explanation text of late-filing notices, for a wording test. No site changes.
+on:
+  workflow_dispatch:
+  push:  # TEMP: remove before merging
+    branches: [claude/project-thread-63y3vg]
+    paths: [quant/scripts/research/nt_wording/fetch_nt_text.py, .github/workflows/nt-wording.yml]
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT || vars.SEC_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python quant/scripts/research/nt_wording/fetch_nt_text.py
+      - run: |
+          git config user.name "fulcrum-data-bot"
+          git config user.email "fulcrum-data-bot@users.noreply.github.com"
+          git add quant/research/nt_wording
+          git commit -m "late-filing notice text" || exit 0
+          git pull -q --rebase && git push
