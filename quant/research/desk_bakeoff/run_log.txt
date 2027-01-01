@@ -12,23 +12,23 @@ Arm whole_haiku: reusing the answers from the run of 2026-12-26T06:04:23+00:00
 Arm cascade: reusing the answers from the run of 2026-12-26T05:51:28+00:00
 Arm haiku_only: reusing the answers from the run of 2026-12-26T05:51:28+00:00
 Arm double_read (cap $0.99)
-  red_robin: 14/20 verified (13 first pass), 1 not found, 5 unverified, $0.117, 143s
-  sabre: 15/20 verified (13 first pass), 2 not found, 3 unverified, $0.132, 175s
-  childrens_place: 13/20 verified (9 first pass), 1 not found, 6 unverified, $0.138, 182s
+  red_robin: 11/20 verified (6 first pass), 1 not found, 8 unverified, $0.118, 136s
+  sabre: 13/20 verified (11 first pass), 4 not found, 3 unverified, $0.131, 156s
+  childrens_place: 15/20 verified (9 first pass), 2 not found, 3 unverified, $0.129, 163s
 Arm doubt (cap $0.80)
-  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.215, 122s
-  sabre: 18/20 verified (15 first pass), 2 not found, 0 unverified, $0.225, 116s
-  childrens_place: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.211, 128s
+  red_robin: 19/20 verified (16 first pass), 1 not found, 0 unverified, $0.208, 112s
+  sabre: 18/20 verified (17 first pass), 2 not found, 0 unverified, $0.212, 123s
+  childrens_place: 17/20 verified (16 first pass), 3 not found, 0 unverified, $0.238, 129s
 Arm doubt_hard (cap $0.75)
-  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.189, 59s
-  sabre: 17/20 verified (15 first pass), 2 not found, 1 unverified, $0.176, 56s
-  childrens_place: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.165, 47s
+  red_robin: 19/20 verified (16 first pass), 1 not found, 0 unverified, $0.163, 49s
+  sabre: 18/20 verified (17 first pass), 2 not found, 0 unverified, $0.196, 61s
+  childrens_place: 17/20 verified (16 first pass), 3 not found, 0 unverified, $0.202, 67s
 Arm combined (cap $0.85)
-  red_robin: 19/20 verified (13 first pass), 1 not found, 0 unverified, $0.235, 89s
-  sabre: 19/20 verified (18 first pass), 1 not found, 0 unverified, $0.261, 133s
-  childrens_place: 19/20 verified (15 first pass), 1 not found, 0 unverified, $0.280, 113s
+  red_robin: 19/20 verified (14 first pass), 1 not found, 0 unverified, $0.258, 97s
+  sabre: 19/20 verified (16 first pass), 1 not found, 0 unverified, $0.292, 118s
+  childrens_place: 18/20 verified (18 first pass), 2 not found, 0 unverified, $0.296, 142s
 Arm parts_unchecked (cap $0.10)
-  red_robin: 19/20 verified (19 first pass), 1 not found, 0 unverified, $0.012, 64s
-  sabre: 12/20 verified (12 first pass), 4 not found, 4 unverified, $0.009, 41s
-  childrens_place: 14/20 verified (14 first pass), 2 not found, 4 unverified, $0.009, 44s
-Done: $2.37 of $3.49. Report: /home/runner/work/TheFulcrumMemo/TheFulcrumMemo/quant/research/desk_bakeoff/report.md
+  red_robin: 16/20 verified (16 first pass), 1 not found, 3 unverified, $0.013, 72s
+  sabre: 11/20 verified (11 first pass), 3 not found, 6 unverified, $0.006, 23s
+  childrens_place: 10/20 verified (10 first pass), 3 not found, 7 unverified, $0.007, 26s
+Done: $2.47 of $3.49. Report: /home/runner/work/TheFulcrumMemo/TheFulcrumMemo/quant/research/desk_bakeoff/report.md
