@@ -20,10 +20,6 @@ on:
       limit:
         description: 'Passages per query'
         default: '8'
-  # TEMPORARY, for one test from the branch.
-  push:
-    branches: [claude/project-thread-mlculd]
-    paths: ['.github/workflows/search-filings.yml']
 
 permissions:
   contents: read
@@ -38,11 +34,11 @@ jobs:
       ORACLE_S3_ENDPOINT: https://idawswxpzk9u.compat.objectstorage.us-ashburn-1.oci.customer-oci.com
       ORACLE_S3_REGION: us-ashburn-1
       ORACLE_BUCKET: distress-radar
-      QUERIES: ${{ inputs.queries || '"substantial doubt" covenant waiver | chief restructuring officer appointed' }}
+      QUERIES: ${{ inputs.queries }}
       COMPANY: ${{ inputs.company }}
       FORM: ${{ inputs.form }}
       SINCE: ${{ inputs.since }}
-      LIMIT: ${{ inputs.limit || '3' }}
+      LIMIT: ${{ inputs.limit }}
     steps:
       - uses: actions/checkout@v4
 

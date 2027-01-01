@@ -206,7 +206,7 @@ def main() -> int:
         print("::error::No filing text found.", file=sys.stderr)
         return 1
     db = build(entries)
-    found = {q: search(db, q, a.limit, a.company, a.form, a.since, a.verdict) for q in a.query}
+    found = {q.strip(): search(db, q, a.limit, a.company, a.form, a.since, a.verdict) for q in a.query}
     if a.json:
         print(json.dumps(found, ensure_ascii=False, indent=1))
     else:
