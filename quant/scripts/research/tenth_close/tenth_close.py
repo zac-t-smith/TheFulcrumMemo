@@ -31,9 +31,13 @@ def yahoo(ticker):
             q = r["indicators"]["quote"][0]
             d = pd.DataFrame({"ts": r.get("timestamp") or [], "o": q["open"], "h": q["high"], "l": q["low"], "c": q["close"], "v": q["volume"]}).dropna()
             f = np.ones(len(d))
+            d["a"] = d.c.values  # split-adjusted close, for returns across a split
+            d["rs"] = 0          # 1 on the first day after a reverse split
             for s in ((r.get("events") or {}).get("splits") or {}).values():
                 if s.get("numerator") and s.get("denominator"):
                     f[d.ts.values < s["date"]] *= s["numerator"] / s["denominator"]
+                    if s["numerator"] < s["denominator"] and (d.ts.values >= s["date"]).any():
+                        d.loc[d.index[d.ts.values >= s["date"]][0], "rs"] = 1
             for k in "ohlc":
                 d[k] = d[k].values * f
             return d[d.ts >= 1262304000].reset_index(drop=True)  # 2010 on
@@ -49,6 +53,8 @@ def yahoo(ticker):
 def days(d, tk):
     """One row per day that starts near $1, with where the streak stood coming into it and what the day did."""
     c, o, h, l, v = (d[k].values for k in "cohlv")
+    a = d["a"].values if "a" in d else c
+    rs = d["rs"].values if "rs" in d else np.zeros(len(c), int)
     n = len(c)
     if n < 60 or c.min() >= 1:
         return None
@@ -76,9 +82,21 @@ def days(d, tk):
                 cur = 0
         state[i] = cur
     rv = pd.Series(v).rolling(20).median().shift(1).values
-    rows = []
+    rows, urows, events = [], [], []
+    fwd = lambda i, k: a[i + k] / a[i] - 1 if i + k < n and a[i] > 0 else np.nan  # noqa: E731
     for i in range(30, n - 3):
         p = c[i - 1]
+        before = state[i - 1]
+        if before == 0 and state[i] == 1:  # the 30th straight close under $1
+            nxt = state[i + 1:i + 251]
+            cure = int((nxt == 2).any())
+            events.append((tk, d.ts.values[i], "notice", c[i], fwd(i, 60), fwd(i, 120), fwd(i, 250), cure, int(rs[i + 1:i + 251].any()), int(i + 250 < n)))
+        if before == 1 and state[i] == 2:  # the tenth straight close at $1 or more
+            events.append((tk, d.ts.values[i], "regained", c[i], fwd(i, 20), fwd(i, 60), fwd(i, 120), int((c[i + 1:i + 61] < 1).any()), 0, int(i + 60 < n)))
+        if rs[i] and c[i - 1] < 2:  # a reverse split by a stock under $2
+            events.append((tk, d.ts.values[i], "reverse split", c[i - 1], fwd(i, 20), fwd(i, 60), fwd(i, 120), int(before == 1), 0, int(i + 60 < n)))
+        if before == 0 and 1 <= under[i - 1] <= 29 and 0.85 <= p < 1.0 and h[i] > l[i] and o[i] > 0 and under[max(0, i - 250):i - under[i - 1]].max(initial=0) < 30:
+            urows.append((tk, d.ts.values[i], under[i - 1], p, int(ok[i]), c[i] / o[i] - 1, (c[i] - l[i]) / (h[i] - l[i]), v[i] / rv[i] if rv[i] and rv[i] > 0 else np.nan, c[i] / p - 1))
         if not (NEAR[0] <= p <= NEAR[1]) or h[i] <= l[i] or o[i] <= 0:
             continue
         s = state[i - 1]
@@ -86,9 +104,11 @@ def days(d, tk):
             continue  # a stale or lapsed notice: neither a clean case nor a clean placebo
         rows.append((tk, d.ts.values[i], s, streak[i - 1], p, int(ok[i]), c[i] / o[i] - 1, (c[i] - l[i]) / (h[i] - l[i]),
                      v[i] / rv[i] if rv[i] and rv[i] > 0 else np.nan, int(l[i] < 1 <= h[i]), c[i], o[i + 1] / c[i] - 1, c[i + 1] / c[i] - 1, c[i + 3] / c[i] - 1, c[i] / p - 1))
-    return rows
+    return rows, urows, events
 
 
+UCOLS = ["tk", "ts", "u", "prev", "ok", "oc", "loc", "relvol", "ret"]
+ECOLS = ["tk", "ts", "kind", "price", "r1", "r2", "r3", "flag", "flag2", "full"]
 COLS = ["tk", "ts", "state", "k", "prev", "ok", "oc", "loc", "relvol", "straddle", "close", "next_gap", "next_day", "next3", "ret"]
 
 
@@ -108,6 +128,45 @@ def boot(D, a, b, col, n=500):
             o.append(np.nanmean(val[i][av[i]]) - np.nanmean(val[i][~av[i]]))
     lo, hi = np.percentile(o, [2.5, 97.5])
     return dict(a=float(np.nanmean(val[av])), b=float(np.nanmean(val[~av])), n_a=int(av.sum()), n_b=int((~av).sum()), tickers_a=int(x.tk[av].nunique()), lo=float(lo), hi=float(hi))
+
+
+def ub(u):
+    return "1-5" if u <= 5 else "6-15" if u <= 15 else "16-24" if u <= 24 else "25-27" if u <= 27 else str(u)
+
+
+def extra(U, E):
+    """Two added tests: is the 30th close under $1 avoided, and what follows a notice, a regained listing and a reverse split."""
+    md, R = [], {}
+    U = U.copy()
+    U["ub"] = U.u.map(ub)
+    U["pb"] = pd.cut(U.prev, [0.85, 0.95, 1.0001], right=False).astype(str)
+    g = U.groupby(["pb", "ub"], observed=True).agg(days=("ok", "size"), tickers=("tk", "nunique"), closed_at_1_plus=("ok", "mean"), day_return=("ret", "mean"), day_return_med=("ret", "median"),
+                                                   close_in_range=("loc", "mean"), rel_volume_med=("relvol", "median")).round(4)
+    md.extend(["", "## Before a notice: straight closes under $1 coming into the day (29 = today would be the 30th)", "", "```", g.to_string(), "```"])
+    t = {}
+    for lo, hi in ((0.85, 0.95), (0.95, 1.0001), (0.85, 1.0001)):
+        S = U[(U.prev >= lo) & (U.prev < hi)]
+        for col, lab in (("ok", "closed at $1 or more"), ("ret", "day's return"), ("loc", "close within the day's range"), ("relvol", "volume against the 20-day median")):
+            if (S.u >= 28).sum() >= 20:
+                t[f"{lab}, yesterday {lo:.2f} to {min(hi, 1):.2f}"] = boot(S, S.u >= 28, (S.u >= 16) & (S.u <= 27), col)
+    R["days 29-30 against days 17-28 under $1"] = t
+    md.extend(["", "## Days 29 and 30 under $1 against days 17 to 28 (no notice yet)", "", "| measure | days 29-30 | days 17-28 | gap | 95% range | days | tickers |", "|---|---|---|---|---|---|---|"])
+    for lab, x in t.items():
+        md.append(f"| {lab} | {x['a']:.4f} | {x['b']:.4f} | {x['a'] - x['b']:+.4f} | {x['lo']:+.4f} to {x['hi']:+.4f} | {x['n_a']} | {x['tickers_a']} |")
+    N = E[(E.kind == "notice") & (E.full == 1)]
+    q = lambda s: f"median {s.median():+.1%}, mean {s.mean():+.1%}, lost half or more {(s <= -0.5).mean():.0%}"  # noqa: E731
+    md.extend(["", "## What follows", "", f"After the 30th close under $1 ({len(N):,} cases with a year of prices after, {N.tk.nunique():,} tickers):",
+               f"- within a year: {N.flag2.mean():.0%} did a reverse split, {(N.flag.eq(1) & N.flag2.eq(0)).mean():.0%} regained with 10 straight closes at $1 or more and no reverse split, {(N.flag.eq(0) & N.flag2.eq(0)).mean():.0%} did neither",
+               f"- stock over the next 60 trading days: {q(N.r1)}", f"- over 120 days: {q(N.r2)}", f"- over 250 days: {q(N.r3)}"])
+    for kind, lab, fl in (("regained", "After the tenth straight close at $1 or more", "closed under $1 again within 60 days"), ("reverse split", "After a reverse split by a stock under $2", "was under a notice at the time")):
+        X = E[(E.kind == kind) & (E.full == 1)]
+        md.extend(["", f"{lab} ({len(X):,} cases, {X.tk.nunique():,} tickers):", f"- {fl}: {X.flag.mean():.0%}", f"- stock over the next 20 trading days: {q(X.r1)}", f"- over 60 days: {q(X.r2)}", f"- over 120 days: {q(X.r3)}"])
+        R[kind] = dict(n=len(X), flag=float(X.flag.mean()), med20=float(X.r1.median()), med60=float(X.r2.median()), med120=float(X.r3.median()))
+    G = E[(E.kind == "regained") & (E.full == 1)]
+    if len(G) >= 40:
+        md.extend(["", "Regained, by the price of the tenth close:", "", "```", G.groupby(pd.cut(G.price, [0, 1.1, 1.5, 3, 1e9]), observed=True).agg(cases=("r1", "size"), back_under_1_in_60d=("flag", "mean"), med_20d=("r1", "median"), med_60d=("r2", "median"), med_120d=("r3", "median")).round(3).to_string(), "```"])
+    R["notice"] = dict(n=len(N), regained=float(N.flag.mean()), med60=float(N.r1.median()), med250=float(N.r3.median()))
+    return R, "\n".join(md) + "\n"
 
 
 def analyse(D):
@@ -160,7 +219,12 @@ def analyse(D):
 def selftest():
     c = np.r_[np.full(40, 1.5), np.full(35, 0.8), np.full(9, 1.05), 1.02, np.full(20, 1.1), np.full(5, 0.9), np.full(12, 1.05), np.full(10, 1.2)]
     d = pd.DataFrame({"ts": np.arange(len(c)) * 86400 + 1300000000, "o": c, "h": c * 1.02, "l": c * 0.98, "c": c, "v": 1000.0})
-    D = pd.DataFrame(days(d, "T"), columns=COLS)
+    rows, urows, events = days(d, "T")
+    D, E = pd.DataFrame(rows, columns=COLS), pd.DataFrame(events, columns=ECOLS)
+    assert list(E.kind) == ["notice", "regained"], E
+    assert E.ts[0] == d.ts[40 + 29] and E.ts[1] == d.ts[40 + 35 + 9]
+    U = pd.DataFrame(urows, columns=UCOLS)
+    assert U.empty  # made-up closes of 0.80 are not within 15 cents of $1
     i = 40 + 35 + 9  # the day that would make ten
     x = D[D.ts == d.ts[i]].iloc[0]
     assert (x.state, x.k, x.ok) == (1, 9, 1), x
@@ -184,18 +248,21 @@ def main():
         d = yahoo(t.replace(".", "-"))
         return None if d is None else days(d, t)
 
-    rows, got, used = [], 0, 0
+    rows, urows, events, got, used = [], [], [], 0, 0
     with ThreadPoolExecutor(6) as pool:
         for i, r in enumerate(pool.map(one, tickers)):
             got += r is not None
             if r:
                 used += 1
-                rows += r
+                rows += r[0]; urows += r[1]; events += r[2]
             if i % 1000 == 0:
                 print(i, used, len(rows), flush=True)
     D = pd.DataFrame(rows, columns=COLS)
-    print(len(D), "days from", used, "tickers that ever closed under $1")
+    print(len(D), "days from", used, "tickers that ever closed under $1;", got, "of", len(tickers), "tickers answered")
     R, md = analyse(D)
+    R2, md2 = extra(pd.DataFrame(urows, columns=UCOLS), pd.DataFrame(events, columns=ECOLS))
+    R.update(R2); md += md2
+    md += f"\n{got:,} of {len(tickers):,} Nasdaq tickers had prices; {used:,} ever closed under $1. Only companies still listed today are included.\n"
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "results.md").write_text(md, encoding="utf-8")
     (OUT / "results.json").write_text(json.dumps(R, indent=1), encoding="utf-8")
