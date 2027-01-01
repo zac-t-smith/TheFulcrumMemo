@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:55:54.630338Z",
+  "generated_at": "2027-01-01T18:57:53.200183Z",
   "as_of_date": "2026-12-31",
   "config": {
     "trading_days_52w": 252,
@@ -15,13 +15,13 @@
       "history_start": "1998-12-22",
       "manual_input_sector_tag": "healthcare_providers",
       "market": {
-        "drawdown_6m": -0.05118809270966462,
-        "drawdown_pctl": 55.9,
-        "vol_3m": 0.19286974000177085,
-        "vol_pctl": 78.4,
-        "score": 67.1,
+        "drawdown_6m": -0.04891174879327309,
+        "drawdown_pctl": 54.5,
+        "vol_3m": 0.19245262111591252,
+        "vol_pctl": 78.3,
+        "score": 66.4,
         "score_3m_ago": 62.0,
-        "change_3m": 5.1,
+        "change_3m": 4.4,
         "change_arrow": "up"
       },
       "shock": {
@@ -37,13 +37,13 @@
       "history_start": "1998-12-22",
       "manual_input_sector_tag": "industrials_manufacturing",
       "market": {
-        "drawdown_6m": -0.10994809581265963,
-        "drawdown_pctl": 79.7,
-        "vol_3m": 0.23470870806791855,
-        "vol_pctl": 79.5,
-        "score": 79.6,
+        "drawdown_6m": -0.10792543445417557,
+        "drawdown_pctl": 79.4,
+        "vol_3m": 0.23408431719919057,
+        "vol_pctl": 79.1,
+        "score": 79.2,
         "score_3m_ago": 57.9,
-        "change_3m": 21.7,
+        "change_3m": 21.3,
         "change_arrow": "up"
       },
       "shock": {
@@ -59,13 +59,13 @@
       "history_start": "1998-12-22",
       "manual_input_sector_tag": "consumer_discretionary",
       "market": {
-        "drawdown_6m": -0.05811058392446089,
-        "drawdown_pctl": 61.5,
-        "vol_3m": 0.23181521370649116,
-        "vol_pctl": 72.2,
-        "score": 66.9,
+        "drawdown_6m": -0.05373686060619809,
+        "drawdown_pctl": 59.2,
+        "vol_3m": 0.23094488325749057,
+        "vol_pctl": 72.1,
+        "score": 65.7,
         "score_3m_ago": 67.3,
-        "change_3m": -0.4,
+        "change_3m": -1.6,
         "change_arrow": "flat"
       },
       "shock": {
@@ -81,13 +81,13 @@
       "history_start": "2006-06-22",
       "manual_input_sector_tag": "retail",
       "market": {
-        "drawdown_6m": -0.11779490526825731,
-        "drawdown_pctl": 64.7,
-        "vol_3m": 0.25860421089118896,
-        "vol_pctl": 70.3,
-        "score": 67.5,
+        "drawdown_6m": -0.11382921598322826,
+        "drawdown_pctl": 63.9,
+        "vol_3m": 0.25789827048787284,
+        "vol_pctl": 70.1,
+        "score": 67.0,
         "score_3m_ago": 51.0,
-        "change_3m": 16.5,
+        "change_3m": 16.0,
         "change_arrow": "up"
       },
       "shock": {
@@ -116,13 +116,13 @@
       "history_start": "1998-12-22",
       "manual_input_sector_tag": "chemicals",
       "market": {
-        "drawdown_6m": -0.08461703938569165,
-        "drawdown_pctl": 64.0,
-        "vol_3m": 0.2126389513821801,
+        "drawdown_6m": -0.08489763087254598,
+        "drawdown_pctl": 64.1,
+        "vol_3m": 0.21266465812520197,
         "vol_pctl": 62.8,
-        "score": 63.4,
+        "score": 63.5,
         "score_3m_ago": 52.7,
-        "change_3m": 10.7,
+        "change_3m": 10.8,
         "change_arrow": "up"
       },
       "shock": {
@@ -138,13 +138,13 @@
       "history_start": "2001-07-17",
       "manual_input_sector_tag": "software",
       "market": {
-        "drawdown_6m": -0.07637348007455402,
-        "drawdown_pctl": 63.4,
-        "vol_3m": 0.32475529524937113,
-        "vol_pctl": 82.5,
-        "score": 73.0,
+        "drawdown_6m": -0.07056004260228987,
+        "drawdown_pctl": 60.7,
+        "vol_3m": 0.3239031151598293,
+        "vol_pctl": 82.4,
+        "score": 71.5,
         "score_3m_ago": 73.0,
-        "change_3m": -0.1,
+        "change_3m": -1.5,
         "change_arrow": "flat"
       },
       "shock": {
@@ -160,13 +160,13 @@
       "history_start": "2018-06-19",
       "manual_input_sector_tag": "telecom_media",
       "market": {
-        "drawdown_6m": -0.045359543580184125,
-        "drawdown_pctl": 57.5,
-        "vol_3m": 0.23067773828923896,
-        "vol_pctl": 72.4,
-        "score": 64.9,
+        "drawdown_6m": -0.03954216377863273,
+        "drawdown_pctl": 54.7,
+        "vol_3m": 0.2297462964969231,
+        "vol_pctl": 72.1,
+        "score": 63.4,
         "score_3m_ago": 69.3,
-        "change_3m": -4.3,
+        "change_3m": -5.9,
         "change_arrow": "down"
       },
       "shock": {
@@ -182,13 +182,13 @@
       "history_start": "2011-05-10",
       "manual_input_sector_tag": "autos_parts",
       "market": {
-        "drawdown_6m": -0.2959619711427891,
-        "drawdown_pctl": 96.5,
-        "vol_3m": 0.4022285274551451,
+        "drawdown_6m": -0.2943250540796475,
+        "drawdown_pctl": 96.3,
+        "vol_3m": 0.4021709604778468,
         "vol_pctl": 94.0,
         "score": 95.2,
         "score_3m_ago": 77.2,
-        "change_3m": 18.1,
+        "change_3m": 18.0,
         "change_arrow": "up"
       },
       "shock": {
@@ -204,13 +204,13 @@
       "history_start": "2004-01-02",
       "manual_input_sector_tag": "transportation",
       "market": {
-        "drawdown_6m": -0.11991579765095095,
-        "drawdown_pctl": 79.4,
-        "vol_3m": 0.23198223737643472,
-        "vol_pctl": 73.5,
-        "score": 76.5,
+        "drawdown_6m": -0.11790672781679956,
+        "drawdown_pctl": 78.7,
+        "vol_3m": 0.23151311135191258,
+        "vol_pctl": 73.2,
+        "score": 76.0,
         "score_3m_ago": 48.5,
-        "change_3m": 28.0,
+        "change_3m": 27.5,
         "change_arrow": "up"
       },
       "shock": {
@@ -226,13 +226,13 @@
       "history_start": "2006-02-06",
       "manual_input_sector_tag": "building_products",
       "market": {
-        "drawdown_6m": -0.23588610211075112,
-        "drawdown_pctl": 80.3,
-        "vol_3m": 0.304784472154865,
-        "vol_pctl": 71.8,
-        "score": 76.1,
+        "drawdown_6m": -0.23313599210635094,
+        "drawdown_pctl": 79.9,
+        "vol_3m": 0.3039608014293291,
+        "vol_pctl": 71.6,
+        "score": 75.8,
         "score_3m_ago": 67.5,
-        "change_3m": 8.6,
+        "change_3m": 8.3,
         "change_arrow": "up"
       },
       "shock": {
@@ -248,13 +248,13 @@
       "history_start": "1998-12-22",
       "manual_input_sector_tag": "energy_ep",
       "market": {
-        "drawdown_6m": -0.09935749519451254,
-        "drawdown_pctl": 59.0,
-        "vol_3m": 0.26767142976478375,
+        "drawdown_6m": -0.09799168726161245,
+        "drawdown_pctl": 58.6,
+        "vol_3m": 0.2676772975171396,
         "vol_pctl": 66.4,
-        "score": 62.7,
+        "score": 62.5,
         "score_3m_ago": 39.6,
-        "change_3m": 23.2,
+        "change_3m": 22.9,
         "change_arrow": "up"
       },
       "shock": {
@@ -270,13 +270,13 @@
       "history_start": "2015-08-20",
       "manual_input_sector_tag": "energy_refiners",
       "market": {
-        "drawdown_6m": -0.20230972107921374,
-        "drawdown_pctl": 81.3,
-        "vol_3m": 0.26187994523314523,
+        "drawdown_6m": -0.20110611447201532,
+        "drawdown_pctl": 80.9,
+        "vol_3m": 0.26210610404287527,
         "vol_pctl": 84.6,
-        "score": 83.0,
+        "score": 82.8,
         "score_3m_ago": 58.2,
-        "change_3m": 24.7,
+        "change_3m": 24.5,
         "change_arrow": "up"
       },
       "shock": {
@@ -292,13 +292,13 @@
       "history_start": "2004-09-29",
       "manual_input_sector_tag": "commercial_real_estate",
       "market": {
-        "drawdown_6m": -0.043603807650766546,
-        "drawdown_pctl": 41.6,
-        "vol_3m": 0.16122465436162262,
-        "vol_pctl": 46.1,
-        "score": 43.8,
+        "drawdown_6m": -0.04476246513952242,
+        "drawdown_pctl": 42.2,
+        "vol_3m": 0.1616526481730316,
+        "vol_pctl": 46.4,
+        "score": 44.3,
         "score_3m_ago": 44.4,
-        "change_3m": -0.6,
+        "change_3m": -0.1,
         "change_arrow": "flat"
       },
       "shock": {

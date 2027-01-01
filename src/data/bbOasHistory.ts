@@ -2,7 +2,7 @@
 // Source: FRED series BAMLH0A1HYBB (ICE BofA BB OAS (highest HY tier))
 // Units: bps
 // Coverage: 2024-01-02 → 2026-12-30 (785 obs)
-// Generated: 2026-12-31T18:55:45.497030Z
+// Generated: 2027-01-01T18:57:42.003210Z
 
 import type { DailyDataPoint } from "./types";
 
